@@ -41,6 +41,7 @@ class Validator(
         val formIds = forms.map { it.formId }.toSet()
         val authorityIds = authoritiesValidator.validate(layout, formIds, violations)
         forms.forEach { bundle -> validateGuide(bundle, authorityIds, violations) }
+        forms.forEach { bundle -> validateAnnexes(bundle, formIds, violations) }
         wegweiserValidator.validate(layout, formIds, authorityIds, violations)
         TranslationValidator.validate(layout, violations)
         validateNoOrphanFiles(layout, violations)
@@ -253,6 +254,55 @@ class Validator(
             }
         }
     }
+
+    /**
+     * The `annexes` of a form: each names a form of this repo or an official PDF, and every condition points at an answer
+     * that can really be given. A typo would otherwise mean that nobody is told about a missing annex. English is covered
+     * by [StructureComparator].
+     */
+    private fun validateAnnexes(
+        bundle: FormBundle,
+        formIds: Set<String>,
+        violations: MutableList<Violation>,
+    ) {
+        val form = parseForm(bundle.jsonDe, bundle.formId, mutableListOf()) ?: return
+        val fields = mutableMapOf<String, FieldDto>()
+        walkFields(form) { fields[it.name] = it }
+        form.annexes.forEach { annex ->
+            val where = "annex '${annex.formId ?: annex.name}'"
+
+            fun violation(message: String) {
+                violations += Violation(bundle.formId, "$where $message")
+            }
+            val isForm = annex.formId != null && annex.name == null && annex.url == null
+            val isPdf = annex.formId == null && !annex.name.isNullOrBlank() && annex.url != null
+            if (!isForm && !isPdf) violation("needs either a formId or a name and a url")
+            annex.formId?.let { if (it !in formIds || it == bundle.formId) violation("is not another form of this repo") }
+            annex.url?.let { if (!it.startsWith("https://")) violation("url '$it' is not https") }
+            annex.conditions.forEach { condition ->
+                val field = fields[condition.field]
+                val checks = listOfNotNull(condition.value, condition.not, condition.ageBelow, condition.ageFrom)
+                if (checks.size != 1) violation("condition on '${condition.field}' needs exactly one check")
+                if (field == null) {
+                    violation("depends on unknown field '${condition.field}'")
+                } else {
+                    val answer = condition.value ?: condition.not
+                    if (answer != null && answer !in field.possibleAnswers()) {
+                        violation("depends on '${condition.field}' being '$answer', which is not one of its answers")
+                    }
+                    if (answer == null && field.type != FieldType.DATE) violation("needs a date for the age, not '${condition.field}'")
+                }
+            }
+        }
+    }
+
+    private fun FieldDto.possibleAnswers(): Set<String> =
+        when (type) {
+            FieldType.YESNO -> setOf("yes", "no")
+            FieldType.RADIO -> children.map { it.name }.toSet()
+            FieldType.CHECKBOX, FieldType.OPTION -> setOf("true")
+            else -> emptySet()
+        }
 
     private fun parseForm(
         file: Path,

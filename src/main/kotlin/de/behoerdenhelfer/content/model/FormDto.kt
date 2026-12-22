@@ -14,7 +14,51 @@ data class FormDto(
      * clients, so it does not raise `minContentSchema`.
      */
     val guide: GuideDto? = null,
+    /**
+     * The further official forms ("Anlagen") that belong to this one, some always, some only after certain answers.
+     * Ignored by older clients, so it does not raise `minContentSchema`.
+     */
+    val annexes: List<AnnexDto> = emptyList(),
 )
+
+/** One annex: either a form of this repo ([formId]) or an official PDF the app cannot fill in yet ([name] and [url]). */
+@Serializable
+data class AnnexDto(
+    val formId: String? = null,
+    /** The official short name, e.g. "Anlage UF". Printed on the form, so it is the same in every language. */
+    val name: String? = null,
+    val url: String? = null,
+    /** All of them must hold. Without a condition the annex is always needed. */
+    @SerialName("when") val conditions: List<AnnexConditionDto> = emptyList(),
+    /** Set when one annex is needed for each child or person, not one for the whole application. */
+    val per: AnnexPer? = null,
+)
+
+/** [field] plus exactly one of the four checks. */
+@Serializable
+data class AnnexConditionDto(
+    val field: String,
+    /** The same values as in `show_when`. */
+    val value: String? = null,
+    /** Holds when the question has any other answer than this one. */
+    val not: String? = null,
+    /** For a date of birth: the person is younger than this many years. */
+    val ageBelow: Int? = null,
+    val ageFrom: Int? = null,
+)
+
+@Serializable
+enum class AnnexPer {
+    @SerialName("child")
+    CHILD,
+
+    @SerialName("person")
+    PERSON,
+
+    /** Everyone in the household community from the age of 15. */
+    @SerialName("person15")
+    PERSON_15,
+}
 
 @Serializable
 data class GuideDto(

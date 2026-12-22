@@ -92,6 +92,13 @@ Form JSON authoring rules (the app relies on these):
   whereToGet}]` with `id` from the closed document set, `steps[]`, `tips[]`. Only
   `label`, `whereToGet`, `steps` and `tips` may differ between de and en. Older clients
   ignore the block, so it does not raise `minContentSchema`.
+- **`annexes`** (optional, top level) names the further forms that belong to this one:
+  `formId` (a form of this repo) *or* `name` + https `url` (an official PDF the app only
+  links to). `when` lists conditions on this form's answers, all of which must hold:
+  `field` plus one of `value`, `not`, `ageBelow`, `ageFrom` (the last two for a date of
+  birth). `per` is `child`, `person` or `person15` when each of them needs an own copy.
+  The app shows the annex next to the answer that makes it necessary, so don't write
+  "bitte auch Anlage … ausfüllen" into a title. Older clients ignore the block.
 
 Authorities JSON authoring rules (`docs/android-content-contract.md` §1):
 
@@ -113,6 +120,9 @@ Wegweiser JSON authoring rules (`docs/android-content-contract.md` §2 as amende
 - Three id spaces (`benefits`, `results`, `situations`), lowercase `^[a-z][a-z0-9_]*$`;
   `formId` values are manifest form ids, `authorityId` values are authorities-bundle ids.
 - `apply` is `app` (needs `formId`), `online` (needs https `portalUrl`) or `paper`.
+- `portalUrlByState` (optional, only with `online`) names another portal for single
+  states, keyed by the two-letter code (`BY`, `HE`, …). `portalUrl` serves all others and
+  every older client. The app asks for the state only when a benefit has this block.
 - `documents` and `icon` are **closed sets for `schema: 1`** (16 document names, 8 icons,
   listed in `WegweiserValidator`). Adding a value means `schema: 2` in the file *and*
   `ContentSchema.WEGWEISER = 3`, so older apps keep the previous bundle.

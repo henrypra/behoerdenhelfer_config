@@ -21,6 +21,9 @@ object StructureComparator {
         if (de.guide?.withoutText() != en.guide?.withoutText()) {
             return "guide differs structurally (authorityId, processingWeeks or document ids)"
         }
+        if (de.annexes != en.annexes) {
+            return "annexes differ"
+        }
         if (de.pages.size != en.pages.size) {
             return "page count differs: ${de.pages.size} (de) vs ${en.pages.size} (en)"
         }

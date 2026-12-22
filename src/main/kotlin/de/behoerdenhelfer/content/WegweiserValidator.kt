@@ -156,6 +156,11 @@ class WegweiserValidator {
                 if (b.formId != null && b.apply != ApplyMode.APP) violation("$where has a formId but apply is not 'app'")
                 b.formId?.let { if (it !in formIds) violation("$where references unknown form id '$it'") }
                 b.portalUrl?.let { if (!isHttpsUrl(it)) violation("$where portalUrl '$it' must be an https:// URL without whitespace") }
+                if (b.portalUrlByState.isNotEmpty() && b.portalUrl == null) violation("$where has portals by state but no portalUrl")
+                b.portalUrlByState.forEach { (state, url) ->
+                    if (state !in STATES) violation("$where has a portal for unknown state '$state'")
+                    if (!isHttpsUrl(url)) violation("$where portal of '$state' must be an https:// URL without whitespace")
+                }
                 b.documents
                     .groupBy { it }
                     .filterValues { it.size > 1 }
@@ -392,6 +397,9 @@ class WegweiserValidator {
                 "REGISTRATION_CERTIFICATE",
                 "MEDICAL_REPORTS",
             )
+
+        /** The 16 federal states, ISO 3166-2:DE. */
+        val STATES = setOf("BW", "BY", "BE", "BB", "HB", "HH", "HE", "MV", "NI", "NW", "RP", "SL", "SN", "ST", "SH", "TH")
         val ICONS = setOf("child", "wallet", "home", "globe", "work", "hospital", "people", "clock")
 
         private fun isHttpsUrl(url: String): Boolean = url.startsWith("https://") && url.length > 8 && url.none { it.isWhitespace() }
