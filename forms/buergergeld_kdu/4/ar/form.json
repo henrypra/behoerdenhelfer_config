@@ -1,0 +1,603 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_kdu.pdf",
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. البيانات الشخصية – B. بيانات عامة عن السكن",
+            "fields": [
+                {
+                    "name": "section_header_A_kdu",
+                    "type": "section_header",
+                    "title": "A. البيانات الشخصية"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – الاسم الأول",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – اسم العائلة",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاريخ الميلاد",
+                    "profile_key": "BIRTH_DATE"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – رقم مجموعة الاحتياج (Bedarfsgemeinschaft، إن وجد)"
+                },
+                {
+                    "name": "txtfPersonStr",
+                    "type": "input",
+                    "title": "5 – الشارع",
+                    "profile_key": "STREET"
+                },
+                {
+                    "name": "txtfPersonHausNr",
+                    "type": "input",
+                    "title": "6 – رقم المنزل",
+                    "profile_key": "HOUSE_NUMBER"
+                },
+                {
+                    "name": "txtfPersonPlz",
+                    "type": "input",
+                    "title": "7 – الرمز البريدي",
+                    "profile_key": "POSTAL_CODE"
+                },
+                {
+                    "name": "txtfPersonOrt",
+                    "type": "input",
+                    "title": "8 – المدينة",
+                    "profile_key": "CITY"
+                },
+                {
+                    "name": "section_header_B_kdu",
+                    "type": "section_header",
+                    "title": "B. بيانات عامة عن السكن"
+                },
+                {
+                    "name": "numfUnterkunftAnzahlPersonen",
+                    "type": "input",
+                    "title": "9 – كم شخصًا يسكن في المسكن؟ (بمن فيهم أنت)"
+                },
+                {
+                    "name": "txtfUnterkunftBaujahr",
+                    "type": "input",
+                    "title": "10 – سنة بناء المسكن (إن كانت معروفة)"
+                },
+                {
+                    "name": "numfUnterkunftAnzahlRaum",
+                    "type": "input",
+                    "title": "11 – عدد الغرف"
+                },
+                {
+                    "name": "numfUnterkunftAnzahlKueche",
+                    "type": "input",
+                    "title": "12 – عدد المطابخ"
+                },
+                {
+                    "name": "numfUnterkunftAnzahlBad",
+                    "type": "input",
+                    "title": "13 – عدد الحمامات"
+                },
+                {
+                    "name": "numfUnterkunftGesamt",
+                    "type": "input",
+                    "title": "14 – المساحة الإجمالية للمسكن بالمتر المربع"
+                },
+                {
+                    "name": "numfUnterkunftSelbst",
+                    "type": "input",
+                    "title": "15 – المساحة التي تسكنها بنفسك بالمتر المربع"
+                },
+                {
+                    "name": "numfUnterkunftVermietet",
+                    "type": "input",
+                    "title": "16 – المساحة المؤجَّرة للغير بالمتر المربع"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "B. (تتمة) – C. الإيجار – D. الملكية – E. مصادر الطاقة",
+            "fields": [
+                {
+                    "name": "numfUnterkunftLeer",
+                    "type": "input",
+                    "title": "17 – المساحة الخالية بالمتر المربع"
+                },
+                {
+                    "name": "numfUnterkunftGewerbe",
+                    "type": "input",
+                    "title": "18 – مساحة الاستخدام التجاري بالمتر المربع"
+                },
+                {
+                    "name": "radio_wohnsituation",
+                    "type": "radio",
+                    "title": "19 – وضع السكن",
+                    "children": [
+                        {
+                            "name": "chbxWohnenMiete",
+                            "type": "option",
+                            "title": "بالإيجار أو في مأوى آخر (مثل سكن جماعي أو مركز إيواء لاجئين أو نُزل)"
+                        },
+                        {
+                            "name": "chbxWohnenEigentum",
+                            "type": "option",
+                            "title": "في شقة أو منزل أملكه"
+                        }
+                    ]
+                },
+                {
+                    "name": "section_header_C_kdu",
+                    "type": "section_header",
+                    "title": "C. الإيجار",
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "section_bedarf_kdu",
+                    "type": "section_header",
+                    "title": "20 – ما هي تكاليفك؟ (يرجى إرفاق الإثباتات، مثل عقد الإيجار وكشف التكاليف الإضافية)",
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "chbxBedarfGrundmiete",
+                    "type": "checkbox",
+                    "title": "الإيجار الأساسي دون التكاليف الإضافية والتدفئة (Grundmiete)",
+                    "children": [
+                        {
+                            "name": "numfBedarfGrundmiete",
+                            "type": "input",
+                            "title": "شهريًا باليورو"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "chbxBedarfNebenkosten",
+                    "type": "checkbox",
+                    "title": "التكاليف الإضافية دون التدفئة (Nebenkosten)",
+                    "children": [
+                        {
+                            "name": "numfBedarfNebenkosten",
+                            "type": "input",
+                            "title": "شهريًا باليورو"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "chbxBedarfHeizkosten",
+                    "type": "checkbox",
+                    "title": "تكاليف التدفئة (Heizkosten)",
+                    "children": [
+                        {
+                            "name": "numfBedarfHeizkosten",
+                            "type": "input",
+                            "title": "شهريًا باليورو"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "chbxBedarfSonstiges",
+                    "type": "checkbox",
+                    "title": "تكاليف سكن أخرى",
+                    "hints": [
+                        26
+                    ],
+                    "children": [
+                        {
+                            "name": "numfBedarfSonstiges",
+                            "type": "input",
+                            "title": "شهريًا باليورو"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "chbxBedarfPauschalmiete",
+                    "type": "checkbox",
+                    "title": "أو إيجار شامل (إيجار يشمل جميع التكاليف، Pauschalmiete)",
+                    "children": [
+                        {
+                            "name": "numfBedarfPauschalmiete",
+                            "type": "input",
+                            "title": "شهريًا باليورو"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "section_header_D_kdu",
+                    "type": "section_header",
+                    "title": "D. الملكية",
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenEigentum"
+                    }
+                },
+                {
+                    "name": "rbtnWohneinheit",
+                    "type": "yesno",
+                    "title": "21 – هل يتكوّن البيت الذي تملكه من عدة وحدات سكنية؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenEigentum"
+                    }
+                },
+                {
+                    "name": "numfWohneinheitAnzahl",
+                    "type": "input",
+                    "title": "22 – عدد الوحدات السكنية",
+                    "show_when": {
+                        "field": "rbtnWohneinheit",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "multi_eigentum_nebenkosten",
+                    "type": "multiselect",
+                    "title": "23 – ما هي التكاليف التي تتحملها؟ (الملكية)",
+                    "children": [
+                        {
+                            "name": "chbxEigentumSchuldzinsen",
+                            "type": "option",
+                            "title": "فوائد القرض دون أقساط السداد",
+                            "hints": [
+                                27
+                            ]
+                        },
+                        {
+                            "name": "chbxEigentumHeizkosten",
+                            "type": "option",
+                            "title": "تكاليف التدفئة (Heizkosten)"
+                        },
+                        {
+                            "name": "chbxEigentumWartung",
+                            "type": "option",
+                            "title": "صيانة التدفئة"
+                        },
+                        {
+                            "name": "chbxEigentumGrundsteuern",
+                            "type": "option",
+                            "title": "ضريبة العقار (Grundsteuer)"
+                        },
+                        {
+                            "name": "chbxEigentumVersicherung",
+                            "type": "option",
+                            "title": "تأمين المبنى"
+                        },
+                        {
+                            "name": "chbxEigentumWasser",
+                            "type": "option",
+                            "title": "المياه"
+                        },
+                        {
+                            "name": "chbxEigentumAbwasser",
+                            "type": "option",
+                            "title": "مياه الصرف"
+                        },
+                        {
+                            "name": "chbxEigentumMuell",
+                            "type": "option",
+                            "title": "رسوم النفايات"
+                        },
+                        {
+                            "name": "chbxEigentumSchornstein",
+                            "type": "option",
+                            "title": "رسوم منظّف المداخن"
+                        },
+                        {
+                            "name": "chbxEigentumStrassenreinigung",
+                            "type": "option",
+                            "title": "تنظيف الشارع"
+                        },
+                        {
+                            "name": "chbxEigentumSonstiges",
+                            "type": "option",
+                            "title": "تكاليف إضافية أخرى (Nebenkosten)"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenEigentum"
+                    }
+                },
+                {
+                    "name": "txtfEigentumSonstige",
+                    "type": "input",
+                    "title": "23 – تكاليف إضافية أخرى (وصف)",
+                    "show_when": {
+                        "field": "chbxEigentumSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "section_header_E_kdu",
+                    "type": "section_header",
+                    "title": "E. مصادر الطاقة"
+                },
+                {
+                    "name": "multi_energiequellen",
+                    "type": "multiselect",
+                    "title": "24 – بماذا تدفئ مسكنك؟",
+                    "children": [
+                        {
+                            "name": "chbxEnergiequellenStrom",
+                            "type": "option",
+                            "title": "الكهرباء"
+                        },
+                        {
+                            "name": "chbxEnergiequellenGas",
+                            "type": "option",
+                            "title": "الغاز"
+                        },
+                        {
+                            "name": "chbxEnergiequellenOel",
+                            "type": "option",
+                            "title": "زيت التدفئة"
+                        },
+                        {
+                            "name": "chbxEnergiequellenFernwaerme",
+                            "type": "option",
+                            "title": "التدفئة المركزية من شبكة المدينة (Fernwärme)"
+                        },
+                        {
+                            "name": "chbxEnergiequellenHolz",
+                            "type": "option",
+                            "title": "الحطب"
+                        },
+                        {
+                            "name": "chbxEnergiequellenSonstiges",
+                            "type": "option",
+                            "title": "غير ذلك"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfEnergiequellenSonstiges",
+                    "type": "input",
+                    "title": "24 – وقود آخر (وصف)",
+                    "show_when": {
+                        "field": "chbxEnergiequellenSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "rbtnBrenstoff",
+                    "type": "yesno",
+                    "title": "25 – هل تشتري الوقود بنفسك؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "E. (تتمة) – F. التحويل إلى المؤجر – G. التوقيع",
+            "fields": [
+                {
+                    "name": "multi_heizungsart",
+                    "type": "multiselect",
+                    "title": "26 – نوع التدفئة",
+                    "children": [
+                        {
+                            "name": "chbxHeizungsartZentralheizung",
+                            "type": "option",
+                            "title": "تدفئة مركزية"
+                        },
+                        {
+                            "name": "chbxHeizungsartEinzelofen",
+                            "type": "option",
+                            "title": "مدفأة منفردة"
+                        },
+                        {
+                            "name": "chbxHeizungsartNachtspeicherofen",
+                            "type": "option",
+                            "title": "مدفأة كهربائية تخزينية ليلية (Nachtspeicherofen)"
+                        }
+                    ]
+                },
+                {
+                    "name": "multi_kochen",
+                    "type": "multiselect",
+                    "title": "27 – بماذا تطبخ؟",
+                    "children": [
+                        {
+                            "name": "chbxKochenStrom",
+                            "type": "option",
+                            "title": "الكهرباء"
+                        },
+                        {
+                            "name": "chbxKochenGas",
+                            "type": "option",
+                            "title": "الغاز"
+                        },
+                        {
+                            "name": "chbxKochenSonstiges",
+                            "type": "option",
+                            "title": "غير ذلك"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfKochenSonstiges",
+                    "type": "input",
+                    "title": "27 – مصدر طاقة آخر للطبخ (وصف)",
+                    "show_when": {
+                        "field": "chbxKochenSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "radio_warmwasser",
+                    "type": "radio",
+                    "title": "28 – كيف يتم تسخين الماء لديك؟ (يرجى إرفاق إثبات، مثل عقد الإيجار)",
+                    "hints": [
+                        28
+                    ],
+                    "children": [
+                        {
+                            "name": "chbxWasserZentral",
+                            "type": "option",
+                            "title": "مركزيًا (مثل نظام تدفئة مركزي)"
+                        },
+                        {
+                            "name": "chbxWasserDezentral",
+                            "type": "option",
+                            "title": "بشكل منفصل (مثل سخان ماء أو سخان فوري)"
+                        }
+                    ]
+                },
+                {
+                    "name": "multi_warmwasser_dezentral",
+                    "type": "multiselect",
+                    "title": "29 – بماذا يتم تسخين الماء؟",
+                    "children": [
+                        {
+                            "name": "chbxWarmwasserStrom",
+                            "type": "option",
+                            "title": "الكهرباء"
+                        },
+                        {
+                            "name": "chbxWarmwasserGas",
+                            "type": "option",
+                            "title": "الغاز"
+                        },
+                        {
+                            "name": "chbxWarmwasserHeizoel",
+                            "type": "option",
+                            "title": "زيت التدفئة"
+                        },
+                        {
+                            "name": "chbxWarmwasserHolz",
+                            "type": "option",
+                            "title": "الحطب"
+                        },
+                        {
+                            "name": "chbxWarmwasserKohle",
+                            "type": "option",
+                            "title": "الفحم"
+                        },
+                        {
+                            "name": "chbxWarmwasserSonstiges",
+                            "type": "option",
+                            "title": "غير ذلك"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_warmwasser",
+                        "value": "chbxWasserDezentral"
+                    }
+                },
+                {
+                    "name": "txtfWarmwasserSonstiges",
+                    "type": "input",
+                    "title": "29 – وقود آخر لتسخين الماء (وصف)",
+                    "show_when": {
+                        "field": "chbxWarmwasserSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "section_header_F_kdu",
+                    "type": "section_header",
+                    "title": "F. التحويل إلى المؤجر"
+                },
+                {
+                    "name": "rbtnMieteDirekt",
+                    "type": "yesno",
+                    "title": "30 – هل تريد تحويل الإيجار مباشرة إلى المؤجر؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfVermieterName",
+                    "type": "input",
+                    "title": "31 – اسم المؤجر",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermieterStr",
+                    "type": "input",
+                    "title": "32 – الشارع (المؤجر)",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermieterHausNr",
+                    "type": "input",
+                    "title": "33 – رقم المنزل (المؤجر)",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermieterPlz",
+                    "type": "input",
+                    "title": "34 – الرمز البريدي (المؤجر)",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermieterOrt",
+                    "type": "input",
+                    "title": "35 – المدينة (المؤجر)",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermieterIBAN",
+                    "type": "input",
+                    "title": "36 – رقم IBAN للمؤجر",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                }
+            ]
+        }
+    ]
+}

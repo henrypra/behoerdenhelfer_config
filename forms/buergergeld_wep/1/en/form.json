@@ -1,0 +1,899 @@
+{
+  "date": "10/2026",
+  "pdfAssetPath": "anlage_wep.pdf",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Applicant & B. Other person",
+      "fields": [
+        {
+          "name": "section_header_A_wep",
+          "type": "section_header",
+          "title": "A. Applicant"
+        },
+        {
+          "name": "txtfPersonVorname",
+          "type": "input",
+          "title": "1 – First name",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfPersonNachname",
+          "type": "input",
+          "title": "2 – Last name",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "datePersonGebDatum",
+          "type": "date",
+          "title": "3 – Date of birth",
+          "profile_key": "BIRTH_DATE"
+        },
+        {
+          "name": "txtfBGNr",
+          "type": "input",
+          "title": "4 – Number of the Bedarfsgemeinschaft (if available)"
+        },
+        {
+          "name": "section_header_B_wep",
+          "type": "section_header",
+          "title": "B. Person this annex is for"
+        },
+        {
+          "name": "txtfBGVorname",
+          "type": "input",
+          "title": "5 – First name of the person"
+        },
+        {
+          "name": "txtfBGNachname",
+          "type": "input",
+          "title": "6 – Last name of the person"
+        },
+        {
+          "name": "dateBGGebDatum",
+          "type": "date",
+          "title": "7 – Date of birth of the person"
+        },
+        {
+          "name": "txtfBGGebName",
+          "type": "input",
+          "title": "8 – Birth name or former name (if different)"
+        },
+        {
+          "name": "txtfBGGebOrt",
+          "type": "input",
+          "title": "9 – Place of birth"
+        },
+        {
+          "name": "txtfBGGebLand",
+          "type": "input",
+          "title": "10 – Country of birth"
+        },
+        {
+          "name": "txtfBGStaatsangehoerigkeit",
+          "type": "input",
+          "title": "11 – Nationality"
+        },
+        {
+          "name": "radio_person_geschlecht",
+          "type": "radio",
+          "title": "12 – Gender",
+          "children": [
+            {
+              "name": "chbxBGMaennlich",
+              "type": "option",
+              "title": "Male"
+            },
+            {
+              "name": "chbxBGWeiblich",
+              "type": "option",
+              "title": "Female"
+            },
+            {
+              "name": "chbxBGDivers",
+              "type": "option",
+              "title": "Diverse"
+            },
+            {
+              "name": "chbxBGKeine",
+              "type": "option",
+              "title": "Not specified"
+            }
+          ]
+        },
+        {
+          "name": "radio_person_beziehung",
+          "type": "radio",
+          "title": "13 – What is your relationship to the person?",
+          "hints": [
+            8
+          ],
+          "children": [
+            {
+              "name": "chbxAdoptiv",
+              "type": "option",
+              "title": "Biological child, child of my partner or adopted child"
+            },
+            {
+              "name": "chbxEhegatte",
+              "type": "option",
+              "title": "Spouse or registered civil partner"
+            },
+            {
+              "name": "chbxPartner",
+              "type": "option",
+              "title": "Partner (please also fill in Anlage VE)"
+            },
+            {
+              "name": "chbxVerwandt",
+              "type": "option",
+              "title": "Relative or in-law, for example siblings, grandparents (please fill in Anlage HG, you can skip the remaining questions)"
+            },
+            {
+              "name": "chbxSonstige",
+              "type": "option",
+              "title": "Other person (please fill in Anlage VE, you can skip the remaining questions)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "B. Other person (cont.) & C. Nationality",
+      "fields": [
+        {
+          "name": "radio_person_rv",
+          "type": "radio",
+          "title": "14 – Pension/social insurance number of the person",
+          "hints": [
+            2
+          ],
+          "children": [
+            {
+              "name": "chbxBGRVVorhanden",
+              "type": "option",
+              "title": "It exists"
+            },
+            {
+              "name": "chbxBGRVKeine",
+              "type": "option",
+              "title": "It does not exist"
+            },
+            {
+              "name": "chbxBGRVBeantragt",
+              "type": "option",
+              "title": "It has been applied for"
+            }
+          ]
+        },
+        {
+          "name": "txtfBGRVNr",
+          "type": "input",
+          "title": "14 – Pension/social insurance number",
+          "show_when": {
+            "field": "radio_person_rv",
+            "value": "chbxBGRVVorhanden"
+          }
+        },
+        {
+          "name": "numfStIDNr",
+          "type": "input",
+          "title": "15 – Tax identification number of the person",
+          "input_type": "number",
+          "hints": [
+            2
+          ]
+        },
+        {
+          "name": "rbtnBGBetreuer",
+          "type": "yesno",
+          "title": "16 – Does the person have a legal custodian, an authorised representative or a guardian?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose the certificate of appointment, the power of attorney or the custodian’s ID.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "section_header_C_wep",
+          "type": "section_header",
+          "title": "C. Further details on nationality"
+        },
+        {
+          "name": "rbtnAufenthalt",
+          "type": "yesno",
+          "title": "17 – Does the person have a valid residence permit?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose a copy of the residence permit.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnAsylbLG",
+          "type": "yesno",
+          "title": "18 – Does the person receive benefits under the Asylum Seekers’ Benefits Act?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            9
+          ],
+          "yes_no_option_hint": "Please enclose proof of the residence status and the decision letter.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "dateAsylbLG",
+          "type": "date",
+          "title": "19 – Until when does the person receive asylum seekers’ benefits?",
+          "show_when": {
+            "field": "rbtnAsylbLG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfAZRNr",
+          "type": "input",
+          "title": "20 – Central Register of Foreigners number of the person (if available)"
+        },
+        {
+          "name": "rbtnKostenUebernahme",
+          "type": "yesno",
+          "title": "21 – Has someone promised to cover all costs during the person’s stay in Germany (declaration of commitment)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            3
+          ],
+          "yes_no_option_hint": "Please enclose the declaration of commitment or other proof.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "txtfNatIDNr",
+          "type": "input",
+          "title": "22 – National personal identification number of the country of origin (if available)",
+          "hints": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "pageNumber": 3,
+      "title": "D. Current living situation",
+      "fields": [
+        {
+          "name": "section_header_D_wep",
+          "type": "section_header",
+          "title": "D. Current living situation"
+        },
+        {
+          "name": "radio_famstand",
+          "type": "radio",
+          "title": "23 – Marital status of the person",
+          "children": [
+            {
+              "name": "chbxFamStandLedig",
+              "type": "option",
+              "title": "Single"
+            },
+            {
+              "name": "chbxFamStandVerheiratet",
+              "type": "option",
+              "title": "Married"
+            },
+            {
+              "name": "chbxFamStandVerwitwet",
+              "type": "option",
+              "title": "Widowed"
+            },
+            {
+              "name": "chbxFamStandEingetragen",
+              "type": "option",
+              "title": "Registered civil partnership"
+            },
+            {
+              "name": "chbxFamStandGetrennt",
+              "type": "option",
+              "title": "Permanently separated (please also fill in Anlage UH1)"
+            },
+            {
+              "name": "chbxFamStandGeschieden",
+              "type": "option",
+              "title": "Divorced (please also fill in Anlage UH1)"
+            },
+            {
+              "name": "chbxFamStandAufgehoben",
+              "type": "option",
+              "title": "Dissolved civil partnership (please also fill in Anlage UH1)"
+            }
+          ]
+        },
+        {
+          "name": "dateGetrennt",
+          "type": "date",
+          "title": "24 – Separated, divorced or dissolved since when? (if applicable)"
+        },
+        {
+          "name": "rbtnErwerbsfaehig",
+          "type": "yesno",
+          "title": "25 – Is the person healthy enough to work at least three hours a day (able to work)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            5
+          ]
+        },
+        {
+          "name": "rbtnSchwanger",
+          "type": "yesno",
+          "title": "26 – Is the person pregnant?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            11
+          ],
+          "yes_no_option_hint": "If the child’s father does not live in the Bedarfsgemeinschaft, please also fill in Anlage UH2.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "dateEntbindung",
+          "type": "date",
+          "title": "27 – Expected date of delivery",
+          "show_when": {
+            "field": "rbtnSchwanger",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnElternHaushalt",
+          "type": "yesno",
+          "title": "28 – Only for people aged 15 to 18: Does the person regularly live alternately with you and with the other parent?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnBGElternAusserhalb",
+          "type": "yesno",
+          "title": "29 – Is the person under 25 and does at least one parent live outside the Bedarfsgemeinschaft?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            8
+          ],
+          "yes_no_option_hint": "Please also fill in Anlage UH3.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnSchueler",
+          "type": "yesno",
+          "title": "30 – Is the person a pupil, student or trainee?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            6
+          ],
+          "yes_no_option_hint": "Please enclose proof.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnKostenBuecher",
+          "type": "yesno",
+          "title": "31 – Are there costs for school books/workbooks?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            7
+          ],
+          "show_when": {
+            "field": "rbtnSchueler",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnAusbildungUnterkunft",
+          "type": "yesno",
+          "title": "32 – Does the person live away from home during training?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            6
+          ],
+          "show_when": {
+            "field": "rbtnSchueler",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnLeistungAndere",
+          "type": "yesno",
+          "title": "33 – Has the person applied for other benefits or does the person plan to?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "multi_leistungen",
+          "type": "multiselect",
+          "title": "34 – Which benefits? Please enclose proof if possible.",
+          "show_when": {
+            "field": "rbtnLeistungAndere",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "chbxLeistungBafoeg",
+              "type": "option",
+              "title": "BAföG (student aid)"
+            },
+            {
+              "name": "chbxLeistungBAB",
+              "type": "option",
+              "title": "BAB (vocational training allowance)"
+            },
+            {
+              "name": "chbxLeistungWohngeld",
+              "type": "option",
+              "title": "Wohngeld (housing benefit)"
+            },
+            {
+              "name": "chbxLeistungArbeitslosengeld",
+              "type": "option",
+              "title": "Arbeitslosengeld (unemployment benefit)"
+            },
+            {
+              "name": "chbxLeistungRente",
+              "type": "option",
+              "title": "Pension"
+            },
+            {
+              "name": "chbxLeistungKRG",
+              "type": "option",
+              "title": "Sickness benefit"
+            },
+            {
+              "name": "chbxLeistungKG",
+              "type": "option",
+              "title": "Kindergeld (child benefit)"
+            },
+            {
+              "name": "chbxLeistungKIZ",
+              "type": "option",
+              "title": "Kinderzuschlag (child supplement)"
+            },
+            {
+              "name": "chbxLeistungSonstiges",
+              "type": "option",
+              "title": "Other"
+            }
+          ]
+        },
+        {
+          "name": "txtfLeistungSonstiges",
+          "type": "input",
+          "title": "34 – Other benefit (description)",
+          "show_when": {
+            "field": "chbxLeistungSonstiges",
+            "value": "true"
+          }
+        }
+      ]
+    },
+    {
+      "pageNumber": 4,
+      "title": "D. Living situation (cont.) & E. Previous situation",
+      "fields": [
+        {
+          "name": "rbtnMEB",
+          "type": "yesno",
+          "title": "35 – Does the person need a costly diet for medical reasons?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            12
+          ],
+          "yes_no_option_hint": "Please also fill in Anlage MEB.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnMEBBehinderung",
+          "type": "yesno",
+          "title": "36 – Is the person unable to work and has a disability card with the mark G?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            21
+          ],
+          "yes_no_option_hint": "Please enclose proof.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnBehinderung",
+          "type": "yesno",
+          "title": "37 – Does the person have a disability?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnLeistungTeilhabe",
+          "type": "yesno",
+          "title": "38 – Does the person receive benefits for participation in working life (§ 49 SGB IX), other help to get a suitable job or integration assistance (§ 112 SGB IX)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose the decision letter.",
+          "yes_no_option_selected": "yes",
+          "show_when": {
+            "field": "rbtnBehinderung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnBB",
+          "type": "yesno",
+          "title": "39 – Does the person have an unavoidable special need (for example costs for contact visits with separated parents)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            13
+          ],
+          "yes_no_option_hint": "Please also fill in Anlage BB.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnStationaer",
+          "type": "yesno",
+          "title": "40 – Is the person in a residential facility now or soon (for example hospital, care home, prison)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            14
+          ]
+        },
+        {
+          "name": "txtfStationaerArt",
+          "type": "input",
+          "title": "41 – Type of residential facility",
+          "show_when": {
+            "field": "rbtnStationaer",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateStationaerVon",
+          "type": "date",
+          "title": "42 – Stay from",
+          "show_when": {
+            "field": "rbtnStationaer",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateStationaerBis",
+          "type": "date",
+          "title": "42 – Stay until",
+          "show_when": {
+            "field": "rbtnStationaer",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "section_header_E_wep",
+          "type": "section_header",
+          "title": "E. Previous living situation"
+        },
+        {
+          "name": "dateEinreise",
+          "type": "date",
+          "title": "43 – Date of entry into Germany (if the person lived abroad before)"
+        },
+        {
+          "name": "rbtnBUEG",
+          "type": "yesno",
+          "title": "44 – In the last three years, has the person applied for or received Grundsicherungsgeld, Bürgergeld or social assistance?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "txtfLeistungArt",
+          "type": "input",
+          "title": "45 – Type of benefit",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateLeistungVon",
+          "type": "date",
+          "title": "46 – Period from",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateLeistungBis",
+          "type": "date",
+          "title": "46 – Period to",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerName",
+          "type": "input",
+          "title": "47 – Name of the office that paid (for example the Jobcenter)",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerStr",
+          "type": "input",
+          "title": "48 – Street (office)",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerHausNr",
+          "type": "input",
+          "title": "49 – House number (office)",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerPlz",
+          "type": "input",
+          "title": "50 – Postal code (office)",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerOrt",
+          "type": "input",
+          "title": "51 – City (office)",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "pageNumber": 5,
+      "title": "E. The last five years",
+      "fields": [
+        {
+          "name": "section_header_E2_wep",
+          "type": "section_header",
+          "title": "What applies to the person in the last five years? Please enclose proof."
+        },
+        {
+          "name": "rbtnAngestellt",
+          "type": "yesno",
+          "title": "52 – Was the person employed?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "dateBeschaeftigtVon",
+          "type": "date",
+          "title": "53 – Employed from",
+          "show_when": {
+            "field": "rbtnAngestellt",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateBeschaeftigtBis",
+          "type": "date",
+          "title": "53 – Employed until",
+          "show_when": {
+            "field": "rbtnAngestellt",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateBeschaeftigt2Von",
+          "type": "date",
+          "title": "53 – Second period from",
+          "show_when": {
+            "field": "rbtnAngestellt",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateBeschaeftigtV2Bis",
+          "type": "date",
+          "title": "53 – Second period until",
+          "show_when": {
+            "field": "rbtnAngestellt",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnLohnanspruch",
+          "type": "yesno",
+          "title": "54 – Does a (former) employer still owe the person wages?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            10
+          ],
+          "show_when": {
+            "field": "rbtnAngestellt",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfAGName",
+          "type": "input",
+          "title": "55 – Name of the employer",
+          "show_when": {
+            "field": "rbtnLohnanspruch",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfAGStr",
+          "type": "input",
+          "title": "56 – Street (employer)",
+          "show_when": {
+            "field": "rbtnLohnanspruch",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfAGHausNr",
+          "type": "input",
+          "title": "57 – House number (employer)",
+          "show_when": {
+            "field": "rbtnLohnanspruch",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfAGPlz",
+          "type": "input",
+          "title": "58 – Postal code (employer)",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnLohnanspruch",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfAGOrt",
+          "type": "input",
+          "title": "59 – City (employer)",
+          "show_when": {
+            "field": "rbtnLohnanspruch",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnSelbstaendig",
+          "type": "yesno",
+          "title": "60 – Was the person self-employed or freelance?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnEntgeltersatz",
+          "type": "yesno",
+          "title": "61 – Did the person receive wage replacement benefits (for example sickness benefit, unemployment benefit, parental allowance)?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "txtfEntgeltersatz",
+          "type": "input",
+          "title": "62 – Type of wage replacement benefit",
+          "show_when": {
+            "field": "rbtnEntgeltersatz",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateEntgeltersatzVon",
+          "type": "date",
+          "title": "63 – Period from",
+          "show_when": {
+            "field": "rbtnEntgeltersatz",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateEntgeltersatzBis",
+          "type": "date",
+          "title": "63 – Period to",
+          "show_when": {
+            "field": "rbtnEntgeltersatz",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnWehrdienst",
+          "type": "yesno",
+          "title": "64 – Did the person do military service or voluntary service?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnPflege",
+          "type": "yesno",
+          "title": "65 – Did the person care for relatives?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "txtareaLebensunterhalt",
+          "type": "input",
+          "title": "66 – If none of this applies: What did the person live on? (for example help from relatives, savings, inheritance)"
+        }
+      ]
+    },
+    {
+      "pageNumber": 6,
+      "title": "E. Claims & F. Health insurance",
+      "fields": [
+        {
+          "name": "rbtnAnspruchDritte",
+          "type": "yesno",
+          "title": "67 – Does the person have a claim against third parties (for example compensation, inheritance)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            10
+          ],
+          "yes_no_option_hint": "Please enclose proof of the claim.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnSchadenDritte",
+          "type": "yesno",
+          "title": "68 – Has the person ever had an accident or suffered harm to health caused by someone else?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please also fill in Anlage UF.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "section_header_F_wep",
+          "type": "section_header",
+          "title": "F. Health and long-term care insurance"
+        },
+        {
+          "name": "rbtnKVPV",
+          "type": "yesno",
+          "title": "69 – Is or was the person last covered by statutory health and long-term care insurance (family or compulsory insurance)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            15
+          ]
+        },
+        {
+          "name": "txtfKV",
+          "type": "input",
+          "title": "70 – Name of the person’s health insurer"
+        },
+        {
+          "name": "rbtnPKV",
+          "type": "yesno",
+          "title": "71 – Is the person privately insured, voluntarily insured or not insured?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please also fill in Anlage SV.",
+          "yes_no_option_selected": "yes"
+        }
+      ]
+    }
+  ]
+}

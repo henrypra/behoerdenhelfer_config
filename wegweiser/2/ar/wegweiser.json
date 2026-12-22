@@ -1,0 +1,886 @@
+{
+    "schema": 1,
+    "benefits": [
+        {
+            "id": "kindergeld",
+            "name": "إعانة الأطفال (Kindergeld)",
+            "what": "لكل طفل بغض النظر عن الدخل، حتى سن 18 على الأقل.",
+            "authorityId": "familienkasse",
+            "apply": "app",
+            "formId": "KINDERGELD",
+            "deadline": "بأثر رجعي 6 أشهر فقط – قدّم الطلب قريبًا.",
+            "documents": [
+                "TAX_ID",
+                "BIRTH_CERTIFICATE",
+                "BANK_DETAILS"
+            ]
+        },
+        {
+            "id": "kg_kind",
+            "name": "إعانة الأطفال – ملحق الطفل (Anlage Kind)",
+            "what": "مطلوب مع كل طلب Kindergeld. يُعبَّأ مرة لكل طفل.",
+            "authorityId": "familienkasse",
+            "apply": "app",
+            "formId": "KINDERGELD_ANLAGE_KIND",
+            "deadline": "يُقدَّم مع طلب Kindergeld.",
+            "documents": [
+                "TAX_ID",
+                "BIRTH_CERTIFICATE"
+            ]
+        },
+        {
+            "id": "elterngeld",
+            "name": "إعانة الوالدين (Elterngeld)",
+            "what": "تعوّض جزءًا من الدخل إذا كنت تعمل أقل بعد الولادة أو لا تعمل.",
+            "authorityId": "elterngeldstelle",
+            "apply": "online",
+            "portalUrl": "https://www.elterngeld-digital.de",
+            "deadline": "بأثر رجعي 3 أشهر فقط.",
+            "documents": [
+                "BIRTH_CERTIFICATE",
+                "INCOME_PROOF",
+                "MATERNITY_CERTIFICATE",
+                "BANK_DETAILS"
+            ]
+        },
+        {
+            "id": "kiz",
+            "name": "العلاوة الإضافية للأطفال (Kinderzuschlag)",
+            "what": "للعائلات التي لها دخل خاص يكاد يكفي. كثيرون لا يعرفونها.",
+            "authorityId": "familienkasse",
+            "apply": "online",
+            "portalUrl": "https://www.arbeitsagentur.de/familie-und-kinder",
+            "documents": [
+                "INCOME_PROOF",
+                "RENTAL_CONTRACT",
+                "BANK_DETAILS"
+            ]
+        },
+        {
+            "id": "bg_ha",
+            "name": "إعانة الضمان الأساسي (Grundsicherungsgeld) – الطلب الأول",
+            "what": "سابقًا Bürgergeld. تؤمّن المعيشة والإيجار إذا كان الدخل والممتلكات لا تكفي.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_HA",
+            "deadline": "تسري من الشهر الذي يصل فيه الطلب إلى Jobcenter – قدّم الطلب فورًا والمستندات لاحقًا.",
+            "documents": [
+                "ID_CARD",
+                "REGISTRATION_CERTIFICATE",
+                "RENTAL_CONTRACT",
+                "BANK_STATEMENTS",
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "bg_wba",
+            "name": "إعانة الضمان الأساسي (Grundsicherungsgeld) – التمديد",
+            "what": "سابقًا Bürgergeld. كي لا يتوقف الدفع عند انتهاء فترة المنح (Bewilligungszeitraum).",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_WBA",
+            "deadline": "قبل نهاية فترة المنح ببضعة أسابيع.",
+            "documents": [
+                "BANK_STATEMENTS",
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "bg_vm",
+            "name": "ذكر الممتلكات (Anlage VM)",
+            "what": "الحسابات والسيارة والتأمينات والممتلكات الأخرى. مرة واحدة لجميع من يحصلون معًا على Grundsicherungsgeld.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_VM",
+            "deadline": "يُقدَّم مع الطلب. منذ 1 يوليو 2026 مطلوب أيضًا عند التمديد.",
+            "documents": [
+                "BANK_STATEMENTS",
+                "ASSET_PROOF"
+            ]
+        },
+        {
+            "id": "bg_wep",
+            "name": "الشريك والأبناء من عمر 15 عامًا (Anlage WEP)",
+            "what": "لكل شخص آخر من عمر 15 عامًا يحصل معك على Grundsicherungsgeld. مرة لكل شخص.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_WEP",
+            "deadline": "يُقدَّم مع الطلب الرئيسي.",
+            "documents": [
+                "ID_CARD",
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "bg_ki",
+            "name": "الأطفال دون 15 عامًا (Anlage KI)",
+            "what": "لكل طفل دون 15 عامًا يحصل معك على Grundsicherungsgeld. مرة لكل طفل.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_KI",
+            "deadline": "يُقدَّم مع الطلب الرئيسي.",
+            "documents": [
+                "BIRTH_CERTIFICATE"
+            ]
+        },
+        {
+            "id": "bg_ek",
+            "name": "الإبلاغ عن تغيير (الدخل / السكن)",
+            "what": "واجب أثناء الحصول على الإعانة. Anlage EK للدخل وAnlage KDU للسكن.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_EK",
+            "deadline": "فورًا عند حدوث أي تغيير.",
+            "documents": [
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "kdu",
+            "name": "تكاليف السكن لدى Jobcenter (Anlage KDU)",
+            "what": "الإبلاغ عن الإيجار الجديد. وقبل الانتقال الحصول على موافقة Jobcenter.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_KDU",
+            "deadline": "قبل الانتقال.",
+            "documents": [
+                "RENTAL_CONTRACT"
+            ]
+        },
+        {
+            "id": "wohngeld",
+            "name": "إعانة السكن (Wohngeld)",
+            "what": "مساهمة في الإيجار إذا كنت لا تحصل على Grundsicherungsgeld والإيجار يستهلك جزءًا كبيرًا من دخلك.",
+            "authorityId": "wohngeldstelle",
+            "apply": "paper",
+            "deadline": "تسري من شهر الطلب.",
+            "documents": [
+                "ID_CARD",
+                "REGISTRATION_CERTIFICATE",
+                "RENTAL_CONTRACT",
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "alg1",
+            "name": "إعانة البطالة الأولى (Arbeitslosengeld I)",
+            "what": "إذا عملت خلال آخر 30 شهرًا 12 شهرًا على الأقل مع تأمين.",
+            "authorityId": "agentur_fuer_arbeit",
+            "apply": "online",
+            "portalUrl": "https://www.arbeitsagentur.de",
+            "deadline": "سجّل البطالة في أول يوم بلا عمل على الأكثر؛ وسجّل كباحث عن عمل قبل 3 أشهر من نهاية العقد.",
+            "documents": [
+                "ID_CARD",
+                "EMPLOYMENT_TERMINATION",
+                "BANK_DETAILS"
+            ]
+        },
+        {
+            "id": "krankengeld",
+            "name": "بدل المرض (Krankengeld)",
+            "what": "ابتداءً من الأسبوع السابع من المرض تدفع شركة التأمين الصحي بدلًا من صاحب العمل.",
+            "authorityId": "krankenkasse",
+            "apply": "paper",
+            "deadline": "قدّم شهادات المرض دون انقطاع."
+        },
+        {
+            "id": "pflegegrad",
+            "name": "درجة الرعاية (Pflegegrad)",
+            "what": "إذا كان شخص يحتاج إلى مساعدة دائمة في حياته اليومية. يكفي طلب بسيط لدى Pflegekasse.",
+            "authorityId": "pflegekasse",
+            "apply": "paper",
+            "deadline": "الإعانة من شهر الطلب – اتصل أولًا ثم انتظر التقييم.",
+            "documents": [
+                "MEDICAL_REPORTS"
+            ]
+        },
+        {
+            "id": "sba",
+            "name": "بطاقة الإعاقة الشديدة (Schwerbehindertenausweis)",
+            "what": "مزايا تعويضية عند الإعاقة الدائمة: حماية من الفصل، إجازة إضافية، تخفيضات ضريبية.",
+            "authorityId": "versorgungsamt",
+            "apply": "paper",
+            "documents": [
+                "MEDICAL_REPORTS",
+                "ID_CARD"
+            ]
+        },
+        {
+            "id": "uvg",
+            "name": "سلفة النفقة (Unterhaltsvorschuss)",
+            "what": "إذا كان الوالد الآخر لا يدفع النفقة أو يدفع أقل من اللازم. لمن يربي أطفاله بمفرده.",
+            "authorityId": "jugendamt",
+            "apply": "paper",
+            "deadline": "بأثر رجعي شهر واحد فقط.",
+            "documents": [
+                "BIRTH_CERTIFICATE",
+                "ID_CARD",
+                "REGISTRATION_CERTIFICATE"
+            ]
+        },
+        {
+            "id": "grusi",
+            "name": "الضمان الأساسي للمسنين (Grundsicherung im Alter)",
+            "what": "إذا كان المعاش لا يكفي للمعيشة. وعادةً لا يُطلب من الأبناء سداد شيء.",
+            "authorityId": "sozialamt",
+            "apply": "paper",
+            "deadline": "تسري من شهر الطلب.",
+            "documents": [
+                "ID_CARD",
+                "RENTAL_CONTRACT",
+                "BANK_STATEMENTS",
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "rente",
+            "name": "معاش التقاعد (Altersrente)",
+            "what": "من سن التقاعد القانوني، وقبله مع خصم. لا يأتي تلقائيًا – يجب طلبه.",
+            "authorityId": "rentenversicherung",
+            "apply": "online",
+            "portalUrl": "https://www.deutsche-rentenversicherung.de",
+            "deadline": "قبل 3 أشهر من بداية المعاش.",
+            "documents": [
+                "ID_CARD",
+                "BANK_DETAILS"
+            ]
+        }
+    ],
+    "results": [
+        {
+            "id": "kind_beides",
+            "benefits": [
+                "kindergeld",
+                "kg_kind",
+                "elterngeld"
+            ],
+            "steps": [
+                "عبّئ طلب Kindergeld في التطبيق",
+                "عبّئ «Anlage Kind» في التطبيق لكل طفل",
+                "أرسل الاثنين إلى Familienkasse",
+                "اطلب Elterngeld عبر الإنترنت من الولاية – خلال 3 أشهر",
+                "انتظر الرقم الضريبي للطفل (Steuer-ID)، فهو يصل تلقائيًا بالبريد"
+            ]
+        },
+        {
+            "id": "kind_nur",
+            "benefits": [
+                "kindergeld",
+                "kg_kind",
+                "kiz"
+            ],
+            "steps": [
+                "عبّئ طلب Kindergeld في التطبيق",
+                "عبّئ «Anlage Kind» في التطبيق لكل طفل",
+                "أرسل الاثنين إلى Familienkasse",
+                "تحقق من Kinderzuschlag إذا كان الدخل محدودًا"
+            ]
+        },
+        {
+            "id": "bg_neu",
+            "benefits": [
+                "bg_ha",
+                "bg_vm",
+                "bg_wep",
+                "bg_ki",
+                "wohngeld"
+            ],
+            "steps": [
+                "قدّم الطلب الرئيسي اليوم – والمستندات الناقصة لاحقًا",
+                "عبّئ الملاحق أيضًا: KDU للسكن وVM للممتلكات وEK عند وجود دخل",
+                "للشريك والأبناء من عمر 15 عامًا عبّئ Anlage WEP، وللأطفال دون 15 عامًا Anlage KI",
+                "اطلب إيصالًا باستلام الطلب",
+                "إذا لم تحصل على Grundsicherungsgeld: تحقق من Wohngeld وKinderzuschlag"
+            ]
+        },
+        {
+            "id": "bg_wba",
+            "benefits": [
+                "bg_wba",
+                "bg_vm"
+            ],
+            "steps": [
+                "عبّئ طلب التمديد (Weiterbewilligungsantrag) في التطبيق",
+                "عبّئ معه Anlage VM (الممتلكات) – مطلوب منذ 1 يوليو 2026",
+                "قدّم الاثنين إلى Jobcenter واطلب إيصالًا بالاستلام"
+            ]
+        },
+        {
+            "id": "bg_aend",
+            "benefits": [
+                "bg_ek",
+                "kdu"
+            ],
+            "steps": [
+                "أبلغ عن التغيير فورًا – وإلا فقد يُطلب منك رد المال",
+                "أرفق الإثباتات"
+            ]
+        },
+        {
+            "id": "wohnen_kdu",
+            "benefits": [
+                "kdu"
+            ],
+            "steps": [
+                "قبل الانتقال: احصل على موافقة Jobcenter",
+                "قدّم Anlage KDU مع عقد الإيجار الجديد"
+            ]
+        },
+        {
+            "id": "wohnen_wg",
+            "benefits": [
+                "wohngeld"
+            ],
+            "steps": [
+                "احصل على الاستمارة من Wohngeldstelle أو حمّلها من الإنترنت",
+                "أرفق عقد الإيجار وإثباتات الدخل"
+            ]
+        },
+        {
+            "id": "arbeit_alg",
+            "benefits": [
+                "alg1"
+            ],
+            "steps": [
+                "سجّل نفسك فورًا كباحث عن عمل – عبر الإنترنت أو الهاتف",
+                "في أول يوم بلا عمل سجّل البطالة شخصيًا"
+            ]
+        },
+        {
+            "id": "arbeit_bg",
+            "benefits": [
+                "bg_ha"
+            ],
+            "steps": [
+                "قدّم الطلب الرئيسي إلى Jobcenter",
+                "أرفق خطاب إنهاء العمل"
+            ]
+        },
+        {
+            "id": "arbeit_unklar",
+            "benefits": [
+                "alg1",
+                "bg_ha"
+            ],
+            "steps": [
+                "راجع Agentur für Arbeit – فهي تتحقق مما إذا كانت إعانة البطالة الأولى ممكنة",
+                "إذا لم يكفِ ذلك، يكمل Jobcenter بإعانة Grundsicherungsgeld"
+            ]
+        },
+        {
+            "id": "krank_kg",
+            "benefits": [
+                "krankengeld"
+            ],
+            "steps": [
+                "أرسل شهادات المرض دون انقطاع إلى شركة التأمين الصحي",
+                "سترسل لك شركة التأمين استمارة"
+            ]
+        },
+        {
+            "id": "krank_pflege",
+            "benefits": [
+                "pflegegrad"
+            ],
+            "steps": [
+                "اتصل بـ Pflegekasse واطلب درجة الرعاية (Pflegegrad)",
+                "استعد لموعد الخدمة الطبية: اكتب يوميات الرعاية"
+            ]
+        },
+        {
+            "id": "krank_sb",
+            "benefits": [
+                "sba"
+            ],
+            "steps": [
+                "قدّم الطلب إلى Versorgungsamt",
+                "أرفق التقارير الطبية"
+            ]
+        },
+        {
+            "id": "familie_uvg",
+            "benefits": [
+                "uvg"
+            ],
+            "steps": [
+                "قدّم الطلب إلى Jugendamt – احجز موعدًا",
+                "أبلغ Familienkasse بالتغيير في إعانة الأطفال"
+            ]
+        },
+        {
+            "id": "familie_beratung",
+            "benefits": [],
+            "steps": [
+                "تقدّم Jugendamt استشارة مجانية عن الزيارة والنفقة والحضانة",
+                "مساعدة استشارية لدى المحكمة المحلية (Amtsgericht): استشارة محامٍ مقابل 15 يورو"
+            ],
+            "extraAuthorityId": "jugendamt"
+        },
+        {
+            "id": "alter_grusi",
+            "benefits": [
+                "grusi",
+                "wohngeld"
+            ],
+            "steps": [
+                "اطلب الضمان الأساسي لدى Sozialamt",
+                "أرفق قرار المعاش وكشوف الحساب"
+            ]
+        },
+        {
+            "id": "alter_rente",
+            "benefits": [
+                "rente"
+            ],
+            "steps": [
+                "اطلب معلومات عن معاشك",
+                "قدّم الطلب قبل 3 أشهر من بداية المعاش"
+            ]
+        },
+        {
+            "id": "krank_unklar",
+            "benefits": [],
+            "steps": [
+                "اتصل بشركة تأمينك الصحي – ستخبرك بالإعانة المناسبة والجهة المختصة",
+                "في حالة الإعاقة الدائمة، Versorgungsamt هو الجهة المناسبة"
+            ],
+            "extraAuthorityId": "krankenkasse"
+        }
+    ],
+    "situations": [
+        {
+            "id": "kind",
+            "title": "أنتظر طفلًا أو لديّ طفل",
+            "icon": "child",
+            "root": {
+                "question": "هل تريد أن تعمل أقل بعد الولادة أو ألا تعمل؟",
+                "answers": [
+                    {
+                        "text": "نعم",
+                        "next": {
+                            "result": "kind_beides"
+                        }
+                    },
+                    {
+                        "text": "لا",
+                        "next": {
+                            "result": "kind_nur"
+                        }
+                    },
+                    {
+                        "text": "لا أعرف",
+                        "next": {
+                            "result": "kind_beides"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "geld",
+            "title": "ليس لديّ مال أو لا يكفيني",
+            "icon": "wallet",
+            "root": {
+                "question": "هل تحصل بالفعل على إعانة الضمان الأساسي (Grundsicherungsgeld، سابقًا Bürgergeld)؟",
+                "answers": [
+                    {
+                        "text": "نعم",
+                        "next": {
+                            "question": "هل تنتهي فترة المنح (Bewilligungszeitraum) في الأسابيع القادمة؟",
+                            "answers": [
+                                {
+                                    "text": "نعم",
+                                    "next": {
+                                        "result": "bg_wba"
+                                    }
+                                },
+                                {
+                                    "text": "لا، حدث تغيير ما",
+                                    "next": {
+                                        "result": "bg_aend"
+                                    }
+                                },
+                                {
+                                    "text": "لا أعرف",
+                                    "next": {
+                                        "result": "bg_wba"
+                                    },
+                                    "fallback": true
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "text": "لا",
+                        "next": {
+                            "result": "bg_neu"
+                        }
+                    },
+                    {
+                        "text": "لا أعرف",
+                        "next": {
+                            "result": "bg_neu"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "wohnen",
+            "title": "السكن والإيجار",
+            "icon": "home",
+            "root": {
+                "question": "هل تحصل على إعانة الضمان الأساسي (Grundsicherungsgeld، سابقًا Bürgergeld)؟",
+                "answers": [
+                    {
+                        "text": "نعم",
+                        "next": {
+                            "result": "wohnen_kdu"
+                        }
+                    },
+                    {
+                        "text": "لا",
+                        "next": {
+                            "result": "wohnen_wg"
+                        }
+                    },
+                    {
+                        "text": "لا أعرف",
+                        "next": {
+                            "result": "wohnen_wg"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "neu",
+            "title": "أنا جديد في ألمانيا",
+            "icon": "globe",
+            "root": {
+                "checklist": [
+                    {
+                        "text": "سجّل عنوان سكنك (خلال 14 يومًا)",
+                        "authorityId": "buergeramt"
+                    },
+                    {
+                        "text": "انتظر الرقم الضريبي (Steuer-ID) – يرسله Bundeszentralamt für Steuern تلقائيًا بالبريد؛ ويجيب Finanzamt عن أسئلة الضرائب",
+                        "authorityId": "finanzamt"
+                    },
+                    {
+                        "text": "اختر شركة تأمين صحي وسجّل فيها",
+                        "authorityId": "krankenkasse"
+                    },
+                    {
+                        "text": "افتح حسابًا بنكيًا (الحساب الأساسي Basiskonto حق للجميع)"
+                    },
+                    {
+                        "text": "رتّب تصريح الإقامة أو تصريح العمل",
+                        "authorityId": "auslaenderbehoerde"
+                    },
+                    {
+                        "text": "اطلب Kindergeld إذا كان لديك أطفال",
+                        "benefitId": "kindergeld"
+                    },
+                    {
+                        "text": "دورة اللغة: اطلب دورة الاندماج (Integrationskurs) لدى BAMF"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "arbeit",
+            "title": "فقدت عملي",
+            "icon": "work",
+            "root": {
+                "question": "هل عملت خلال آخر سنتين ونصف 12 شهرًا على الأقل مع تأمين اجتماعي؟",
+                "answers": [
+                    {
+                        "text": "نعم",
+                        "next": {
+                            "result": "arbeit_alg"
+                        }
+                    },
+                    {
+                        "text": "لا",
+                        "next": {
+                            "result": "arbeit_bg"
+                        }
+                    },
+                    {
+                        "text": "لا أعرف",
+                        "next": {
+                            "result": "arbeit_unklar"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "krank",
+            "title": "المرض والرعاية",
+            "icon": "hospital",
+            "root": {
+                "question": "ما هو الموضوع؟",
+                "answers": [
+                    {
+                        "text": "أنا مريض منذ أكثر من 6 أسابيع",
+                        "next": {
+                            "result": "krank_kg"
+                        }
+                    },
+                    {
+                        "text": "شخص يحتاج إلى مساعدة دائمة في حياته اليومية",
+                        "next": {
+                            "result": "krank_pflege"
+                        }
+                    },
+                    {
+                        "text": "إعاقة دائمة",
+                        "next": {
+                            "result": "krank_sb"
+                        }
+                    },
+                    {
+                        "text": "لا أعرف",
+                        "next": {
+                            "result": "krank_unklar"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "familie",
+            "title": "العائلة والانفصال",
+            "icon": "people",
+            "root": {
+                "question": "هل يعيش طفل عندك والوالد الآخر لا يدفع النفقة أو يدفع أقل من اللازم؟",
+                "answers": [
+                    {
+                        "text": "نعم",
+                        "next": {
+                            "result": "familie_uvg"
+                        }
+                    },
+                    {
+                        "text": "لا",
+                        "next": {
+                            "result": "familie_beratung"
+                        }
+                    },
+                    {
+                        "text": "لا أعرف",
+                        "next": {
+                            "result": "familie_beratung"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "alter",
+            "title": "التقدم في السن والمعاش",
+            "icon": "clock",
+            "root": {
+                "question": "هل تحصل على معاش بالفعل؟",
+                "answers": [
+                    {
+                        "text": "نعم، لكنه لا يكفي",
+                        "next": {
+                            "result": "alter_grusi"
+                        }
+                    },
+                    {
+                        "text": "لا، أريد أن أطلبه",
+                        "next": {
+                            "result": "alter_rente"
+                        }
+                    },
+                    {
+                        "text": "لا أعرف",
+                        "next": {
+                            "result": "alter_rente"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        }
+    ],
+    "synonyms": [
+        {
+            "terms": [
+                "إعانة السكن wohngeld",
+                "الإيجار miete",
+                "دعم الإيجار mietzuschuss"
+            ],
+            "target": {
+                "benefit": "wohngeld"
+            }
+        },
+        {
+            "terms": [
+                "إعانة الأطفال kindergeld"
+            ],
+            "target": {
+                "benefit": "kindergeld"
+            }
+        },
+        {
+            "terms": [
+                "إعانة الوالدين elterngeld",
+                "إجازة الوالدين elternzeit"
+            ],
+            "target": {
+                "benefit": "elterngeld"
+            }
+        },
+        {
+            "terms": [
+                "إعانة المواطن bürgergeld",
+                "المساعدة المالية buergergeld",
+                "هارتس hartz",
+                "إعانة الضمان الأساسي grundsicherungsgeld",
+                "الضمان الأساسي الجديد neue grundsicherung"
+            ],
+            "target": {
+                "authority": "jobcenter"
+            }
+        },
+        {
+            "terms": [
+                "روضة أطفال حضانة kita",
+                "النفقة unterhalt",
+                "الحضانة sorgerecht"
+            ],
+            "target": {
+                "authority": "jugendamt"
+            }
+        },
+        {
+            "terms": [
+                "جواز السفر pass",
+                "الهوية ausweis",
+                "تسجيل السكن anmeldung",
+                "شهادة تسجيل السكن meldebescheinigung",
+                "تغيير العنوان ummelden"
+            ],
+            "target": {
+                "authority": "buergeramt"
+            }
+        },
+        {
+            "terms": [
+                "الإقامة aufenthalt",
+                "تصريح الإقامة aufenthaltstitel",
+                "التأشيرة الفيزا visum",
+                "تصريح العمل arbeitserlaubnis"
+            ],
+            "target": {
+                "authority": "auslaenderbehoerde"
+            }
+        },
+        {
+            "terms": [
+                "المعاش التقاعد rente",
+                "معاش التقاعد altersrente"
+            ],
+            "target": {
+                "benefit": "rente"
+            }
+        },
+        {
+            "terms": [
+                "الرعاية pflege",
+                "درجة الرعاية pflegegrad"
+            ],
+            "target": {
+                "benefit": "pflegegrad"
+            }
+        },
+        {
+            "terms": [
+                "مريض مرض krank",
+                "بدل المرض krankengeld",
+                "شهادة مرضية krankschreibung"
+            ],
+            "target": {
+                "benefit": "krankengeld"
+            }
+        },
+        {
+            "terms": [
+                "عاطل عن العمل بطالة arbeitslos",
+                "إنهاء العمل فصل kündigung",
+                "فقدان العمل job verloren"
+            ],
+            "target": {
+                "situation": "arbeit"
+            }
+        },
+        {
+            "terms": [
+                "الضرائب steuer",
+                "الرقم الضريبي steuer-id",
+                "الإقرار الضريبي elster"
+            ],
+            "target": {
+                "authority": "finanzamt"
+            }
+        },
+        {
+            "terms": [
+                "إعاقة behinderung",
+                "إعاقة شديدة schwerbehindert"
+            ],
+            "target": {
+                "benefit": "sba"
+            }
+        },
+        {
+            "terms": [
+                "جديد في ألمانيا neu in deutschland",
+                "لجوء geflüchtet",
+                "لاجئ flüchtling",
+                "انتقلت حديثًا zugezogen"
+            ],
+            "target": {
+                "situation": "neu"
+            }
+        },
+        {
+            "terms": [
+                "الممتلكات vermögen",
+                "ملحق الممتلكات anlage vm"
+            ],
+            "target": {
+                "benefit": "bg_vm"
+            }
+        },
+        {
+            "terms": [
+                "تمديد الإعانة wba",
+                "طلب التمديد weiterbewilligungsantrag"
+            ],
+            "target": {
+                "benefit": "bg_wba"
+            }
+        },
+        {
+            "terms": [
+                "ملحق الطفل anlage ki",
+                "ملحق شخص آخر anlage wep"
+            ],
+            "target": {
+                "benefit": "bg_ki"
+            }
+        }
+    ]
+}

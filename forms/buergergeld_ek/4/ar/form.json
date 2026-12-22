@@ -1,0 +1,549 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_ek.pdf",
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. البيانات الشخصية – B. فرد من مجموعة الاحتياج – C. الدخل",
+            "fields": [
+                {
+                    "name": "section_header_A_ek",
+                    "type": "section_header",
+                    "title": "A. البيانات الشخصية"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – الاسم الأول",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – اسم العائلة",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاريخ الميلاد",
+                    "profile_key": "BIRTH_DATE"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – رقم مجموعة الاحتياج (Bedarfsgemeinschaft، إن وجد)"
+                },
+                {
+                    "name": "section_header_B_ek",
+                    "type": "section_header",
+                    "title": "B. فرد من مجموعة الاحتياج (Bedarfsgemeinschaft)"
+                },
+                {
+                    "name": "txtfBGVorname",
+                    "type": "input",
+                    "title": "5 – الاسم الأول للشخص الذي تعبّئ له هذا الملحق"
+                },
+                {
+                    "name": "txtfBGNachname",
+                    "type": "input",
+                    "title": "6 – اسم عائلة الشخص"
+                },
+                {
+                    "name": "dateBGGebDatum",
+                    "type": "date",
+                    "title": "7 – تاريخ ميلاد الشخص"
+                },
+                {
+                    "name": "section_header_C_ek",
+                    "type": "section_header",
+                    "title": "C. الدخل"
+                },
+                {
+                    "name": "rbtnEinkommen",
+                    "type": "yesno",
+                    "title": "8 – هل لدى الشخص دخل من العمل (يشمل العمل الجانبي والتدريب المهني وMinijob والعمل في العطل)؟",
+                    "hints": [
+                        23
+                    ],
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. الدخل (صاحب العمل والإيرادات)",
+            "fields": [
+                {
+                    "name": "txtfAGName",
+                    "type": "input",
+                    "title": "9 – اسم صاحب العمل",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGStr",
+                    "type": "input",
+                    "title": "10 – الشارع (صاحب العمل)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGHausNr",
+                    "type": "input",
+                    "title": "11 – رقم المنزل (صاحب العمل)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGPlz",
+                    "type": "input",
+                    "title": "12 – الرمز البريدي (صاحب العمل)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGOrt",
+                    "type": "input",
+                    "title": "13 – المدينة (صاحب العمل)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "multi_einkommenZahlzeit",
+                    "type": "radio",
+                    "title": "14 – متى يُدفع الأجر؟",
+                    "children": [
+                        {
+                            "name": "chbxEinkommenMonat",
+                            "type": "option",
+                            "title": "في الشهر نفسه"
+                        },
+                        {
+                            "name": "chbxEinkommenFolgemonat",
+                            "type": "option",
+                            "title": "في الشهر التالي"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAG2Name",
+                    "type": "input",
+                    "title": "15 – اسم صاحب عمل آخر",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAG2Str",
+                    "type": "input",
+                    "title": "16 – الشارع (صاحب العمل الآخر)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAG2HausNr",
+                    "type": "input",
+                    "title": "17 – رقم المنزل (صاحب العمل الآخر)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAG2Plz",
+                    "type": "input",
+                    "title": "18 – الرمز البريدي (صاحب العمل الآخر)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAG2Ort",
+                    "type": "input",
+                    "title": "19 – المدينة (صاحب العمل الآخر)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "multi_weitereEinkommenZahlzeit",
+                    "type": "radio",
+                    "title": "20 – متى يُدفع الأجر (صاحب العمل الآخر)؟",
+                    "children": [
+                        {
+                            "name": "chbxWeitereEinkommenMonat",
+                            "type": "option",
+                            "title": "في الشهر نفسه"
+                        },
+                        {
+                            "name": "chbxWeitereEinkommenFolgemonat",
+                            "type": "option",
+                            "title": "في الشهر التالي"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnEinkommenFreiberuflich",
+                    "type": "yesno",
+                    "title": "21 – هل يمارس الشخص عملًا حرًا أو لحسابه الخاص؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى أيضًا تعبئة الملحق Anlage EKS.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnAufwandEhrenamtlich",
+                    "type": "yesno",
+                    "title": "22 – هل يحصل الشخص على تعويضات نفقات عن عمل خيري أو تطوعي؟",
+                    "hints": [
+                        24
+                    ],
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "multi_einnahmen",
+                    "type": "multiselect",
+                    "title": "23 – ما هي الإيرادات الأخرى للشخص؟",
+                    "hints": [
+                        20
+                    ],
+                    "children": [
+                        {
+                            "name": "chbxEinnahmeWohngeld",
+                            "type": "option",
+                            "title": "إعانة السكن (Wohngeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeArbeitslosengeld",
+                            "type": "option",
+                            "title": "إعانة البطالة من وكالة العمل (Arbeitslosengeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeKrankengeld",
+                            "type": "option",
+                            "title": "بدل المرض (Krankengeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeÜbergangsgeld",
+                            "type": "option",
+                            "title": "إعانة انتقالية (Übergangsgeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeKurzarbeitergeld",
+                            "type": "option",
+                            "title": "بدل العمل الجزئي المؤقت (Kurzarbeitergeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeInsolvenzgeld",
+                            "type": "option",
+                            "title": "بدل إفلاس صاحب العمل (Insolvenzgeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeElterngeld",
+                            "type": "option",
+                            "title": "إعانة الوالدين (Elterngeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeKindergeld",
+                            "type": "option",
+                            "title": "إعانة الأطفال (Kindergeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeKinderzuschlag",
+                            "type": "option",
+                            "title": "العلاوة الإضافية للأطفال (Kinderzuschlag)"
+                        },
+                        {
+                            "name": "chbxEinnahmeUnterhalt",
+                            "type": "option",
+                            "title": "النفقة (Unterhalt)"
+                        },
+                        {
+                            "name": "chbxEinnahmeUnterhaltsvorschuss",
+                            "type": "option",
+                            "title": "سلفة النفقة (Unterhaltsvorschuss)"
+                        },
+                        {
+                            "name": "chbxEinnahmeBAfoeG",
+                            "type": "option",
+                            "title": "BAföG (إعانة بموجب القانون الاتحادي لدعم التعليم)"
+                        },
+                        {
+                            "name": "chbxEinnahmeBAB",
+                            "type": "option",
+                            "title": "مساعدة التدريب المهني (BAB)"
+                        },
+                        {
+                            "name": "chbxEinnahmeAusbildungsgeld",
+                            "type": "option",
+                            "title": "إعانة التدريب (Ausbildungsgeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeRenten",
+                            "type": "option",
+                            "title": "المعاشات (Renten)"
+                        },
+                        {
+                            "name": "chbxEinnahmeVermietung",
+                            "type": "option",
+                            "title": "إيرادات من التأجير أو التأجير من الباطن"
+                        },
+                        {
+                            "name": "chbxEinnahmeSozialhilfe",
+                            "type": "option",
+                            "title": "المساعدة الاجتماعية (Sozialhilfe)"
+                        },
+                        {
+                            "name": "chbxEinnahmeSachbezuege",
+                            "type": "option",
+                            "title": "مزايا عينية (مثل وجبات مجانية)"
+                        },
+                        {
+                            "name": "chbxEinnahmeDigital",
+                            "type": "option",
+                            "title": "إيرادات من منصات رقمية (مثل Instagram وYouTube وeBay)"
+                        },
+                        {
+                            "name": "chbxEinnahmeSonstige",
+                            "type": "option",
+                            "title": "إيرادات أخرى أو غير منتظمة (مثل بدل الرعاية، البقشيش، الفوائد، الهدايا)"
+                        },
+                        {
+                            "name": "chbxEinnahmeKeine",
+                            "type": "option",
+                            "title": "لا توجد أي من هذه الإيرادات",
+                            "exclusive": true
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfEinnahmeSonstige",
+                    "type": "input",
+                    "title": "23 – إيرادات أخرى (لا داعي لذكر Grundsicherungsgeld هنا)",
+                    "show_when": {
+                        "field": "chbxEinnahmeSonstige",
+                        "value": "true"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "D. نفقات العمل والاستقطاعات",
+            "fields": [
+                {
+                    "name": "section_header_D_ek",
+                    "type": "section_header",
+                    "title": "D. نفقات العمل والاستقطاعات"
+                },
+                {
+                    "name": "rbtnAusgabeFahrt",
+                    "type": "yesno",
+                    "title": "24 – هل توجد تكاليف للتنقل بين السكن والعمل؟",
+                    "hints": [
+                        25
+                    ],
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfArbeitsstaetteStr",
+                    "type": "input",
+                    "title": "25 – الشارع (مكان العمل)",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfArbeitsstaetteHausNr",
+                    "type": "input",
+                    "title": "26 – رقم المنزل (مكان العمل)",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfArbeitsstaettePlz",
+                    "type": "input",
+                    "title": "27 – الرمز البريدي (مكان العمل)",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfArbeitsstaetteOrt",
+                    "type": "input",
+                    "title": "28 – المدينة (مكان العمل)",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfArbeitsstaetteStrecke",
+                    "type": "input",
+                    "title": "29 – أقصر مسافة بين السكن ومكان العمل بالكيلومتر",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfArbeitsstaetteFahrtWoche",
+                    "type": "input",
+                    "title": "30 – كم يومًا في الأسبوع تُقطع هذه المسافة؟",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "multi_fahrtmittel",
+                    "type": "multiselect",
+                    "title": "31 – كيف تُقطع هذه المسافة؟",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "chbxArbeitsstaetteFahrtKFZ",
+                            "type": "option",
+                            "title": "بمركبة آلية"
+                        },
+                        {
+                            "name": "chbxArbeitsstaetteFahrtOeffis",
+                            "type": "option",
+                            "title": "بوسائل النقل العام (يرجى إرفاق إثبات، مثل التذكرة)"
+                        },
+                        {
+                            "name": "chbxArbeitsstaetteFahrtSonstiges",
+                            "type": "option",
+                            "title": "بوسائل أخرى (مثل الدراجة أو السكوتر الكهربائي)"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfArbeitsstaetteFahrtSonstiges",
+                    "type": "input",
+                    "title": "31 – وسيلة تنقل أخرى (وصف)",
+                    "show_when": {
+                        "field": "chbxArbeitsstaetteFahrtSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "rbtnFahrkostenZuschuss",
+                    "type": "yesno",
+                    "title": "32 – هل تُدفع إعانات لتكاليف التنقل؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    },
+                    "yes_no_option_hint": "يرجى إرفاق الإثباتات، مثل كشوف تكاليف السفر.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnAusgabe",
+                    "type": "yesno",
+                    "title": "33 – هل توجد نفقات أخرى للعمل لا يعوّضها صاحب العمل (مثل أدوات العمل)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق الإثباتات، مثل فواتير شراء أدوات العمل.",
+                    "yes_no_option_selected": "yes"
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "D. التأمينات والنفقة",
+            "fields": [
+                {
+                    "name": "multi_versicherungen",
+                    "type": "multiselect",
+                    "title": "34 – هل تُدفع أقساط للتأمينات التالية؟",
+                    "children": [
+                        {
+                            "name": "chbxVersicherungKfz",
+                            "type": "option",
+                            "title": "تأمين المسؤولية للسيارة (دون التأمين الجزئي أو الشامل أو خدمة المساعدة)"
+                        },
+                        {
+                            "name": "chbxVersicherungGesetzlich",
+                            "type": "option",
+                            "title": "تأمينات أخرى يفرضها القانون"
+                        },
+                        {
+                            "name": "chbxVersicherungAltersvorsorge",
+                            "type": "option",
+                            "title": "أقساط الادخار التقاعدي المدعوم وفق § 82 EStG (مثل Riester-Rente)"
+                        },
+                        {
+                            "name": "chbxVersicherungPrivat",
+                            "type": "option",
+                            "title": "تأمين خاص للأطفال دون 18 عامًا"
+                        }
+                    ]
+                },
+                {
+                    "name": "rbtnKind",
+                    "type": "yesno",
+                    "title": "35 – هل لدى الشخص طفل واحد على الأقل دون 18 عامًا لا يسكن معه؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق إثبات، مثل شهادة الميلاد أو سند النفقة.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnUnterhaltszahlung",
+                    "type": "yesno",
+                    "title": "36 – هل يدفع الشخص نفقة (Unterhalt)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق إثباتات عن مبلغ النفقة الواجبة وعن دفعها.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnAusbildungsfoerderung",
+                    "type": "yesno",
+                    "title": "37 – هل يُحتسب دخل الوالدين في إعانة التدريب أو الدراسة لأحد الأبناء (BAB, Ausbildungsgeld, BAföG)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق القرار (Bescheid) أو ورقة الحساب.",
+                    "yes_no_option_selected": "yes"
+                }
+            ]
+        }
+    ]
+}

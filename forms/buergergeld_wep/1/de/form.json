@@ -1,0 +1,899 @@
+{
+  "date": "10/2026",
+  "pdfAssetPath": "anlage_wep.pdf",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Antragstellende Person & B. Weitere Person",
+      "fields": [
+        {
+          "name": "section_header_A_wep",
+          "type": "section_header",
+          "title": "A. Antragstellende Person"
+        },
+        {
+          "name": "txtfPersonVorname",
+          "type": "input",
+          "title": "1 – Vorname",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfPersonNachname",
+          "type": "input",
+          "title": "2 – Nachname",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "datePersonGebDatum",
+          "type": "date",
+          "title": "3 – Geburtsdatum",
+          "profile_key": "BIRTH_DATE"
+        },
+        {
+          "name": "txtfBGNr",
+          "type": "input",
+          "title": "4 – Nummer der Bedarfsgemeinschaft (falls vorhanden)"
+        },
+        {
+          "name": "section_header_B_wep",
+          "type": "section_header",
+          "title": "B. Person, für die Sie diese Anlage ausfüllen"
+        },
+        {
+          "name": "txtfBGVorname",
+          "type": "input",
+          "title": "5 – Vorname der Person"
+        },
+        {
+          "name": "txtfBGNachname",
+          "type": "input",
+          "title": "6 – Nachname der Person"
+        },
+        {
+          "name": "dateBGGebDatum",
+          "type": "date",
+          "title": "7 – Geburtsdatum der Person"
+        },
+        {
+          "name": "txtfBGGebName",
+          "type": "input",
+          "title": "8 – Geburtsname oder früherer Name (falls abweichend)"
+        },
+        {
+          "name": "txtfBGGebOrt",
+          "type": "input",
+          "title": "9 – Geburtsort"
+        },
+        {
+          "name": "txtfBGGebLand",
+          "type": "input",
+          "title": "10 – Geburtsland"
+        },
+        {
+          "name": "txtfBGStaatsangehoerigkeit",
+          "type": "input",
+          "title": "11 – Staatsangehörigkeit"
+        },
+        {
+          "name": "radio_person_geschlecht",
+          "type": "radio",
+          "title": "12 – Geschlecht",
+          "children": [
+            {
+              "name": "chbxBGMaennlich",
+              "type": "option",
+              "title": "Männlich"
+            },
+            {
+              "name": "chbxBGWeiblich",
+              "type": "option",
+              "title": "Weiblich"
+            },
+            {
+              "name": "chbxBGDivers",
+              "type": "option",
+              "title": "Divers"
+            },
+            {
+              "name": "chbxBGKeine",
+              "type": "option",
+              "title": "Keine Angabe"
+            }
+          ]
+        },
+        {
+          "name": "radio_person_beziehung",
+          "type": "radio",
+          "title": "13 – In welcher Beziehung stehen Sie zu der Person?",
+          "hints": [
+            8
+          ],
+          "children": [
+            {
+              "name": "chbxAdoptiv",
+              "type": "option",
+              "title": "Leibliches Kind, Kind meiner Partnerin/meines Partners oder Adoptivkind"
+            },
+            {
+              "name": "chbxEhegatte",
+              "type": "option",
+              "title": "Ehegattin/Ehegatte oder eingetragene Lebenspartnerin/eingetragener Lebenspartner"
+            },
+            {
+              "name": "chbxPartner",
+              "type": "option",
+              "title": "Partnerin/Partner (bitte auch die Anlage VE ausfüllen)"
+            },
+            {
+              "name": "chbxVerwandt",
+              "type": "option",
+              "title": "Verwandte oder verschwägerte Person, zum Beispiel Geschwister, Großeltern (bitte die Anlage HG ausfüllen, die restlichen Fragen entfallen)"
+            },
+            {
+              "name": "chbxSonstige",
+              "type": "option",
+              "title": "Sonstige Person (bitte die Anlage VE ausfüllen, die restlichen Fragen entfallen)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "B. Weitere Person (Forts.) & C. Nationalität",
+      "fields": [
+        {
+          "name": "radio_person_rv",
+          "type": "radio",
+          "title": "14 – Rentenversicherungsnummer/Sozialversicherungsnummer der Person",
+          "hints": [
+            2
+          ],
+          "children": [
+            {
+              "name": "chbxBGRVVorhanden",
+              "type": "option",
+              "title": "Sie ist vorhanden"
+            },
+            {
+              "name": "chbxBGRVKeine",
+              "type": "option",
+              "title": "Sie ist nicht vorhanden"
+            },
+            {
+              "name": "chbxBGRVBeantragt",
+              "type": "option",
+              "title": "Sie wurde beantragt"
+            }
+          ]
+        },
+        {
+          "name": "txtfBGRVNr",
+          "type": "input",
+          "title": "14 – Rentenversicherungsnummer/Sozialversicherungsnummer",
+          "show_when": {
+            "field": "radio_person_rv",
+            "value": "chbxBGRVVorhanden"
+          }
+        },
+        {
+          "name": "numfStIDNr",
+          "type": "input",
+          "title": "15 – Steuerliche Identifikationsnummer der Person",
+          "input_type": "number",
+          "hints": [
+            2
+          ]
+        },
+        {
+          "name": "rbtnBGBetreuer",
+          "type": "yesno",
+          "title": "16 – Hat die Person eine gesetzliche Betreuung, eine bevollmächtigte Person oder einen Vormund?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie die Bestellungsurkunde, die Vollmacht oder den Betreuerausweis bei.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "section_header_C_wep",
+          "type": "section_header",
+          "title": "C. Weitere Angaben zur Nationalität"
+        },
+        {
+          "name": "rbtnAufenthalt",
+          "type": "yesno",
+          "title": "17 – Hat die Person einen gültigen Aufenthaltstitel?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie eine Kopie des Aufenthaltstitels bei.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnAsylbLG",
+          "type": "yesno",
+          "title": "18 – Erhält die Person Leistungen nach dem Asylbewerberleistungsgesetz?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            9
+          ],
+          "yes_no_option_hint": "Bitte legen Sie einen Nachweis über den Aufenthaltsstatus und den Bescheid bei.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "dateAsylbLG",
+          "type": "date",
+          "title": "19 – Bis wann erhält die Person Asylbewerberleistungen?",
+          "show_when": {
+            "field": "rbtnAsylbLG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfAZRNr",
+          "type": "input",
+          "title": "20 – Ausländerzentralregisternummer der Person (falls vorhanden)"
+        },
+        {
+          "name": "rbtnKostenUebernahme",
+          "type": "yesno",
+          "title": "21 – Hat jemand zugesagt, alle Kosten während des Aufenthalts der Person in Deutschland zu übernehmen (Verpflichtungserklärung)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            3
+          ],
+          "yes_no_option_hint": "Bitte legen Sie die Verpflichtungserklärung oder einen anderen Nachweis bei.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "txtfNatIDNr",
+          "type": "input",
+          "title": "22 – Nationale Personenidentifikationsnummer des Herkunftslandes (falls vorhanden)",
+          "hints": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "pageNumber": 3,
+      "title": "D. Aktuelle Lebenssituation",
+      "fields": [
+        {
+          "name": "section_header_D_wep",
+          "type": "section_header",
+          "title": "D. Aktuelle Lebenssituation"
+        },
+        {
+          "name": "radio_famstand",
+          "type": "radio",
+          "title": "23 – Familienstand der Person",
+          "children": [
+            {
+              "name": "chbxFamStandLedig",
+              "type": "option",
+              "title": "Ledig"
+            },
+            {
+              "name": "chbxFamStandVerheiratet",
+              "type": "option",
+              "title": "Verheiratet"
+            },
+            {
+              "name": "chbxFamStandVerwitwet",
+              "type": "option",
+              "title": "Verwitwet"
+            },
+            {
+              "name": "chbxFamStandEingetragen",
+              "type": "option",
+              "title": "Eingetragene Lebenspartnerschaft"
+            },
+            {
+              "name": "chbxFamStandGetrennt",
+              "type": "option",
+              "title": "Dauernd getrennt lebend (bitte auch die Anlage UH1 ausfüllen)"
+            },
+            {
+              "name": "chbxFamStandGeschieden",
+              "type": "option",
+              "title": "Geschieden (bitte auch die Anlage UH1 ausfüllen)"
+            },
+            {
+              "name": "chbxFamStandAufgehoben",
+              "type": "option",
+              "title": "Aufgehobene Lebenspartnerschaft (bitte auch die Anlage UH1 ausfüllen)"
+            }
+          ]
+        },
+        {
+          "name": "dateGetrennt",
+          "type": "date",
+          "title": "24 – Seit wann getrennt, geschieden oder aufgehoben? (falls zutreffend)"
+        },
+        {
+          "name": "rbtnErwerbsfaehig",
+          "type": "yesno",
+          "title": "25 – Kann die Person gesundheitlich mindestens drei Stunden täglich arbeiten (Erwerbsfähigkeit)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            5
+          ]
+        },
+        {
+          "name": "rbtnSchwanger",
+          "type": "yesno",
+          "title": "26 – Ist die Person schwanger?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            11
+          ],
+          "yes_no_option_hint": "Lebt der Vater des Kindes nicht in der Bedarfsgemeinschaft, füllen Sie bitte auch die Anlage UH2 aus.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "dateEntbindung",
+          "type": "date",
+          "title": "27 – Voraussichtlicher Entbindungstermin",
+          "show_when": {
+            "field": "rbtnSchwanger",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnElternHaushalt",
+          "type": "yesno",
+          "title": "28 – Nur für Personen von 15 bis 18 Jahren: Lebt die Person regelmäßig abwechselnd bei Ihnen und beim anderen Elternteil?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnBGElternAusserhalb",
+          "type": "yesno",
+          "title": "29 – Ist die Person unter 25 und lebt mindestens ein Elternteil außerhalb der Bedarfsgemeinschaft?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            8
+          ],
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage UH3 aus.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnSchueler",
+          "type": "yesno",
+          "title": "30 – Ist die Person Schülerin/Schüler, Studentin/Student oder in Ausbildung?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            6
+          ],
+          "yes_no_option_hint": "Bitte legen Sie Nachweise bei.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnKostenBuecher",
+          "type": "yesno",
+          "title": "31 – Fallen Kosten für Schulbücher/Arbeitshefte an?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            7
+          ],
+          "show_when": {
+            "field": "rbtnSchueler",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnAusbildungUnterkunft",
+          "type": "yesno",
+          "title": "32 – Ist die Person während der Ausbildung auswärts untergebracht?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            6
+          ],
+          "show_when": {
+            "field": "rbtnSchueler",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnLeistungAndere",
+          "type": "yesno",
+          "title": "33 – Hat die Person andere Leistungen beantragt oder will sie welche beantragen?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "multi_leistungen",
+          "type": "multiselect",
+          "title": "34 – Welche Leistungen? Bitte legen Sie nach Möglichkeit Nachweise bei.",
+          "show_when": {
+            "field": "rbtnLeistungAndere",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "chbxLeistungBafoeg",
+              "type": "option",
+              "title": "BAföG"
+            },
+            {
+              "name": "chbxLeistungBAB",
+              "type": "option",
+              "title": "BAB (Berufsausbildungsbeihilfe)"
+            },
+            {
+              "name": "chbxLeistungWohngeld",
+              "type": "option",
+              "title": "Wohngeld"
+            },
+            {
+              "name": "chbxLeistungArbeitslosengeld",
+              "type": "option",
+              "title": "Arbeitslosengeld"
+            },
+            {
+              "name": "chbxLeistungRente",
+              "type": "option",
+              "title": "Rente"
+            },
+            {
+              "name": "chbxLeistungKRG",
+              "type": "option",
+              "title": "Krankengeld"
+            },
+            {
+              "name": "chbxLeistungKG",
+              "type": "option",
+              "title": "Kindergeld"
+            },
+            {
+              "name": "chbxLeistungKIZ",
+              "type": "option",
+              "title": "Kinderzuschlag"
+            },
+            {
+              "name": "chbxLeistungSonstiges",
+              "type": "option",
+              "title": "Sonstiges"
+            }
+          ]
+        },
+        {
+          "name": "txtfLeistungSonstiges",
+          "type": "input",
+          "title": "34 – Sonstige Leistung (Beschreibung)",
+          "show_when": {
+            "field": "chbxLeistungSonstiges",
+            "value": "true"
+          }
+        }
+      ]
+    },
+    {
+      "pageNumber": 4,
+      "title": "D. Lebenssituation (Forts.) & E. Bisherige Situation",
+      "fields": [
+        {
+          "name": "rbtnMEB",
+          "type": "yesno",
+          "title": "35 – Benötigt die Person aus medizinischen Gründen eine kostenaufwändige Ernährung?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            12
+          ],
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage MEB aus.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnMEBBehinderung",
+          "type": "yesno",
+          "title": "36 – Ist die Person nicht erwerbsfähig und hat einen Schwerbehindertenausweis mit dem Merkzeichen G?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            21
+          ],
+          "yes_no_option_hint": "Bitte legen Sie einen Nachweis bei.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnBehinderung",
+          "type": "yesno",
+          "title": "37 – Hat die Person eine Behinderung?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnLeistungTeilhabe",
+          "type": "yesno",
+          "title": "38 – Erhält die Person Leistungen zur Teilhabe am Arbeitsleben (§ 49 SGB IX), andere Hilfen für einen geeigneten Arbeitsplatz oder Eingliederungshilfen (§ 112 SGB IX)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie den Bescheid bei.",
+          "yes_no_option_selected": "yes",
+          "show_when": {
+            "field": "rbtnBehinderung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnBB",
+          "type": "yesno",
+          "title": "39 – Hat die Person einen unabweisbaren besonderen Bedarf (zum Beispiel Kosten für das Umgangsrecht bei getrennt lebenden Eltern)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            13
+          ],
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage BB aus.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnStationaer",
+          "type": "yesno",
+          "title": "40 – Ist die Person derzeit oder demnächst in einer stationären Einrichtung (zum Beispiel Krankenhaus, Altenheim, Justizvollzugsanstalt)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            14
+          ]
+        },
+        {
+          "name": "txtfStationaerArt",
+          "type": "input",
+          "title": "41 – Art der stationären Einrichtung",
+          "show_when": {
+            "field": "rbtnStationaer",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateStationaerVon",
+          "type": "date",
+          "title": "42 – Dauer des Aufenthalts von",
+          "show_when": {
+            "field": "rbtnStationaer",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateStationaerBis",
+          "type": "date",
+          "title": "42 – Dauer des Aufenthalts bis",
+          "show_when": {
+            "field": "rbtnStationaer",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "section_header_E_wep",
+          "type": "section_header",
+          "title": "E. Bisherige Lebenssituation"
+        },
+        {
+          "name": "dateEinreise",
+          "type": "date",
+          "title": "43 – Datum der Einreise nach Deutschland (falls die Person vorher im Ausland gelebt hat)"
+        },
+        {
+          "name": "rbtnBUEG",
+          "type": "yesno",
+          "title": "44 – Hat die Person in den letzten drei Jahren schon Grundsicherungsgeld, Bürgergeld oder Sozialhilfe beantragt oder bezogen?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "txtfLeistungArt",
+          "type": "input",
+          "title": "45 – Art der Leistung",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateLeistungVon",
+          "type": "date",
+          "title": "46 – Zeitraum von",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateLeistungBis",
+          "type": "date",
+          "title": "46 – Zeitraum bis",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerName",
+          "type": "input",
+          "title": "47 – Name des Leistungsträgers (zum Beispiel Jobcenter)",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerStr",
+          "type": "input",
+          "title": "48 – Straße (Leistungsträger)",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerHausNr",
+          "type": "input",
+          "title": "49 – Hausnummer (Leistungsträger)",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerPlz",
+          "type": "input",
+          "title": "50 – Postleitzahl (Leistungsträger)",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerOrt",
+          "type": "input",
+          "title": "51 – Ort (Leistungsträger)",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "pageNumber": 5,
+      "title": "E. Die letzten fünf Jahre",
+      "fields": [
+        {
+          "name": "section_header_E2_wep",
+          "type": "section_header",
+          "title": "Was trifft für die Person in den letzten fünf Jahren zu? Bitte legen Sie Nachweise bei."
+        },
+        {
+          "name": "rbtnAngestellt",
+          "type": "yesno",
+          "title": "52 – War die Person angestellt oder beschäftigt?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "dateBeschaeftigtVon",
+          "type": "date",
+          "title": "53 – Beschäftigt von",
+          "show_when": {
+            "field": "rbtnAngestellt",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateBeschaeftigtBis",
+          "type": "date",
+          "title": "53 – Beschäftigt bis",
+          "show_when": {
+            "field": "rbtnAngestellt",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateBeschaeftigt2Von",
+          "type": "date",
+          "title": "53 – Zweiter Zeitraum von",
+          "show_when": {
+            "field": "rbtnAngestellt",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateBeschaeftigtV2Bis",
+          "type": "date",
+          "title": "53 – Zweiter Zeitraum bis",
+          "show_when": {
+            "field": "rbtnAngestellt",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnLohnanspruch",
+          "type": "yesno",
+          "title": "54 – Schuldet eine (ehemalige) Arbeitgeberin/ein (ehemaliger) Arbeitgeber der Person noch Lohn?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            10
+          ],
+          "show_when": {
+            "field": "rbtnAngestellt",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfAGName",
+          "type": "input",
+          "title": "55 – Name der Arbeitgeberin/des Arbeitgebers",
+          "show_when": {
+            "field": "rbtnLohnanspruch",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfAGStr",
+          "type": "input",
+          "title": "56 – Straße (Arbeitgeber)",
+          "show_when": {
+            "field": "rbtnLohnanspruch",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfAGHausNr",
+          "type": "input",
+          "title": "57 – Hausnummer (Arbeitgeber)",
+          "show_when": {
+            "field": "rbtnLohnanspruch",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfAGPlz",
+          "type": "input",
+          "title": "58 – Postleitzahl (Arbeitgeber)",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnLohnanspruch",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfAGOrt",
+          "type": "input",
+          "title": "59 – Ort (Arbeitgeber)",
+          "show_when": {
+            "field": "rbtnLohnanspruch",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnSelbstaendig",
+          "type": "yesno",
+          "title": "60 – War die Person selbständig oder freiberuflich tätig?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnEntgeltersatz",
+          "type": "yesno",
+          "title": "61 – Hat die Person Entgeltersatzleistungen erhalten (zum Beispiel Krankengeld, Arbeitslosengeld, Elterngeld)?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "txtfEntgeltersatz",
+          "type": "input",
+          "title": "62 – Art der Entgeltersatzleistung",
+          "show_when": {
+            "field": "rbtnEntgeltersatz",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateEntgeltersatzVon",
+          "type": "date",
+          "title": "63 – Zeitraum von",
+          "show_when": {
+            "field": "rbtnEntgeltersatz",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateEntgeltersatzBis",
+          "type": "date",
+          "title": "63 – Zeitraum bis",
+          "show_when": {
+            "field": "rbtnEntgeltersatz",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnWehrdienst",
+          "type": "yesno",
+          "title": "64 – Hat die Person Wehrdienst oder einen freiwilligen Dienst geleistet?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnPflege",
+          "type": "yesno",
+          "title": "65 – Hat die Person Angehörige gepflegt?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "txtareaLebensunterhalt",
+          "type": "input",
+          "title": "66 – Wenn nichts davon zutrifft: Wovon hat die Person gelebt? (zum Beispiel Hilfe von Verwandten, Ersparnisse, Erbschaft)"
+        }
+      ]
+    },
+    {
+      "pageNumber": 6,
+      "title": "E. Ansprüche & F. Krankenversicherung",
+      "fields": [
+        {
+          "name": "rbtnAnspruchDritte",
+          "type": "yesno",
+          "title": "67 – Hat die Person einen Anspruch gegenüber Dritten (zum Beispiel Schadensersatz, Erbschaft)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            10
+          ],
+          "yes_no_option_hint": "Bitte legen Sie einen Nachweis über den Anspruch bei.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnSchadenDritte",
+          "type": "yesno",
+          "title": "68 – Hat die Person in ihrem bisherigen Leben einen Unfall oder gesundheitlichen Schaden durch andere erlitten?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage UF aus.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "section_header_F_wep",
+          "type": "section_header",
+          "title": "F. Kranken- und Pflegeversicherung"
+        },
+        {
+          "name": "rbtnKVPV",
+          "type": "yesno",
+          "title": "69 – Ist oder war die Person zuletzt in der gesetzlichen Kranken- und Pflegeversicherung familien- oder pflichtversichert?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            15
+          ]
+        },
+        {
+          "name": "txtfKV",
+          "type": "input",
+          "title": "70 – Name der Krankenkasse der Person"
+        },
+        {
+          "name": "rbtnPKV",
+          "type": "yesno",
+          "title": "71 – Ist die Person privat, freiwillig gesetzlich oder nicht versichert?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage SV aus.",
+          "yes_no_option_selected": "yes"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1090 @@
+{
+    "date": "09/2025",
+    "pdfAssetPath": "kg1_anlage_kind.pdf",
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "1. اطلاعات فرزند",
+            "fields": [
+                {
+                    "name": "section_header_kopf_ank",
+                    "type": "section_header",
+                    "title": "پیوست درخواست کمک‌هزینهٔ فرزند (Kindergeld)"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Kopfzeile[0].Kopfangaben[0].Name_Vorname_KGB[0]",
+                    "type": "input",
+                    "title": "نام خانوادگی و نام درخواست‌کننده"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Kopfzeile[0].Kopfangaben[0].KG-Nr[0]",
+                    "type": "input",
+                    "title": "شمارهٔ کمک‌هزینهٔ فرزند (Kindergeld-Nummer، در صورت وجود)"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Kopfzeile[0].Überschrift[0].zum-Antrag-vom[0]",
+                    "type": "date",
+                    "title": "تاریخ درخواست کمک‌هزینهٔ فرزند"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Kopfzeile[0].Überschrift[0].lfd-Nr[0]",
+                    "type": "input",
+                    "title": "شمارهٔ ردیف این پیوست (1 برای فرزند اول، 2 برای فرزند دوم …)",
+                    "input_type": "number"
+                },
+                {
+                    "name": "section_header_1_ank",
+                    "type": "section_header",
+                    "title": "1. اطلاعات فرزند"
+                },
+                {
+                    "name": "group_steuer_id_kind",
+                    "type": "input_row",
+                    "title": "شمارهٔ شناسایی مالیاتی فرزند (Identifikationsnummer، در صورت دریافت الزامی است)",
+                    "input_type": "number",
+                    "segment_lengths": [
+                        2,
+                        3,
+                        3,
+                        3
+                    ],
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-1[0].Steuer-ID[0].Steuer-ID-1[0]",
+                            "type": "input",
+                            "title": "بخش ۱",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-1[0].Steuer-ID[0].Steuer-ID-2[0]",
+                            "type": "input",
+                            "title": "بخش ۲",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-1[0].Steuer-ID[0].Steuer-ID-3[0]",
+                            "type": "input",
+                            "title": "بخش ۳",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-1[0].Steuer-ID[0].Steuer-ID-4[0]",
+                            "type": "input",
+                            "title": "بخش ۴",
+                            "input_type": "number"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-2[0].Familienname-Kind[0]",
+                    "type": "input",
+                    "title": "نام خانوادگی فرزند"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-3[0].Vorname-Kind[0]",
+                    "type": "input",
+                    "title": "نام کودک"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-2[0].Titel[0]",
+                    "type": "input",
+                    "title": "عنوان علمی (در صورت وجود)"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-3[0].Geburtsname-Kind[0]",
+                    "type": "input",
+                    "title": "نام خانوادگی فرزند هنگام تولد (اگر فرق دارد)"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Geburtsdatum[0]",
+                    "type": "date",
+                    "title": "تاریخ تولد کودک"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Geburtsort-Kind[0]",
+                    "type": "input",
+                    "title": "محل تولد"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Geschlecht[0]",
+                    "type": "input",
+                    "title": "جنسیت"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Staatsangehörigkeit[0]",
+                    "type": "input",
+                    "title": "تابعیت"
+                },
+                {
+                    "name": "ui_rbtnAnschriftAbweichend",
+                    "type": "yesno",
+                    "title": "آیا فرزند در نشانی دیگری غیر از نشانی شما زندگی می‌کند؟"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Anschrift-Kind[0]",
+                    "type": "input",
+                    "title": "نشانی فرزند (خیابان/میدان، پلاک، کد پستی، شهر، کشور)",
+                    "show_when": {
+                        "field": "ui_rbtnAnschriftAbweichend",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Grund-abw-Anschrift[0]",
+                    "type": "input",
+                    "title": "دلیل نشانی دیگر (مثلاً نزد پدربزرگ و مادربزرگ، خانوادهٔ نگهدارنده، به‌خاطر مدرسه یا آموزش)",
+                    "show_when": {
+                        "field": "ui_rbtnAnschriftAbweichend",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "2. نسبت با فرزند",
+            "fields": [
+                {
+                    "name": "section_header_2_ank",
+                    "type": "section_header",
+                    "title": "2. نسبت با فرزند"
+                },
+                {
+                    "name": "radio_verhaeltnis_antragsteller",
+                    "type": "radio",
+                    "title": "این فرزند برای شما (درخواست‌کننده)",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile1[0].Zelle2[0]",
+                            "type": "option",
+                            "title": "فرزند تنی"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile1[0].Zelle3[0]",
+                            "type": "option",
+                            "title": "فرزندخوانده (در صورت لزوم حکم فرزندخواندگی را پیوست کنید)"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile1[0].Zelle4[0]",
+                            "type": "option",
+                            "title": "کودک تحت سرپرستی (Pflegekind)"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile1[0].Zelle5[0]",
+                            "type": "option",
+                            "title": "فرزند همسر (ناتنی)"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile1[0].Zelle6[0]",
+                            "type": "option",
+                            "title": "نوه"
+                        }
+                    ]
+                },
+                {
+                    "name": "radio_verhaeltnis_partner",
+                    "type": "radio",
+                    "title": "این فرزند برای همسر یا شریک زندگی ثبت‌شدهٔ شما (در صورت وجود)",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile2[0].Zelle2[0]",
+                            "type": "option",
+                            "title": "فرزند تنی"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile2[0].Zelle3[0]",
+                            "type": "option",
+                            "title": "فرزندخوانده (در صورت لزوم حکم فرزندخواندگی را پیوست کنید)"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile2[0].Zelle4[0]",
+                            "type": "option",
+                            "title": "کودک تحت سرپرستی (Pflegekind)"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile2[0].Zelle5[0]",
+                            "type": "option",
+                            "title": "فرزند همسر (ناتنی)"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile2[0].Zelle6[0]",
+                            "type": "option",
+                            "title": "نوه"
+                        }
+                    ]
+                },
+                {
+                    "name": "radio_verhaeltnis_andere",
+                    "type": "radio",
+                    "title": "این فرزند برای شخص دیگر (مثلاً والد دیگر)",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile4[0].Zelle2[0]",
+                            "type": "option",
+                            "title": "فرزند تنی"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile4[0].Zelle3[0]",
+                            "type": "option",
+                            "title": "فرزندخوانده (در صورت لزوم حکم فرزندخواندگی را پیوست کنید)"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile4[0].Zelle4[0]",
+                            "type": "option",
+                            "title": "کودک تحت سرپرستی (Pflegekind)"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile4[0].Zelle5[0]",
+                            "type": "option",
+                            "title": "فرزند همسر (ناتنی)"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile4[0].Zelle6[0]",
+                            "type": "option",
+                            "title": "نوه"
+                        }
+                    ]
+                },
+                {
+                    "name": "section_header_2b_ank",
+                    "type": "section_header",
+                    "title": "اطلاعات شخص دیگر (مثلاً والد دیگر)"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Name-and-Person[0]",
+                    "type": "input",
+                    "title": "نام خانوادگی شخص دیگر"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Vorname-and-Person[0]",
+                    "type": "input",
+                    "title": "نام شخص دیگر"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Geburtsdatum-and-Person[0]",
+                    "type": "date",
+                    "title": "تاریخ تولد شخص دیگر"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Anschrift-and-Person[0]",
+                    "type": "input",
+                    "title": "آخرین نشانی شناخته‌شده (خیابان/میدان، پلاک، کد پستی، شهر، کشور)"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Staatsangeh-and-Person[0]",
+                    "type": "input",
+                    "title": "تابعیت شخص دیگر"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Zusatzang-and-Peson[0]",
+                    "type": "input",
+                    "title": "اطلاعات تکمیلی (مثلاً فوت‌شده، پدر بودن ثابت نشده، ناشناس)"
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "3. فرزند ۱۸ ساله و بالاتر",
+            "fields": [
+                {
+                    "name": "section_header_3_ank",
+                    "type": "section_header",
+                    "title": "3. اطلاعات فرزند ۱۸ ساله و بالاتر"
+                },
+                {
+                    "name": "ui_rbtnVolljaehrig",
+                    "type": "yesno",
+                    "title": "آیا فرزند ۱۸ ساله یا بزرگ‌تر است یا به‌زودی ۱۸ ساله می‌شود؟"
+                },
+                {
+                    "name": "radio_nachweise_ank",
+                    "type": "radio",
+                    "title": "مدارک این اطلاعات",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page2[0].Nachweise-zu-3[0].beigefügt[0]",
+                            "type": "option",
+                            "title": "پیوست است"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page2[0].Nachweise-zu-3[0].liegen-vor[0]",
+                            "type": "option",
+                            "title": "از قبل نزد شما است"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page2[0].Nachweise-zu-3[0].werden-nachgereicht[0]",
+                            "type": "option",
+                            "title": "بعداً ارائه می‌شود"
+                        }
+                    ]
+                },
+                {
+                    "name": "section_header_31_ank",
+                    "type": "section_header",
+                    "title": "3.1 فرزند چه می‌کند؟ (می‌توانید چند مورد را انتخاب کنید)",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+                    "type": "checkbox",
+                    "title": "مدرسه، دانشگاه یا آموزش حرفه‌ای (لطفاً مدرک را پیوست کنید، مثلاً گواهی مدرسه)",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Bezeichnung-Ausbild-3\\.1\\.1[0]",
+                    "type": "input",
+                    "title": "نام دورهٔ آموزشی",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Ausbildung-von-3\\.1\\.1[0]",
+                    "type": "date",
+                    "title": "دورهٔ آموزشی از",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Ausbildung-bis-3\\.1\\.2[0]",
+                    "type": "date",
+                    "title": "دورهٔ آموزشی تا",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Bezeichnung-Ausbild-3\\.1\\.2[0]",
+                    "type": "input",
+                    "title": "دورهٔ آموزشی دوم: نام (در صورت وجود)",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Ausbildung-von-3\\.1\\.2[0]",
+                    "type": "date",
+                    "title": "دورهٔ آموزشی دوم از",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Ausbildung-bis-3\\.1\\.1[0]",
+                    "type": "date",
+                    "title": "دورهٔ آموزشی دوم تا",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+                    "type": "checkbox",
+                    "title": "آموزش دیگر (مثلاً کارورزی، Au-pair همراه با کلاس زبان)",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].Bezeichnung-sonst\\.Ausbild-1[0]",
+                    "type": "input",
+                    "title": "آموزش دیگر: نام",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbildung-von-1[0]",
+                    "type": "date",
+                    "title": "آموزش دیگر از",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbildung-bis-2[0]",
+                    "type": "date",
+                    "title": "آموزش دیگر تا",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].Bezeichnung-sonst-Ausbild-2[0]",
+                    "type": "input",
+                    "title": "آموزش دیگر دوم: نام (در صورت وجود)",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbildung-von-2[0]",
+                    "type": "date",
+                    "title": "آموزش دیگر دوم از",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbildung-bis-1[0]",
+                    "type": "date",
+                    "title": "آموزش دیگر دوم تا",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungsplatzsuche[0]",
+                    "type": "checkbox",
+                    "title": "فرزند جای کارآموزی پیدا نمی‌کند یا نکرده است (لطفاً فرم KG 11a را پیوست کنید)",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungssuche-von[0]",
+                    "type": "date",
+                    "title": "بدون جای کارآموزی از",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungsplatzsuche[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungssuche-bis[0]",
+                    "type": "date",
+                    "title": "بدون جای کارآموزی تا",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungsplatzsuche[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst[0]",
+                    "type": "checkbox",
+                    "title": "خدمت داوطلبانه (مثلاً FSJ، FÖJ، Bundesfreiwilligendienst؛ لطفاً گواهی نهاد مجری را پیوست کنید)",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst-von[0]",
+                    "type": "date",
+                    "title": "خدمت داوطلبانه از",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst-bis[0]",
+                    "type": "date",
+                    "title": "خدمت داوطلبانه تا",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Überg-zeit[0]",
+                    "type": "checkbox",
+                    "title": "دورهٔ گذار حداکثر چهارماهه (مثلاً بین دو دورهٔ آموزشی)",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Übergangszeit-von[0]",
+                    "type": "date",
+                    "title": "دورهٔ گذار از",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Überg-zeit[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Übergangszeit-bis[0]",
+                    "type": "date",
+                    "title": "دورهٔ گذار تا",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Überg-zeit[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].Arbeitsplatzsuche[0]",
+                    "type": "checkbox",
+                    "title": "بیکار و ثبت‌نام‌شده به‌عنوان جویای کار نزد Agentur für Arbeit یا Jobcenter (لطفاً فرم KG 11a را پیوست کنید)",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].arbeitslos-von[0]",
+                    "type": "date",
+                    "title": "بدون کار از",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].Arbeitsplatzsuche[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].arbeitslos-bis[0]",
+                    "type": "date",
+                    "title": "بدون کار تا",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].Arbeitsplatzsuche[0]",
+                        "value": "true"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "3. فرزند ۱۸ ساله و بالاتر (ادامه)",
+            "fields": [
+                {
+                    "name": "section_header_32_ank",
+                    "type": "section_header",
+                    "title": "3.2 کار و 3.3 معلولیت (فقط برای فرزندان ۱۸ ساله و بالاتر)"
+                },
+                {
+                    "name": "radio_ausbildung_abgeschlossen",
+                    "type": "radio",
+                    "title": "آیا فرزند دورهٔ آموزش حرفه‌ای یا تحصیل دانشگاهی را تمام کرده یا به‌زودی تمام می‌کند؟",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Ja[0]",
+                            "type": "option",
+                            "title": "بله"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Nein[0]",
+                            "type": "option",
+                            "title": "خیر"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Fr-3\\.2\\.a-Zeile-2[0].Abschluss[0]",
+                    "type": "input",
+                    "title": "مدرک (با رشته)",
+                    "show_when": {
+                        "field": "radio_ausbildung_abgeschlossen",
+                        "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Ja[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Fr-3\\.2\\.a-Zeile-2[0].Ausbildungsende[0]",
+                    "type": "date",
+                    "title": "پایان دوره",
+                    "show_when": {
+                        "field": "radio_ausbildung_abgeschlossen",
+                        "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Ja[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Berufsziel[0]",
+                    "type": "input",
+                    "title": "هدف شغلی، اگر با مدرک فرق دارد",
+                    "show_when": {
+                        "field": "radio_ausbildung_abgeschlossen",
+                        "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Ja[0]"
+                    }
+                },
+                {
+                    "name": "radio_kind_erwerbstaetig",
+                    "type": "radio",
+                    "title": "آیا فرزند کار می‌کند، کار کرده یا کار خواهد کرد؟",
+                    "show_when": {
+                        "field": "radio_ausbildung_abgeschlossen",
+                        "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Ja[0]"
+                    },
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Pkt-3\\.2\\.b[0].erwerbstät-Ja[0]",
+                            "type": "option",
+                            "title": "بله"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Pkt-3\\.2\\.b[0].erwerbstät-Nein[0]",
+                            "type": "option",
+                            "title": "خیر"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob[0]",
+                    "type": "checkbox",
+                    "title": "یک یا چند Minijob",
+                    "show_when": {
+                        "field": "radio_kind_erwerbstaetig",
+                        "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Pkt-3\\.2\\.b[0].erwerbstät-Ja[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob-von[0]",
+                    "type": "date",
+                    "title": "Minijob از",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob-bis[0]",
+                    "type": "date",
+                    "title": "Minijob تا",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+                    "type": "checkbox",
+                    "title": "کار دیگر",
+                    "show_when": {
+                        "field": "radio_kind_erwerbstaetig",
+                        "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Pkt-3\\.2\\.b[0].erwerbstät-Ja[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstät-von[0]",
+                    "type": "date",
+                    "title": "کار دیگر از",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstät-bis[0]",
+                    "type": "date",
+                    "title": "کار دیگر تا",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Arbeitgeber-Pkt-3\\.2-andere-Erwerbstät\\.[0]",
+                    "type": "input",
+                    "title": "کارفرما (نام، نشانی)",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-weitere-Erwerbstätigkeit[0].weitere-Erwerbstät-von[0]",
+                    "type": "date",
+                    "title": "کار بعدی از (در صورت وجود)",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-weitere-Erwerbstätigkeit[0].weitere-Erwerbstät-bis[0]",
+                    "type": "date",
+                    "title": "کار بعدی تا",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Arbeitgeber-Pkt-3\\.2-weitere-Erwerbstätigkeit[0]",
+                    "type": "input",
+                    "title": "کارفرمای بعدی (نام، نشانی)",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Arbeitszeit[0].Wochenarbeitszeit[0]",
+                    "type": "input",
+                    "title": "مجموع ساعت کار در هفته",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "radio_kind_erwerbstaetig",
+                        "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Pkt-3\\.2\\.b[0].erwerbstät-Ja[0]"
+                    }
+                },
+                {
+                    "name": "radio_behinderung_ank",
+                    "type": "radio",
+                    "title": "3.3 آیا فرزند معلولیتی دارد که پیش از ۲۵ سالگی پیش آمده است؟",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-3\\.3[0].Frage-3\\.3-Zeile-1[0].Ja-3\\.3[0]",
+                            "type": "option",
+                            "title": "بله"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-3\\.3[0].Frage-3\\.3-Zeile-1[0].Nein-3\\.3[0]",
+                            "type": "option",
+                            "title": "خیر"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "pageNumber": 5,
+            "title": "4. کمک‌هزینهٔ پیشین فرزند و 5. خدمات دولتی",
+            "fields": [
+                {
+                    "name": "radio_frage4_ank",
+                    "type": "radio",
+                    "title": "4. آیا شما یا شخص نام‌برده در شمارهٔ ۲ پیش‌تر برای این فرزند کمک‌هزینه (Kindergeld) درخواست یا دریافت کرده‌اید؟",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]",
+                            "type": "option",
+                            "title": "بله"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Nein-4[0]",
+                            "type": "option",
+                            "title": "خیر"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-2[0].Name-Pkt-4[0]",
+                    "type": "input",
+                    "title": "نام خانوادگی و نام این شخص",
+                    "show_when": {
+                        "field": "radio_frage4_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-2[0].Geburtsdatum-Pkt-4[0]",
+                    "type": "date",
+                    "title": "تاریخ تولد این شخص",
+                    "show_when": {
+                        "field": "radio_frage4_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-2[0].Zeitraum-Pkt-4[0]",
+                    "type": "input",
+                    "title": "دوره (از – تا)",
+                    "show_when": {
+                        "field": "radio_frage4_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-3[0].FamKa-Pkt-4[0]",
+                    "type": "input",
+                    "title": "صندوق خانواده (Familienkasse)، نشانی",
+                    "show_when": {
+                        "field": "radio_frage4_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-3[0].KGNr-Pkt-4[0]",
+                    "type": "input",
+                    "title": "شمارهٔ کمک‌هزینهٔ فرزند (Kindergeldnummer)",
+                    "show_when": {
+                        "field": "radio_frage4_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]"
+                    }
+                },
+                {
+                    "name": "radio_frage5_ank",
+                    "type": "radio",
+                    "title": "5. آیا شما یا شخص نام‌برده در شمارهٔ ۲ در خدمات دولتی (öffentlicher Dienst) کار می‌کنید؟",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Ja-5\\.1[0]",
+                            "type": "option",
+                            "title": "بله"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Nein-5\\.1[0]",
+                            "type": "option",
+                            "title": "خیر"
+                        }
+                    ]
+                },
+                {
+                    "name": "radio_frage5a_ank",
+                    "type": "radio",
+                    "title": "در یک نهاد دولت فدرال؟",
+                    "show_when": {
+                        "field": "radio_frage5_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Ja-5\\.1[0]"
+                    },
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-2[0].Ja-5\\.2[0]",
+                            "type": "option",
+                            "title": "بله"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-2[0].Nein-5\\.2[0]",
+                            "type": "option",
+                            "title": "خیر"
+                        }
+                    ]
+                },
+                {
+                    "name": "radio_frage5b_ank",
+                    "type": "radio",
+                    "title": "در Bundesagentur für Arbeit یا Jobcenter؟",
+                    "show_when": {
+                        "field": "radio_frage5_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Ja-5\\.1[0]"
+                    },
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-3[0].Ja-5\\.3[0]",
+                            "type": "option",
+                            "title": "بله"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-3[0].Nein-5\\.3[0]",
+                            "type": "option",
+                            "title": "خیر"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-5[0].#area[13].Name-Pkt-5[0]",
+                    "type": "input",
+                    "title": "نام خانوادگی و نام شخص شاغل در خدمات دولتی",
+                    "show_when": {
+                        "field": "radio_frage5_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Ja-5\\.1[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-5[0].#area[13].Geburtsdatum-Pkt-5[0]",
+                    "type": "date",
+                    "title": "تاریخ تولد شخص شاغل در خدمات دولتی",
+                    "show_when": {
+                        "field": "radio_frage5_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Ja-5\\.1[0]"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 6,
+            "title": "6. کمک‌ها و 7. کار خارج از آلمان",
+            "fields": [
+                {
+                    "name": "radio_frage6_ank",
+                    "type": "radio",
+                    "title": "6. آیا در ۵ سال گذشته برای این فرزند حق دریافت پول از نهادی خارج از آلمان یا یک سازمان بین‌المللی وجود داشته است؟",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]",
+                            "type": "option",
+                            "title": "بله"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Nein-6[0]",
+                            "type": "option",
+                            "title": "خیر"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-2[0].Name-Pkt-6[0]",
+                    "type": "input",
+                    "title": "چه کسی پول را می‌گیرد یا گرفته است؟ (نام خانوادگی، نام)",
+                    "show_when": {
+                        "field": "radio_frage6_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-2[0].Geburtsdatum-Pkt-6[0]",
+                    "type": "date",
+                    "title": "تاریخ تولد دریافت‌کننده",
+                    "show_when": {
+                        "field": "radio_frage6_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-3[0].Leistung-Pkt-6[0]",
+                    "type": "input",
+                    "title": "نام کمک",
+                    "show_when": {
+                        "field": "radio_frage6_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-3[0].Betrag-Pkt-6[0]",
+                    "type": "input",
+                    "title": "مبلغ در ماه به یورو",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "radio_frage6_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-3[0].Zeitraum-Pkt-6[0]",
+                    "type": "input",
+                    "title": "دورهٔ کمک (از – تا)",
+                    "show_when": {
+                        "field": "radio_frage6_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-4[0].Stelle-Pkt-6[0]",
+                    "type": "input",
+                    "title": "نهاد پرداخت‌کننده، نشانی",
+                    "show_when": {
+                        "field": "radio_frage6_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-4[0].AZ-Pkt-6[0]",
+                    "type": "input",
+                    "title": "شمارهٔ پرونده (Aktenzeichen)",
+                    "show_when": {
+                        "field": "radio_frage6_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+                    }
+                },
+                {
+                    "name": "section_header_7_ank",
+                    "type": "section_header",
+                    "title": "7. آیا شما یا شخص نام‌برده در شمارهٔ ۲ در ۵ سال گذشته …"
+                },
+                {
+                    "name": "radio_frage7a_ank",
+                    "type": "radio",
+                    "title": "7a. خارج از آلمان به‌عنوان کارمند، خویش‌فرما یا مددکار توسعه کار کرده‌اید؟",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.a[0].Ja-7\\.a[0]",
+                            "type": "option",
+                            "title": "بله"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.a[0].Nein-7\\.a[0]",
+                            "type": "option",
+                            "title": "خیر"
+                        }
+                    ]
+                },
+                {
+                    "name": "radio_frage7b_ank",
+                    "type": "radio",
+                    "title": "7b. در آلمان در یک ادارهٔ دولت دیگر یا نزد نیروهای ناتو کار کرده‌اید؟",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.b[0].Ja-7\\.b[0]",
+                            "type": "option",
+                            "title": "بله"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.b[0].Nein-7\\.b[0]",
+                            "type": "option",
+                            "title": "خیر"
+                        }
+                    ]
+                },
+                {
+                    "name": "radio_frage7c_ank",
+                    "type": "radio",
+                    "title": "7c. در آلمان برای کارفرمایی که مقرش خارج از آلمان است کار کرده‌اید (مثلاً به‌عنوان مأمور اعزامی)؟",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.c[0].Ja-7\\.c[0]",
+                            "type": "option",
+                            "title": "بله"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.c[0].Nein-7\\.c[0]",
+                            "type": "option",
+                            "title": "خیر"
+                        }
+                    ]
+                },
+                {
+                    "name": "section_header_7b_ank",
+                    "type": "section_header",
+                    "title": "اگر در شمارهٔ ۷ دست‌کم یک بار «بله» را انتخاب کرده‌اید"
+                },
+                {
+                    "name": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Pkt-7-Zeile-5[0].Name-Pkt-7[0]",
+                    "type": "input",
+                    "title": "نام خانوادگی و نام شخص شاغل"
+                },
+                {
+                    "name": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Pkt-7-Zeile-5[0].Zeitraum-Pkt-7[0]",
+                    "type": "input",
+                    "title": "دورهٔ کار (از – تا)"
+                },
+                {
+                    "name": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Arbeitgeber-Pkt-7[0]",
+                    "type": "input",
+                    "title": "کارفرما، اداره یا مؤسسه (در صورت وجود با شمارهٔ پرسنلی)"
+                },
+                {
+                    "name": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Anschrift-Pkt-7[0]",
+                    "type": "input",
+                    "title": "نشانی کارفرما"
+                },
+                {
+                    "name": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Arbeitsort-Pkt-7[0]",
+                    "type": "input",
+                    "title": "شهر و کشور محل کار"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,2313 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_vm.pdf",
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. البيانات الشخصية – B. العقارات",
+            "fields": [
+                {
+                    "name": "section_header_A_vm",
+                    "type": "section_header",
+                    "title": "A. البيانات الشخصية لمقدّم الطلب"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – الاسم الأول",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – اسم العائلة",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاريخ الميلاد",
+                    "profile_key": "BIRTH_DATE"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – رقم مجموعة الاحتياج (Bedarfsgemeinschaft، إن وجد)"
+                },
+                {
+                    "name": "section_header_B_vm",
+                    "type": "section_header",
+                    "title": "B. العقارات"
+                },
+                {
+                    "name": "rbtnBGImmobBewohnt",
+                    "type": "yesno",
+                    "title": "5 – هل تملك أنت أو أفراد مجموعة الاحتياج (Bedarfsgemeinschaft) منزلًا أو شقة تسكنونها بأنفسكم؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnBGImmobWeitere",
+                    "type": "yesno",
+                    "title": "6 – هل تملك أنت أو أفراد مجموعة الاحتياج (Bedarfsgemeinschaft) منازل أو شققًا لا تسكنونها بأنفسكم؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "numfBGlImmobAntei",
+                    "type": "input",
+                    "title": "7 – حصة الملكية بالنسبة المئوية",
+                    "show_when": {
+                        "field": "rbtnBGImmobWeitere",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBGImmobWert",
+                    "type": "input",
+                    "title": "8 – القيمة السوقية باليورو",
+                    "hints": [
+                        22
+                    ],
+                    "show_when": {
+                        "field": "rbtnBGImmobWeitere",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnBGGrund",
+                    "type": "yesno",
+                    "title": "9 – هل تملك أنت أو أفراد مجموعة الاحتياج (Bedarfsgemeinschaft) أراضي غير مبنية؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "numfBGlGrundAntei",
+                    "type": "input",
+                    "title": "10 – حصة الملكية بالنسبة المئوية (الأراضي)",
+                    "show_when": {
+                        "field": "rbtnBGGrund",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBGGrundWert",
+                    "type": "input",
+                    "title": "11 – القيمة السوقية باليورو (الأراضي)",
+                    "hints": [
+                        22
+                    ],
+                    "show_when": {
+                        "field": "rbtnBGGrund",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. المركبات – D. الهدايا – E. النقد",
+            "fields": [
+                {
+                    "name": "section_header_C_vm",
+                    "type": "section_header",
+                    "title": "C. المركبات"
+                },
+                {
+                    "name": "rbtnBGKfZ",
+                    "type": "yesno",
+                    "title": "12 – هل تملك أنت أو أفراد مجموعة الاحتياج (Bedarfsgemeinschaft) مركبات، مثل سيارة أو دراجة نارية أو عربة تخييم؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق الإثباتات، مثل رخصة المركبة الجزء الأول (Zulassungsbescheinigung Teil I) وصورة لعدّاد الكيلومترات وتقدير القيمة من الإنترنت.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "section_kfz_Z1",
+                    "type": "section_header",
+                    "title": "13 – المركبة 1",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZNameZ1",
+                    "type": "input",
+                    "title": "اسم المالك / المالكة",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZModellZ1",
+                    "type": "input",
+                    "title": "ماركة المركبة وطرازها",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateKfZBaujahrZ1",
+                    "type": "input",
+                    "title": "سنة الصنع",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    },
+                    "input_type": "number"
+                },
+                {
+                    "name": "numfKfZKmStandZ1",
+                    "type": "input",
+                    "title": "عدد الكيلومترات",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKfZWertZ1",
+                    "type": "input",
+                    "title": "قيمة المركبة باليورو",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kfz_Z2",
+                    "type": "section_header",
+                    "title": "13 – المركبة 2",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZNameZ2",
+                    "type": "input",
+                    "title": "اسم المالك / المالكة",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZModellZ2",
+                    "type": "input",
+                    "title": "ماركة المركبة وطرازها",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateKfZBaujahrZ2",
+                    "type": "input",
+                    "title": "سنة الصنع",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    },
+                    "input_type": "number"
+                },
+                {
+                    "name": "numfKfZKmStandZ2",
+                    "type": "input",
+                    "title": "عدد الكيلومترات",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKfZWertZ2",
+                    "type": "input",
+                    "title": "قيمة المركبة باليورو",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kfz_Z3",
+                    "type": "section_header",
+                    "title": "13 – المركبة 3",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZNameZ3",
+                    "type": "input",
+                    "title": "اسم المالك / المالكة",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZModellZ3",
+                    "type": "input",
+                    "title": "ماركة المركبة وطرازها",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateKfZBaujahrZ3",
+                    "type": "input",
+                    "title": "سنة الصنع",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    },
+                    "input_type": "number"
+                },
+                {
+                    "name": "numfKfZKmStandZ3",
+                    "type": "input",
+                    "title": "عدد الكيلومترات",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKfZWertZ3",
+                    "type": "input",
+                    "title": "قيمة المركبة باليورو",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kfz_Z4",
+                    "type": "section_header",
+                    "title": "13 – المركبة 4",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZNameZ4",
+                    "type": "input",
+                    "title": "اسم المالك / المالكة",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZModellZ4",
+                    "type": "input",
+                    "title": "ماركة المركبة وطرازها",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateKfZBaujahrZ4",
+                    "type": "input",
+                    "title": "سنة الصنع",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    },
+                    "input_type": "number"
+                },
+                {
+                    "name": "numfKfZKmStandZ4",
+                    "type": "input",
+                    "title": "عدد الكيلومترات",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKfZWertZ4",
+                    "type": "input",
+                    "title": "قيمة المركبة باليورو",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kfz_Z5",
+                    "type": "section_header",
+                    "title": "13 – المركبة 5",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZNameZ5",
+                    "type": "input",
+                    "title": "اسم المالك / المالكة",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZModellZ5",
+                    "type": "input",
+                    "title": "ماركة المركبة وطرازها",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateKfZBaujahrZ5",
+                    "type": "input",
+                    "title": "سنة الصنع",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    },
+                    "input_type": "number"
+                },
+                {
+                    "name": "numfKfZKmStandZ5",
+                    "type": "input",
+                    "title": "عدد الكيلومترات",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKfZWertZ5",
+                    "type": "input",
+                    "title": "قيمة المركبة باليورو",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kfz_Z6",
+                    "type": "section_header",
+                    "title": "13 – المركبة 6",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZNameZ6",
+                    "type": "input",
+                    "title": "اسم المالك / المالكة",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZModellZ6",
+                    "type": "input",
+                    "title": "ماركة المركبة وطرازها",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateKfZBaujahrZ6",
+                    "type": "input",
+                    "title": "سنة الصنع",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    },
+                    "input_type": "number"
+                },
+                {
+                    "name": "numfKfZKmStandZ6",
+                    "type": "input",
+                    "title": "عدد الكيلومترات",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKfZWertZ6",
+                    "type": "input",
+                    "title": "قيمة المركبة باليورو",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_D_vm",
+                    "type": "section_header",
+                    "title": "D. الهدايا والتبرعات ونقل الملكية"
+                },
+                {
+                    "name": "rbtnSchenkung",
+                    "type": "yesno",
+                    "title": "14 – هل أهدى أحد أفراد مجموعة الاحتياج (Bedarfsgemeinschaft) خلال السنوات العشر الأخيرة شيئًا من ممتلكاته أو تبرع به أو نقله إلى غيره، مثل مبالغ مالية أو مجوهرات؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق الإثباتات، مثل عقد الهبة أو إيصال التبرع.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "txtfBGSchenkungName",
+                    "type": "input",
+                    "title": "15 – اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnSchenkung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBGSchenkungArt",
+                    "type": "input",
+                    "title": "16 – نوع الهدية أو التبرع أو نقل الملكية",
+                    "show_when": {
+                        "field": "rbtnSchenkung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSchenkungWert",
+                    "type": "input",
+                    "title": "17 – القيمة باليورو",
+                    "show_when": {
+                        "field": "rbtnSchenkung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_E_bargeld_vm",
+                    "type": "section_header",
+                    "title": "E. الحسابات والاستثمارات والممتلكات الأخرى – النقد"
+                },
+                {
+                    "name": "rbtnBargeld",
+                    "type": "yesno",
+                    "title": "18 – هل لديك أو لدى أفراد مجموعة الاحتياج (Bedarfsgemeinschaft) نقود نقدية؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "section_bargeld_Z1",
+                    "type": "section_header",
+                    "title": "18 – الشخص 1",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBargeldNameZ1",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBargeldGesamtZ1",
+                    "type": "input",
+                    "title": "إجمالي النقد باليورو",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bargeld_Z2",
+                    "type": "section_header",
+                    "title": "18 – الشخص 2",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBargeldNameZ2",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBargeldGesamtZ2",
+                    "type": "input",
+                    "title": "إجمالي النقد باليورو",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bargeld_Z3",
+                    "type": "section_header",
+                    "title": "18 – الشخص 3",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBargeldNameZ3",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBargeldGesamtZ3",
+                    "type": "input",
+                    "title": "إجمالي النقد باليورو",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bargeld_Z4",
+                    "type": "section_header",
+                    "title": "18 – الشخص 4",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBargeldNameZ4",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBargeldGesamtZ4",
+                    "type": "input",
+                    "title": "إجمالي النقد باليورو",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bargeld_Z5",
+                    "type": "section_header",
+                    "title": "18 – الشخص 5",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBargeldNameZ5",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBargeldGesamtZ5",
+                    "type": "input",
+                    "title": "إجمالي النقد باليورو",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bargeld_Z6",
+                    "type": "section_header",
+                    "title": "18 – الشخص 6",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBargeldNameZ6",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBargeldGesamtZ6",
+                    "type": "input",
+                    "title": "إجمالي النقد باليورو",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bargeld_Z7",
+                    "type": "section_header",
+                    "title": "18 – الشخص 7",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBargeldNameZ7",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBargeldGesamtZ7",
+                    "type": "input",
+                    "title": "إجمالي النقد باليورو",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "E. الحسابات – E. الودائع",
+            "fields": [
+                {
+                    "name": "section_header_E_konten_vm",
+                    "type": "section_header",
+                    "title": "E. الحسابات والاستثمارات والممتلكات الأخرى – الحسابات"
+                },
+                {
+                    "name": "rbtnKonto",
+                    "type": "yesno",
+                    "title": "19 – هل لديك أو لدى أفراد مجموعة الاحتياج (Bedarfsgemeinschaft) حسابات، مثل الحساب الجاري أو حساب بطاقة الائتمان أو PayPal أو حسابات أخرى (عبر الإنترنت)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق كشوف الحساب.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "section_konto_Z1",
+                    "type": "section_header",
+                    "title": "19 – الحساب 1",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ1",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ1",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ1",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z2",
+                    "type": "section_header",
+                    "title": "19 – الحساب 2",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ2",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ2",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ2",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z3",
+                    "type": "section_header",
+                    "title": "19 – الحساب 3",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ3",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ3",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ3",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z4",
+                    "type": "section_header",
+                    "title": "19 – الحساب 4",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ4",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ4",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ4",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z5",
+                    "type": "section_header",
+                    "title": "19 – الحساب 5",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ5",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ5",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ5",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z6",
+                    "type": "section_header",
+                    "title": "19 – الحساب 6",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ6",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ6",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ6",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z7",
+                    "type": "section_header",
+                    "title": "19 – الحساب 7",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ7",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ7",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ7",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z8",
+                    "type": "section_header",
+                    "title": "19 – الحساب 8",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ8",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ8",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ8",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z9",
+                    "type": "section_header",
+                    "title": "19 – الحساب 9",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ9",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ9",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ9",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z10",
+                    "type": "section_header",
+                    "title": "19 – الحساب 10",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ10",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ10",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ10",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_E_spareinlagen_vm",
+                    "type": "section_header",
+                    "title": "E. الحسابات والاستثمارات والممتلكات الأخرى – الودائع الادخارية"
+                },
+                {
+                    "name": "rbtnSparEinlagen",
+                    "type": "yesno",
+                    "title": "20 – هل لديك أو لدى أفراد مجموعة الاحتياج (Bedarfsgemeinschaft) ودائع ادخارية، مثل حسابات التوفير أو دفاتر التوفير أو حسابات الادخار اليومي أو التوفير بمكافآت؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق الإثباتات، مثل كشوف الحساب.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "section_spareinlage_Z1",
+                    "type": "section_header",
+                    "title": "20 – الوديعة 1",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageNameZ1",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageKontoNrZ1",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparEinlageStandZ1",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_spareinlage_Z2",
+                    "type": "section_header",
+                    "title": "20 – الوديعة 2",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageNameZ2",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageKontoNrZ2",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparEinlageStandZ2",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_spareinlage_Z3",
+                    "type": "section_header",
+                    "title": "20 – الوديعة 3",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageNameZ3",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageKontoNrZ3",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparEinlageStandZ3",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_spareinlage_Z4",
+                    "type": "section_header",
+                    "title": "20 – الوديعة 4",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageNameZ4",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageKontoNrZ4",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparEinlageStandZ4",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_spareinlage_Z5",
+                    "type": "section_header",
+                    "title": "20 – الوديعة 5",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageNameZ5",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageKontoNrZ5",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparEinlageStandZ5",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_spareinlage_Z6",
+                    "type": "section_header",
+                    "title": "20 – الوديعة 6",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageNameZ6",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageKontoNrZ6",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparEinlageStandZ6",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_spareinlage_Z7",
+                    "type": "section_header",
+                    "title": "20 – الوديعة 7",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageNameZ7",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageKontoNrZ7",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparEinlageStandZ7",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_spareinlage_Z8",
+                    "type": "section_header",
+                    "title": "20 – الوديعة 8",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageNameZ8",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageKontoNrZ8",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparEinlageStandZ8",
+                    "type": "input",
+                    "title": "الرصيد الحالي باليورو",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "E. شهادات الادخار – E. عقود الادخار السكني – E. الادخار التقاعدي",
+            "fields": [
+                {
+                    "name": "section_header_E_sparbriefe_vm",
+                    "type": "section_header",
+                    "title": "E. الحسابات والاستثمارات والممتلكات الأخرى – شهادات الادخار والأوراق المالية"
+                },
+                {
+                    "name": "rbtnSparBrief",
+                    "type": "yesno",
+                    "title": "21 – هل لديك أو لدى أفراد مجموعة الاحتياج (Bedarfsgemeinschaft) شهادات ادخار أو أوراق مالية أخرى، مثل الأسهم أو السندات أو حصص الصناديق؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق الإثباتات، مثل كشف من محفظة الأوراق المالية.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "section_sparbrief_Z1",
+                    "type": "section_header",
+                    "title": "21 – الورقة المالية 1",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefNameZ1",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefKontoNrZ1",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparBriefWertZ1",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_sparbrief_Z2",
+                    "type": "section_header",
+                    "title": "21 – الورقة المالية 2",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefNameZ2",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefKontoNrZ2",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparBriefWertZ2",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_sparbrief_Z3",
+                    "type": "section_header",
+                    "title": "21 – الورقة المالية 3",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefNameZ3",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefKontoNrZ3",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparBriefWertZ3",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_sparbrief_Z4",
+                    "type": "section_header",
+                    "title": "21 – الورقة المالية 4",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefNameZ4",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefKontoNrZ4",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparBriefWertZ4",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_sparbrief_Z5",
+                    "type": "section_header",
+                    "title": "21 – الورقة المالية 5",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefNameZ5",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefKontoNrZ5",
+                    "type": "input",
+                    "title": "نوع الحساب ورقمه",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparBriefWertZ5",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_E_bauspar_vm",
+                    "type": "section_header",
+                    "title": "E. الحسابات والاستثمارات والممتلكات الأخرى – عقود الادخار السكني (Bausparverträge)"
+                },
+                {
+                    "name": "rbtnBauspar",
+                    "type": "yesno",
+                    "title": "22 – هل لديك أو لدى أفراد مجموعة الاحتياج (Bedarfsgemeinschaft) عقود ادخار سكني (Bausparverträge)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق العقد وآخر كشف سنوي للحساب.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "section_bauspar_Z1",
+                    "type": "section_header",
+                    "title": "22 – عقد الادخار السكني 1",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparNameZ1",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparKontoZ1",
+                    "type": "input",
+                    "title": "بيانات الحساب",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBausparStandZ1",
+                    "type": "input",
+                    "title": "الرصيد الحالي المدخر باليورو",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bauspar_Z2",
+                    "type": "section_header",
+                    "title": "22 – عقد الادخار السكني 2",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparNameZ2",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparKontoZ2",
+                    "type": "input",
+                    "title": "بيانات الحساب",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBausparStandZ2",
+                    "type": "input",
+                    "title": "الرصيد الحالي المدخر باليورو",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bauspar_Z3",
+                    "type": "section_header",
+                    "title": "22 – عقد الادخار السكني 3",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparNameZ3",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparKontoZ3",
+                    "type": "input",
+                    "title": "بيانات الحساب",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBausparStandZ3",
+                    "type": "input",
+                    "title": "الرصيد الحالي المدخر باليورو",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bauspar_Z4",
+                    "type": "section_header",
+                    "title": "22 – عقد الادخار السكني 4",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparNameZ4",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparKontoZ4",
+                    "type": "input",
+                    "title": "بيانات الحساب",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBausparStandZ4",
+                    "type": "input",
+                    "title": "الرصيد الحالي المدخر باليورو",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bauspar_Z5",
+                    "type": "section_header",
+                    "title": "22 – عقد الادخار السكني 5",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparNameZ5",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparKontoZ5",
+                    "type": "input",
+                    "title": "بيانات الحساب",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBausparStandZ5",
+                    "type": "input",
+                    "title": "الرصيد الحالي المدخر باليورو",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_E_altersvorsorge_vm",
+                    "type": "section_header",
+                    "title": "E. الحسابات والاستثمارات والممتلكات الأخرى – مدخرات التقاعد"
+                },
+                {
+                    "name": "rbtnAltersvorsorge",
+                    "type": "yesno",
+                    "title": "23 – هل لديك أو لدى أفراد مجموعة الاحتياج (Bedarfsgemeinschaft) مدخرات للتقاعد، مثل Riester-Rente أو عقود تأمين مخصصة للتقاعد؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "section_altersvorsorge_Z1",
+                    "type": "section_header",
+                    "title": "23 – ادخار التقاعد 1",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeNameZ1",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeVermoegenArtZ1",
+                    "type": "input",
+                    "title": "نوع الممتلكات",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfAltersvorsorgeWertZ1",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_altersvorsorge_Z2",
+                    "type": "section_header",
+                    "title": "23 – ادخار التقاعد 2",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeNameZ2",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeVermoegenArtZ2",
+                    "type": "input",
+                    "title": "نوع الممتلكات",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfAltersvorsorgeWertZ2",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_altersvorsorge_Z3",
+                    "type": "section_header",
+                    "title": "23 – ادخار التقاعد 3",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeNameZ3",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeVermoegenArtZ3",
+                    "type": "input",
+                    "title": "نوع الممتلكات",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfAltersvorsorgeWertZ3",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_altersvorsorge_Z4",
+                    "type": "section_header",
+                    "title": "23 – ادخار التقاعد 4",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeNameZ4",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeVermoegenArtZ4",
+                    "type": "input",
+                    "title": "نوع الممتلكات",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfAltersvorsorgeWertZ4",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_altersvorsorge_Z5",
+                    "type": "section_header",
+                    "title": "23 – ادخار التقاعد 5",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeNameZ5",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeVermoegenArtZ5",
+                    "type": "input",
+                    "title": "نوع الممتلكات",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfAltersvorsorgeWertZ5",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 5,
+            "title": "E. التأمينات – E. ممتلكات أخرى – F. العمل الحر",
+            "fields": [
+                {
+                    "name": "section_header_E_versicherung_vm",
+                    "type": "section_header",
+                    "title": "E. الحسابات والاستثمارات والممتلكات الأخرى – التأمينات"
+                },
+                {
+                    "name": "rbtnVersicherung",
+                    "type": "yesno",
+                    "title": "24 – هل لديك أو لدى أفراد مجموعة الاحتياج (Bedarfsgemeinschaft) تأمينات تُرد فيها الأقساط، مثل تأمين العجز المهني أو تأمين نفقات الوفاة أو تأمين الحوادث؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "section_versicherung_Z1",
+                    "type": "section_header",
+                    "title": "24 – التأمين 1",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVersicherungNameZ1",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVersicherungArtZ1",
+                    "type": "input",
+                    "title": "نوع التأمين",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfVersicherungWertZ1",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_versicherung_Z2",
+                    "type": "section_header",
+                    "title": "24 – التأمين 2",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVersicherungNameZ2",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVersicherungArtZ2",
+                    "type": "input",
+                    "title": "نوع التأمين",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfVersicherungWertZ2",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_versicherung_Z3",
+                    "type": "section_header",
+                    "title": "24 – التأمين 3",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVersicherungNameZ3",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVersicherungArtZ3",
+                    "type": "input",
+                    "title": "نوع التأمين",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfVersicherungWertZ3",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_versicherung_Z4",
+                    "type": "section_header",
+                    "title": "24 – التأمين 4",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVersicherungNameZ4",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVersicherungArtZ4",
+                    "type": "input",
+                    "title": "نوع التأمين",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfVersicherungWertZ4",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_E_vermoegen_vm",
+                    "type": "section_header",
+                    "title": "E. الحسابات والاستثمارات والممتلكات الأخرى – ممتلكات أخرى"
+                },
+                {
+                    "name": "rbtnVermoegen",
+                    "type": "yesno",
+                    "title": "25 – هل لديك أو لدى أفراد مجموعة الاحتياج (Bedarfsgemeinschaft) ممتلكات أخرى، مثل المعادن الثمينة أو المجوهرات أو التحف أو اللوحات أو العملات المشفرة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "section_vermoegen_Z1",
+                    "type": "section_header",
+                    "title": "25 – الممتلك 1",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermoegenNameZ1",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermoegenArtZ1",
+                    "type": "input",
+                    "title": "نوع الممتلكات",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfVermoegenWertZ1",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_vermoegen_Z2",
+                    "type": "section_header",
+                    "title": "25 – الممتلك 2",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermoegenNameZ2",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermoegenArtZ2",
+                    "type": "input",
+                    "title": "نوع الممتلكات",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfVermoegenWertZ2",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_vermoegen_Z3",
+                    "type": "section_header",
+                    "title": "25 – الممتلك 3",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermoegenNameZ3",
+                    "type": "input",
+                    "title": "اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermoegenArtZ3",
+                    "type": "input",
+                    "title": "نوع الممتلكات",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfVermoegenWertZ3",
+                    "type": "input",
+                    "title": "القيمة الحالية باليورو",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_F_vm",
+                    "type": "section_header",
+                    "title": "F. بيانات عن إلزامية التأمين التقاعدي والعمل الحر"
+                },
+                {
+                    "name": "rbtnSelbstaendig",
+                    "type": "yesno",
+                    "title": "26 – هل يعمل أحد أفراد مجموعة الاحتياج (Bedarfsgemeinschaft) لحسابه الخاص أو سبق له ذلك؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfSelbstaendigName",
+                    "type": "input",
+                    "title": "27 – اسم الشخص",
+                    "show_when": {
+                        "field": "rbtnSelbstaendig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSelbstaendigJahre",
+                    "type": "input",
+                    "title": "28 – إجمالي عدد سنوات العمل الحر",
+                    "show_when": {
+                        "field": "rbtnSelbstaendig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnSelbstaendigGRV",
+                    "type": "yesno",
+                    "title": "29 – هل دُفعت في هذه السنوات عن الشخص المذكور أقساط إلى التأمين التقاعدي القانوني أو إلى مؤسسة تأمين عامة أو إلى صندوق تقاعد خاص بمهنة معيّنة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "show_when": {
+                        "field": "rbtnSelbstaendig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSelbstaendigVermoegen",
+                    "type": "input",
+                    "title": "30 – ممتلكات من القسم E مخصصة لتقاعد الشخص المذكور",
+                    "show_when": {
+                        "field": "rbtnSelbstaendig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnSelbstaendigRVPflicht",
+                    "type": "yesno",
+                    "title": "31 – هل الشخص معفى من إلزامية التأمين التقاعدي أثناء العمل الحر أو كان معفى منها (§ 6 SGB VI)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "show_when": {
+                        "field": "rbtnSelbstaendig",
+                        "value": "yes"
+                    },
+                    "yes_no_option_hint": "يرجى إرفاق قرار مؤسسة التأمين التقاعدي.",
+                    "yes_no_option_selected": "yes"
+                }
+            ]
+        }
+    ]
+}

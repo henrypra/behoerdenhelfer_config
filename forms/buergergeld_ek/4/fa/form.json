@@ -1,0 +1,549 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_ek.pdf",
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. مشخصات فردی و B. عضو خانوار مشترک و C. درآمد",
+            "fields": [
+                {
+                    "name": "section_header_A_ek",
+                    "type": "section_header",
+                    "title": "A. مشخصات فردی"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – نام",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – نام خانوادگی",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاریخ تولد",
+                    "profile_key": "BIRTH_DATE"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – شمارهٔ خانوار مشترک (Bedarfsgemeinschaft، در صورت وجود)"
+                },
+                {
+                    "name": "section_header_B_ek",
+                    "type": "section_header",
+                    "title": "B. عضو خانوار مشترک (Bedarfsgemeinschaft)"
+                },
+                {
+                    "name": "txtfBGVorname",
+                    "type": "input",
+                    "title": "5 – نام شخصی که این پیوست را برایش پر می‌کنید"
+                },
+                {
+                    "name": "txtfBGNachname",
+                    "type": "input",
+                    "title": "6 – نام خانوادگی این شخص"
+                },
+                {
+                    "name": "dateBGGebDatum",
+                    "type": "date",
+                    "title": "7 – تاریخ تولد این شخص"
+                },
+                {
+                    "name": "section_header_C_ek",
+                    "type": "section_header",
+                    "title": "C. درآمد"
+                },
+                {
+                    "name": "rbtnEinkommen",
+                    "type": "yesno",
+                    "title": "8 – آیا این شخص درآمد از کار دارد (شامل کار جانبی، کارآموزی، Minijob یا کار تعطیلات)؟",
+                    "hints": [
+                        23
+                    ],
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. درآمد (کارفرما و دریافتی‌ها)",
+            "fields": [
+                {
+                    "name": "txtfAGName",
+                    "type": "input",
+                    "title": "9 – نام کارفرما",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGStr",
+                    "type": "input",
+                    "title": "10 – خیابان (کارفرما)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGHausNr",
+                    "type": "input",
+                    "title": "11 – پلاک (کارفرما)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGPlz",
+                    "type": "input",
+                    "title": "12 – کد پستی (کارفرما)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGOrt",
+                    "type": "input",
+                    "title": "13 – شهر (کارفرما)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "multi_einkommenZahlzeit",
+                    "type": "radio",
+                    "title": "14 – دستمزد کی پرداخت می‌شود؟",
+                    "children": [
+                        {
+                            "name": "chbxEinkommenMonat",
+                            "type": "option",
+                            "title": "در همان ماه"
+                        },
+                        {
+                            "name": "chbxEinkommenFolgemonat",
+                            "type": "option",
+                            "title": "در ماه بعد"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAG2Name",
+                    "type": "input",
+                    "title": "15 – نام کارفرمای دیگر",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAG2Str",
+                    "type": "input",
+                    "title": "16 – خیابان (کارفرمای دیگر)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAG2HausNr",
+                    "type": "input",
+                    "title": "17 – پلاک (کارفرمای دیگر)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAG2Plz",
+                    "type": "input",
+                    "title": "18 – کد پستی (کارفرمای دیگر)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAG2Ort",
+                    "type": "input",
+                    "title": "19 – شهر (کارفرمای دیگر)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "multi_weitereEinkommenZahlzeit",
+                    "type": "radio",
+                    "title": "20 – پرداخت کی انجام می‌شود (کارفرمای دیگر)؟",
+                    "children": [
+                        {
+                            "name": "chbxWeitereEinkommenMonat",
+                            "type": "option",
+                            "title": "در همان ماه"
+                        },
+                        {
+                            "name": "chbxWeitereEinkommenFolgemonat",
+                            "type": "option",
+                            "title": "در ماه بعد"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnEinkommenFreiberuflich",
+                    "type": "yesno",
+                    "title": "21 – آیا این شخص خویش‌فرما است یا شغل آزاد دارد؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً پیوست Anlage EKS را هم پر کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnAufwandEhrenamtlich",
+                    "type": "yesno",
+                    "title": "22 – آیا این شخص بابت کار عام‌المنفعه یا داوطلبانه حق‌الزحمه دریافت می‌کند؟",
+                    "hints": [
+                        24
+                    ],
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "multi_einnahmen",
+                    "type": "multiselect",
+                    "title": "23 – این شخص چه درآمدهای دیگری دارد؟",
+                    "hints": [
+                        20
+                    ],
+                    "children": [
+                        {
+                            "name": "chbxEinnahmeWohngeld",
+                            "type": "option",
+                            "title": "کمک‌هزینهٔ مسکن (Wohngeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeArbeitslosengeld",
+                            "type": "option",
+                            "title": "بیمهٔ بیکاری از ادارهٔ کار (Arbeitslosengeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeKrankengeld",
+                            "type": "option",
+                            "title": "غرامت بیماری (Krankengeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeÜbergangsgeld",
+                            "type": "option",
+                            "title": "کمک‌هزینهٔ دوران گذار (Übergangsgeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeKurzarbeitergeld",
+                            "type": "option",
+                            "title": "کمک‌هزینهٔ کار کوتاه‌مدت (Kurzarbeitergeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeInsolvenzgeld",
+                            "type": "option",
+                            "title": "کمک‌هزینهٔ ورشکستگی کارفرما (Insolvenzgeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeElterngeld",
+                            "type": "option",
+                            "title": "کمک‌هزینهٔ والدین (Elterngeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeKindergeld",
+                            "type": "option",
+                            "title": "کمک‌هزینهٔ فرزند (Kindergeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeKinderzuschlag",
+                            "type": "option",
+                            "title": "کمک تکمیلی فرزند (Kinderzuschlag)"
+                        },
+                        {
+                            "name": "chbxEinnahmeUnterhalt",
+                            "type": "option",
+                            "title": "نفقه (Unterhalt)"
+                        },
+                        {
+                            "name": "chbxEinnahmeUnterhaltsvorschuss",
+                            "type": "option",
+                            "title": "پیش‌پرداخت نفقه (Unterhaltsvorschuss)"
+                        },
+                        {
+                            "name": "chbxEinnahmeBAfoeG",
+                            "type": "option",
+                            "title": "BAföG (کمک طبق قانون فدرال حمایت از تحصیل)"
+                        },
+                        {
+                            "name": "chbxEinnahmeBAB",
+                            "type": "option",
+                            "title": "کمک‌هزینهٔ آموزش حرفه‌ای (BAB)"
+                        },
+                        {
+                            "name": "chbxEinnahmeAusbildungsgeld",
+                            "type": "option",
+                            "title": "کمک‌هزینهٔ آموزش (Ausbildungsgeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeRenten",
+                            "type": "option",
+                            "title": "مستمری‌ها (Renten)"
+                        },
+                        {
+                            "name": "chbxEinnahmeVermietung",
+                            "type": "option",
+                            "title": "درآمد از اجاره یا اجارهٔ دست‌دوم"
+                        },
+                        {
+                            "name": "chbxEinnahmeSozialhilfe",
+                            "type": "option",
+                            "title": "کمک اجتماعی (Sozialhilfe)"
+                        },
+                        {
+                            "name": "chbxEinnahmeSachbezuege",
+                            "type": "option",
+                            "title": "مزایای غیرنقدی (مثلاً غذای رایگان)"
+                        },
+                        {
+                            "name": "chbxEinnahmeDigital",
+                            "type": "option",
+                            "title": "درآمد از پلتفرم‌های دیجیتال (مثلاً Instagram، YouTube، eBay)"
+                        },
+                        {
+                            "name": "chbxEinnahmeSonstige",
+                            "type": "option",
+                            "title": "درآمدهای دیگر یا نامنظم (مثلاً کمک‌هزینهٔ مراقبت، انعام، سود، هدیه)"
+                        },
+                        {
+                            "name": "chbxEinnahmeKeine",
+                            "type": "option",
+                            "title": "هیچ‌یک از این درآمدها",
+                            "exclusive": true
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfEinnahmeSonstige",
+                    "type": "input",
+                    "title": "23 – درآمدهای دیگر (نیازی نیست Grundsicherungsgeld را اینجا بنویسید)",
+                    "show_when": {
+                        "field": "chbxEinnahmeSonstige",
+                        "value": "true"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "D. هزینه‌های شغلی / کسورات",
+            "fields": [
+                {
+                    "name": "section_header_D_ek",
+                    "type": "section_header",
+                    "title": "D. هزینه‌های شغلی / کسورات"
+                },
+                {
+                    "name": "rbtnAusgabeFahrt",
+                    "type": "yesno",
+                    "title": "24 – آیا هزینهٔ رفت‌وآمد بین خانه و محل کار وجود دارد؟",
+                    "hints": [
+                        25
+                    ],
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfArbeitsstaetteStr",
+                    "type": "input",
+                    "title": "25 – خیابان (محل کار)",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfArbeitsstaetteHausNr",
+                    "type": "input",
+                    "title": "26 – پلاک (محل کار)",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfArbeitsstaettePlz",
+                    "type": "input",
+                    "title": "27 – کد پستی (محل کار)",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfArbeitsstaetteOrt",
+                    "type": "input",
+                    "title": "28 – شهر (محل کار)",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfArbeitsstaetteStrecke",
+                    "type": "input",
+                    "title": "29 – کوتاه‌ترین مسیر بین خانه و محل کار به کیلومتر",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfArbeitsstaetteFahrtWoche",
+                    "type": "input",
+                    "title": "30 – این مسیر چند روز در هفته طی می‌شود؟",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "multi_fahrtmittel",
+                    "type": "multiselect",
+                    "title": "31 – این مسیر چگونه طی می‌شود؟",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "chbxArbeitsstaetteFahrtKFZ",
+                            "type": "option",
+                            "title": "با وسیلهٔ نقلیهٔ موتوری"
+                        },
+                        {
+                            "name": "chbxArbeitsstaetteFahrtOeffis",
+                            "type": "option",
+                            "title": "با وسایل نقلیهٔ عمومی (لطفاً مدرک را پیوست کنید، مثلاً بلیت)"
+                        },
+                        {
+                            "name": "chbxArbeitsstaetteFahrtSonstiges",
+                            "type": "option",
+                            "title": "با وسایل دیگر (مثلاً دوچرخه، اسکوتر برقی)"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfArbeitsstaetteFahrtSonstiges",
+                    "type": "input",
+                    "title": "31 – وسیلهٔ دیگر (توضیح)",
+                    "show_when": {
+                        "field": "chbxArbeitsstaetteFahrtSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "rbtnFahrkostenZuschuss",
+                    "type": "yesno",
+                    "title": "32 – آیا کمکی برای هزینهٔ رفت‌وآمد پرداخت می‌شود؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    },
+                    "yes_no_option_hint": "لطفاً مدارک را پیوست کنید، مثلاً صورت‌حساب هزینهٔ سفر.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnAusgabe",
+                    "type": "yesno",
+                    "title": "33 – آیا هزینه‌های شغلی دیگری هست که کارفرما نمی‌پردازد (مثلاً ابزار کار)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً مدارک را پیوست کنید، مثلاً رسید خرید ابزار کار.",
+                    "yes_no_option_selected": "yes"
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "D. بیمه‌ها و نفقه",
+            "fields": [
+                {
+                    "name": "multi_versicherungen",
+                    "type": "multiselect",
+                    "title": "34 – آیا برای بیمه‌های زیر حق بیمه پرداخت می‌شود؟",
+                    "children": [
+                        {
+                            "name": "chbxVersicherungKfz",
+                            "type": "option",
+                            "title": "بیمهٔ شخص ثالث خودرو (بدون بیمهٔ بدنهٔ جزئی یا کامل و امداد خودرو)"
+                        },
+                        {
+                            "name": "chbxVersicherungGesetzlich",
+                            "type": "option",
+                            "title": "بیمه‌های دیگری که قانون الزامی کرده است"
+                        },
+                        {
+                            "name": "chbxVersicherungAltersvorsorge",
+                            "type": "option",
+                            "title": "حق بیمهٔ پس‌انداز بازنشستگی با حمایت دولت طبق § 82 EStG (مثلاً Riester-Rente)"
+                        },
+                        {
+                            "name": "chbxVersicherungPrivat",
+                            "type": "option",
+                            "title": "بیمهٔ خصوصی فرزندان زیر ۱۸ سال"
+                        }
+                    ]
+                },
+                {
+                    "name": "rbtnKind",
+                    "type": "yesno",
+                    "title": "35 – آیا این شخص دست‌کم یک فرزند زیر ۱۸ سال دارد که با او زندگی نمی‌کند؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً مدرکی پیوست کنید، مثلاً شناسنامه یا حکم نفقه.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnUnterhaltszahlung",
+                    "type": "yesno",
+                    "title": "36 – آیا این شخص نفقه (Unterhalt) می‌پردازد؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً مدارک مبلغ نفقه و پرداخت آن را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnAusbildungsfoerderung",
+                    "type": "yesno",
+                    "title": "37 – آیا در کمک‌هزینهٔ تحصیلی یا آموزشی فرزند (BAB، Ausbildungsgeld، BAföG) درآمد والدین حساب می‌شود؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً نامهٔ تصمیم اداره (Bescheid) یا برگهٔ محاسبه را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                }
+            ]
+        }
+    ]
+}

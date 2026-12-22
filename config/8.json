@@ -1,0 +1,376 @@
+{
+    "schemaVersion": 1,
+    "config": 8,
+    "generatedAt": "2026-12-22T10:44:02Z",
+    "forms": [
+        {
+            "formId": "BUERGERGELD_EK",
+            "version": 4,
+            "minContentSchema": 1,
+            "jsonDe": {
+                "path": "forms/buergergeld_ek/4/de/form.json",
+                "sha256": "5af9012306b1aae143bcdab0d81b5e122d9abd8b9514061c31c638ad42b25195",
+                "bytes": 17147
+            },
+            "jsonEn": {
+                "path": "forms/buergergeld_ek/4/en/form.json",
+                "sha256": "6077e566b200177f19dba678c992a40730ce7dbdc04fed85bf8c45f29bbdb72d",
+                "bytes": 16918
+            },
+            "pdf": {
+                "path": "forms/buergergeld_ek/4/anlage_ek.pdf",
+                "sha256": "78218d99991efbfa03f75c39560e1acbbd5d8d1e1288a1f10e56e7d379a3155d",
+                "bytes": 376818
+            },
+            "translations": {
+                "ar": {
+                    "path": "forms/buergergeld_ek/4/ar/form.json",
+                    "sha256": "0cded1b0c5cc90f744f76077baaea600252404756b86ea14f0926049fb43ea48",
+                    "bytes": 24316
+                },
+                "fa": {
+                    "path": "forms/buergergeld_ek/4/fa/form.json",
+                    "sha256": "fbcfd4cb775823b0ca55aa576292818b87a3d976c9124e68c45cb8641a8f6987",
+                    "bytes": 24423
+                }
+            }
+        },
+        {
+            "formId": "BUERGERGELD_HA",
+            "version": 4,
+            "minContentSchema": 1,
+            "jsonDe": {
+                "path": "forms/buergergeld_ha/4/de/form.json",
+                "sha256": "c92a50b46d57ec6f72c2f3bd9273167f547d46bd461d881fd33cc4639ccb20ba",
+                "bytes": 29925
+            },
+            "jsonEn": {
+                "path": "forms/buergergeld_ha/4/en/form.json",
+                "sha256": "47abdac7aa11c2142ffd30c2c80237551ec28ee8b8772e6079f176b2d87b3e9d",
+                "bytes": 29110
+            },
+            "pdf": {
+                "path": "forms/buergergeld_ha/4/anlage_ha.pdf",
+                "sha256": "ca83914379b236b229de91f6d02a5995cc8db2e8270cbee82be5c4a414b5d99a",
+                "bytes": 624564
+            },
+            "translations": {
+                "ar": {
+                    "path": "forms/buergergeld_ha/4/ar/form.json",
+                    "sha256": "367ac5312b3558a33269d973da25fb3ddabe41c3e94df136a0bda7f94718f78b",
+                    "bytes": 42382
+                },
+                "fa": {
+                    "path": "forms/buergergeld_ha/4/fa/form.json",
+                    "sha256": "f277052dc95268dbe59b5f6b7b03102859fb29d5d23e5c28af8999e3a230978d",
+                    "bytes": 42694
+                }
+            }
+        },
+        {
+            "formId": "BUERGERGELD_KDU",
+            "version": 4,
+            "minContentSchema": 1,
+            "jsonDe": {
+                "path": "forms/buergergeld_kdu/4/de/form.json",
+                "sha256": "f6c782459fa362f5d0b35c252a867b334e3ba0a1d67f5afc6800d868edc29d40",
+                "bytes": 17349
+            },
+            "jsonEn": {
+                "path": "forms/buergergeld_kdu/4/en/form.json",
+                "sha256": "f70cd13683e667a96a16ecb37283434c48b0e6eacca123e7efaf040d87663e26",
+                "bytes": 17290
+            },
+            "pdf": {
+                "path": "forms/buergergeld_kdu/4/anlage_kdu.pdf",
+                "sha256": "c451fabb6f3110d6a2640c1fd380d203d93f9b226d2f588f3bf4ab276c90ee20",
+                "bytes": 342558
+            },
+            "translations": {
+                "ar": {
+                    "path": "forms/buergergeld_kdu/4/ar/form.json",
+                    "sha256": "8483457d99aa59042ae576d42ea871fd76108e423f30797fe82ab7382ca48c57",
+                    "bytes": 25058
+                },
+                "fa": {
+                    "path": "forms/buergergeld_kdu/4/fa/form.json",
+                    "sha256": "ff10d7bb4a5a473affa30d6e47f3bb636bb38866de9ff2082cc37aaaf1987288",
+                    "bytes": 25006
+                }
+            }
+        },
+        {
+            "formId": "BUERGERGELD_KI",
+            "version": 1,
+            "minContentSchema": 1,
+            "jsonDe": {
+                "path": "forms/buergergeld_ki/1/de/form.json",
+                "sha256": "56cc6a6985221b27a82e7f23c74a6d38d194a925a149a90020a80eff56472eea",
+                "bytes": 16864
+            },
+            "jsonEn": {
+                "path": "forms/buergergeld_ki/1/en/form.json",
+                "sha256": "ec2dea5e65f4dc7d06bb0877359bf61142dd080eeb68edf8afada498d45ed8bb",
+                "bytes": 16371
+            },
+            "pdf": {
+                "path": "forms/buergergeld_ki/1/anlage_ki.pdf",
+                "sha256": "6c7f97165fca5f8461b974e9e4b52d100dc82ab5450edd2a32edc104c2772f07",
+                "bytes": 315672
+            },
+            "translations": {
+                "ar": {
+                    "path": "forms/buergergeld_ki/1/ar/form.json",
+                    "sha256": "2b6d60ed832d891adda26cafb6549a987cf0724ca9d90999677b93a545721b6c",
+                    "bytes": 23657
+                },
+                "fa": {
+                    "path": "forms/buergergeld_ki/1/fa/form.json",
+                    "sha256": "027f0dfaa43a13282cfbdda9bba21c5ff7a7ab9c698cca3d531960b043cccaea",
+                    "bytes": 23652
+                }
+            }
+        },
+        {
+            "formId": "BUERGERGELD_VM",
+            "version": 4,
+            "minContentSchema": 1,
+            "jsonDe": {
+                "path": "forms/buergergeld_vm/4/de/form.json",
+                "sha256": "3af9a396d62dbabad700be8d0f0e6c7e286d6bae04820a13bc093d1a9c300b6b",
+                "bytes": 64118
+            },
+            "jsonEn": {
+                "path": "forms/buergergeld_vm/4/en/form.json",
+                "sha256": "1d929cf06b8664122a98835a4e58d30f419ee1bdf96e3222e80962cc78aa75fd",
+                "bytes": 64147
+            },
+            "pdf": {
+                "path": "forms/buergergeld_vm/4/anlage_vm.pdf",
+                "sha256": "dd0f8cebc3049d4567ccb43b48e1f0634dee949697c4c01e5a2325a261382a49",
+                "bytes": 474130
+            },
+            "translations": {
+                "ar": {
+                    "path": "forms/buergergeld_vm/4/ar/form.json",
+                    "sha256": "6ca21147be7f20e6f560675778fb4ae300a34d552d869f86efb3c945fcf9f3ad",
+                    "bytes": 90415
+                },
+                "fa": {
+                    "path": "forms/buergergeld_vm/4/fa/form.json",
+                    "sha256": "043369f7dc737da872479a3d120da84976849bbe6a7e04e3f1003e28d5a2c477",
+                    "bytes": 90014
+                }
+            }
+        },
+        {
+            "formId": "BUERGERGELD_WBA",
+            "version": 4,
+            "minContentSchema": 1,
+            "jsonDe": {
+                "path": "forms/buergergeld_wba/4/de/form.json",
+                "sha256": "1633704992bdc076a3185721cdda9c42f7ad224e22e37ef917628cedd2353a1c",
+                "bytes": 38799
+            },
+            "jsonEn": {
+                "path": "forms/buergergeld_wba/4/en/form.json",
+                "sha256": "84c423dc68e897abb78f5d8bb875ae0a68ab5691b840e1cfb0882b436f8402d6",
+                "bytes": 38210
+            },
+            "pdf": {
+                "path": "forms/buergergeld_wba/4/anlage_wba.pdf",
+                "sha256": "cd1b875257256fb668957b16f1007f26f100488b2974cffc51c8dc555bff356e",
+                "bytes": 434433
+            },
+            "translations": {
+                "ar": {
+                    "path": "forms/buergergeld_wba/4/ar/form.json",
+                    "sha256": "2eaf919897b9377fe196e5ee95ffbcf282706db529ad66e679cff91233d03012",
+                    "bytes": 54582
+                },
+                "fa": {
+                    "path": "forms/buergergeld_wba/4/fa/form.json",
+                    "sha256": "d8eeb45d05924589877161e07a7d1379f7587a2ff54cc1de2655d31947e31ff6",
+                    "bytes": 54073
+                }
+            }
+        },
+        {
+            "formId": "BUERGERGELD_WEP",
+            "version": 1,
+            "minContentSchema": 1,
+            "jsonDe": {
+                "path": "forms/buergergeld_wep/1/de/form.json",
+                "sha256": "16957034c12f286f4375ddb5f587a69999b25347c67526f4382498ff9cbcc0f5",
+                "bytes": 27796
+            },
+            "jsonEn": {
+                "path": "forms/buergergeld_wep/1/en/form.json",
+                "sha256": "699688250df7b22d07f24ee285821a2f0caa804c73477521b3e2b9072aad081e",
+                "bytes": 27028
+            },
+            "pdf": {
+                "path": "forms/buergergeld_wep/1/anlage_wep.pdf",
+                "sha256": "de9e9b6249d8827888dbd6bc712cd923002978c8fa069e02c736b0f40bc203c2",
+                "bytes": 411719
+            },
+            "translations": {
+                "ar": {
+                    "path": "forms/buergergeld_wep/1/ar/form.json",
+                    "sha256": "9ebc70021de267da0d19505acb345d9a4e1ea7951cd3a13e0e071a4f71277b3d",
+                    "bytes": 39158
+                },
+                "fa": {
+                    "path": "forms/buergergeld_wep/1/fa/form.json",
+                    "sha256": "7f320d8d7e2550c8be6609843e139f3b59b657cc9b587b1e3d40bc09c335ccd1",
+                    "bytes": 39648
+                }
+            }
+        },
+        {
+            "formId": "KINDERGELD",
+            "version": 6,
+            "minContentSchema": 2,
+            "jsonDe": {
+                "path": "forms/kindergeld/6/de/form.json",
+                "sha256": "63197f229425f9275fb5fa57d01f6fdfd1beeaab73d2d966fe6ceb493071fbae",
+                "bytes": 30242
+            },
+            "jsonEn": {
+                "path": "forms/kindergeld/6/en/form.json",
+                "sha256": "a9edb1076271e5859a38bd9e546907135628992125f07793505f691f48743e75",
+                "bytes": 30056
+            },
+            "pdf": {
+                "path": "forms/kindergeld/6/kg1_antrag_kindergeld.pdf",
+                "sha256": "53651bbe336039b6ca3852f1fa7288b4841349afd1978a4b91469fea15eaac43",
+                "bytes": 1508259
+            },
+            "translations": {
+                "ar": {
+                    "path": "forms/kindergeld/6/ar/form.json",
+                    "sha256": "76bfc6bd01428997a29e6e084c15693639b9d70480d8eb68fcb578574c4e862c",
+                    "bytes": 41737
+                },
+                "fa": {
+                    "path": "forms/kindergeld/6/fa/form.json",
+                    "sha256": "907bddcb639249966617d43e5680d57979edc002a425749abde1beea6ded968c",
+                    "bytes": 41766
+                }
+            }
+        },
+        {
+            "formId": "KINDERGELD_ANLAGE_KIND",
+            "version": 1,
+            "minContentSchema": 2,
+            "jsonDe": {
+                "path": "forms/kindergeld_anlage_kind/1/de/form.json",
+                "sha256": "10d6ef0c0a29b55935e7ece96c6def16e1edb275a9e06428be1599804378d578",
+                "bytes": 42402
+            },
+            "jsonEn": {
+                "path": "forms/kindergeld_anlage_kind/1/en/form.json",
+                "sha256": "ee6f3ff6dbddcd08729280492e1b47f759ba8e7afc44468835b10889733e2029",
+                "bytes": 41951
+            },
+            "pdf": {
+                "path": "forms/kindergeld_anlage_kind/1/kg1_anlage_kind.pdf",
+                "sha256": "baf78a8dbaa84490964772b5f37a6a9b2ff3e5c4683b9ef3d678b3d638926f6f",
+                "bytes": 1423074
+            },
+            "translations": {
+                "ar": {
+                    "path": "forms/kindergeld_anlage_kind/1/ar/form.json",
+                    "sha256": "2cf65ff525d34c8bed0f91e8b0dcee9c513e275712cf81f3dceaee5de958d95c",
+                    "bytes": 55786
+                },
+                "fa": {
+                    "path": "forms/kindergeld_anlage_kind/1/fa/form.json",
+                    "sha256": "a74294980eb61132a45a84a5db5dd595926b5431bf9309f992ecfe247683a1cc",
+                    "bytes": 55919
+                }
+            }
+        }
+    ],
+    "hints": [
+        {
+            "hintsId": "BUERGERGELD",
+            "version": 2,
+            "minContentSchema": 1,
+            "jsonDe": {
+                "path": "hints/buergergeld/2/de/hints.json",
+                "sha256": "78dbbfd43f2fc99f53a98bdc08fd9355505212207a5bc95e6de280f94fa5ebe7",
+                "bytes": 21615
+            },
+            "jsonEn": {
+                "path": "hints/buergergeld/2/en/hints.json",
+                "sha256": "863635a7e95582e69ff78d5ef96575e59098903a1de30e2a8485a54872978202",
+                "bytes": 19556
+            },
+            "translations": {
+                "ar": {
+                    "path": "hints/buergergeld/2/ar/hints.json",
+                    "sha256": "9f16419bbd6bee412ceeb3d92d5c00a6db84709d3359f6959a93cf6a670bf4a6",
+                    "bytes": 25172
+                },
+                "fa": {
+                    "path": "hints/buergergeld/2/fa/hints.json",
+                    "sha256": "30569708044d5839e568467d52ccc82a353f1568b0947549c375e157848185d3",
+                    "bytes": 26331
+                }
+            }
+        }
+    ],
+    "authorities": {
+        "version": 2,
+        "minContentSchema": 2,
+        "jsonDe": {
+            "path": "authorities/2/de/authorities.json",
+            "sha256": "263bc265df01ec5ccaa11a532a91e1d66f2089206b98e7ac45e5ed7bd1ce3a2e",
+            "bytes": 21112
+        },
+        "jsonEn": {
+            "path": "authorities/2/en/authorities.json",
+            "sha256": "9007e7d8e40ea191fdc771435194a1f033de1d9d894036a8659831d3b2d42d73",
+            "bytes": 20844
+        },
+        "translations": {
+            "ar": {
+                "path": "authorities/2/ar/authorities.json",
+                "sha256": "0f0a7a6f824e827cdfd825b20bc697fed7e21c6223b5273343de9770b9d0d929",
+                "bytes": 29469
+            },
+            "fa": {
+                "path": "authorities/2/fa/authorities.json",
+                "sha256": "95905e18c6cde4a2e6fa61490611a9386127199e6093a70fdc4810e144f8e3b9",
+                "bytes": 30441
+            }
+        }
+    },
+    "wegweiser": {
+        "version": 2,
+        "minContentSchema": 2,
+        "jsonDe": {
+            "path": "wegweiser/2/de/wegweiser.json",
+            "sha256": "666a923399b82b740c73ed7c58132a19fed425cc9ff6ffc5f79eb55ea5428f72",
+            "bytes": 22420
+        },
+        "jsonEn": {
+            "path": "wegweiser/2/en/wegweiser.json",
+            "sha256": "b69c7932eeaf7be1d68d4cd71b7faf43e6e76574f31d58d5c300e2ef6a192053",
+            "bytes": 22202
+        },
+        "translations": {
+            "ar": {
+                "path": "wegweiser/2/ar/wegweiser.json",
+                "sha256": "bab5d179569e2af31cbf92eb1999125afa532de5aeca40302483439ba119fdec",
+                "bytes": 33108
+            },
+            "fa": {
+                "path": "wegweiser/2/fa/wegweiser.json",
+                "sha256": "23537c363aeef3f859f6e883cac333eb87ba45dd2fb05263a94f1d883c32446a",
+                "bytes": 34138
+            }
+        }
+    }
+}

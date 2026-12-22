@@ -1,0 +1,984 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_ha.pdf",
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. البيانات الشخصية – B. الجنسية",
+            "fields": [
+                {
+                    "name": "section_header_A_ha",
+                    "type": "section_header",
+                    "title": "A. البيانات الشخصية"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – الاسم الأول",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – اسم العائلة",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاريخ الميلاد",
+                    "profile_key": "BIRTH_DATE"
+                },
+                {
+                    "name": "txtfPersonGebName",
+                    "type": "input",
+                    "title": "4 – اسم العائلة عند الولادة / الاسم السابق"
+                },
+                {
+                    "name": "txtfPersonGebOrt",
+                    "type": "input",
+                    "title": "5 – مكان الميلاد",
+                    "profile_key": "BIRTH_PLACE"
+                },
+                {
+                    "name": "txtfPersonGebLand",
+                    "type": "input",
+                    "title": "6 – بلد الميلاد"
+                },
+                {
+                    "name": "txtfPersonStaat",
+                    "type": "input",
+                    "title": "7 – الجنسية"
+                },
+                {
+                    "name": "radio_gender",
+                    "type": "radio",
+                    "title": "8 – الجنس",
+                    "children": [
+                        {
+                            "name": "chbxMaennlich",
+                            "type": "option",
+                            "title": "ذكر"
+                        },
+                        {
+                            "name": "chbxWeiblich",
+                            "type": "option",
+                            "title": "أنثى"
+                        },
+                        {
+                            "name": "chbxDivers",
+                            "type": "option",
+                            "title": "جنس آخر (divers)"
+                        },
+                        {
+                            "name": "chbxKeineAngabe",
+                            "type": "option",
+                            "title": "بدون تحديد"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfPersonStr",
+                    "type": "input",
+                    "title": "9 – الشارع",
+                    "profile_key": "STREET"
+                },
+                {
+                    "name": "txtfPersonHausNr",
+                    "type": "input",
+                    "title": "10 – رقم المنزل",
+                    "profile_key": "HOUSE_NUMBER"
+                },
+                {
+                    "name": "txtfPersonPlz",
+                    "type": "input",
+                    "title": "11 – الرمز البريدي",
+                    "profile_key": "POSTAL_CODE"
+                },
+                {
+                    "name": "txtfPersonOrt",
+                    "type": "input",
+                    "title": "12 – مدينة السكن",
+                    "profile_key": "CITY"
+                },
+                {
+                    "name": "txtfPersonPostfach",
+                    "type": "input",
+                    "title": "13 – عنوان صندوق البريد (Postfach)"
+                },
+                {
+                    "name": "txtfPersonTel",
+                    "type": "input",
+                    "title": "14 – الهاتف (اختياري)"
+                },
+                {
+                    "name": "rbtnWohnsitz",
+                    "type": "yesno",
+                    "title": "15 – هل أنت بلا سكن ثابت؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtareaWohnhaft",
+                    "type": "input",
+                    "title": "16 – عند الاقتضاء: مقيم لدى (اسم وعنوان الشخص أو المؤسسة)"
+                },
+                {
+                    "name": "txtfKonto",
+                    "type": "input",
+                    "title": "17 – صاحب الحساب / صاحبة الحساب"
+                },
+                {
+                    "name": "txtfKontoIBAN",
+                    "type": "input",
+                    "title": "18 – رقم IBAN (22 خانة)",
+                    "hints": [
+                        1
+                    ]
+                },
+                {
+                    "name": "txtareaKontoGrund",
+                    "type": "input",
+                    "title": "19 – إذا لم يكن بإمكانك ذكر حساب: لماذا لا يمكنك فتح حساب أساسي (Basiskonto)؟",
+                    "hints": [
+                        1
+                    ]
+                },
+                {
+                    "name": "radio_rvnummer",
+                    "type": "radio",
+                    "title": "20 – بيانات رقم التأمين التقاعدي / الاجتماعي (Rentenversicherungsnummer)",
+                    "children": [
+                        {
+                            "name": "chbxRVNrVorhanden",
+                            "type": "option",
+                            "title": "الرقم موجود"
+                        },
+                        {
+                            "name": "chbxRVNrKeine",
+                            "type": "option",
+                            "title": "الرقم غير موجود"
+                        },
+                        {
+                            "name": "chbxRVNrBeantragt",
+                            "type": "option",
+                            "title": "تم طلب الرقم"
+                        }
+                    ],
+                    "hints": [
+                        2
+                    ]
+                },
+                {
+                    "name": "txtfRVNr",
+                    "type": "input",
+                    "title": "20 – رقم التأمين التقاعدي / الاجتماعي (يرجى كتابته) – Rentenversicherungsnummer",
+                    "show_when": {
+                        "field": "radio_rvnummer",
+                        "value": "chbxRVNrVorhanden"
+                    }
+                },
+                {
+                    "name": "numfStIDNr",
+                    "type": "input",
+                    "title": "21 – الرقم التعريفي الضريبي (Identifikationsnummer)",
+                    "hints": [
+                        2
+                    ]
+                },
+                {
+                    "name": "rbtnBetreuer",
+                    "type": "yesno",
+                    "title": "22 – هل لديك مشرف قانوني معيّن من المحكمة أو وكيل مفوّض أو وصي؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق وثيقة التعيين أو الوكالة أو بطاقة المشرف القانوني.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "section_header_B_ha",
+                    "type": "section_header",
+                    "title": "B. الجنسية"
+                },
+                {
+                    "name": "rbtnAufenthalt",
+                    "type": "yesno",
+                    "title": "23 – هل لديك تصريح إقامة (Aufenthaltstitel) ساري المفعول؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق نسخة من تصريح الإقامة.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnAsylbLG",
+                    "type": "yesno",
+                    "title": "24 – هل تحصل على إعانات بموجب قانون إعانات طالبي اللجوء (Asylbewerberleistungsgesetz)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        9
+                    ],
+                    "yes_no_option_hint": "يرجى إرفاق إثبات لوضع الإقامة وقرار الإعانة.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "dateAsylbLG",
+                    "type": "date",
+                    "title": "25 – حتى متى تحصل على إعانات طالبي اللجوء؟",
+                    "show_when": {
+                        "field": "rbtnAsylbLG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAZRNr",
+                    "type": "input",
+                    "title": "26 – رقم السجل المركزي للأجانب (AZR-Nummer، إن وجد)"
+                },
+                {
+                    "name": "rbtnKostenUebernahme",
+                    "type": "yesno",
+                    "title": "27 – هل تعهّد أحد بتحمّل جميع التكاليف أثناء إقامتك (Verpflichtungserklärung)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        3
+                    ],
+                    "yes_no_option_hint": "يرجى إرفاق إقرار التعهد أو إثبات آخر.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "txtfNatIDNr",
+                    "type": "input",
+                    "title": "28 – رقم الهوية الوطنية في بلدك الأصلي (إن وجد)",
+                    "hints": [
+                        2
+                    ]
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. تقديم الطلب – D. وضعك المعيشي الحالي",
+            "fields": [
+                {
+                    "name": "section_header_C_ha",
+                    "type": "section_header",
+                    "title": "C. تقديم الطلب"
+                },
+                {
+                    "name": "radio_antrag_zeit",
+                    "type": "radio",
+                    "title": "29 – ابتداءً من متى تريد طلب إعانة الضمان الأساسي (Grundsicherungsgeld، سابقًا Bürgergeld)؟",
+                    "children": [
+                        {
+                            "name": "chbxBUEGSofort",
+                            "type": "option",
+                            "title": "ابتداءً من الآن"
+                        },
+                        {
+                            "name": "chbxBUEGSpaeter",
+                            "type": "option",
+                            "title": "ابتداءً من تاريخ لاحق"
+                        }
+                    ],
+                    "hints": [
+                        4
+                    ]
+                },
+                {
+                    "name": "dateBUEGSpaeter",
+                    "type": "date",
+                    "title": "30 – التاريخ اللاحق",
+                    "show_when": {
+                        "field": "radio_antrag_zeit",
+                        "value": "chbxBUEGSpaeter"
+                    }
+                },
+                {
+                    "name": "dateEinreise",
+                    "type": "date",
+                    "title": "31 – تاريخ دخولك إلى ألمانيا (إن كان ينطبق)"
+                },
+                {
+                    "name": "section_header_D_ha",
+                    "type": "section_header",
+                    "title": "D. وضعك المعيشي الحالي"
+                },
+                {
+                    "name": "radio_famstand",
+                    "type": "radio",
+                    "title": "32 – الحالة الاجتماعية (Familienstand)",
+                    "children": [
+                        {
+                            "name": "chbxFamStandLedig",
+                            "type": "option",
+                            "title": "أعزب / عزباء"
+                        },
+                        {
+                            "name": "chbxFamStandVerheiratet",
+                            "type": "option",
+                            "title": "متزوج / متزوجة"
+                        },
+                        {
+                            "name": "chbxFamStandVerwitwet",
+                            "type": "option",
+                            "title": "أرمل / أرملة"
+                        },
+                        {
+                            "name": "chbxFamStandEingetragen",
+                            "type": "option",
+                            "title": "شراكة حياة مسجّلة"
+                        },
+                        {
+                            "name": "chbxFamStandGetrennt",
+                            "type": "option",
+                            "title": "منفصل بشكل دائم (يرجى أيضًا تعبئة الملحق Anlage UH1)"
+                        },
+                        {
+                            "name": "chbxFamStandGeschieden",
+                            "type": "option",
+                            "title": "مطلّق / مطلّقة (يرجى أيضًا تعبئة الملحق Anlage UH1)"
+                        },
+                        {
+                            "name": "chbxFamStandAufgehoben",
+                            "type": "option",
+                            "title": "شراكة حياة منتهية (يرجى أيضًا تعبئة الملحق Anlage UH1)"
+                        }
+                    ]
+                },
+                {
+                    "name": "dateGetrennt",
+                    "type": "date",
+                    "title": "33 – منذ متى الانفصال أو الطلاق أو إنهاء الشراكة؟ (إن كان ينطبق)"
+                },
+                {
+                    "name": "rtbnErwerbsfaehig",
+                    "type": "yesno",
+                    "title": "34 – هل تسمح لك صحتك بالعمل ثلاث ساعات يوميًا على الأقل (القدرة على العمل، Erwerbsfähigkeit)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        5
+                    ]
+                },
+                {
+                    "name": "rbtnAlleinerziehend",
+                    "type": "yesno",
+                    "title": "35 – هل تربّي أطفالك بمفردك؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnSchwanger",
+                    "type": "yesno",
+                    "title": "36 – هل أنتِ حامل؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        11
+                    ],
+                    "yes_no_option_hint": "إذا لم تكوني متزوجة، يرجى أيضًا تعبئة الملحق Anlage UH2.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "dateEntbindung",
+                    "type": "date",
+                    "title": "37 – تاريخ الولادة المتوقع",
+                    "show_when": {
+                        "field": "rbtnSchwanger",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnElternAusserhalb",
+                    "type": "yesno",
+                    "title": "38 – هل عمرك أقل من 25 عامًا ويعيش أحد والديك على الأقل خارج مجموعة الاحتياج (Bedarfsgemeinschaft)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        8
+                    ],
+                    "yes_no_option_hint": "يرجى أيضًا تعبئة الملحق Anlage UH3.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnSchueler",
+                    "type": "yesno",
+                    "title": "39 – هل أنت تلميذ أو طالب جامعي أو متدرب مهني؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        6
+                    ],
+                    "yes_no_option_hint": "يرجى إرفاق الإثباتات.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnKostenBuecher",
+                    "type": "yesno",
+                    "title": "40 – هل هناك تكاليف للكتب المدرسية أو دفاتر التمارين؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        7
+                    ],
+                    "yes_no_option_hint": "يرجى إرفاق الإثباتات.",
+                    "yes_no_option_selected": "yes",
+                    "show_when": {
+                        "field": "rbtnSchueler",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "D. (تتمة) – الإعانات والصحة والسكن",
+            "fields": [
+                {
+                    "name": "rbtnAusbildungUneterkunft",
+                    "type": "yesno",
+                    "title": "41 – هل تسكن أثناء التدريب خارج منزل العائلة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        6
+                    ],
+                    "show_when": {
+                        "field": "rbtnSchueler",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnLeistungAndere",
+                    "type": "yesno",
+                    "title": "42 – هل قدّمت طلبًا للحصول على إعانات أخرى أو تنوي ذلك؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "multi_leistungen",
+                    "type": "multiselect",
+                    "title": "43 – ما هي الإعانات الأخرى؟",
+                    "show_when": {
+                        "field": "rbtnLeistungAndere",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "chbxLeistungBafoeg",
+                            "type": "option",
+                            "title": "BAföG (مساعدة الدراسة)"
+                        },
+                        {
+                            "name": "chbxLeistungBAB",
+                            "type": "option",
+                            "title": "BAB (مساعدة التدريب المهني)"
+                        },
+                        {
+                            "name": "chbxLeistungWohngeld",
+                            "type": "option",
+                            "title": "إعانة السكن (Wohngeld)"
+                        },
+                        {
+                            "name": "chbxLeistungArbeitslosengeld",
+                            "type": "option",
+                            "title": "إعانة البطالة (Arbeitslosengeld)"
+                        },
+                        {
+                            "name": "chbxLeistungRente",
+                            "type": "option",
+                            "title": "معاش التقاعد (Rente)"
+                        },
+                        {
+                            "name": "chbxLeistungKRG",
+                            "type": "option",
+                            "title": "بدل المرض (Krankengeld)"
+                        },
+                        {
+                            "name": "chbxLeistungKG",
+                            "type": "option",
+                            "title": "إعانة الأطفال (Kindergeld)"
+                        },
+                        {
+                            "name": "chbxLeistungKIZ",
+                            "type": "option",
+                            "title": "العلاوة الإضافية للأطفال (Kinderzuschlag)"
+                        },
+                        {
+                            "name": "chbxLeistungSonstiges",
+                            "type": "option",
+                            "title": "غير ذلك"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfLeistungSonstiges",
+                    "type": "input",
+                    "title": "43 – إعانة أخرى (وصف)",
+                    "show_when": {
+                        "field": "chbxLeistungSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "rbtnMEB",
+                    "type": "yesno",
+                    "title": "44 – هل تحتاج لأسباب طبية إلى تغذية مرتفعة التكلفة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        12
+                    ],
+                    "yes_no_option_hint": "يرجى أيضًا تعبئة الملحق Anlage MEB.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnBehinderung",
+                    "type": "yesno",
+                    "title": "45 – هل لديك إعاقة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnLeistungTeilhabe",
+                    "type": "yesno",
+                    "title": "46 – هل تحصل على إعانات للمشاركة في الحياة المهنية (§ 49 SGB IX) أو مساعدات أخرى للحصول على مكان عمل مناسب أو مساعدات الاندماج (§ 112 SGB IX)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق القرار (Bescheid).",
+                    "yes_no_option_selected": "yes",
+                    "show_when": {
+                        "field": "rbtnBehinderung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnBB",
+                    "type": "yesno",
+                    "title": "47 – هل لديك احتياج خاص لا يمكن الاستغناء عنه (مثل تكاليف زيارة الأطفال عند انفصال الوالدين)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        13
+                    ],
+                    "yes_no_option_hint": "يرجى أيضًا تعبئة الملحق Anlage BB.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnStationaer",
+                    "type": "yesno",
+                    "title": "48 – هل أنت حاليًا أو قريبًا في مؤسسة إقامة داخلية (مثل المستشفى أو دار المسنين أو السجن)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        14
+                    ]
+                },
+                {
+                    "name": "txtfStationaerArt",
+                    "type": "input",
+                    "title": "49 – نوع المؤسسة",
+                    "show_when": {
+                        "field": "rbtnStationaer",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateStationaerVon",
+                    "type": "date",
+                    "title": "50 – مدة الإقامة من",
+                    "show_when": {
+                        "field": "rbtnStationaer",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateStationaerBis",
+                    "type": "date",
+                    "title": "50 – مدة الإقامة حتى",
+                    "show_when": {
+                        "field": "rbtnStationaer",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "E. بيانات عن وضعك المعيشي السابق",
+            "fields": [
+                {
+                    "name": "section_header_E_ha",
+                    "type": "section_header",
+                    "title": "E. بيانات عن وضعك المعيشي السابق"
+                },
+                {
+                    "name": "rbtnBUEG",
+                    "type": "yesno",
+                    "title": "51 – هل طلبت أو تلقيت خلال السنوات الثلاث الأخيرة إعانة الضمان الأساسي (Grundsicherungsgeld) أو Bürgergeld أو المساعدة الاجتماعية (Sozialhilfe)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfLeistungArt",
+                    "type": "input",
+                    "title": "52 – نوع الإعانة",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateLeistungVon",
+                    "type": "date",
+                    "title": "53 – الفترة من",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateLeistungBis",
+                    "type": "date",
+                    "title": "53 – الفترة حتى",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerName",
+                    "type": "input",
+                    "title": "54 – اسم الجهة المانحة للإعانة",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerStr",
+                    "type": "input",
+                    "title": "55 – الشارع (الجهة المانحة)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerHausNr",
+                    "type": "input",
+                    "title": "56 – رقم المنزل (الجهة المانحة)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerPlz",
+                    "type": "input",
+                    "title": "57 – الرمز البريدي (الجهة المانحة)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerOrt",
+                    "type": "input",
+                    "title": "58 – المدينة (الجهة المانحة)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnAngestellt",
+                    "type": "yesno",
+                    "title": "59 – هل كنت موظفًا لدى صاحب عمل؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "dateBeschaeftigtVon",
+                    "type": "date",
+                    "title": "60 – فترة العمل من",
+                    "show_when": {
+                        "field": "rbtnAngestellt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateBeschaeftigtBis",
+                    "type": "date",
+                    "title": "60 – فترة العمل حتى",
+                    "show_when": {
+                        "field": "rbtnAngestellt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateBeschaeftigt2Von",
+                    "type": "date",
+                    "title": "60 – الفترة الثانية من",
+                    "show_when": {
+                        "field": "rbtnAngestellt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateBeschaeftigt2Bis",
+                    "type": "date",
+                    "title": "60 – الفترة الثانية حتى",
+                    "show_when": {
+                        "field": "rbtnAngestellt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnLohnanspruch",
+                    "type": "yesno",
+                    "title": "61 – هل ما زال صاحب عمل (سابق) مدينًا لك بأجر؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        10
+                    ],
+                    "show_when": {
+                        "field": "rbtnAngestellt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGName",
+                    "type": "input",
+                    "title": "62 – اسم صاحب العمل (السابق)",
+                    "show_when": {
+                        "field": "rbtnLohnanspruch",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGStr",
+                    "type": "input",
+                    "title": "63 – الشارع (صاحب العمل)",
+                    "show_when": {
+                        "field": "rbtnLohnanspruch",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGHausNr",
+                    "type": "input",
+                    "title": "64 – رقم المنزل (صاحب العمل)",
+                    "show_when": {
+                        "field": "rbtnLohnanspruch",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGPlz",
+                    "type": "input",
+                    "title": "65 – الرمز البريدي (صاحب العمل)",
+                    "show_when": {
+                        "field": "rbtnLohnanspruch",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGOrt",
+                    "type": "input",
+                    "title": "66 – المدينة (صاحب العمل)",
+                    "show_when": {
+                        "field": "rbtnLohnanspruch",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnSelbstaendig",
+                    "type": "yesno",
+                    "title": "67 – هل عملت لحسابك الخاص أو كنت تمارس مهنة حرة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnEntgeltersatz",
+                    "type": "yesno",
+                    "title": "68 – هل حصلت على إعانات بديلة عن الأجر (مثل بدل المرض أو إعانة البطالة أو إعانة الوالدين)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfEntgeltersatz",
+                    "type": "input",
+                    "title": "69 – نوع الإعانة البديلة عن الأجر",
+                    "show_when": {
+                        "field": "rbtnEntgeltersatz",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateEntgeltersatzVon",
+                    "type": "date",
+                    "title": "70 – الفترة من",
+                    "show_when": {
+                        "field": "rbtnEntgeltersatz",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateEntgeltersatzBis",
+                    "type": "date",
+                    "title": "70 – الفترة حتى",
+                    "show_when": {
+                        "field": "rbtnEntgeltersatz",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 5,
+            "title": "E. (تتمة) – F. التأمين الصحي – G. السكن",
+            "fields": [
+                {
+                    "name": "rbtnWehrdienst",
+                    "type": "yesno",
+                    "title": "71 – هل أديت الخدمة العسكرية أو خدمة تطوعية؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnPflege",
+                    "type": "yesno",
+                    "title": "72 – هل قمت برعاية أحد الأقارب؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtareaLebensunterhalt",
+                    "type": "input",
+                    "title": "73 – إذا لم ينطبق أي مما سبق: ممَّ عشت خلال السنوات الخمس الأخيرة؟ (مثل مساعدة الأقارب، المدخرات، الميراث)"
+                },
+                {
+                    "name": "rbtnAnspruchDritte",
+                    "type": "yesno",
+                    "title": "74 – هل لديك حق مالي تجاه الغير (مثل تعويض عن ضرر أو ميراث)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        10
+                    ],
+                    "yes_no_option_hint": "يرجى إرفاق إثبات لهذا الحق.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnSchadenDritte",
+                    "type": "yesno",
+                    "title": "75 – هل تعرضت في حياتك لحادث أو ضرر صحي بسبب شخص آخر؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى أيضًا تعبئة الملحق Anlage UF.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "section_header_F_ha",
+                    "type": "section_header",
+                    "title": "F. التأمين الصحي"
+                },
+                {
+                    "name": "rbtnKVPV",
+                    "type": "yesno",
+                    "title": "76 – هل أنت مؤمَّن عليك، أو كنت مؤخرًا، في التأمين الصحي وتأمين الرعاية القانوني (تأمين عائلي أو إلزامي)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        15
+                    ]
+                },
+                {
+                    "name": "txtfKV",
+                    "type": "input",
+                    "title": "77 – اسم شركة التأمين الصحي (Krankenkasse)"
+                },
+                {
+                    "name": "rbtnPKV",
+                    "type": "yesno",
+                    "title": "78 – هل لديك تأمين خاص أو تأمين قانوني اختياري أو أنت غير مؤمَّن عليك؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى أيضًا تعبئة الملحق Anlage SV.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "section_header_G_ha",
+                    "type": "section_header",
+                    "title": "G. السكن"
+                },
+                {
+                    "name": "rbtnWohnsituation",
+                    "type": "yesno",
+                    "title": "79 – هل تسكن بمفردك؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        8,
+                        16,
+                        17
+                    ]
+                },
+                {
+                    "name": "multi_wohnen",
+                    "type": "multiselect",
+                    "title": "80 – من يسكن معك أيضًا؟",
+                    "children": [
+                        {
+                            "name": "chbxWohnenEhegatte",
+                            "type": "option",
+                            "title": "الزوج/الزوجة أو شريك الحياة المسجّل أو الشريك/الشريكة (عبّئ الملحق Anlage WEP)"
+                        },
+                        {
+                            "name": "chbxWohnenKind",
+                            "type": "option",
+                            "title": "أبناء غير متزوجين بين 15 و24 عامًا (الملحق Anlage WEP لكل واحد)"
+                        },
+                        {
+                            "name": "chbxWohnenKindU15",
+                            "type": "option",
+                            "title": "أطفال دون 15 عامًا (الملحق Anlage KI لكل طفل)"
+                        },
+                        {
+                            "name": "chbxWohnenEltern",
+                            "type": "option",
+                            "title": "الوالدان أو أحدهما (إذا كان عمرك أقل من 25: Anlage WEP؛ وإذا كان 25 أو أكثر: Anlage HG)"
+                        },
+                        {
+                            "name": "chbxWohnenVerwandte",
+                            "type": "option",
+                            "title": "أقارب آخرون أو أصهار، مثل الأجداد أو الإخوة فوق 25 عامًا أو الأعمام والأخوال والعمات والخالات (الملحق Anlage HG لكل شخص)"
+                        },
+                        {
+                            "name": "chbxWohnenSonstige",
+                            "type": "option",
+                            "title": "أشخاص آخرون، مثلًا في سكن مشترك"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "rbtnBedarfUnterkunft",
+                    "type": "yesno",
+                    "title": "81 – هل لديك تكاليف للسكن والتدفئة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى أيضًا تعبئة الملحق Anlage KDU.",
+                    "yes_no_option_selected": "yes"
+                }
+            ]
+        }
+    ]
+}
