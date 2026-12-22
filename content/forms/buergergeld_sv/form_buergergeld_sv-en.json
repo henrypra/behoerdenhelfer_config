@@ -1,0 +1,116 @@
+{
+  "date": "10/2026",
+  "pdfAssetPath": "anlage_sv.pdf",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Applicant & B. Insured person",
+      "fields": [
+        {
+          "name": "section_header_A_sv",
+          "type": "section_header",
+          "title": "A. Applicant"
+        },
+        {
+          "name": "txtfPersonVorname",
+          "type": "input",
+          "title": "1 – First name",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfPersonNachname",
+          "type": "input",
+          "title": "2 – Last name",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "datePersonGebDatum",
+          "type": "date",
+          "title": "3 – Date of birth",
+          "profile_key": "BIRTH_DATE"
+        },
+        {
+          "name": "txtfBGNr",
+          "type": "input",
+          "title": "4 – Number of the Bedarfsgemeinschaft (if available)"
+        },
+        {
+          "name": "section_header_B_sv",
+          "type": "section_header",
+          "title": "B. Person this annex is for"
+        },
+        {
+          "name": "txtfBGVorname",
+          "type": "input",
+          "title": "5 – First name of the person"
+        },
+        {
+          "name": "txtfBGNachname",
+          "type": "input",
+          "title": "6 – Last name of the person"
+        },
+        {
+          "name": "dateBGGebDatum",
+          "type": "date",
+          "title": "7 – Date of birth of the person"
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "C. Insurance & D. Contribution",
+      "fields": [
+        {
+          "name": "section_header_C_sv",
+          "type": "section_header",
+          "title": "C. Health and long-term care insurance"
+        },
+        {
+          "name": "rbtnPKV",
+          "type": "yesno",
+          "title": "8 – Is the person privately insured, or were they most recently?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            15
+          ]
+        },
+        {
+          "name": "rbtnSelbstaendig",
+          "type": "yesno",
+          "title": "9 – Is the person mainly self-employed, or were they most recently?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnBeihilfe",
+          "type": "yesno",
+          "title": "10 – Is the person entitled to civil service health aid (Beihilfe), or were they most recently (for example as a civil servant or soldier)?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnVersFrei",
+          "type": "yesno",
+          "title": "11 – Only from the age of 55: in the last five years, was the person not in the statutory insurance and for at least two and a half of these years exempt from it or mainly self-employed?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "section_header_D_sv",
+          "type": "section_header",
+          "title": "D. Contribution"
+        },
+        {
+          "name": "rbtnKVPVZuschuss",
+          "type": "yesno",
+          "title": "12 – Would you like to apply for a contribution to the health and long-term care insurance premiums?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose the current notice of the premiums and, if privately insured, also the premium in the basic tariff (Basistarif).",
+          "yes_no_option_selected": "yes"
+        }
+      ]
+    }
+  ]
+}

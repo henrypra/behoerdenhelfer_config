@@ -1,6 +1,177 @@
 {
   "date": "10/2026",
   "pdfAssetPath": "anlage_ha.pdf",
+  "annexes": [
+    {
+      "formId": "BUERGERGELD_VM"
+    },
+    {
+      "formId": "BUERGERGELD_EK",
+      "per": "person15"
+    },
+    {
+      "formId": "BUERGERGELD_KDU",
+      "when": [
+        {
+          "field": "rbtnBedarfUnterkunft",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_KI",
+      "when": [
+        {
+          "field": "chbxWohnenKindU15",
+          "value": "true"
+        }
+      ],
+      "per": "child"
+    },
+    {
+      "formId": "BUERGERGELD_WEP",
+      "when": [
+        {
+          "field": "chbxWohnenEhegatte",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_WEP",
+      "when": [
+        {
+          "field": "chbxWohnenKind",
+          "value": "true"
+        }
+      ],
+      "per": "child"
+    },
+    {
+      "formId": "BUERGERGELD_WEP",
+      "when": [
+        {
+          "field": "chbxWohnenEltern",
+          "value": "true"
+        },
+        {
+          "field": "datePersonGebDatum",
+          "ageBelow": 25
+        }
+      ],
+      "per": "person"
+    },
+    {
+      "formId": "BUERGERGELD_HG",
+      "when": [
+        {
+          "field": "chbxWohnenEltern",
+          "value": "true"
+        },
+        {
+          "field": "datePersonGebDatum",
+          "ageFrom": 25
+        }
+      ],
+      "per": "person"
+    },
+    {
+      "formId": "BUERGERGELD_HG",
+      "when": [
+        {
+          "field": "chbxWohnenVerwandte",
+          "value": "true"
+        }
+      ],
+      "per": "person"
+    },
+    {
+      "formId": "BUERGERGELD_UH1",
+      "when": [
+        {
+          "field": "radio_famstand",
+          "value": "chbxFamStandGetrennt"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_UH1",
+      "when": [
+        {
+          "field": "radio_famstand",
+          "value": "chbxFamStandGeschieden"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_UH1",
+      "when": [
+        {
+          "field": "radio_famstand",
+          "value": "chbxFamStandAufgehoben"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_UH2",
+      "when": [
+        {
+          "field": "rbtnSchwanger",
+          "value": "yes"
+        },
+        {
+          "field": "radio_famstand",
+          "not": "chbxFamStandVerheiratet"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_UH3",
+      "when": [
+        {
+          "field": "rbtnElternAusserhalb",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_MEB",
+      "when": [
+        {
+          "field": "rbtnMEB",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_BB",
+      "when": [
+        {
+          "field": "rbtnBB",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_SV",
+      "when": [
+        {
+          "field": "rbtnPKV",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "name": "Anlage UF",
+      "url": "https://www.arbeitsagentur.de/datei/anlageuf_ba032970.pdf",
+      "when": [
+        {
+          "field": "rbtnSchadenDritte",
+          "value": "yes"
+        }
+      ]
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -333,17 +504,17 @@
             {
               "name": "chbxFamStandGetrennt",
               "type": "option",
-              "title": "Permanently separated (please also fill in Anlage UH1)"
+              "title": "Permanently separated"
             },
             {
               "name": "chbxFamStandGeschieden",
               "type": "option",
-              "title": "Divorced (please also fill in Anlage UH1)"
+              "title": "Divorced"
             },
             {
               "name": "chbxFamStandAufgehoben",
               "type": "option",
-              "title": "Dissolved civil partnership (please also fill in Anlage UH1)"
+              "title": "Dissolved civil partnership"
             }
           ]
         },
@@ -377,9 +548,7 @@
           "no_option_id": "1",
           "hints": [
             11
-          ],
-          "yes_no_option_hint": "If you are not married, please also fill in Anlage UH2.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "dateEntbindung",
@@ -398,9 +567,7 @@
           "no_option_id": "1",
           "hints": [
             8
-          ],
-          "yes_no_option_hint": "Please also fill in Anlage UH3.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "rbtnSchueler",
@@ -530,9 +697,7 @@
           "no_option_id": "1",
           "hints": [
             12
-          ],
-          "yes_no_option_hint": "Please also fill in Anlage MEB.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "rbtnBehinderung",
@@ -562,9 +727,7 @@
           "no_option_id": "1",
           "hints": [
             13
-          ],
-          "yes_no_option_hint": "Please also fill in Anlage BB.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "rbtnStationaer",
@@ -878,9 +1041,7 @@
           "type": "yesno",
           "title": "75 – Have you ever had an accident or suffered harm to health caused by someone else?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Please also fill in Anlage UF.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         },
         {
           "name": "section_header_F_ha",
@@ -907,9 +1068,7 @@
           "type": "yesno",
           "title": "78 – Are you privately insured, voluntarily insured under the statutory scheme, or uninsured?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Please also fill in Anlage SV.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         },
         {
           "name": "section_header_G_ha",
@@ -936,27 +1095,27 @@
             {
               "name": "chbxWohnenEhegatte",
               "type": "option",
-              "title": "Spouse, registered civil partner or partner (fill in Anlage WEP)"
+              "title": "Spouse, registered civil partner or partner"
             },
             {
               "name": "chbxWohnenKind",
               "type": "option",
-              "title": "Unmarried children aged 15 to 24 (fill in Anlage WEP for each child)"
+              "title": "Unmarried children aged 15 to 24"
             },
             {
               "name": "chbxWohnenKindU15",
               "type": "option",
-              "title": "Children under 15 (fill in Anlage KI for each child)"
+              "title": "Children under 15"
             },
             {
               "name": "chbxWohnenEltern",
               "type": "option",
-              "title": "Parents or one parent (you are under 25: Anlage WEP; you are 25 or older: Anlage HG)"
+              "title": "Parents or one parent"
             },
             {
               "name": "chbxWohnenVerwandte",
               "type": "option",
-              "title": "Other relatives or in-laws, for example grandparents, siblings over 25, aunts, uncles (fill in Anlage HG for each person)"
+              "title": "Other relatives or in-laws, for example grandparents, siblings over 25, aunts, uncles"
             },
             {
               "name": "chbxWohnenSonstige",
@@ -974,9 +1133,7 @@
           "type": "yesno",
           "title": "81 – Do you have costs for housing and heating?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Please also fill in Anlage KDU.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         }
       ]
     }

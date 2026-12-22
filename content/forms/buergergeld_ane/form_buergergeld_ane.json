@@ -1,0 +1,179 @@
+{
+  "date": "05/2026",
+  "pdfAssetPath": "anfrage_nichterreichbarkeit.pdf",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Person & B. Zeitraum",
+      "fields": [
+        {
+          "name": "section_header_A_ane",
+          "type": "section_header",
+          "title": "A. Angaben zur Person"
+        },
+        {
+          "name": "txtfPersonVorname",
+          "type": "input",
+          "title": "1 – Vorname",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfPersonName",
+          "type": "input",
+          "title": "2 – Nachname",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "datePersonGebDatum",
+          "type": "date",
+          "title": "3 – Geburtsdatum",
+          "profile_key": "BIRTH_DATE"
+        },
+        {
+          "name": "txtfPersonKdNr",
+          "type": "input",
+          "title": "4 – Kundennummer (falls bekannt)"
+        },
+        {
+          "name": "txtfBGNr",
+          "type": "input",
+          "title": "5 – Nummer der Bedarfsgemeinschaft (falls bekannt)"
+        },
+        {
+          "name": "section_header_B_ane",
+          "type": "section_header",
+          "title": "B. Geplante Abwesenheit"
+        },
+        {
+          "name": "dateNichterreichbarkeitVon",
+          "type": "date",
+          "title": "6 – Abwesend von"
+        },
+        {
+          "name": "dateNichterreichbarkeitBis",
+          "type": "date",
+          "title": "6 – Abwesend bis"
+        },
+        {
+          "name": "radio_ane_grund",
+          "type": "radio",
+          "title": "7 – Warum sind Sie nicht erreichbar?",
+          "children": [
+            {
+              "name": "chbxNichterreichbarkeitUrlaub",
+              "type": "option",
+              "title": "Urlaub"
+            },
+            {
+              "name": "chbxNichterreichbarkeitArzt",
+              "type": "option",
+              "title": "Ärztlich verordnete Vorsorge oder Reha (Nachweis beilegen)"
+            },
+            {
+              "name": "chbxNichterreichbarkeitKirche",
+              "type": "option",
+              "title": "Kirchliche, gewerkschaftliche oder andere Veranstaltung im öffentlichen Interesse (Information beilegen)"
+            },
+            {
+              "name": "chbxNichterreichbarkeitWohin",
+              "type": "option",
+              "title": "Suche nach einer Ausbildung oder Arbeit an einem anderen Ort"
+            },
+            {
+              "name": "chbxNichterreichbarkeitEhre",
+              "type": "option",
+              "title": "Ehrenamt an einem anderen Ort (Nachweis beilegen)"
+            },
+            {
+              "name": "chbxNichterreichbarkeitSonst",
+              "type": "option",
+              "title": "Anderer Grund, zum Beispiel Pflege von Angehörigen (Nachweis beilegen, wenn möglich)"
+            }
+          ]
+        },
+        {
+          "name": "txtareaNichterreichbarkeitWohin",
+          "type": "input",
+          "title": "7 – Wohin gehen Sie, und um welche Ausbildungs- oder Arbeitsstelle geht es?",
+          "show_when": {
+            "field": "radio_ane_grund",
+            "value": "chbxNichterreichbarkeitWohin"
+          }
+        },
+        {
+          "name": "txtareaNichterreichbarkeitSonst",
+          "type": "input",
+          "title": "7 – Welcher Grund ist es?",
+          "show_when": {
+            "field": "radio_ane_grund",
+            "value": "chbxNichterreichbarkeitSonst"
+          }
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "Kontakt & Leistungsanspruch",
+      "fields": [
+        {
+          "name": "section_header_kontakt_ane",
+          "type": "section_header",
+          "title": "Nur wenn es kein Urlaub ist: Kontakt während der Abwesenheit"
+        },
+        {
+          "name": "radio_ane_kontakt",
+          "type": "radio",
+          "title": "8 – Wie erreicht Sie das Jobcenter? Ohne Kontakt wird in dieser Zeit kein Grundsicherungsgeld gezahlt.",
+          "children": [
+            {
+              "name": "chbxKontaktOnline",
+              "type": "option",
+              "title": "Online über das Postfach, ich habe der Online-Zusammenarbeit zugestimmt"
+            },
+            {
+              "name": "chbxKontaktSonst",
+              "type": "option",
+              "title": "Per E-Mail, Telefon oder auf anderem Weg"
+            }
+          ]
+        },
+        {
+          "name": "txtfKontakt",
+          "type": "input",
+          "title": "8 – E-Mail, Telefonnummer oder anderer Weg",
+          "show_when": {
+            "field": "radio_ane_kontakt",
+            "value": "chbxKontaktSonst"
+          }
+        },
+        {
+          "name": "section_header_anspruch_ane",
+          "type": "section_header",
+          "title": "Falls das Jobcenter nicht oder nur für kürzere Zeit zustimmt"
+        },
+        {
+          "name": "radio_ane_anspruch",
+          "type": "radio",
+          "title": "9 – Was machen Sie dann?",
+          "children": [
+            {
+              "name": "chbxLeistungsanspruchDa",
+              "type": "option",
+              "title": "Ich fahre nicht weg."
+            },
+            {
+              "name": "chbxLeistungsanspruchWeg",
+              "type": "option",
+              "title": "Ich bin nur so lange weg, wie ich Leistungen bekomme."
+            },
+            {
+              "name": "chbxLeistungsanspruchLang",
+              "type": "option",
+              "title": "Ich bin trotzdem die ganze Zeit weg. Ich weiß: Ab der 4. Woche gibt es kein Geld und keine gesetzliche Krankenversicherung mehr."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

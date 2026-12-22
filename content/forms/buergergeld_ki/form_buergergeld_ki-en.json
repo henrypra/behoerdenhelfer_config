@@ -1,6 +1,63 @@
 {
   "date": "10/2026",
   "pdfAssetPath": "anlage_ki.pdf",
+  "annexes": [
+    {
+      "formId": "BUERGERGELD_UH3",
+      "when": [
+        {
+          "field": "rbtnBGElternAusserhalb",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_UH2",
+      "when": [
+        {
+          "field": "rbtnSchwanger",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_MEB",
+      "when": [
+        {
+          "field": "rbtnMEB",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_BB",
+      "when": [
+        {
+          "field": "rbtnBB",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_SV",
+      "when": [
+        {
+          "field": "rbtnPKV",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "name": "Anlage UF",
+      "url": "https://www.arbeitsagentur.de/datei/anlageuf_ba032970.pdf",
+      "when": [
+        {
+          "field": "rbtnSchadenDritte",
+          "value": "yes"
+        }
+      ]
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -259,9 +316,7 @@
           "no_option_id": "1",
           "hints": [
             8
-          ],
-          "yes_no_option_hint": "Please also fill in Anlage UH3.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "rbtnElternHaushalt",
@@ -313,9 +368,7 @@
           "no_option_id": "nein",
           "hints": [
             11
-          ],
-          "yes_no_option_hint": "Please also fill in Anlage UH2.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "dateEntbindung",
@@ -334,9 +387,7 @@
           "no_option_id": "1",
           "hints": [
             12
-          ],
-          "yes_no_option_hint": "Please also fill in Anlage MEB.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "rbtnBB",
@@ -346,9 +397,7 @@
           "no_option_id": "1",
           "hints": [
             13
-          ],
-          "yes_no_option_hint": "Please also fill in Anlage BB.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "rbtnStationaer",
@@ -509,9 +558,7 @@
           "type": "yesno",
           "title": "47 – Has the child ever had an accident or suffered harm to health caused by someone else?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Please also fill in Anlage UF.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         },
         {
           "name": "section_header_F_ki",
@@ -538,9 +585,7 @@
           "type": "yesno",
           "title": "50 – Is the child privately insured, voluntarily insured or not insured?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Please also fill in Anlage SV.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         }
       ]
     }

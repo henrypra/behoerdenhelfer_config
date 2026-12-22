@@ -1,0 +1,184 @@
+{
+  "date": "10/2026",
+  "pdfAssetPath": "anlage_hg.pdf",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Applicant & B. Relative",
+      "fields": [
+        {
+          "name": "section_header_A_hg",
+          "type": "section_header",
+          "title": "A. Applicant"
+        },
+        {
+          "name": "txtfPersonVorname",
+          "type": "input",
+          "title": "1 – First name",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfPersonNachname",
+          "type": "input",
+          "title": "2 – Last name",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "datePersonGebDatum",
+          "type": "date",
+          "title": "3 – Date of birth",
+          "profile_key": "BIRTH_DATE"
+        },
+        {
+          "name": "txtfBGNr",
+          "type": "input",
+          "title": "4 – Number of the Bedarfsgemeinschaft (if available)"
+        },
+        {
+          "name": "section_header_B_hg",
+          "type": "section_header",
+          "title": "B. Relative or in-law in the household"
+        },
+        {
+          "name": "txtfDritteVorname",
+          "type": "input",
+          "title": "5 – First name of the relative"
+        },
+        {
+          "name": "txtfDritteNachname",
+          "type": "input",
+          "title": "6 – Last name of the relative"
+        },
+        {
+          "name": "txtfBGVorname",
+          "type": "input",
+          "title": "7 – Who in the Bedarfsgemeinschaft are they related to? First name"
+        },
+        {
+          "name": "txtfBGNachname",
+          "type": "input",
+          "title": "8 – Who in the Bedarfsgemeinschaft are they related to? Last name"
+        },
+        {
+          "name": "txtfVerwandschaftsverhaeltnis",
+          "type": "input",
+          "title": "9 – How are the two related? (for example grandmother, brother-in-law)"
+        },
+        {
+          "name": "rbtnUnterstuetzung",
+          "type": "yesno",
+          "title": "10 – Does the relative give money to anyone in your Bedarfsgemeinschaft (for example housekeeping money)?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "txtfUnterstuetzterVorname",
+          "type": "input",
+          "title": "11 – Who receives the money? First name",
+          "show_when": {
+            "field": "rbtnUnterstuetzung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfUnterstuetzterNachname",
+          "type": "input",
+          "title": "12 – Who receives the money? Last name",
+          "show_when": {
+            "field": "rbtnUnterstuetzung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "numfUnterstuetzung",
+          "type": "input",
+          "title": "13 – Amount in euros",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnUnterstuetzung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfZahlungsrhythmus",
+          "type": "input",
+          "title": "14 – How often? (for example monthly)",
+          "show_when": {
+            "field": "rbtnUnterstuetzung",
+            "value": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "C. Accommodation",
+      "fields": [
+        {
+          "name": "section_header_C_hg",
+          "type": "section_header",
+          "title": "C. Accommodation"
+        },
+        {
+          "name": "rbtnUnterkunftEigentuemer",
+          "type": "yesno",
+          "title": "15 – Does the relative own the shared home, or are they the tenant?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnUnterkunftKostenlos",
+          "type": "yesno",
+          "title": "16 – Does the relative live in the home free of charge?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "show_when": {
+            "field": "rbtnUnterkunftEigentuemer",
+            "value": "no"
+          }
+        },
+        {
+          "name": "numfUnterkunftKostenBeteiligung",
+          "type": "input",
+          "title": "17 – How much does the relative pay per month towards the home? (euros)",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnUnterkunftKostenlos",
+            "value": "no"
+          }
+        },
+        {
+          "name": "rbtnBGUnterkunftKostenlos",
+          "type": "yesno",
+          "title": "18 – Do you and your Bedarfsgemeinschaft live in the home free of charge?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "show_when": {
+            "field": "rbtnUnterkunftEigentuemer",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "numfUnterkunftKosten",
+          "type": "input",
+          "title": "19 – How much do you pay the relative per month? (euros)",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnBGUnterkunftKostenlos",
+            "value": "no"
+          }
+        },
+        {
+          "name": "numfUnterkunftGesamtzahlung",
+          "type": "input",
+          "title": "20 – What does the whole home cost per month, if you know? (euros)",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnBGUnterkunftKostenlos",
+            "value": "no"
+          }
+        }
+      ]
+    }
+  ]
+}

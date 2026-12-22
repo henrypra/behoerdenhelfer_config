@@ -1,0 +1,116 @@
+{
+  "date": "10/2026",
+  "pdfAssetPath": "anlage_sv.pdf",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Antragstellende Person & B. Versicherte Person",
+      "fields": [
+        {
+          "name": "section_header_A_sv",
+          "type": "section_header",
+          "title": "A. Antragstellende Person"
+        },
+        {
+          "name": "txtfPersonVorname",
+          "type": "input",
+          "title": "1 – Vorname",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfPersonNachname",
+          "type": "input",
+          "title": "2 – Nachname",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "datePersonGebDatum",
+          "type": "date",
+          "title": "3 – Geburtsdatum",
+          "profile_key": "BIRTH_DATE"
+        },
+        {
+          "name": "txtfBGNr",
+          "type": "input",
+          "title": "4 – Nummer der Bedarfsgemeinschaft (falls vorhanden)"
+        },
+        {
+          "name": "section_header_B_sv",
+          "type": "section_header",
+          "title": "B. Person, für die Sie diese Anlage ausfüllen"
+        },
+        {
+          "name": "txtfBGVorname",
+          "type": "input",
+          "title": "5 – Vorname der Person"
+        },
+        {
+          "name": "txtfBGNachname",
+          "type": "input",
+          "title": "6 – Nachname der Person"
+        },
+        {
+          "name": "dateBGGebDatum",
+          "type": "date",
+          "title": "7 – Geburtsdatum der Person"
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "C. Versicherung & D. Zuschuss",
+      "fields": [
+        {
+          "name": "section_header_C_sv",
+          "type": "section_header",
+          "title": "C. Kranken- und Pflegeversicherung"
+        },
+        {
+          "name": "rbtnPKV",
+          "type": "yesno",
+          "title": "8 – Ist die Person privat krankenversichert, oder war sie es zuletzt?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            15
+          ]
+        },
+        {
+          "name": "rbtnSelbstaendig",
+          "type": "yesno",
+          "title": "9 – Ist die Person hauptberuflich selbständig, oder war sie es zuletzt?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnBeihilfe",
+          "type": "yesno",
+          "title": "10 – Hat oder hatte die Person zuletzt Anspruch auf Beihilfe (zum Beispiel als Beamtin/Beamter oder Soldatin/Soldat)?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnVersFrei",
+          "type": "yesno",
+          "title": "11 – Nur ab 55 Jahren: War die Person in den letzten fünf Jahren nicht gesetzlich versichert und davon mindestens zweieinhalb Jahre versicherungsfrei, befreit oder hauptberuflich selbständig?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "section_header_D_sv",
+          "type": "section_header",
+          "title": "D. Zuschuss"
+        },
+        {
+          "name": "rbtnKVPVZuschuss",
+          "type": "yesno",
+          "title": "12 – Möchten Sie einen Zuschuss zu den Beiträgen zur Kranken- und Pflegeversicherung beantragen?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie den aktuellen Bescheid über die Beiträge bei, bei privater Versicherung auch den Beitrag im Basistarif.",
+          "yes_no_option_selected": "yes"
+        }
+      ]
+    }
+  ]
+}

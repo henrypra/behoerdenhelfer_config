@@ -1,0 +1,114 @@
+{
+  "date": "10/2026",
+  "pdfAssetPath": "anlage_ve.pdf",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Antragstellende Person & B. Andere Person",
+      "fields": [
+        {
+          "name": "section_header_A_ve",
+          "type": "section_header",
+          "title": "A. Antragstellende Person"
+        },
+        {
+          "name": "txtfPersonVorname",
+          "type": "input",
+          "title": "1 – Vorname",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfPersonNachname",
+          "type": "input",
+          "title": "2 – Nachname",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "datePersonGebDatum",
+          "type": "date",
+          "title": "3 – Geburtsdatum",
+          "profile_key": "BIRTH_DATE"
+        },
+        {
+          "name": "txtfBGNr",
+          "type": "input",
+          "title": "4 – Nummer der Bedarfsgemeinschaft (falls vorhanden)"
+        },
+        {
+          "name": "section_header_B_ve",
+          "type": "section_header",
+          "title": "B. Nicht verwandte Person in Ihrem Haushalt"
+        },
+        {
+          "name": "txtfVerwandterVorname",
+          "type": "input",
+          "title": "5 – Vorname der Person"
+        },
+        {
+          "name": "txtfVerwandterNachname",
+          "type": "input",
+          "title": "6 – Nachname der Person"
+        },
+        {
+          "name": "dateVerwandterGebDatum",
+          "type": "date",
+          "title": "7 – Geburtsdatum der Person"
+        },
+        {
+          "name": "rbtnPartner",
+          "type": "yesno",
+          "title": "8 – Ist die Person Ihre Partnerin/Ihr Partner?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            17
+          ]
+        },
+        {
+          "name": "rbtnGleicherHaushalt",
+          "type": "yesno",
+          "title": "9 – Wohnen Sie seit mehr als einem Jahr mit der Person zusammen?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnGemeinsamesKind",
+          "type": "yesno",
+          "title": "10 – Leben Sie mit der Person und mindestens einem gemeinsamen Kind zusammen?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnAngehoeriger",
+          "type": "yesno",
+          "title": "11 – Versorgen Sie zusammen ein Kind oder eine Angehörige/einen Angehörigen im Haushalt?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnVermoegen",
+          "type": "yesno",
+          "title": "12 – Dürfen Sie über das Einkommen oder Vermögen der Person verfügen?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "C. Widerspruch",
+      "fields": [
+        {
+          "name": "section_header_C_ve",
+          "type": "section_header",
+          "title": "C. Falls Sie kein Paar sind"
+        },
+        {
+          "name": "txtfEinstehensgemeinschaft",
+          "type": "input",
+          "title": "13 – Haben Sie oben einmal „Ja“ gewählt, geht das Jobcenter davon aus, dass Sie füreinander einstehen. Warum stimmt das nicht?"
+        }
+      ]
+    }
+  ]
+}

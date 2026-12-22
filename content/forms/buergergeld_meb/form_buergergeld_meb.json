@@ -1,0 +1,152 @@
+{
+  "date": "10/2026",
+  "pdfAssetPath": "anlage_meb.pdf",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Antragstellende Person & B. Person mit Mehrbedarf",
+      "fields": [
+        {
+          "name": "section_header_A_meb",
+          "type": "section_header",
+          "title": "A. Antragstellende Person"
+        },
+        {
+          "name": "txtfAnlPersonVorname",
+          "type": "input",
+          "title": "1 – Vorname",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfAnlPersonNachname",
+          "type": "input",
+          "title": "2 – Nachname",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "dateAnlPersonGebDatum",
+          "type": "date",
+          "title": "3 – Geburtsdatum",
+          "profile_key": "BIRTH_DATE"
+        },
+        {
+          "name": "txtfAnlBGNr",
+          "type": "input",
+          "title": "4 – Nummer der Bedarfsgemeinschaft (falls vorhanden)"
+        },
+        {
+          "name": "section_header_B_meb",
+          "type": "section_header",
+          "title": "B. Person, für die Sie diese Anlage ausfüllen"
+        },
+        {
+          "name": "txtfAnlBGVorname",
+          "type": "input",
+          "title": "5 – Vorname der Person"
+        },
+        {
+          "name": "txtfAnlBGNachname",
+          "type": "input",
+          "title": "6 – Nachname der Person"
+        },
+        {
+          "name": "dateAnlBGGebDatum",
+          "type": "date",
+          "title": "7 – Geburtsdatum der Person"
+        },
+        {
+          "name": "section_header_C_meb",
+          "type": "section_header",
+          "title": "C. Kostenaufwändige Ernährung"
+        },
+        {
+          "name": "radio_meb",
+          "type": "radio",
+          "title": "8 – Beantragen Sie den Mehrbedarf zum ersten Mal oder erneut?",
+          "hints": [
+            12
+          ],
+          "children": [
+            {
+              "name": "chbxAnlBGMehrbedarfErstmalig",
+              "type": "option",
+              "title": "Zum ersten Mal"
+            },
+            {
+              "name": "chbxAnlBGMehrbedarfErneut",
+              "type": "option",
+              "title": "Erneut"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "Ärztliche Bescheinigung",
+      "fields": [
+        {
+          "name": "section_header_P_meb",
+          "type": "section_header",
+          "title": "Angaben zur Patientin/zum Patienten"
+        },
+        {
+          "name": "txtfAeBPatVorname",
+          "type": "input",
+          "title": "1 – Vorname (Patientin/Patient)"
+        },
+        {
+          "name": "txtfAeBPatNachname",
+          "type": "input",
+          "title": "2 – Nachname (Patientin/Patient)"
+        },
+        {
+          "name": "dateAeBPatGebDatum",
+          "type": "date",
+          "title": "3 – Geburtsdatum (Patientin/Patient)"
+        },
+        {
+          "name": "section_header_D_meb",
+          "type": "section_header",
+          "title": "Angaben zur Ärztin/zum Arzt. Die Krankheit trägt die Praxis auf der nächsten Seite des PDFs ein."
+        },
+        {
+          "name": "txtfAeBArztAnrede",
+          "type": "input",
+          "title": "4 – Anrede/Titel (Praxis)"
+        },
+        {
+          "name": "txtfAeBArztVorname",
+          "type": "input",
+          "title": "5 – Vorname (Praxis)"
+        },
+        {
+          "name": "txtfAeBArztNachname",
+          "type": "input",
+          "title": "6 – Nachname (Praxis)"
+        },
+        {
+          "name": "txtfAeBArztStr",
+          "type": "input",
+          "title": "7 – Straße (Praxis)"
+        },
+        {
+          "name": "txtfAeBArztHausNr",
+          "type": "input",
+          "title": "8 – Hausnummer (Praxis)"
+        },
+        {
+          "name": "txtfAeBArztPlz",
+          "type": "input",
+          "title": "9 – Postleitzahl (Praxis)",
+          "input_type": "number"
+        },
+        {
+          "name": "txtfAeBArztOrt",
+          "type": "input",
+          "title": "10 – Ort (Praxis)"
+        }
+      ]
+    }
+  ]
+}

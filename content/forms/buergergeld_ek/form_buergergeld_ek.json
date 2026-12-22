@@ -1,6 +1,18 @@
 {
   "date": "10/2026",
   "pdfAssetPath": "anlage_ek.pdf",
+  "annexes": [
+    {
+      "name": "Anlage EKS",
+      "url": "https://www.arbeitsagentur.de/datei/anlageeks_ba033540.pdf",
+      "when": [
+        {
+          "field": "rbtnEinkommenFreiberuflich",
+          "value": "yes"
+        }
+      ]
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -212,9 +224,7 @@
           "type": "yesno",
           "title": "21 – Übt die Person eine selbständige oder freiberufliche Tätigkeit aus?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage EKS aus.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         },
         {
           "name": "rbtnAufwandEhrenamtlich",

@@ -1,6 +1,12 @@
 {
   "date": "09/2025",
   "pdfAssetPath": "kg1_antrag_kindergeld.pdf",
+  "annexes": [
+    {
+      "formId": "KINDERGELD_ANLAGE_KIND",
+      "per": "child"
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,

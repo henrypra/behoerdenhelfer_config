@@ -1,0 +1,179 @@
+{
+  "date": "05/2026",
+  "pdfAssetPath": "anfrage_nichterreichbarkeit.pdf",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Person & B. Period",
+      "fields": [
+        {
+          "name": "section_header_A_ane",
+          "type": "section_header",
+          "title": "A. Personal details"
+        },
+        {
+          "name": "txtfPersonVorname",
+          "type": "input",
+          "title": "1 – First name",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfPersonName",
+          "type": "input",
+          "title": "2 – Last name",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "datePersonGebDatum",
+          "type": "date",
+          "title": "3 – Date of birth",
+          "profile_key": "BIRTH_DATE"
+        },
+        {
+          "name": "txtfPersonKdNr",
+          "type": "input",
+          "title": "4 – Customer number (if known)"
+        },
+        {
+          "name": "txtfBGNr",
+          "type": "input",
+          "title": "5 – Number of the Bedarfsgemeinschaft (if known)"
+        },
+        {
+          "name": "section_header_B_ane",
+          "type": "section_header",
+          "title": "B. Planned absence"
+        },
+        {
+          "name": "dateNichterreichbarkeitVon",
+          "type": "date",
+          "title": "6 – Away from"
+        },
+        {
+          "name": "dateNichterreichbarkeitBis",
+          "type": "date",
+          "title": "6 – Away until"
+        },
+        {
+          "name": "radio_ane_grund",
+          "type": "radio",
+          "title": "7 – Why can’t you be reached?",
+          "children": [
+            {
+              "name": "chbxNichterreichbarkeitUrlaub",
+              "type": "option",
+              "title": "Holiday"
+            },
+            {
+              "name": "chbxNichterreichbarkeitArzt",
+              "type": "option",
+              "title": "Prescribed preventive care or rehabilitation (enclose proof)"
+            },
+            {
+              "name": "chbxNichterreichbarkeitKirche",
+              "type": "option",
+              "title": "Church, trade union or other event in the public interest (enclose information)"
+            },
+            {
+              "name": "chbxNichterreichbarkeitWohin",
+              "type": "option",
+              "title": "Looking for training or work in another place"
+            },
+            {
+              "name": "chbxNichterreichbarkeitEhre",
+              "type": "option",
+              "title": "Voluntary work in another place (enclose proof)"
+            },
+            {
+              "name": "chbxNichterreichbarkeitSonst",
+              "type": "option",
+              "title": "Another reason, for example caring for relatives (enclose proof if possible)"
+            }
+          ]
+        },
+        {
+          "name": "txtareaNichterreichbarkeitWohin",
+          "type": "input",
+          "title": "7 – Where are you going, and which training place or job is it about?",
+          "show_when": {
+            "field": "radio_ane_grund",
+            "value": "chbxNichterreichbarkeitWohin"
+          }
+        },
+        {
+          "name": "txtareaNichterreichbarkeitSonst",
+          "type": "input",
+          "title": "7 – What is the reason?",
+          "show_when": {
+            "field": "radio_ane_grund",
+            "value": "chbxNichterreichbarkeitSonst"
+          }
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "Contact & entitlement",
+      "fields": [
+        {
+          "name": "section_header_kontakt_ane",
+          "type": "section_header",
+          "title": "Only if it is not a holiday: contact while you are away"
+        },
+        {
+          "name": "radio_ane_kontakt",
+          "type": "radio",
+          "title": "8 – How can the Jobcenter reach you? Without a contact, no Grundsicherungsgeld is paid for this time.",
+          "children": [
+            {
+              "name": "chbxKontaktOnline",
+              "type": "option",
+              "title": "Online via the mailbox, I have agreed to online communication"
+            },
+            {
+              "name": "chbxKontaktSonst",
+              "type": "option",
+              "title": "By email, phone or in another way"
+            }
+          ]
+        },
+        {
+          "name": "txtfKontakt",
+          "type": "input",
+          "title": "8 – Email, phone number or another way",
+          "show_when": {
+            "field": "radio_ane_kontakt",
+            "value": "chbxKontaktSonst"
+          }
+        },
+        {
+          "name": "section_header_anspruch_ane",
+          "type": "section_header",
+          "title": "If the Jobcenter does not agree or agrees only to a shorter time"
+        },
+        {
+          "name": "radio_ane_anspruch",
+          "type": "radio",
+          "title": "9 – What will you do then?",
+          "children": [
+            {
+              "name": "chbxLeistungsanspruchDa",
+              "type": "option",
+              "title": "I will not go away."
+            },
+            {
+              "name": "chbxLeistungsanspruchWeg",
+              "type": "option",
+              "title": "I will only be away for as long as I receive benefits."
+            },
+            {
+              "name": "chbxLeistungsanspruchLang",
+              "type": "option",
+              "title": "I will still be away the whole time. I know: from the 4th week there is no money and no statutory health insurance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,31 @@
 {
   "date": "10/2026",
   "pdfAssetPath": "anlage_wba.pdf",
+  "annexes": [
+    {
+      "formId": "BUERGERGELD_VM"
+    },
+    {
+      "name": "Anlage EKS",
+      "url": "https://www.arbeitsagentur.de/datei/anlageeks_ba033540.pdf",
+      "when": [
+        {
+          "field": "rbtnBGEinkommenFreiberuf",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "name": "Anlage UF",
+      "url": "https://www.arbeitsagentur.de/datei/anlageuf_ba032970.pdf",
+      "when": [
+        {
+          "field": "rbtnBGAenderungUnfall",
+          "value": "yes"
+        }
+      ]
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -889,9 +914,7 @@
           "type": "yesno",
           "title": "18 – Do you or a person in the Bedarfsgemeinschaft carry out a self-employed or freelance activity, including in agriculture and forestry?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Please also fill in Anlage EKS.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         },
         {
           "name": "rbtnBGEinkommenEhrenamt",
@@ -1202,9 +1225,7 @@
           "type": "yesno",
           "title": "25 – Have you ever had an accident or suffered harm to health caused by someone else?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Please also fill in Anlage UF.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         }
       ]
     },

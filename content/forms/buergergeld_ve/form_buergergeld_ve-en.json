@@ -1,0 +1,114 @@
+{
+  "date": "10/2026",
+  "pdfAssetPath": "anlage_ve.pdf",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Applicant & B. Other person",
+      "fields": [
+        {
+          "name": "section_header_A_ve",
+          "type": "section_header",
+          "title": "A. Applicant"
+        },
+        {
+          "name": "txtfPersonVorname",
+          "type": "input",
+          "title": "1 – First name",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfPersonNachname",
+          "type": "input",
+          "title": "2 – Last name",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "datePersonGebDatum",
+          "type": "date",
+          "title": "3 – Date of birth",
+          "profile_key": "BIRTH_DATE"
+        },
+        {
+          "name": "txtfBGNr",
+          "type": "input",
+          "title": "4 – Number of the Bedarfsgemeinschaft (if available)"
+        },
+        {
+          "name": "section_header_B_ve",
+          "type": "section_header",
+          "title": "B. Unrelated person in your household"
+        },
+        {
+          "name": "txtfVerwandterVorname",
+          "type": "input",
+          "title": "5 – First name of the person"
+        },
+        {
+          "name": "txtfVerwandterNachname",
+          "type": "input",
+          "title": "6 – Last name of the person"
+        },
+        {
+          "name": "dateVerwandterGebDatum",
+          "type": "date",
+          "title": "7 – Date of birth of the person"
+        },
+        {
+          "name": "rbtnPartner",
+          "type": "yesno",
+          "title": "8 – Is the person your partner?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            17
+          ]
+        },
+        {
+          "name": "rbtnGleicherHaushalt",
+          "type": "yesno",
+          "title": "9 – Have you been living with the person for more than a year?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnGemeinsamesKind",
+          "type": "yesno",
+          "title": "10 – Do you live with the person and at least one child you have together?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnAngehoeriger",
+          "type": "yesno",
+          "title": "11 – Do you look after a child or a relative in the household together?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnVermoegen",
+          "type": "yesno",
+          "title": "12 – Are you allowed to use the income or assets of the person?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "C. Objection",
+      "fields": [
+        {
+          "name": "section_header_C_ve",
+          "type": "section_header",
+          "title": "C. If you are not a couple"
+        },
+        {
+          "name": "txtfEinstehensgemeinschaft",
+          "type": "input",
+          "title": "13 – If you chose “Yes” at least once above, the Jobcenter assumes that you support each other like a couple. Why is this not the case?"
+        }
+      ]
+    }
+  ]
+}
