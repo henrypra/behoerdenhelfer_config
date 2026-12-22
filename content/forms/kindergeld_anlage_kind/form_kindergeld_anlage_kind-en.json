@@ -118,9 +118,7 @@
         {
           "name": "ui_rbtnAnschriftAbweichend",
           "type": "yesno",
-          "title": "Does the child live at a different address than you?",
-          "yes_option_id": "0",
-          "no_option_id": "1"
+          "title": "Does the child live at a different address than you?"
         },
         {
           "name": "topmostSubform[0].Page1[0].Frage-1[0].Anschrift-Kind[0]",
@@ -296,9 +294,7 @@
         {
           "name": "ui_rbtnVolljaehrig",
           "type": "yesno",
-          "title": "Is the child 18 or older, or about to turn 18?",
-          "yes_option_id": "0",
-          "no_option_id": "1"
+          "title": "Is the child 18 or older, or about to turn 18?"
         },
         {
           "name": "radio_nachweise_ank",
