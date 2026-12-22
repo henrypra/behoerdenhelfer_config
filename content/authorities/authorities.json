@@ -5,7 +5,7 @@
       "id": "agentur_fuer_arbeit",
       "name": "Agentur für Arbeit",
       "does": "Zahlt Arbeitslosengeld I und hilft bei der Jobsuche, Berufsberatung und Weiterbildung. Hier melden Sie sich arbeitsuchend und arbeitslos.",
-      "doesNot": "Kein Bürgergeld – das ist das Jobcenter. Kein Kindergeld – das ist die Familienkasse.",
+      "doesNot": "Kein Grundsicherungsgeld – das ist das Jobcenter. Kein Kindergeld – das ist die Familienkasse.",
       "handles": [],
       "hotline": "0800 4 5555 00",
       "portalUrl": "https://www.arbeitsagentur.de",
@@ -127,7 +127,7 @@
       "id": "familienkasse",
       "name": "Familienkasse",
       "does": "Zahlt Kindergeld und Kinderzuschlag. Gehört zur Bundesagentur für Arbeit.",
-      "doesNot": "Kein Elterngeld – das ist die Elterngeldstelle. Kein Bürgergeld – das ist das Jobcenter.",
+      "doesNot": "Kein Elterngeld – das ist die Elterngeldstelle. Kein Grundsicherungsgeld – das ist das Jobcenter.",
       "handles": [
         "KINDERGELD"
       ],
@@ -180,7 +180,7 @@
     {
       "id": "jobcenter",
       "name": "Jobcenter",
-      "does": "Zahlt Bürgergeld und übernimmt Miete und Heizung, wenn Ihr Einkommen nicht reicht. Unterstützt bei Arbeitssuche und Weiterbildung.",
+      "does": "Zahlt Grundsicherungsgeld (früher Bürgergeld) und übernimmt Miete und Heizung, wenn Ihr Einkommen nicht reicht. Unterstützt bei Arbeitssuche und Weiterbildung.",
       "doesNot": "Kein Arbeitslosengeld I – das ist die Agentur für Arbeit. Keine Grundsicherung im Alter – das ist das Sozialamt.",
       "handles": [
         "BUERGERGELD_HA",
@@ -203,7 +203,7 @@
       ],
       "rights": [
         "Eine Begleitperson oder einen Dolmetscher mitbringen",
-        "Den Antrag sofort abgeben – Bürgergeld gibt es rückwirkend ab dem Ersten des Antragsmonats, Unterlagen nachreichen",
+        "Den Antrag sofort abgeben – Grundsicherungsgeld gibt es rückwirkend ab dem Ersten des Antragsmonats, Unterlagen nachreichen",
         "Eine Eingangsbestätigung verlangen",
         "Innerhalb eines Monats Widerspruch gegen einen Bescheid einlegen",
         "Einen Vorschuss verlangen, wenn Sie kein Geld mehr haben"
@@ -308,7 +308,7 @@
       "id": "sozialamt",
       "name": "Sozialamt",
       "does": "Zahlt Grundsicherung im Alter und bei Erwerbsminderung, Hilfe zum Lebensunterhalt und Hilfe zur Pflege. Übernimmt Bestattungskosten, wenn niemand sie zahlen kann.",
-      "doesNot": "Kein Bürgergeld für Menschen, die arbeiten können – das ist das Jobcenter. Kein Wohngeld – das ist die Wohngeldstelle.",
+      "doesNot": "Kein Grundsicherungsgeld für Menschen, die arbeiten können – das ist das Jobcenter. Kein Wohngeld – das ist die Wohngeldstelle.",
       "handles": [],
       "appointmentNeeded": false,
       "bring": [
@@ -353,7 +353,7 @@
       "id": "wohngeldstelle",
       "name": "Wohngeldstelle",
       "does": "Zahlt Wohngeld als Zuschuss zur Miete oder zu den Kosten des eigenen Hauses, wenn das Einkommen niedrig ist. Gehört zur Stadt oder zum Landkreis.",
-      "doesNot": "Kein Wohngeld, wenn Sie Bürgergeld oder Grundsicherung bekommen – dort ist die Miete schon enthalten. Kein Bürgergeld – das ist das Jobcenter.",
+      "doesNot": "Kein Wohngeld, wenn Sie Grundsicherungsgeld oder Grundsicherung im Alter bekommen – dort ist die Miete schon enthalten. Kein Grundsicherungsgeld – das ist das Jobcenter.",
       "handles": [],
       "appointmentNeeded": false,
       "bring": [

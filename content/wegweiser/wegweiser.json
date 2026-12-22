@@ -45,8 +45,8 @@
     },
     {
       "id": "bg_ha",
-      "name": "Bürgergeld – Erstantrag",
-      "what": "Sichert den Lebensunterhalt und die Miete, wenn Einkommen und Vermögen nicht reichen.",
+      "name": "Grundsicherungsgeld – Erstantrag",
+      "what": "Früher Bürgergeld. Sichert den Lebensunterhalt und die Miete, wenn Einkommen und Vermögen nicht reichen.",
       "authorityId": "jobcenter",
       "apply": "app",
       "formId": "BUERGERGELD_HA",
@@ -61,8 +61,8 @@
     },
     {
       "id": "bg_wba",
-      "name": "Bürgergeld – Weiterbewilligung",
-      "what": "Damit die Zahlung nicht stoppt, wenn der Bewilligungszeitraum endet.",
+      "name": "Grundsicherungsgeld – Weiterbewilligung",
+      "what": "Früher Bürgergeld. Damit die Zahlung nicht stoppt, wenn der Bewilligungszeitraum endet.",
       "authorityId": "jobcenter",
       "apply": "app",
       "formId": "BUERGERGELD_WBA",
@@ -70,6 +70,19 @@
       "documents": [
         "BANK_STATEMENTS",
         "INCOME_PROOF"
+      ]
+    },
+    {
+      "id": "bg_vm",
+      "name": "Vermögen angeben (Anlage VM)",
+      "what": "Konten, Auto, Versicherungen und anderes Vermögen. Einmal für alle, die zusammen Grundsicherungsgeld bekommen.",
+      "authorityId": "jobcenter",
+      "apply": "app",
+      "formId": "BUERGERGELD_VM",
+      "deadline": "Zusammen mit dem Antrag abgeben. Seit 1. Juli 2026 auch bei der Weiterbewilligung nötig.",
+      "documents": [
+        "BANK_STATEMENTS",
+        "ASSET_PROOF"
       ]
     },
     {
@@ -99,7 +112,7 @@
     {
       "id": "wohngeld",
       "name": "Wohngeld",
-      "what": "Zuschuss zur Miete, wenn Sie kein Bürgergeld bekommen und die Miete zu viel vom Einkommen frisst.",
+      "what": "Zuschuss zur Miete, wenn Sie kein Grundsicherungsgeld bekommen und die Miete einen großen Teil Ihres Einkommens kostet.",
       "authorityId": "wohngeldstelle",
       "apply": "paper",
       "deadline": "Gilt ab dem Antragsmonat.",
@@ -203,7 +216,9 @@
         "elterngeld"
       ],
       "steps": [
-        "Kindergeld in der App ausfüllen und an die Familienkasse schicken",
+        "Kindergeld in der App ausfüllen",
+        "Für jedes Kind die „Anlage Kind“ ausfüllen – das Formular gibt es bei der Familienkasse",
+        "Beides an die Familienkasse schicken",
         "Elterngeld online beim Land beantragen – innerhalb von 3 Monaten",
         "Steuer-ID des Kindes abwarten, sie kommt automatisch per Post"
       ]
@@ -215,7 +230,9 @@
         "kiz"
       ],
       "steps": [
-        "Kindergeld in der App ausfüllen und an die Familienkasse schicken",
+        "Kindergeld in der App ausfüllen",
+        "Für jedes Kind die „Anlage Kind“ ausfüllen – das Formular gibt es bei der Familienkasse",
+        "Beides an die Familienkasse schicken",
         "Kinderzuschlag prüfen, wenn das Einkommen knapp ist"
       ]
     },
@@ -227,18 +244,22 @@
       ],
       "steps": [
         "Hauptantrag heute abgeben – fehlende Unterlagen nachreichen",
+        "Anlagen dazu ausfüllen: KDU für die Wohnung, VM für Vermögen, EK bei Einkommen",
+        "Partner oder Kinder im Haushalt? Die Anlagen WEP und KI bekommen Sie beim Jobcenter",
         "Eingangsbestätigung verlangen",
-        "Wenn Sie kein Bürgergeld bekommen: Wohngeld und Kinderzuschlag prüfen"
+        "Wenn Sie kein Grundsicherungsgeld bekommen: Wohngeld und Kinderzuschlag prüfen"
       ]
     },
     {
       "id": "bg_wba",
       "benefits": [
-        "bg_wba"
+        "bg_wba",
+        "bg_vm"
       ],
       "steps": [
         "Weiterbewilligungsantrag in der App ausfüllen",
-        "Beim Jobcenter abgeben, Eingangsbestätigung verlangen"
+        "Anlage VM (Vermögen) dazu ausfüllen – seit 1. Juli 2026 nötig",
+        "Beides beim Jobcenter abgeben, Eingangsbestätigung verlangen"
       ]
     },
     {
@@ -300,7 +321,7 @@
       ],
       "steps": [
         "Bei der Agentur für Arbeit melden – sie prüft, ob Arbeitslosengeld I möglich ist",
-        "Reicht es nicht, ergänzt das Jobcenter mit Bürgergeld"
+        "Reicht es nicht, ergänzt das Jobcenter mit Grundsicherungsgeld"
       ]
     },
     {
@@ -418,7 +439,7 @@
       "title": "Ich habe kein oder zu wenig Geld",
       "icon": "wallet",
       "root": {
-        "question": "Bekommen Sie schon Bürgergeld?",
+        "question": "Bekommen Sie schon Grundsicherungsgeld (früher Bürgergeld)?",
         "answers": [
           {
             "text": "Ja",
@@ -468,7 +489,7 @@
       "title": "Wohnen und Miete",
       "icon": "home",
       "root": {
-        "question": "Bekommen Sie Bürgergeld?",
+        "question": "Bekommen Sie Grundsicherungsgeld (früher Bürgergeld)?",
         "answers": [
           {
             "text": "Ja",
@@ -682,7 +703,9 @@
       "terms": [
         "bürgergeld",
         "buergergeld",
-        "hartz"
+        "hartz",
+        "grundsicherungsgeld",
+        "neue grundsicherung"
       ],
       "target": {
         "authority": "jobcenter"
@@ -787,6 +810,24 @@
       ],
       "target": {
         "situation": "neu"
+      }
+    },
+    {
+      "terms": [
+        "vermögen",
+        "anlage vm"
+      ],
+      "target": {
+        "benefit": "bg_vm"
+      }
+    },
+    {
+      "terms": [
+        "wba",
+        "weiterbewilligungsantrag"
+      ],
+      "target": {
+        "benefit": "bg_wba"
       }
     }
   ]

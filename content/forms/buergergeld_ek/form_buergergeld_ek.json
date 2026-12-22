@@ -66,8 +66,8 @@
           "hints": [
             23
           ],
-          "yes_option_id": "683R",
-          "no_option_id": "679R"
+          "yes_option_id": "0",
+          "no_option_id": "1"
         }
       ]
     },
@@ -163,8 +163,8 @@
           "name": "rbtnEinkommenFreiberuflich",
           "type": "yesno",
           "title": "21 – Übt die Person eine selbständige oder freiberufliche Tätigkeit aus?",
-          "yes_option_id": "376R",
-          "no_option_id": "372R"
+          "yes_option_id": "0",
+          "no_option_id": "1"
         },
         {
           "name": "rbtnAufwandEhrenamtlich",
@@ -173,8 +173,8 @@
           "hints": [
             24
           ],
-          "yes_option_id": "361R",
-          "no_option_id": "365R"
+          "yes_option_id": "0",
+          "no_option_id": "1"
         },
         {
           "name": "multi_einnahmen",
@@ -319,8 +319,8 @@
           "hints": [
             25
           ],
-          "yes_option_id": "576R",
-          "no_option_id": "572R"
+          "yes_option_id": "0",
+          "no_option_id": "1"
         },
         {
           "name": "txtfArbeitsstaetteStr",
@@ -415,8 +415,8 @@
           "name": "rbtnFahrkostenZuschuss",
           "type": "yesno",
           "title": "32 – Werden Zuschüsse zu den Fahrtkosten gezahlt?",
-          "yes_option_id": "550R",
-          "no_option_id": "546R",
+          "yes_option_id": "ja, fuegen Sie Nachweise bei, zum Beispiel Reisekostenabrechnungen",
+          "no_option_id": "nein",
           "show_when": {
             "field": "rbtnAusgabeFahrt",
             "value": "yes"
@@ -426,8 +426,8 @@
           "name": "rbtnAusgabe",
           "type": "yesno",
           "title": "33 – Gibt es weitere Ausgaben aus einem Arbeitsverhältnis, die nicht vom Arbeitgeber erstattet werden?",
-          "yes_option_id": "544R",
-          "no_option_id": "540R",
+          "yes_option_id": "ja, fuegen Sie Nachweise bei, zum Beispiel Kaufbelege für Arbeitsmittel",
+          "no_option_id": "nein",
           "show_when": {
             "field": "rbtnAusgabeFahrt",
             "value": "yes"
@@ -470,22 +470,22 @@
           "name": "rbtnKind",
           "type": "yesno",
           "title": "35 – Hat die Person mindestens ein Kind unter 18 Jahren, welches nicht bei der Person wohnt?",
-          "yes_option_id": "331R",
-          "no_option_id": "327R"
+          "yes_option_id": "0",
+          "no_option_id": "1"
         },
         {
           "name": "rbtnUnterhaltszahlung",
           "type": "yesno",
           "title": "36 – Zahlt die Person Unterhalt?",
-          "yes_option_id": "325R",
-          "no_option_id": "321R"
+          "yes_option_id": "0",
+          "no_option_id": "1"
         },
         {
           "name": "rbtnAusbildungsfoerderung",
           "type": "yesno",
           "title": "37 – Wird bei der Einnahme aus Ausbildungsförderung für ein Kind (BAB, Ausbildungsgeld, BAföG) Einkommen der Eltern berücksichtigt?",
-          "yes_option_id": "319R",
-          "no_option_id": "315R"
+          "yes_option_id": "0",
+          "no_option_id": "1"
         },
         {
           "name": "section_header_E_ek",

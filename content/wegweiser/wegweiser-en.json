@@ -45,8 +45,8 @@
     },
     {
       "id": "bg_ha",
-      "name": "Bürgergeld – first application",
-      "what": "Covers living costs and rent when income and assets are not enough.",
+      "name": "Grundsicherungsgeld – first application",
+      "what": "Formerly Bürgergeld. Covers living costs and rent when income and assets are not enough.",
       "authorityId": "jobcenter",
       "apply": "app",
       "formId": "BUERGERGELD_HA",
@@ -61,8 +61,8 @@
     },
     {
       "id": "bg_wba",
-      "name": "Bürgergeld – renewal",
-      "what": "So payments don't stop when the approval period ends.",
+      "name": "Grundsicherungsgeld – renewal",
+      "what": "Formerly Bürgergeld. So payments don't stop when the approval period ends.",
       "authorityId": "jobcenter",
       "apply": "app",
       "formId": "BUERGERGELD_WBA",
@@ -70,6 +70,19 @@
       "documents": [
         "BANK_STATEMENTS",
         "INCOME_PROOF"
+      ]
+    },
+    {
+      "id": "bg_vm",
+      "name": "Declare assets (Anlage VM)",
+      "what": "Accounts, car, insurance and other assets. Once for everyone who receives Grundsicherungsgeld together.",
+      "authorityId": "jobcenter",
+      "apply": "app",
+      "formId": "BUERGERGELD_VM",
+      "deadline": "Submit it together with the application. Since 1 July 2026 it is also required for renewals.",
+      "documents": [
+        "BANK_STATEMENTS",
+        "ASSET_PROOF"
       ]
     },
     {
@@ -99,7 +112,7 @@
     {
       "id": "wohngeld",
       "name": "Wohngeld (housing benefit)",
-      "what": "Rent subsidy if you are not on Bürgergeld and rent eats too much of your income.",
+      "what": "Rent subsidy if you do not receive Grundsicherungsgeld and rent takes a large part of your income.",
       "authorityId": "wohngeldstelle",
       "apply": "paper",
       "deadline": "Starts in the month of application.",
@@ -203,7 +216,9 @@
         "elterngeld"
       ],
       "steps": [
-        "Fill in Kindergeld in the app and send it to the Familienkasse",
+        "Fill in Kindergeld in the app",
+        "Fill in an “Anlage Kind” for each child – the form is available from the Familienkasse",
+        "Send both to the Familienkasse",
         "Apply for Elterngeld online with your state – within 3 months",
         "Wait for the child's tax ID, it arrives automatically by post"
       ]
@@ -215,7 +230,9 @@
         "kiz"
       ],
       "steps": [
-        "Fill in Kindergeld in the app and send it to the Familienkasse",
+        "Fill in Kindergeld in the app",
+        "Fill in an “Anlage Kind” for each child – the form is available from the Familienkasse",
+        "Send both to the Familienkasse",
         "Check Kinderzuschlag if your income is tight"
       ]
     },
@@ -227,18 +244,22 @@
       ],
       "steps": [
         "Submit the main application today – hand in missing documents later",
+        "Fill in the annexes too: KDU for housing, VM for assets, EK if you have income",
+        "Partner or children in your household? You get the annexes WEP and KI at the Jobcenter",
         "Ask for a receipt",
-        "If Bürgergeld is refused: check Wohngeld and Kinderzuschlag"
+        "If Grundsicherungsgeld is refused: check Wohngeld and Kinderzuschlag"
       ]
     },
     {
       "id": "bg_wba",
       "benefits": [
-        "bg_wba"
+        "bg_wba",
+        "bg_vm"
       ],
       "steps": [
         "Fill in the renewal in the app",
-        "Submit at the Jobcenter, ask for a receipt"
+        "Fill in Anlage VM (assets) as well – required since 1 July 2026",
+        "Submit both at the Jobcenter, ask for a receipt"
       ]
     },
     {
@@ -300,7 +321,7 @@
       ],
       "steps": [
         "Register at the Agentur für Arbeit – they check whether benefit I is possible",
-        "If it is not enough, the Jobcenter tops up with Bürgergeld"
+        "If it is not enough, the Jobcenter tops up with Grundsicherungsgeld"
       ]
     },
     {
@@ -418,7 +439,7 @@
       "title": "I have no or too little money",
       "icon": "wallet",
       "root": {
-        "question": "Are you already receiving Bürgergeld?",
+        "question": "Are you already receiving Grundsicherungsgeld (formerly Bürgergeld)?",
         "answers": [
           {
             "text": "Yes",
@@ -468,7 +489,7 @@
       "title": "Housing and rent",
       "icon": "home",
       "root": {
-        "question": "Are you receiving Bürgergeld?",
+        "question": "Are you receiving Grundsicherungsgeld (formerly Bürgergeld)?",
         "answers": [
           {
             "text": "Yes",
@@ -682,7 +703,9 @@
       "terms": [
         "citizen's allowance",
         "basic income",
-        "jobcenter"
+        "jobcenter",
+        "grundsicherungsgeld",
+        "bürgergeld"
       ],
       "target": {
         "authority": "jobcenter"
@@ -785,6 +808,24 @@
       ],
       "target": {
         "situation": "neu"
+      }
+    },
+    {
+      "terms": [
+        "assets",
+        "anlage vm"
+      ],
+      "target": {
+        "benefit": "bg_vm"
+      }
+    },
+    {
+      "terms": [
+        "wba",
+        "extend benefits"
+      ],
+      "target": {
+        "benefit": "bg_wba"
       }
     }
   ]

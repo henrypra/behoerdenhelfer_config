@@ -5,7 +5,7 @@
       "id": "agentur_fuer_arbeit",
       "name": "Employment Agency (Agentur für Arbeit)",
       "does": "Pays unemployment benefit I (Arbeitslosengeld I) and helps with job search, career advice and training. This is where you register as job-seeking and unemployed.",
-      "doesNot": "No Bürgergeld – that is the Jobcenter. No child benefit – that is the Familienkasse.",
+      "doesNot": "No Grundsicherungsgeld – that is the Jobcenter. No child benefit – that is the Familienkasse.",
       "handles": [],
       "hotline": "0800 4 5555 00",
       "portalUrl": "https://www.arbeitsagentur.de",
@@ -127,7 +127,7 @@
       "id": "familienkasse",
       "name": "Family Benefits Office (Familienkasse)",
       "does": "Pays child benefit (Kindergeld) and the child supplement (Kinderzuschlag). Part of the Federal Employment Agency.",
-      "doesNot": "No parental allowance – that is the Elterngeldstelle. No Bürgergeld – that is the Jobcenter.",
+      "doesNot": "No parental allowance – that is the Elterngeldstelle. No Grundsicherungsgeld – that is the Jobcenter.",
       "handles": [
         "KINDERGELD"
       ],
@@ -180,7 +180,7 @@
     {
       "id": "jobcenter",
       "name": "Jobcenter",
-      "does": "Pays Bürgergeld and covers rent and heating if your income is not enough. Supports you with job search and training.",
+      "does": "Pays Grundsicherungsgeld (basic income support, formerly Bürgergeld) and covers rent and heating if your income is not enough. Supports you with job search and training.",
       "doesNot": "No unemployment benefit I – that is the Agentur für Arbeit. No basic income support in old age – that is the Sozialamt.",
       "handles": [
         "BUERGERGELD_HA",
@@ -203,7 +203,7 @@
       ],
       "rights": [
         "Bring a companion or an interpreter",
-        "Submit the application immediately – Bürgergeld is paid from the first day of the application month, add documents later",
+        "Submit the application immediately – Grundsicherungsgeld is paid from the first day of the application month, add documents later",
         "Ask for a confirmation of receipt",
         "Object to a decision within one month",
         "Ask for an advance if you have run out of money"
@@ -308,7 +308,7 @@
       "id": "sozialamt",
       "name": "Social Welfare Office (Sozialamt)",
       "does": "Pays basic income support in old age and for reduced earning capacity, subsistence support and help with care costs. Covers funeral costs if nobody can pay them.",
-      "doesNot": "No Bürgergeld for people who are able to work – that is the Jobcenter. No housing benefit – that is the Wohngeldstelle.",
+      "doesNot": "No Grundsicherungsgeld for people who are able to work – that is the Jobcenter. No housing benefit – that is the Wohngeldstelle.",
       "handles": [],
       "appointmentNeeded": false,
       "bring": [
@@ -353,7 +353,7 @@
       "id": "wohngeldstelle",
       "name": "Housing Benefit Office (Wohngeldstelle)",
       "does": "Pays housing benefit (Wohngeld) as a subsidy towards rent or the costs of your own home if your income is low. Part of the city or district administration.",
-      "doesNot": "No housing benefit if you receive Bürgergeld or basic income support – rent is already included there. No Bürgergeld – that is the Jobcenter.",
+      "doesNot": "No housing benefit if you receive Grundsicherungsgeld or basic income support in old age – rent is already included there. No Grundsicherungsgeld – that is the Jobcenter.",
       "handles": [],
       "appointmentNeeded": false,
       "bring": [

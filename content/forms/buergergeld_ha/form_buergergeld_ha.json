@@ -261,7 +261,7 @@
         {
           "name": "radio_antrag_zeit",
           "type": "radio",
-          "title": "29 – Ab welchem Zeitpunkt möchten Sie Bürgergeld beantragen?",
+          "title": "29 – Ab welchem Zeitpunkt möchten Sie Grundsicherungsgeld (früher Bürgergeld) beantragen?",
           "children": [
             {
               "name": "chbxBUEGSofort",
@@ -583,7 +583,7 @@
         {
           "name": "rbtnBUEG",
           "type": "yesno",
-          "title": "51 – Haben Sie innerhalb der letzten drei Jahre bereits Bürgergeld/Sozialhilfe beantragt/bezogen?",
+          "title": "51 – Haben Sie innerhalb der letzten drei Jahre bereits Grundsicherungsgeld, Bürgergeld oder Sozialhilfe beantragt/bezogen?",
           "yes_option_id": "0",
           "no_option_id": "1"
         },
