@@ -1,10 +1,10 @@
 {
-  "date": "04/2026",
+  "date": "10/2026",
   "pdfAssetPath": "anlage_ek.pdf",
   "pages": [
     {
       "pageNumber": 1,
-      "title": "A. Personal details & B. Person of the benefit community & C. Income",
+      "title": "A. Personal details & B. Person of the Bedarfsgemeinschaft & C. Income",
       "fields": [
         {
           "name": "section_header_A_ek",
@@ -32,27 +32,27 @@
         {
           "name": "txtfBGNr",
           "type": "input",
-          "title": "4 – Benefit community number (if available)"
+          "title": "4 – Number of the Bedarfsgemeinschaft (if available)"
         },
         {
           "name": "section_header_B_ek",
           "type": "section_header",
-          "title": "B. Person of the benefit community"
+          "title": "B. Person of the Bedarfsgemeinschaft"
         },
         {
           "name": "txtfBGVorname",
           "type": "input",
-          "title": "5 – First name (person this annex is filled out for)"
+          "title": "5 – First name of the person this annex is for"
         },
         {
           "name": "txtfBGNachname",
           "type": "input",
-          "title": "6 – Last name (person this annex is filled out for)"
+          "title": "6 – Last name of the person"
         },
         {
           "name": "dateBGGebDatum",
           "type": "date",
-          "title": "7 – Date of birth (person of the benefit community)"
+          "title": "7 – Date of birth of the person"
         },
         {
           "name": "section_header_C_ek",
@@ -62,7 +62,7 @@
         {
           "name": "rbtnEinkommen",
           "type": "yesno",
-          "title": "8 – Does the person have income from employment?",
+          "title": "8 – Does the person have income from work (including side job, training, minijob or holiday job)?",
           "hints": [
             23
           ],
@@ -78,27 +78,47 @@
         {
           "name": "txtfAGName",
           "type": "input",
-          "title": "9 – Name of the employer"
+          "title": "9 – Name of the employer",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAGStr",
           "type": "input",
-          "title": "10 – Street (employer)"
+          "title": "10 – Street (employer)",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAGHausNr",
           "type": "input",
-          "title": "11 – House number (employer)"
+          "title": "11 – House number (employer)",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAGPlz",
           "type": "input",
-          "title": "12 – Postal code (employer)"
+          "title": "12 – Postal code (employer)",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAGOrt",
           "type": "input",
-          "title": "13 – City (employer)"
+          "title": "13 – City (employer)",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "multi_einkommenZahlzeit",
@@ -115,32 +135,56 @@
               "type": "option",
               "title": "In the following month"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAG2Name",
           "type": "input",
-          "title": "15 – Name of an additional employer"
+          "title": "15 – Name of an additional employer",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAG2Str",
           "type": "input",
-          "title": "16 – Street (additional employer)"
+          "title": "16 – Street (additional employer)",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAG2HausNr",
           "type": "input",
-          "title": "17 – House number (additional employer)"
+          "title": "17 – House number (additional employer)",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAG2Plz",
           "type": "input",
-          "title": "18 – Postal code (additional employer)"
+          "title": "18 – Postal code (additional employer)",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAG2Ort",
           "type": "input",
-          "title": "19 – City (additional employer)"
+          "title": "19 – City (additional employer)",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "multi_weitereEinkommenZahlzeit",
@@ -157,14 +201,20 @@
               "type": "option",
               "title": "In the following month"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "rbtnEinkommenFreiberuflich",
           "type": "yesno",
           "title": "21 – Does the person carry out a self-employed or freelance activity?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please also fill in Anlage EKS.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnAufwandEhrenamtlich",
@@ -277,12 +327,12 @@
             {
               "name": "chbxEinnahmeDigital",
               "type": "option",
-              "title": "Income from digital platforms"
+              "title": "Income from digital platforms (for example Instagram, YouTube, eBay)"
             },
             {
               "name": "chbxEinnahmeSonstige",
               "type": "option",
-              "title": "Other and/or irregular income"
+              "title": "Other or irregular income (for example care allowance, tips, interest, gifts)"
             },
             {
               "name": "chbxEinnahmeKeine",
@@ -293,9 +343,9 @@
           ]
         },
         {
-          "name": "txtfEinnahmeAndere",
+          "name": "txtfEinnahmeSonstige",
           "type": "input",
-          "title": "23 – Other income (description)",
+          "title": "23 – Other income (you do not need to enter Grundsicherungsgeld here)",
           "show_when": {
             "field": "chbxEinnahmeSonstige",
             "value": "true"
@@ -393,7 +443,7 @@
             {
               "name": "chbxArbeitsstaetteFahrtOeffis",
               "type": "option",
-              "title": "By public transport"
+              "title": "By public transport (please enclose proof, for example a ticket)"
             },
             {
               "name": "chbxArbeitsstaetteFahrtSonstiges",
@@ -407,37 +457,37 @@
           "type": "input",
           "title": "31 – Other means of transport (description)",
           "show_when": {
-            "field": "rbtnAusgabeFahrt",
-            "value": "yes"
+            "field": "chbxArbeitsstaetteFahrtSonstiges",
+            "value": "true"
           }
         },
         {
           "name": "rbtnFahrkostenZuschuss",
           "type": "yesno",
           "title": "32 – Are subsidies paid towards the travel costs?",
-          "yes_option_id": "ja, fuegen Sie Nachweise bei, zum Beispiel Reisekostenabrechnungen",
-          "no_option_id": "nein",
+          "yes_option_id": "0",
+          "no_option_id": "1",
           "show_when": {
             "field": "rbtnAusgabeFahrt",
             "value": "yes"
-          }
+          },
+          "yes_no_option_hint": "Please enclose proof, for example travel expense statements.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnAusgabe",
           "type": "yesno",
-          "title": "33 – Are there further expenses from an employment relationship that are not reimbursed by the employer?",
-          "yes_option_id": "ja, fuegen Sie Nachweise bei, zum Beispiel Kaufbelege für Arbeitsmittel",
-          "no_option_id": "nein",
-          "show_when": {
-            "field": "rbtnAusgabeFahrt",
-            "value": "yes"
-          }
+          "title": "33 – Are there other work expenses that the employer does not reimburse (for example work equipment)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose proof, for example receipts for work equipment.",
+          "yes_no_option_selected": "yes"
         }
       ]
     },
     {
       "pageNumber": 4,
-      "title": "D. (cont.) Insurance & E. Signature",
+      "title": "D. Insurance & maintenance",
       "fields": [
         {
           "name": "multi_versicherungen",
@@ -471,36 +521,27 @@
           "type": "yesno",
           "title": "35 – Does the person have at least one child under 18 who does not live with the person?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose proof, for example a birth certificate or maintenance order.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnUnterhaltszahlung",
           "type": "yesno",
           "title": "36 – Does the person pay maintenance?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose proof of the amount of maintenance due and of the payment.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnAusbildungsfoerderung",
           "type": "yesno",
           "title": "37 – For income from training support for a child (BAB, training allowance, BAföG), is the parents' income taken into account?",
           "yes_option_id": "0",
-          "no_option_id": "1"
-        },
-        {
-          "name": "section_header_E_ek",
-          "type": "section_header",
-          "title": "E. Signature"
-        },
-        {
-          "name": "dateUnterschriftPerson",
-          "type": "date",
-          "title": "38 – Date (signature of the applicant)"
-        },
-        {
-          "name": "dateUnterschriftBetreuer",
-          "type": "date",
-          "title": "40 – Date (signature of carer/guardian)"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose the decision letter or the calculation sheet.",
+          "yes_no_option_selected": "yes"
         }
       ]
     }

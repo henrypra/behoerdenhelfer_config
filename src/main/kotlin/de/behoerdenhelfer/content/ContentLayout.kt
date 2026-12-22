@@ -21,6 +21,9 @@ class ContentLayout(
     val authoritiesDir: Path = contentDir.resolve("authorities")
     val wegweiserDir: Path = contentDir.resolve("wegweiser")
 
+    /** Further languages: `<language>.json`, a map from the German text to its translation ([Translation]). */
+    val i18nDir: Path = contentDir.resolve("i18n")
+
     fun discoverForms(): List<FormBundle> =
         if (Files.isDirectory(formsDir)) {
             formsDir

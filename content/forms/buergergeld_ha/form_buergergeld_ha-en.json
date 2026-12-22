@@ -1,5 +1,5 @@
 {
-  "date": "04/2026",
+  "date": "10/2026",
   "pdfAssetPath": "anlage_ha.pdf",
   "pages": [
     {
@@ -58,22 +58,22 @@
             {
               "name": "chbxMaennlich",
               "type": "option",
-              "title": "male"
+              "title": "Male"
             },
             {
               "name": "chbxWeiblich",
               "type": "option",
-              "title": "female"
+              "title": "Female"
             },
             {
               "name": "chbxDivers",
               "type": "option",
-              "title": "diverse"
+              "title": "Diverse"
             },
             {
               "name": "chbxKeineAngabe",
               "type": "option",
-              "title": "not specified"
+              "title": "Not specified"
             }
           ]
         },
@@ -139,7 +139,7 @@
         {
           "name": "txtareaKontoGrund",
           "type": "input",
-          "title": "19 – If you cannot provide bank details, why you cannot open a basic account",
+          "title": "19 – If you cannot give a bank account: Why can’t you open a basic account?",
           "hints": [
             1
           ]
@@ -152,17 +152,17 @@
             {
               "name": "chbxRVNrVorhanden",
               "type": "option",
-              "title": "It exists and is:"
+              "title": "It exists"
             },
             {
               "name": "chbxRVNrKeine",
               "type": "option",
-              "title": "It does not exist."
+              "title": "It does not exist"
             },
             {
               "name": "chbxRVNrBeantragt",
               "type": "option",
-              "title": "It has been applied for."
+              "title": "It has been applied for"
             }
           ],
           "hints": [
@@ -191,7 +191,9 @@
           "type": "yesno",
           "title": "22 – Do you have a legally appointed carer, authorised representative or guardian?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose the certificate of appointment, the power of attorney or the custodian’s ID.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_header_B_ha",
@@ -203,7 +205,9 @@
           "type": "yesno",
           "title": "23 – Do you have a valid residence permit?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose a copy of the residence permit.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnAsylbLG",
@@ -213,7 +217,9 @@
           "no_option_id": "1",
           "hints": [
             9
-          ]
+          ],
+          "yes_no_option_hint": "Please enclose proof of the residence status and the decision letter.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "dateAsylbLG",
@@ -237,7 +243,9 @@
           "no_option_id": "1",
           "hints": [
             3
-          ]
+          ],
+          "yes_no_option_hint": "Please enclose the declaration of commitment or other proof.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "txtfNatIDNr",
@@ -261,17 +269,17 @@
         {
           "name": "radio_antrag_zeit",
           "type": "radio",
-          "title": "29 – From which date would you like to apply for Grundsicherungsgeld (formerly Bürgergeld)?",
+          "title": "29 – From when would you like to apply for Grundsicherungsgeld (formerly Bürgergeld)?",
           "children": [
             {
               "name": "chbxBUEGSofort",
               "type": "option",
-              "title": "immediately"
+              "title": "Immediately"
             },
             {
               "name": "chbxBUEGSpaeter",
               "type": "option",
-              "title": "from a later date"
+              "title": "From a later date"
             }
           ],
           "hints": [
@@ -305,49 +313,49 @@
             {
               "name": "chbxFamStandLedig",
               "type": "option",
-              "title": "single"
+              "title": "Single"
             },
             {
               "name": "chbxFamStandVerheiratet",
               "type": "option",
-              "title": "married"
+              "title": "Married"
             },
             {
               "name": "chbxFamStandVerwitwet",
               "type": "option",
-              "title": "widowed"
+              "title": "Widowed"
             },
             {
               "name": "chbxFamStandEingetragen",
               "type": "option",
-              "title": "registered civil partnership"
+              "title": "Registered civil partnership"
             },
             {
               "name": "chbxFamStandGetrennt",
               "type": "option",
-              "title": "permanently separated"
+              "title": "Permanently separated (please also fill in Anlage UH1)"
             },
             {
               "name": "chbxFamStandGeschieden",
               "type": "option",
-              "title": "divorced"
+              "title": "Divorced (please also fill in Anlage UH1)"
             },
             {
               "name": "chbxFamStandAufgehoben",
               "type": "option",
-              "title": "dissolved civil partnership"
+              "title": "Dissolved civil partnership (please also fill in Anlage UH1)"
             }
           ]
         },
         {
           "name": "dateGetrennt",
           "type": "date",
-          "title": "33 – Since when permanently separated/divorced/dissolved?"
+          "title": "33 – Separated, divorced or dissolved since when? (if applicable)"
         },
         {
           "name": "rtbnErwerbsfaehig",
           "type": "yesno",
-          "title": "34 – Are you able to work?",
+          "title": "34 – Are you healthy enough to work at least three hours a day (able to work)?",
           "yes_option_id": "0",
           "no_option_id": "1",
           "hints": [
@@ -369,7 +377,9 @@
           "no_option_id": "1",
           "hints": [
             11
-          ]
+          ],
+          "yes_no_option_hint": "If you are not married, please also fill in Anlage UH2.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "dateEntbindung",
@@ -383,12 +393,14 @@
         {
           "name": "rbtnElternAusserhalb",
           "type": "yesno",
-          "title": "38 – Are you under 25 and does at least one parent live outside the benefit community?",
+          "title": "38 – Are you under 25 and does at least one parent live outside the Bedarfsgemeinschaft?",
           "yes_option_id": "0",
           "no_option_id": "1",
           "hints": [
             8
-          ]
+          ],
+          "yes_no_option_hint": "Please also fill in Anlage UH3.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnSchueler",
@@ -398,7 +410,9 @@
           "no_option_id": "1",
           "hints": [
             6
-          ]
+          ],
+          "yes_no_option_hint": "Please enclose proof.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnKostenBuecher",
@@ -408,7 +422,13 @@
           "no_option_id": "1",
           "hints": [
             7
-          ]
+          ],
+          "yes_no_option_hint": "Please enclose proof.",
+          "yes_no_option_selected": "yes",
+          "show_when": {
+            "field": "rbtnSchueler",
+            "value": "yes"
+          }
         }
       ]
     },
@@ -424,7 +444,11 @@
           "no_option_id": "1",
           "hints": [
             6
-          ]
+          ],
+          "show_when": {
+            "field": "rbtnSchueler",
+            "value": "yes"
+          }
         },
         {
           "name": "rbtnLeistungAndere",
@@ -506,7 +530,9 @@
           "no_option_id": "1",
           "hints": [
             12
-          ]
+          ],
+          "yes_no_option_hint": "Please also fill in Anlage MEB.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnBehinderung",
@@ -518,24 +544,32 @@
         {
           "name": "rbtnLeistungTeilhabe",
           "type": "yesno",
-          "title": "46 – Do you receive benefits for participation in working life (§ 49 SGB IX) or similar?",
+          "title": "46 – Do you receive benefits for participation in working life (§ 49 SGB IX), other help to get a suitable job or integration assistance (§ 112 SGB IX)?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose the decision letter.",
+          "yes_no_option_selected": "yes",
+          "show_when": {
+            "field": "rbtnBehinderung",
+            "value": "yes"
+          }
         },
         {
           "name": "rbtnBB",
           "type": "yesno",
-          "title": "47 – Do you have an unavoidable special need?",
+          "title": "47 – Do you have an unavoidable special need (for example costs for contact visits with separated parents)?",
           "yes_option_id": "0",
           "no_option_id": "1",
           "hints": [
             13
-          ]
+          ],
+          "yes_no_option_hint": "Please also fill in Anlage BB.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnStationaer",
           "type": "yesno",
-          "title": "48 – Are you (soon) in a residential institution?",
+          "title": "48 – Are you in a residential facility now or soon (for example hospital, care home, prison)?",
           "yes_option_id": "0",
           "no_option_id": "1",
           "hints": [
@@ -554,7 +588,7 @@
         {
           "name": "dateStationaerVon",
           "type": "date",
-          "title": "50 – Duration of stay from",
+          "title": "50 – Stay from",
           "show_when": {
             "field": "rbtnStationaer",
             "value": "yes"
@@ -563,7 +597,7 @@
         {
           "name": "dateStationaerBis",
           "type": "date",
-          "title": "50 – Duration of stay to",
+          "title": "50 – Stay until",
           "show_when": {
             "field": "rbtnStationaer",
             "value": "yes"
@@ -583,7 +617,7 @@
         {
           "name": "rbtnBUEG",
           "type": "yesno",
-          "title": "51 – Have you already applied for/received Grundsicherungsgeld, Bürgergeld or social assistance within the last three years?",
+          "title": "51 – In the last three years, have you applied for or received Grundsicherungsgeld, Bürgergeld or social assistance?",
           "yes_option_id": "0",
           "no_option_id": "1"
         },
@@ -705,12 +739,16 @@
         {
           "name": "rbtnLohnanspruch",
           "type": "yesno",
-          "title": "61 – Do you have outstanding wage claims?",
+          "title": "61 – Does a (former) employer still owe you wages?",
           "yes_option_id": "0",
           "no_option_id": "1",
           "hints": [
             10
-          ]
+          ],
+          "show_when": {
+            "field": "rbtnAngestellt",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAGName",
@@ -767,7 +805,7 @@
         {
           "name": "rbtnEntgeltersatz",
           "type": "yesno",
-          "title": "68 – Did you receive wage replacement benefits?",
+          "title": "68 – Did you receive wage replacement benefits (for example sickness benefit, unemployment benefit, parental allowance)?",
           "yes_option_id": "0",
           "no_option_id": "1"
         },
@@ -821,24 +859,28 @@
         {
           "name": "txtareaLebensunterhalt",
           "type": "input",
-          "title": "73 – How did you support yourself? (if none of the above applies)"
+          "title": "73 – If none of this applies: What did you live on in the last 5 years? (for example help from relatives, savings, inheritance)"
         },
         {
           "name": "rbtnAnspruchDritte",
           "type": "yesno",
-          "title": "74 – Do you have a claim against third parties?",
+          "title": "74 – Do you have a claim against third parties (for example compensation, inheritance)?",
           "yes_option_id": "0",
           "no_option_id": "1",
           "hints": [
             10
-          ]
+          ],
+          "yes_no_option_hint": "Please enclose proof of the claim.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnSchadenDritte",
           "type": "yesno",
-          "title": "75 – Did you suffer an accident or health damage caused by a third party?",
+          "title": "75 – Have you ever had an accident or suffered harm to health caused by someone else?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please also fill in Anlage UF.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_header_F_ha",
@@ -865,7 +907,9 @@
           "type": "yesno",
           "title": "78 – Are you privately insured, voluntarily insured under the statutory scheme, or uninsured?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please also fill in Anlage SV.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_header_G_ha",
@@ -892,41 +936,47 @@
             {
               "name": "chbxWohnenEhegatte",
               "type": "option",
-              "title": "Spouse/registered civil partner/partner (marriage-like community)"
+              "title": "Spouse, registered civil partner or partner (fill in Anlage WEP)"
             },
             {
               "name": "chbxWohnenKind",
               "type": "option",
-              "title": "Unmarried children aged 15 to 24"
+              "title": "Unmarried children aged 15 to 24 (fill in Anlage WEP for each child)"
             },
             {
               "name": "chbxWohnenKindU15",
               "type": "option",
-              "title": "Children under 15"
+              "title": "Children under 15 (fill in Anlage KI for each child)"
             },
             {
               "name": "chbxWohnenEltern",
               "type": "option",
-              "title": "Parents or one parent"
+              "title": "Parents or one parent (you are under 25: Anlage WEP; you are 25 or older: Anlage HG)"
             },
             {
               "name": "chbxWohnenVerwandte",
               "type": "option",
-              "title": "Other relatives or in-laws"
+              "title": "Other relatives or in-laws, for example grandparents, siblings over 25, aunts, uncles (fill in Anlage HG for each person)"
             },
             {
               "name": "chbxWohnenSonstige",
               "type": "option",
-              "title": "Other persons"
+              "title": "Other people, for example in a shared flat"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "rbtnWohnsituation",
+            "value": "no"
+          }
         },
         {
           "name": "rbtnBedarfUnterkunft",
           "type": "yesno",
-          "title": "81 – Do you have needs for accommodation and heating?",
+          "title": "81 – Do you have costs for housing and heating?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please also fill in Anlage KDU.",
+          "yes_no_option_selected": "yes"
         }
       ]
     }

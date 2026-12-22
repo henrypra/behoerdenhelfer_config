@@ -129,7 +129,8 @@
       "does": "Zahlt Kindergeld und Kinderzuschlag. Gehört zur Bundesagentur für Arbeit.",
       "doesNot": "Kein Elterngeld – das ist die Elterngeldstelle. Kein Grundsicherungsgeld – das ist das Jobcenter.",
       "handles": [
-        "KINDERGELD"
+        "KINDERGELD",
+        "KINDERGELD_ANLAGE_KIND"
       ],
       "hotline": "0800 4 5555 30",
       "portalUrl": "https://www.arbeitsagentur.de/familie-und-kinder",
@@ -187,7 +188,9 @@
         "BUERGERGELD_KDU",
         "BUERGERGELD_WBA",
         "BUERGERGELD_EK",
-        "BUERGERGELD_VM"
+        "BUERGERGELD_VM",
+        "BUERGERGELD_WEP",
+        "BUERGERGELD_KI"
       ],
       "hotline": "0800 4 5555 00",
       "portalUrl": "https://www.jobcenter.digital",

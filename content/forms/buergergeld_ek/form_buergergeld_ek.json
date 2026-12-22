@@ -1,5 +1,5 @@
 {
-  "date": "04/2026",
+  "date": "10/2026",
   "pdfAssetPath": "anlage_ek.pdf",
   "pages": [
     {
@@ -42,17 +42,17 @@
         {
           "name": "txtfBGVorname",
           "type": "input",
-          "title": "5 – Vorname (Person, für die diese Anlage ausgefüllt wird)"
+          "title": "5 – Vorname der Person, für die Sie diese Anlage ausfüllen"
         },
         {
           "name": "txtfBGNachname",
           "type": "input",
-          "title": "6 – Nachname (Person, für die diese Anlage ausgefüllt wird)"
+          "title": "6 – Nachname der Person"
         },
         {
           "name": "dateBGGebDatum",
           "type": "date",
-          "title": "7 – Geburtsdatum (Person der BG)"
+          "title": "7 – Geburtsdatum der Person"
         },
         {
           "name": "section_header_C_ek",
@@ -62,7 +62,7 @@
         {
           "name": "rbtnEinkommen",
           "type": "yesno",
-          "title": "8 – Hat die Person Einkommen aus Erwerbstätigkeit?",
+          "title": "8 – Hat die Person Einkommen aus Arbeit (auch Nebenjob, Ausbildung, Minijob oder Ferienjob)?",
           "hints": [
             23
           ],
@@ -78,27 +78,47 @@
         {
           "name": "txtfAGName",
           "type": "input",
-          "title": "9 – Name der Arbeitgeberin/des Arbeitgebers"
+          "title": "9 – Name der Arbeitgeberin/des Arbeitgebers",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAGStr",
           "type": "input",
-          "title": "10 – Straße (Arbeitgeber)"
+          "title": "10 – Straße (Arbeitgeber)",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAGHausNr",
           "type": "input",
-          "title": "11 – Hausnummer (Arbeitgeber)"
+          "title": "11 – Hausnummer (Arbeitgeber)",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAGPlz",
           "type": "input",
-          "title": "12 – Postleitzahl (Arbeitgeber)"
+          "title": "12 – Postleitzahl (Arbeitgeber)",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAGOrt",
           "type": "input",
-          "title": "13 – Ort (Arbeitgeber)"
+          "title": "13 – Ort (Arbeitgeber)",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "multi_einkommenZahlzeit",
@@ -115,32 +135,56 @@
               "type": "option",
               "title": "Im Folgemonat"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAG2Name",
           "type": "input",
-          "title": "15 – Name einer weiteren Arbeitgeberin/eines weiteren Arbeitgebers"
+          "title": "15 – Name einer weiteren Arbeitgeberin/eines weiteren Arbeitgebers",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAG2Str",
           "type": "input",
-          "title": "16 – Straße (weitere Arbeitgeberin)"
+          "title": "16 – Straße (weitere Arbeitgeberin)",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAG2HausNr",
           "type": "input",
-          "title": "17 – Hausnummer (weitere Arbeitgeberin)"
+          "title": "17 – Hausnummer (weitere Arbeitgeberin)",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAG2Plz",
           "type": "input",
-          "title": "18 – Postleitzahl (weitere Arbeitgeberin)"
+          "title": "18 – Postleitzahl (weitere Arbeitgeberin)",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAG2Ort",
           "type": "input",
-          "title": "19 – Ort (weitere Arbeitgeberin)"
+          "title": "19 – Ort (weitere Arbeitgeberin)",
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "multi_weitereEinkommenZahlzeit",
@@ -157,14 +201,20 @@
               "type": "option",
               "title": "Im Folgemonat"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "rbtnEinkommen",
+            "value": "yes"
+          }
         },
         {
           "name": "rbtnEinkommenFreiberuflich",
           "type": "yesno",
           "title": "21 – Übt die Person eine selbständige oder freiberufliche Tätigkeit aus?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage EKS aus.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnAufwandEhrenamtlich",
@@ -277,12 +327,12 @@
             {
               "name": "chbxEinnahmeDigital",
               "type": "option",
-              "title": "Einnahmen aus digitalen Plattformen"
+              "title": "Einnahmen aus digitalen Plattformen (zum Beispiel Instagram, YouTube, eBay)"
             },
             {
               "name": "chbxEinnahmeSonstige",
               "type": "option",
-              "title": "Sonstige und/oder unregelmäßige Einnahmen"
+              "title": "Sonstige oder unregelmäßige Einnahmen (zum Beispiel Pflegegeld, Trinkgeld, Zinsen, Schenkungen)"
             },
             {
               "name": "chbxEinnahmeKeine",
@@ -293,9 +343,9 @@
           ]
         },
         {
-          "name": "txtfEinnahmeAndere",
+          "name": "txtfEinnahmeSonstige",
           "type": "input",
-          "title": "23 – Sonstige Einnahmen (Beschreibung)",
+          "title": "23 – Sonstige Einnahmen (Grundsicherungsgeld brauchen Sie hier nicht einzutragen)",
           "show_when": {
             "field": "chbxEinnahmeSonstige",
             "value": "true"
@@ -393,7 +443,7 @@
             {
               "name": "chbxArbeitsstaetteFahrtOeffis",
               "type": "option",
-              "title": "Mit öffentlichen Verkehrsmitteln"
+              "title": "Mit öffentlichen Verkehrsmitteln (bitte Nachweis beilegen, zum Beispiel Fahrschein)"
             },
             {
               "name": "chbxArbeitsstaetteFahrtSonstiges",
@@ -407,37 +457,37 @@
           "type": "input",
           "title": "31 – Sonstiges Fahrtmittel (Beschreibung)",
           "show_when": {
-            "field": "rbtnAusgabeFahrt",
-            "value": "yes"
+            "field": "chbxArbeitsstaetteFahrtSonstiges",
+            "value": "true"
           }
         },
         {
           "name": "rbtnFahrkostenZuschuss",
           "type": "yesno",
           "title": "32 – Werden Zuschüsse zu den Fahrtkosten gezahlt?",
-          "yes_option_id": "ja, fuegen Sie Nachweise bei, zum Beispiel Reisekostenabrechnungen",
-          "no_option_id": "nein",
+          "yes_option_id": "0",
+          "no_option_id": "1",
           "show_when": {
             "field": "rbtnAusgabeFahrt",
             "value": "yes"
-          }
+          },
+          "yes_no_option_hint": "Bitte legen Sie Nachweise bei, zum Beispiel Reisekostenabrechnungen.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnAusgabe",
           "type": "yesno",
-          "title": "33 – Gibt es weitere Ausgaben aus einem Arbeitsverhältnis, die nicht vom Arbeitgeber erstattet werden?",
-          "yes_option_id": "ja, fuegen Sie Nachweise bei, zum Beispiel Kaufbelege für Arbeitsmittel",
-          "no_option_id": "nein",
-          "show_when": {
-            "field": "rbtnAusgabeFahrt",
-            "value": "yes"
-          }
+          "title": "33 – Gibt es weitere Ausgaben für die Arbeit, die der Arbeitgeber nicht erstattet (zum Beispiel Arbeitsmittel)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie Nachweise bei, zum Beispiel Kaufbelege für Arbeitsmittel.",
+          "yes_no_option_selected": "yes"
         }
       ]
     },
     {
       "pageNumber": 4,
-      "title": "D. (Forts.) Versicherungen & E. Unterschrift",
+      "title": "D. Versicherungen & Unterhalt",
       "fields": [
         {
           "name": "multi_versicherungen",
@@ -471,36 +521,27 @@
           "type": "yesno",
           "title": "35 – Hat die Person mindestens ein Kind unter 18 Jahren, welches nicht bei der Person wohnt?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie einen Nachweis bei, zum Beispiel Geburtsurkunde oder Unterhaltstitel.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnUnterhaltszahlung",
           "type": "yesno",
           "title": "36 – Zahlt die Person Unterhalt?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie Nachweise über die Höhe der Unterhaltspflicht und über die Zahlung bei.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnAusbildungsfoerderung",
           "type": "yesno",
           "title": "37 – Wird bei der Einnahme aus Ausbildungsförderung für ein Kind (BAB, Ausbildungsgeld, BAföG) Einkommen der Eltern berücksichtigt?",
           "yes_option_id": "0",
-          "no_option_id": "1"
-        },
-        {
-          "name": "section_header_E_ek",
-          "type": "section_header",
-          "title": "E. Unterschrift"
-        },
-        {
-          "name": "dateUnterschriftPerson",
-          "type": "date",
-          "title": "38 – Datum (Unterschrift antragstellende Person)"
-        },
-        {
-          "name": "dateUnterschriftBetreuer",
-          "type": "date",
-          "title": "40 – Datum (Unterschrift Betreuerin/Betreuer/Vormund)"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie den Bescheid oder den Berechnungsbogen bei.",
+          "yes_no_option_selected": "yes"
         }
       ]
     }

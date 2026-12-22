@@ -31,9 +31,11 @@ data class Manifest(
 ) {
     /** Every published file the manifest references, for path uniqueness and immutability checks. */
     fun fileEntries(): List<FileEntry> =
-        forms.flatMap { listOf(it.jsonDe, it.jsonEn, it.pdf) } +
-            hints.flatMap { listOf(it.jsonDe, it.jsonEn) } +
-            listOfNotNull(authorities, wegweiser).flatMap { listOf(it.jsonDe, it.jsonEn) }
+        forms.flatMap { listOf(it.jsonDe, it.jsonEn, it.pdf) + it.translations.files() } +
+            hints.flatMap { listOf(it.jsonDe, it.jsonEn) + it.translations.files() } +
+            listOfNotNull(authorities, wegweiser).flatMap { listOf(it.jsonDe, it.jsonEn) + it.translations.files() }
+
+    private fun Map<String, FileEntry>?.files(): List<FileEntry> = this?.values?.toList().orEmpty()
 }
 
 @Serializable
@@ -44,6 +46,11 @@ data class ManifestFormEntry(
     val jsonDe: FileEntry,
     val jsonEn: FileEntry,
     val pdf: FileEntry,
+    /**
+     * Further languages by language code. Omitted when there are none, and ignored by clients
+     * that only know German and English.
+     */
+    val translations: Map<String, FileEntry>? = null,
 )
 
 @Serializable
@@ -53,6 +60,7 @@ data class ManifestHintsEntry(
     val minContentSchema: Int,
     val jsonDe: FileEntry,
     val jsonEn: FileEntry,
+    val translations: Map<String, FileEntry>? = null,
 )
 
 /** A singular de + en JSON bundle without an id of its own (`authorities`, `wegweiser`). */
@@ -62,6 +70,7 @@ data class ManifestBundleEntry(
     val minContentSchema: Int,
     val jsonDe: FileEntry,
     val jsonEn: FileEntry,
+    val translations: Map<String, FileEntry>? = null,
 )
 
 @Serializable

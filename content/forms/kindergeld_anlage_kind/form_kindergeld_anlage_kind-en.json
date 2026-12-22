@@ -1,0 +1,1094 @@
+{
+  "date": "09/2025",
+  "pdfAssetPath": "kg1_anlage_kind.pdf",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "1. Details of the child",
+      "fields": [
+        {
+          "name": "section_header_kopf_ank",
+          "type": "section_header",
+          "title": "For the Kindergeld application"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Kopfzeile[0].Kopfangaben[0].Name_Vorname_KGB[0]",
+          "type": "input",
+          "title": "Last name and first name of the applicant"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Kopfzeile[0].Kopfangaben[0].KG-Nr[0]",
+          "type": "input",
+          "title": "Kindergeld number (if available)"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Kopfzeile[0].Überschrift[0].zum-Antrag-vom[0]",
+          "type": "date",
+          "title": "Date of the Kindergeld application"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Kopfzeile[0].Überschrift[0].lfd-Nr[0]",
+          "type": "input",
+          "title": "Number of this annex (1 for the first child, 2 for the second …)",
+          "input_type": "number"
+        },
+        {
+          "name": "section_header_1_ank",
+          "type": "section_header",
+          "title": "1. Details of the child"
+        },
+        {
+          "name": "group_steuer_id_kind",
+          "type": "input_row",
+          "title": "Tax identification number of the child (mandatory if assigned)",
+          "input_type": "number",
+          "segment_lengths": [
+            2,
+            3,
+            3,
+            3
+          ],
+          "children": [
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-1[0].Steuer-ID[0].Steuer-ID-1[0]",
+              "type": "input",
+              "title": "Part 1",
+              "input_type": "number"
+            },
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-1[0].Steuer-ID[0].Steuer-ID-2[0]",
+              "type": "input",
+              "title": "Part 2",
+              "input_type": "number"
+            },
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-1[0].Steuer-ID[0].Steuer-ID-3[0]",
+              "type": "input",
+              "title": "Part 3",
+              "input_type": "number"
+            },
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-1[0].Steuer-ID[0].Steuer-ID-4[0]",
+              "type": "input",
+              "title": "Part 4",
+              "input_type": "number"
+            }
+          ]
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-2[0].Familienname-Kind[0]",
+          "type": "input",
+          "title": "Last name of the child"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-3[0].Vorname-Kind[0]",
+          "type": "input",
+          "title": "First name of the child"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-2[0].Titel[0]",
+          "type": "input",
+          "title": "Title (if any)"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-3[0].Geburtsname-Kind[0]",
+          "type": "input",
+          "title": "Birth name of the child (if different)"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Geburtsdatum[0]",
+          "type": "date",
+          "title": "Date of birth of the child"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Geburtsort-Kind[0]",
+          "type": "input",
+          "title": "Place of birth"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Geschlecht[0]",
+          "type": "input",
+          "title": "Gender"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Staatsangehörigkeit[0]",
+          "type": "input",
+          "title": "Nationality"
+        },
+        {
+          "name": "ui_rbtnAnschriftAbweichend",
+          "type": "yesno",
+          "title": "Does the child live at a different address than you?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Frage-1[0].Anschrift-Kind[0]",
+          "type": "input",
+          "title": "Address of the child (street, house number, postal code, city, country)",
+          "show_when": {
+            "field": "ui_rbtnAnschriftAbweichend",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Frage-1[0].Grund-abw-Anschrift[0]",
+          "type": "input",
+          "title": "Reason for the different address (for example with grandparents, in foster care, for school or training)",
+          "show_when": {
+            "field": "ui_rbtnAnschriftAbweichend",
+            "value": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "2. Relationship to the child",
+      "fields": [
+        {
+          "name": "section_header_2_ank",
+          "type": "section_header",
+          "title": "2. Relationship to the child"
+        },
+        {
+          "name": "radio_verhaeltnis_antragsteller",
+          "type": "radio",
+          "title": "For you (the applicant) the child is a",
+          "children": [
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile1[0].Zelle2[0]",
+              "type": "option",
+              "title": "Biological child"
+            },
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile1[0].Zelle3[0]",
+              "type": "option",
+              "title": "Adopted child (enclose the adoption order if applicable)"
+            },
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile1[0].Zelle4[0]",
+              "type": "option",
+              "title": "Foster child"
+            },
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile1[0].Zelle5[0]",
+              "type": "option",
+              "title": "Stepchild"
+            },
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile1[0].Zelle6[0]",
+              "type": "option",
+              "title": "Grandchild"
+            }
+          ]
+        },
+        {
+          "name": "radio_verhaeltnis_partner",
+          "type": "radio",
+          "title": "For your spouse or registered civil partner the child is a (if applicable)",
+          "children": [
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile2[0].Zelle2[0]",
+              "type": "option",
+              "title": "Biological child"
+            },
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile2[0].Zelle3[0]",
+              "type": "option",
+              "title": "Adopted child (enclose the adoption order if applicable)"
+            },
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile2[0].Zelle4[0]",
+              "type": "option",
+              "title": "Foster child"
+            },
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile2[0].Zelle5[0]",
+              "type": "option",
+              "title": "Stepchild"
+            },
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile2[0].Zelle6[0]",
+              "type": "option",
+              "title": "Grandchild"
+            }
+          ]
+        },
+        {
+          "name": "radio_verhaeltnis_andere",
+          "type": "radio",
+          "title": "For another person the child is a (for example for the other parent)",
+          "children": [
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile4[0].Zelle2[0]",
+              "type": "option",
+              "title": "Biological child"
+            },
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile4[0].Zelle3[0]",
+              "type": "option",
+              "title": "Adopted child (enclose the adoption order if applicable)"
+            },
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile4[0].Zelle4[0]",
+              "type": "option",
+              "title": "Foster child"
+            },
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile4[0].Zelle5[0]",
+              "type": "option",
+              "title": "Stepchild"
+            },
+            {
+              "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile4[0].Zelle6[0]",
+              "type": "option",
+              "title": "Grandchild"
+            }
+          ]
+        },
+        {
+          "name": "section_header_2b_ank",
+          "type": "section_header",
+          "title": "Details of the other person (for example the other parent)"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Name-and-Person[0]",
+          "type": "input",
+          "title": "Last name of the other person"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Vorname-and-Person[0]",
+          "type": "input",
+          "title": "First name of the other person"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Geburtsdatum-and-Person[0]",
+          "type": "date",
+          "title": "Date of birth of the other person"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Anschrift-and-Person[0]",
+          "type": "input",
+          "title": "Last known address (street, house number, postal code, city, country)"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Staatsangeh-and-Person[0]",
+          "type": "input",
+          "title": "Nationality of the other person"
+        },
+        {
+          "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Zusatzang-and-Peson[0]",
+          "type": "input",
+          "title": "Additional details (for example deceased, paternity not established, unknown)"
+        }
+      ]
+    },
+    {
+      "pageNumber": 3,
+      "title": "3. Child aged 18 or over",
+      "fields": [
+        {
+          "name": "section_header_3_ank",
+          "type": "section_header",
+          "title": "3. Details for a child aged 18 or over"
+        },
+        {
+          "name": "ui_rbtnVolljaehrig",
+          "type": "yesno",
+          "title": "Is the child 18 or older, or about to turn 18?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "radio_nachweise_ank",
+          "type": "radio",
+          "title": "Proof for these details",
+          "show_when": {
+            "field": "ui_rbtnVolljaehrig",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "topmostSubform[0].Page2[0].Nachweise-zu-3[0].beigefügt[0]",
+              "type": "option",
+              "title": "is enclosed"
+            },
+            {
+              "name": "topmostSubform[0].Page2[0].Nachweise-zu-3[0].liegen-vor[0]",
+              "type": "option",
+              "title": "has already been submitted"
+            },
+            {
+              "name": "topmostSubform[0].Page2[0].Nachweise-zu-3[0].werden-nachgereicht[0]",
+              "type": "option",
+              "title": "will be submitted later"
+            }
+          ]
+        },
+        {
+          "name": "section_header_31_ank",
+          "type": "section_header",
+          "title": "3.1 What does the child do? (multiple answers possible)",
+          "show_when": {
+            "field": "ui_rbtnVolljaehrig",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+          "type": "checkbox",
+          "title": "School, university or vocational training (please enclose proof, for example a school certificate)",
+          "show_when": {
+            "field": "ui_rbtnVolljaehrig",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Bezeichnung-Ausbild-3\\.1\\.1[0]",
+          "type": "input",
+          "title": "Name of the training",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Ausbildung-von-3\\.1\\.1[0]",
+          "type": "date",
+          "title": "Training from",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Ausbildung-bis-3\\.1\\.2[0]",
+          "type": "date",
+          "title": "Training until",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Bezeichnung-Ausbild-3\\.1\\.2[0]",
+          "type": "input",
+          "title": "Second training: name (if any)",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Ausbildung-von-3\\.1\\.2[0]",
+          "type": "date",
+          "title": "Second training from",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Ausbildung-bis-3\\.1\\.1[0]",
+          "type": "date",
+          "title": "Second training until",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+          "type": "checkbox",
+          "title": "Other training (for example internship, au pair with language lessons)",
+          "show_when": {
+            "field": "ui_rbtnVolljaehrig",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].Bezeichnung-sonst\\.Ausbild-1[0]",
+          "type": "input",
+          "title": "Other training: name",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbildung-von-1[0]",
+          "type": "date",
+          "title": "Other training from",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbildung-bis-2[0]",
+          "type": "date",
+          "title": "Other training until",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].Bezeichnung-sonst-Ausbild-2[0]",
+          "type": "input",
+          "title": "Second other training: name (if any)",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbildung-von-2[0]",
+          "type": "date",
+          "title": "Second other training from",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbildung-bis-1[0]",
+          "type": "date",
+          "title": "Second other training until",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungsplatzsuche[0]",
+          "type": "checkbox",
+          "title": "The child cannot or could not find a training place (please enclose form KG 11a)",
+          "show_when": {
+            "field": "ui_rbtnVolljaehrig",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungssuche-von[0]",
+          "type": "date",
+          "title": "Without a training place from",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungsplatzsuche[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungssuche-bis[0]",
+          "type": "date",
+          "title": "Without a training place until",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungsplatzsuche[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst[0]",
+          "type": "checkbox",
+          "title": "Voluntary service (for example FSJ, FÖJ, Bundesfreiwilligendienst; please enclose the certificate)",
+          "show_when": {
+            "field": "ui_rbtnVolljaehrig",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst-von[0]",
+          "type": "date",
+          "title": "Voluntary service from",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst-bis[0]",
+          "type": "date",
+          "title": "Voluntary service until",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Überg-zeit[0]",
+          "type": "checkbox",
+          "title": "Transition period of at most four months (for example between two courses of training)",
+          "show_when": {
+            "field": "ui_rbtnVolljaehrig",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Übergangszeit-von[0]",
+          "type": "date",
+          "title": "Transition period from",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Überg-zeit[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Übergangszeit-bis[0]",
+          "type": "date",
+          "title": "Transition period until",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Überg-zeit[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].Arbeitsplatzsuche[0]",
+          "type": "checkbox",
+          "title": "Without work and registered as looking for work with the Agentur für Arbeit or the Jobcenter (please enclose form KG 11a)",
+          "show_when": {
+            "field": "ui_rbtnVolljaehrig",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].arbeitslos-von[0]",
+          "type": "date",
+          "title": "Without work from",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].Arbeitsplatzsuche[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].arbeitslos-bis[0]",
+          "type": "date",
+          "title": "Without work until",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].Arbeitsplatzsuche[0]",
+            "value": "true"
+          }
+        }
+      ]
+    },
+    {
+      "pageNumber": 4,
+      "title": "3. Child aged 18 or over (cont.)",
+      "fields": [
+        {
+          "name": "section_header_32_ank",
+          "type": "section_header",
+          "title": "3.2 Work and 3.3 Disability (only for children aged 18 or over)"
+        },
+        {
+          "name": "radio_ausbildung_abgeschlossen",
+          "type": "radio",
+          "title": "Has the child already completed vocational training or a degree, or will it do so soon?",
+          "show_when": {
+            "field": "ui_rbtnVolljaehrig",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Ja[0]",
+              "type": "option",
+              "title": "Yes"
+            },
+            {
+              "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Nein[0]",
+              "type": "option",
+              "title": "No"
+            }
+          ]
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Fr-3\\.2\\.a-Zeile-2[0].Abschluss[0]",
+          "type": "input",
+          "title": "Qualification (with subject)",
+          "show_when": {
+            "field": "radio_ausbildung_abgeschlossen",
+            "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Ja[0]"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Fr-3\\.2\\.a-Zeile-2[0].Ausbildungsende[0]",
+          "type": "date",
+          "title": "End of training",
+          "show_when": {
+            "field": "radio_ausbildung_abgeschlossen",
+            "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Ja[0]"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Berufsziel[0]",
+          "type": "input",
+          "title": "Career goal, if different from the qualification",
+          "show_when": {
+            "field": "radio_ausbildung_abgeschlossen",
+            "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Ja[0]"
+          }
+        },
+        {
+          "name": "radio_kind_erwerbstaetig",
+          "type": "radio",
+          "title": "Does the child work, has it worked or will it work?",
+          "show_when": {
+            "field": "radio_ausbildung_abgeschlossen",
+            "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Ja[0]"
+          },
+          "children": [
+            {
+              "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Pkt-3\\.2\\.b[0].erwerbstät-Ja[0]",
+              "type": "option",
+              "title": "Yes"
+            },
+            {
+              "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Pkt-3\\.2\\.b[0].erwerbstät-Nein[0]",
+              "type": "option",
+              "title": "No"
+            }
+          ]
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob[0]",
+          "type": "checkbox",
+          "title": "One or more minijobs",
+          "show_when": {
+            "field": "radio_kind_erwerbstaetig",
+            "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Pkt-3\\.2\\.b[0].erwerbstät-Ja[0]"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob-von[0]",
+          "type": "date",
+          "title": "Minijob from",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob-bis[0]",
+          "type": "date",
+          "title": "Minijob until",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+          "type": "checkbox",
+          "title": "Other work",
+          "show_when": {
+            "field": "radio_kind_erwerbstaetig",
+            "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Pkt-3\\.2\\.b[0].erwerbstät-Ja[0]"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstät-von[0]",
+          "type": "date",
+          "title": "Other work from",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstät-bis[0]",
+          "type": "date",
+          "title": "Other work until",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Arbeitgeber-Pkt-3\\.2-andere-Erwerbstät\\.[0]",
+          "type": "input",
+          "title": "Employer (name, address)",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-weitere-Erwerbstätigkeit[0].weitere-Erwerbstät-von[0]",
+          "type": "date",
+          "title": "Further work from (if any)",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-weitere-Erwerbstätigkeit[0].weitere-Erwerbstät-bis[0]",
+          "type": "date",
+          "title": "Further work until",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Arbeitgeber-Pkt-3\\.2-weitere-Erwerbstätigkeit[0]",
+          "type": "input",
+          "title": "Further employer (name, address)",
+          "show_when": {
+            "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+            "value": "true"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Arbeitszeit[0].Wochenarbeitszeit[0]",
+          "type": "input",
+          "title": "Total working time per week (hours)",
+          "input_type": "number",
+          "show_when": {
+            "field": "radio_kind_erwerbstaetig",
+            "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Pkt-3\\.2\\.b[0].erwerbstät-Ja[0]"
+          }
+        },
+        {
+          "name": "radio_behinderung_ank",
+          "type": "radio",
+          "title": "3.3 Does the child have a disability that began before the 25th birthday?",
+          "show_when": {
+            "field": "ui_rbtnVolljaehrig",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "topmostSubform[0].Page3[0].Frage-3\\.3[0].Frage-3\\.3-Zeile-1[0].Ja-3\\.3[0]",
+              "type": "option",
+              "title": "Yes"
+            },
+            {
+              "name": "topmostSubform[0].Page3[0].Frage-3\\.3[0].Frage-3\\.3-Zeile-1[0].Nein-3\\.3[0]",
+              "type": "option",
+              "title": "No"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pageNumber": 5,
+      "title": "4. Earlier Kindergeld & 5. Public service",
+      "fields": [
+        {
+          "name": "radio_frage4_ank",
+          "type": "radio",
+          "title": "4. Have you or a person named in section 2 already applied for or received Kindergeld for this child?",
+          "children": [
+            {
+              "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]",
+              "type": "option",
+              "title": "Yes"
+            },
+            {
+              "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Nein-4[0]",
+              "type": "option",
+              "title": "No"
+            }
+          ]
+        },
+        {
+          "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-2[0].Name-Pkt-4[0]",
+          "type": "input",
+          "title": "Last name, first name of this person",
+          "show_when": {
+            "field": "radio_frage4_ank",
+            "value": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-2[0].Geburtsdatum-Pkt-4[0]",
+          "type": "date",
+          "title": "Date of birth of this person",
+          "show_when": {
+            "field": "radio_frage4_ank",
+            "value": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-2[0].Zeitraum-Pkt-4[0]",
+          "type": "input",
+          "title": "Period (from – to)",
+          "show_when": {
+            "field": "radio_frage4_ank",
+            "value": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-3[0].FamKa-Pkt-4[0]",
+          "type": "input",
+          "title": "Familienkasse, address",
+          "show_when": {
+            "field": "radio_frage4_ank",
+            "value": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-3[0].KGNr-Pkt-4[0]",
+          "type": "input",
+          "title": "Kindergeld number",
+          "show_when": {
+            "field": "radio_frage4_ank",
+            "value": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]"
+          }
+        },
+        {
+          "name": "radio_frage5_ank",
+          "type": "radio",
+          "title": "5. Do you or a person named in section 2 work in the public service?",
+          "children": [
+            {
+              "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Ja-5\\.1[0]",
+              "type": "option",
+              "title": "Yes"
+            },
+            {
+              "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Nein-5\\.1[0]",
+              "type": "option",
+              "title": "No"
+            }
+          ]
+        },
+        {
+          "name": "radio_frage5a_ank",
+          "type": "radio",
+          "title": "At a federal institution?",
+          "show_when": {
+            "field": "radio_frage5_ank",
+            "value": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Ja-5\\.1[0]"
+          },
+          "children": [
+            {
+              "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-2[0].Ja-5\\.2[0]",
+              "type": "option",
+              "title": "Yes"
+            },
+            {
+              "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-2[0].Nein-5\\.2[0]",
+              "type": "option",
+              "title": "No"
+            }
+          ]
+        },
+        {
+          "name": "radio_frage5b_ank",
+          "type": "radio",
+          "title": "At the Federal Employment Agency or a Jobcenter?",
+          "show_when": {
+            "field": "radio_frage5_ank",
+            "value": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Ja-5\\.1[0]"
+          },
+          "children": [
+            {
+              "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-3[0].Ja-5\\.3[0]",
+              "type": "option",
+              "title": "Yes"
+            },
+            {
+              "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-3[0].Nein-5\\.3[0]",
+              "type": "option",
+              "title": "No"
+            }
+          ]
+        },
+        {
+          "name": "topmostSubform[0].Page3[0].Frage-5[0].#area[13].Name-Pkt-5[0]",
+          "type": "input",
+          "title": "Last name, first name of the person in the public service",
+          "show_when": {
+            "field": "radio_frage5_ank",
+            "value": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Ja-5\\.1[0]"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page3[0].Frage-5[0].#area[13].Geburtsdatum-Pkt-5[0]",
+          "type": "date",
+          "title": "Date of birth of the person in the public service",
+          "show_when": {
+            "field": "radio_frage5_ank",
+            "value": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Ja-5\\.1[0]"
+          }
+        }
+      ]
+    },
+    {
+      "pageNumber": 6,
+      "title": "6. Benefits & 7. Work outside Germany",
+      "fields": [
+        {
+          "name": "radio_frage6_ank",
+          "type": "radio",
+          "title": "6. In the last 5 years, was there a right to money for the child from an office outside Germany or an international organisation?",
+          "children": [
+            {
+              "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]",
+              "type": "option",
+              "title": "Yes"
+            },
+            {
+              "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Nein-6[0]",
+              "type": "option",
+              "title": "No"
+            }
+          ]
+        },
+        {
+          "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-2[0].Name-Pkt-6[0]",
+          "type": "input",
+          "title": "Who receives or received the money? (last name, first name)",
+          "show_when": {
+            "field": "radio_frage6_ank",
+            "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-2[0].Geburtsdatum-Pkt-6[0]",
+          "type": "date",
+          "title": "Date of birth of the person receiving it",
+          "show_when": {
+            "field": "radio_frage6_ank",
+            "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-3[0].Leistung-Pkt-6[0]",
+          "type": "input",
+          "title": "Name of the benefit",
+          "show_when": {
+            "field": "radio_frage6_ank",
+            "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-3[0].Betrag-Pkt-6[0]",
+          "type": "input",
+          "title": "Amount per month in euros",
+          "input_type": "number",
+          "show_when": {
+            "field": "radio_frage6_ank",
+            "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-3[0].Zeitraum-Pkt-6[0]",
+          "type": "input",
+          "title": "Period of the benefit (from – to)",
+          "show_when": {
+            "field": "radio_frage6_ank",
+            "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-4[0].Stelle-Pkt-6[0]",
+          "type": "input",
+          "title": "Paying office, address",
+          "show_when": {
+            "field": "radio_frage6_ank",
+            "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+          }
+        },
+        {
+          "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-4[0].AZ-Pkt-6[0]",
+          "type": "input",
+          "title": "File number",
+          "show_when": {
+            "field": "radio_frage6_ank",
+            "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+          }
+        },
+        {
+          "name": "section_header_7_ank",
+          "type": "section_header",
+          "title": "7. In the last 5 years, were you or a person named in section 2 …"
+        },
+        {
+          "name": "radio_frage7a_ank",
+          "type": "radio",
+          "title": "7a. working outside Germany as an employee, self-employed person or development worker?",
+          "children": [
+            {
+              "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.a[0].Ja-7\\.a[0]",
+              "type": "option",
+              "title": "Yes"
+            },
+            {
+              "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.a[0].Nein-7\\.a[0]",
+              "type": "option",
+              "title": "No"
+            }
+          ]
+        },
+        {
+          "name": "radio_frage7b_ank",
+          "type": "radio",
+          "title": "7b. working in Germany for an office of another state or for the NATO forces?",
+          "children": [
+            {
+              "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.b[0].Ja-7\\.b[0]",
+              "type": "option",
+              "title": "Yes"
+            },
+            {
+              "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.b[0].Nein-7\\.b[0]",
+              "type": "option",
+              "title": "No"
+            }
+          ]
+        },
+        {
+          "name": "radio_frage7c_ank",
+          "type": "radio",
+          "title": "7c. working in Germany for an employer based outside Germany (for example posted)?",
+          "children": [
+            {
+              "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.c[0].Ja-7\\.c[0]",
+              "type": "option",
+              "title": "Yes"
+            },
+            {
+              "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.c[0].Nein-7\\.c[0]",
+              "type": "option",
+              "title": "No"
+            }
+          ]
+        },
+        {
+          "name": "section_header_7b_ank",
+          "type": "section_header",
+          "title": "If you chose “Yes” at least once in section 7"
+        },
+        {
+          "name": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Pkt-7-Zeile-5[0].Name-Pkt-7[0]",
+          "type": "input",
+          "title": "Last name, first name of the employed person"
+        },
+        {
+          "name": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Pkt-7-Zeile-5[0].Zeitraum-Pkt-7[0]",
+          "type": "input",
+          "title": "Period of work (from – to)"
+        },
+        {
+          "name": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Arbeitgeber-Pkt-7[0]",
+          "type": "input",
+          "title": "Employer, office or institution (staff number if applicable)"
+        },
+        {
+          "name": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Anschrift-Pkt-7[0]",
+          "type": "input",
+          "title": "Address of the employer"
+        },
+        {
+          "name": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Arbeitsort-Pkt-7[0]",
+          "type": "input",
+          "title": "Place and country of work"
+        }
+      ]
+    }
+  ]
+}

@@ -16,6 +16,19 @@
       ]
     },
     {
+      "id": "kg_kind",
+      "name": "Kindergeld – Anlage Kind",
+      "what": "Gehört zu jedem Kindergeldantrag. Einmal pro Kind ausfüllen.",
+      "authorityId": "familienkasse",
+      "apply": "app",
+      "formId": "KINDERGELD_ANLAGE_KIND",
+      "deadline": "Zusammen mit dem Kindergeldantrag abgeben.",
+      "documents": [
+        "TAX_ID",
+        "BIRTH_CERTIFICATE"
+      ]
+    },
+    {
       "id": "elterngeld",
       "name": "Elterngeld",
       "what": "Ersetzt einen Teil des Einkommens, wenn Sie nach der Geburt weniger oder nicht arbeiten.",
@@ -83,6 +96,31 @@
       "documents": [
         "BANK_STATEMENTS",
         "ASSET_PROOF"
+      ]
+    },
+    {
+      "id": "bg_wep",
+      "name": "Partner und Kinder ab 15 (Anlage WEP)",
+      "what": "Für jede weitere Person ab 15 Jahren, die mit Ihnen Grundsicherungsgeld bekommt. Einmal pro Person.",
+      "authorityId": "jobcenter",
+      "apply": "app",
+      "formId": "BUERGERGELD_WEP",
+      "deadline": "Zusammen mit dem Hauptantrag abgeben.",
+      "documents": [
+        "ID_CARD",
+        "INCOME_PROOF"
+      ]
+    },
+    {
+      "id": "bg_ki",
+      "name": "Kinder unter 15 (Anlage KI)",
+      "what": "Für jedes Kind unter 15 Jahren, das mit Ihnen Grundsicherungsgeld bekommt. Einmal pro Kind.",
+      "authorityId": "jobcenter",
+      "apply": "app",
+      "formId": "BUERGERGELD_KI",
+      "deadline": "Zusammen mit dem Hauptantrag abgeben.",
+      "documents": [
+        "BIRTH_CERTIFICATE"
       ]
     },
     {
@@ -213,11 +251,12 @@
       "id": "kind_beides",
       "benefits": [
         "kindergeld",
+        "kg_kind",
         "elterngeld"
       ],
       "steps": [
         "Kindergeld in der App ausfüllen",
-        "Für jedes Kind die „Anlage Kind“ ausfüllen – das Formular gibt es bei der Familienkasse",
+        "Für jedes Kind die „Anlage Kind“ in der App ausfüllen",
         "Beides an die Familienkasse schicken",
         "Elterngeld online beim Land beantragen – innerhalb von 3 Monaten",
         "Steuer-ID des Kindes abwarten, sie kommt automatisch per Post"
@@ -227,11 +266,12 @@
       "id": "kind_nur",
       "benefits": [
         "kindergeld",
+        "kg_kind",
         "kiz"
       ],
       "steps": [
         "Kindergeld in der App ausfüllen",
-        "Für jedes Kind die „Anlage Kind“ ausfüllen – das Formular gibt es bei der Familienkasse",
+        "Für jedes Kind die „Anlage Kind“ in der App ausfüllen",
         "Beides an die Familienkasse schicken",
         "Kinderzuschlag prüfen, wenn das Einkommen knapp ist"
       ]
@@ -240,12 +280,15 @@
       "id": "bg_neu",
       "benefits": [
         "bg_ha",
+        "bg_vm",
+        "bg_wep",
+        "bg_ki",
         "wohngeld"
       ],
       "steps": [
         "Hauptantrag heute abgeben – fehlende Unterlagen nachreichen",
         "Anlagen dazu ausfüllen: KDU für die Wohnung, VM für Vermögen, EK bei Einkommen",
-        "Partner oder Kinder im Haushalt? Die Anlagen WEP und KI bekommen Sie beim Jobcenter",
+        "Für Partner und Kinder ab 15 die Anlage WEP ausfüllen, für Kinder unter 15 die Anlage KI",
         "Eingangsbestätigung verlangen",
         "Wenn Sie kein Grundsicherungsgeld bekommen: Wohngeld und Kinderzuschlag prüfen"
       ]
@@ -828,6 +871,15 @@
       ],
       "target": {
         "benefit": "bg_wba"
+      }
+    },
+    {
+      "terms": [
+        "anlage ki",
+        "anlage wep"
+      ],
+      "target": {
+        "benefit": "bg_ki"
       }
     }
   ]

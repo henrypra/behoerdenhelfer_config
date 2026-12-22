@@ -129,7 +129,8 @@
       "does": "Pays child benefit (Kindergeld) and the child supplement (Kinderzuschlag). Part of the Federal Employment Agency.",
       "doesNot": "No parental allowance – that is the Elterngeldstelle. No Grundsicherungsgeld – that is the Jobcenter.",
       "handles": [
-        "KINDERGELD"
+        "KINDERGELD",
+        "KINDERGELD_ANLAGE_KIND"
       ],
       "hotline": "0800 4 5555 30",
       "portalUrl": "https://www.arbeitsagentur.de/familie-und-kinder",
@@ -187,7 +188,9 @@
         "BUERGERGELD_KDU",
         "BUERGERGELD_WBA",
         "BUERGERGELD_EK",
-        "BUERGERGELD_VM"
+        "BUERGERGELD_VM",
+        "BUERGERGELD_WEP",
+        "BUERGERGELD_KI"
       ],
       "hotline": "0800 4 5555 00",
       "portalUrl": "https://www.jobcenter.digital",

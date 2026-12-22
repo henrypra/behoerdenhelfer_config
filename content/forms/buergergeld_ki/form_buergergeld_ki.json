@@ -1,0 +1,548 @@
+{
+  "date": "10/2026",
+  "pdfAssetPath": "anlage_ki.pdf",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Antragstellende Person & B. Kind",
+      "fields": [
+        {
+          "name": "section_header_A_ki",
+          "type": "section_header",
+          "title": "A. Antragstellende Person"
+        },
+        {
+          "name": "txtfPersonVorname",
+          "type": "input",
+          "title": "1 – Vorname",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfPersonNachname",
+          "type": "input",
+          "title": "2 – Nachname",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "datePersonGebDatum",
+          "type": "date",
+          "title": "3 – Geburtsdatum",
+          "profile_key": "BIRTH_DATE"
+        },
+        {
+          "name": "txtfBGNr",
+          "type": "input",
+          "title": "4 – Nummer der Bedarfsgemeinschaft (falls vorhanden)"
+        },
+        {
+          "name": "section_header_B_ki",
+          "type": "section_header",
+          "title": "B. Persönliche Daten des Kindes"
+        },
+        {
+          "name": "txtfKindVorname",
+          "type": "input",
+          "title": "5 – Vorname des Kindes"
+        },
+        {
+          "name": "txtfKindNachname",
+          "type": "input",
+          "title": "6 – Nachname des Kindes"
+        },
+        {
+          "name": "dateKindGebDatum",
+          "type": "date",
+          "title": "7 – Geburtsdatum des Kindes"
+        },
+        {
+          "name": "txtfKindGebName",
+          "type": "input",
+          "title": "8 – Geburtsname oder früherer Name (falls abweichend)"
+        },
+        {
+          "name": "txtfKindGebOrt",
+          "type": "input",
+          "title": "9 – Geburtsort"
+        },
+        {
+          "name": "txtfKindGebLand",
+          "type": "input",
+          "title": "10 – Geburtsland"
+        },
+        {
+          "name": "txtfKindStaatsangehoerigkeit",
+          "type": "input",
+          "title": "11 – Staatsangehörigkeit"
+        },
+        {
+          "name": "radio_kind_geschlecht",
+          "type": "radio",
+          "title": "12 – Geschlecht",
+          "children": [
+            {
+              "name": "chbxKindMaennlich",
+              "type": "option",
+              "title": "Männlich"
+            },
+            {
+              "name": "chbxKindWeiblich",
+              "type": "option",
+              "title": "Weiblich"
+            },
+            {
+              "name": "chbxKindDivers",
+              "type": "option",
+              "title": "Divers"
+            },
+            {
+              "name": "chbxKindKeine",
+              "type": "option",
+              "title": "Keine Angabe"
+            }
+          ]
+        },
+        {
+          "name": "radio_kind_rv",
+          "type": "radio",
+          "title": "13 – Rentenversicherungsnummer/Sozialversicherungsnummer des Kindes",
+          "hints": [
+            2
+          ],
+          "children": [
+            {
+              "name": "chbxKindRVVorhanden",
+              "type": "option",
+              "title": "Sie ist vorhanden"
+            },
+            {
+              "name": "chbxKindRVKeine",
+              "type": "option",
+              "title": "Sie ist nicht vorhanden"
+            },
+            {
+              "name": "chbxKindRVBeantragt",
+              "type": "option",
+              "title": "Sie wurde beantragt"
+            }
+          ]
+        },
+        {
+          "name": "txtfKindRVNr",
+          "type": "input",
+          "title": "13 – Rentenversicherungsnummer/Sozialversicherungsnummer",
+          "show_when": {
+            "field": "radio_kind_rv",
+            "value": "chbxKindRVVorhanden"
+          }
+        },
+        {
+          "name": "numfStIDNr",
+          "type": "input",
+          "title": "14 – Steuerliche Identifikationsnummer des Kindes",
+          "input_type": "number",
+          "hints": [
+            2
+          ]
+        },
+        {
+          "name": "rbtnKindVormund",
+          "type": "yesno",
+          "title": "15 – Hat das Kind einen Vormund?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie eine Kopie der Bestellungsurkunde bei.",
+          "yes_no_option_selected": "yes"
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "C. Nationalität & D. Lebenssituation",
+      "fields": [
+        {
+          "name": "section_header_C_ki",
+          "type": "section_header",
+          "title": "C. Weitere Angaben zur Nationalität"
+        },
+        {
+          "name": "rbtnAufenthalt",
+          "type": "yesno",
+          "title": "16 – Hat das Kind einen gültigen Aufenthaltstitel?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie eine Kopie des Aufenthaltstitels bei.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnAsylbLG",
+          "type": "yesno",
+          "title": "17 – Erhält das Kind Leistungen nach dem Asylbewerberleistungsgesetz?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            9
+          ],
+          "yes_no_option_hint": "Bitte legen Sie einen Nachweis über den Aufenthaltsstatus und den Bescheid bei.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "dateAsylbLG",
+          "type": "date",
+          "title": "18 – Bis wann erhält das Kind Asylbewerberleistungen?",
+          "show_when": {
+            "field": "rbtnAsylbLG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfAZRNr",
+          "type": "input",
+          "title": "19 – Ausländerzentralregisternummer des Kindes (falls vorhanden)"
+        },
+        {
+          "name": "rbtnKostenUebernahme",
+          "type": "yesno",
+          "title": "20 – Hat jemand zugesagt, alle Kosten während des Aufenthalts des Kindes in Deutschland zu übernehmen (Verpflichtungserklärung)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            3
+          ],
+          "yes_no_option_hint": "Bitte legen Sie die Verpflichtungserklärung oder einen anderen Nachweis bei.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "txtfNatIDNr",
+          "type": "input",
+          "title": "21 – Nationale Personenidentifikationsnummer des Herkunftslandes (falls vorhanden)",
+          "hints": [
+            2
+          ]
+        },
+        {
+          "name": "section_header_D_ki",
+          "type": "section_header",
+          "title": "D. Aktuelle Lebenssituation"
+        },
+        {
+          "name": "radio_kind_beziehung",
+          "type": "radio",
+          "title": "22 – In welcher Beziehung stehen Sie zu dem Kind?",
+          "children": [
+            {
+              "name": "chbxBeziehungAdoptiv",
+              "type": "option",
+              "title": "Leibliches Kind oder Adoptivkind"
+            },
+            {
+              "name": "chbxBeziehungPartner",
+              "type": "option",
+              "title": "Kind meiner Partnerin/meines Partners"
+            },
+            {
+              "name": "chbxBeziehungBruder",
+              "type": "option",
+              "title": "Bruder, Schwester oder Geschwisterkind"
+            },
+            {
+              "name": "chbxBeziehungSonstiges",
+              "type": "option",
+              "title": "Sonstiges"
+            }
+          ]
+        },
+        {
+          "name": "rbtnBGElternAusserhalb",
+          "type": "yesno",
+          "title": "23 – Lebt ein Elternteil des Kindes außerhalb der Bedarfsgemeinschaft?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            8
+          ],
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage UH3 aus.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnElternHaushalt",
+          "type": "yesno",
+          "title": "24 – Lebt das Kind regelmäßig abwechselnd bei Ihnen und beim anderen Elternteil?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnSchueler",
+          "type": "yesno",
+          "title": "25 – Ist das Kind Schülerin/Schüler?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "dateEinschulung",
+          "type": "date",
+          "title": "26 – (Voraussichtliches) Einschulungsdatum"
+        },
+        {
+          "name": "rbtnKostenBuecher",
+          "type": "yesno",
+          "title": "27 – Fallen Kosten für Schulbücher/Arbeitshefte an?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "pageNumber": 3,
+      "title": "D. Lebenssituation (Forts.)",
+      "fields": [
+        {
+          "name": "rbtnSchulbedarf",
+          "type": "yesno",
+          "title": "28 – Wurden Leistungen für den persönlichen Schulbedarf in diesem Schuljahr schon bei einer anderen Stelle beantragt oder gezahlt?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnSchwanger",
+          "type": "yesno",
+          "title": "29 – Ist das Kind schwanger?",
+          "yes_option_id": "ja",
+          "no_option_id": "nein",
+          "hints": [
+            11
+          ],
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage UH2 aus.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "dateEntbindung",
+          "type": "date",
+          "title": "30 – Voraussichtlicher Entbindungstermin",
+          "show_when": {
+            "field": "rbtnSchwanger",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnMEB",
+          "type": "yesno",
+          "title": "31 – Benötigt das Kind aus medizinischen Gründen eine kostenaufwändige Ernährung?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            12
+          ],
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage MEB aus.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnBB",
+          "type": "yesno",
+          "title": "32 – Hat das Kind einen unabweisbaren besonderen Bedarf (zum Beispiel Kosten für das Umgangsrecht bei getrennt lebenden Eltern)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            13
+          ],
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage BB aus.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnStationaer",
+          "type": "yesno",
+          "title": "33 – Ist das Kind derzeit oder demnächst in einer stationären Einrichtung (zum Beispiel Krankenhaus, Reha)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            14
+          ]
+        },
+        {
+          "name": "txtfStationaerArt",
+          "type": "input",
+          "title": "34 – Art der stationären Einrichtung",
+          "show_when": {
+            "field": "rbtnStationaer",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateStationaerVon",
+          "type": "date",
+          "title": "35 – Dauer des Aufenthalts von",
+          "show_when": {
+            "field": "rbtnStationaer",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateStationaerBis",
+          "type": "date",
+          "title": "35 – Dauer des Aufenthalts bis",
+          "show_when": {
+            "field": "rbtnStationaer",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnEinnahmen",
+          "type": "yesno",
+          "title": "36 – Hat das Kind Einnahmen (zum Beispiel Kindergeld, Kinderzuschlag, Unterhalt, Waisenrente)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie zu allen Einnahmen Nachweise bei. Daraus müssen die Art der Einnahme und der Zahlungseingang hervorgehen.",
+          "yes_no_option_selected": "yes"
+        }
+      ]
+    },
+    {
+      "pageNumber": 4,
+      "title": "E. Bisherige Lebenssituation & F. Krankenversicherung",
+      "fields": [
+        {
+          "name": "section_header_E_ki",
+          "type": "section_header",
+          "title": "E. Bisherige Lebenssituation"
+        },
+        {
+          "name": "dateEinreise",
+          "type": "date",
+          "title": "37 – Datum der Einreise nach Deutschland (falls das Kind vorher im Ausland gelebt hat)"
+        },
+        {
+          "name": "rbtnBUEG",
+          "type": "yesno",
+          "title": "38 – Wurde für das Kind in den letzten drei Jahren schon Grundsicherungsgeld, Bürgergeld oder Sozialhilfe beantragt oder bezogen?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "txtfLeistungArt",
+          "type": "input",
+          "title": "39 – Art der Leistung",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateLeistungVon",
+          "type": "date",
+          "title": "40 – Zeitraum von",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateLeistungBis",
+          "type": "date",
+          "title": "40 – Zeitraum bis",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerName",
+          "type": "input",
+          "title": "41 – Name des Leistungsträgers (zum Beispiel Jobcenter)",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerStr",
+          "type": "input",
+          "title": "42 – Straße (Leistungsträger)",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerHausNr",
+          "type": "input",
+          "title": "43 – Hausnummer (Leistungsträger)",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerPlz",
+          "type": "input",
+          "title": "44 – Postleitzahl (Leistungsträger)",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerOrt",
+          "type": "input",
+          "title": "45 – Ort (Leistungsträger)",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnAnspruchDritte",
+          "type": "yesno",
+          "title": "46 – Hat das Kind einen Anspruch gegenüber Dritten (zum Beispiel Schadensersatz, Erbschaft)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            10
+          ],
+          "yes_no_option_hint": "Bitte legen Sie einen Nachweis über den Anspruch bei.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnSchadenDritte",
+          "type": "yesno",
+          "title": "47 – Hat das Kind in seinem bisherigen Leben einen Unfall oder gesundheitlichen Schaden durch andere erlitten?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage UF aus.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "section_header_F_ki",
+          "type": "section_header",
+          "title": "F. Kranken- und Pflegeversicherung"
+        },
+        {
+          "name": "rbtnKVPV",
+          "type": "yesno",
+          "title": "48 – Ist oder war das Kind zuletzt in der gesetzlichen Kranken- und Pflegeversicherung versichert?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            15
+          ]
+        },
+        {
+          "name": "txtfKV",
+          "type": "input",
+          "title": "49 – Name der Krankenkasse des Kindes"
+        },
+        {
+          "name": "rbtnPKV",
+          "type": "yesno",
+          "title": "50 – Ist das Kind privat, freiwillig gesetzlich oder nicht versichert?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage SV aus.",
+          "yes_no_option_selected": "yes"
+        }
+      ]
+    }
+  ]
+}

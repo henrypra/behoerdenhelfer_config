@@ -1,5 +1,5 @@
 {
-  "date": "04/2026",
+  "date": "10/2026",
   "pdfAssetPath": "anlage_ha.pdf",
   "pages": [
     {
@@ -58,22 +58,22 @@
             {
               "name": "chbxMaennlich",
               "type": "option",
-              "title": "männlich"
+              "title": "Männlich"
             },
             {
               "name": "chbxWeiblich",
               "type": "option",
-              "title": "weiblich"
+              "title": "Weiblich"
             },
             {
               "name": "chbxDivers",
               "type": "option",
-              "title": "divers"
+              "title": "Divers"
             },
             {
               "name": "chbxKeineAngabe",
               "type": "option",
-              "title": "keine Angabe"
+              "title": "Keine Angabe"
             }
           ]
         },
@@ -139,7 +139,7 @@
         {
           "name": "txtareaKontoGrund",
           "type": "input",
-          "title": "19 – Wenn Sie keine Bankverbindung angeben können, weshalb Sie kein Basiskonto eröffnen können",
+          "title": "19 – Wenn Sie kein Konto angeben können: Warum können Sie kein Basiskonto eröffnen?",
           "hints": [
             1
           ]
@@ -152,17 +152,17 @@
             {
               "name": "chbxRVNrVorhanden",
               "type": "option",
-              "title": "Diese ist vorhanden und lautet:"
+              "title": "Sie ist vorhanden"
             },
             {
               "name": "chbxRVNrKeine",
               "type": "option",
-              "title": "Diese ist nicht vorhanden."
+              "title": "Sie ist nicht vorhanden"
             },
             {
               "name": "chbxRVNrBeantragt",
               "type": "option",
-              "title": "Diese wurde beantragt."
+              "title": "Sie wurde beantragt"
             }
           ],
           "hints": [
@@ -191,7 +191,9 @@
           "type": "yesno",
           "title": "22 – Haben Sie eine gesetzlich bestellte Betreuerin/einen Betreuer, eine Bevollmächtigte/einen Bevollmächtigten oder Vormund?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie die Bestellungsurkunde, die Vollmacht oder den Betreuerausweis bei.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_header_B_ha",
@@ -203,7 +205,9 @@
           "type": "yesno",
           "title": "23 – Haben Sie einen gültigen Aufenthaltstitel?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie eine Kopie des Aufenthaltstitels bei.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnAsylbLG",
@@ -213,7 +217,9 @@
           "no_option_id": "1",
           "hints": [
             9
-          ]
+          ],
+          "yes_no_option_hint": "Bitte legen Sie einen Nachweis über den Aufenthaltsstatus und den Bescheid bei.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "dateAsylbLG",
@@ -237,7 +243,9 @@
           "no_option_id": "1",
           "hints": [
             3
-          ]
+          ],
+          "yes_no_option_hint": "Bitte legen Sie die Verpflichtungserklärung oder einen anderen Nachweis bei.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "txtfNatIDNr",
@@ -261,17 +269,17 @@
         {
           "name": "radio_antrag_zeit",
           "type": "radio",
-          "title": "29 – Ab welchem Zeitpunkt möchten Sie Grundsicherungsgeld (früher Bürgergeld) beantragen?",
+          "title": "29 – Ab wann möchten Sie Grundsicherungsgeld (früher Bürgergeld) beantragen?",
           "children": [
             {
               "name": "chbxBUEGSofort",
               "type": "option",
-              "title": "ab sofort"
+              "title": "Ab sofort"
             },
             {
               "name": "chbxBUEGSpaeter",
               "type": "option",
-              "title": "ab einem späteren Zeitpunkt"
+              "title": "Ab einem späteren Zeitpunkt"
             }
           ],
           "hints": [
@@ -305,49 +313,49 @@
             {
               "name": "chbxFamStandLedig",
               "type": "option",
-              "title": "ledig"
+              "title": "Ledig"
             },
             {
               "name": "chbxFamStandVerheiratet",
               "type": "option",
-              "title": "verheiratet"
+              "title": "Verheiratet"
             },
             {
               "name": "chbxFamStandVerwitwet",
               "type": "option",
-              "title": "verwitwet"
+              "title": "Verwitwet"
             },
             {
               "name": "chbxFamStandEingetragen",
               "type": "option",
-              "title": "eingetragene Lebenspartnerschaft"
+              "title": "Eingetragene Lebenspartnerschaft"
             },
             {
               "name": "chbxFamStandGetrennt",
               "type": "option",
-              "title": "dauernd getrennt lebend"
+              "title": "Dauernd getrennt lebend (bitte auch die Anlage UH1 ausfüllen)"
             },
             {
               "name": "chbxFamStandGeschieden",
               "type": "option",
-              "title": "geschieden"
+              "title": "Geschieden (bitte auch die Anlage UH1 ausfüllen)"
             },
             {
               "name": "chbxFamStandAufgehoben",
               "type": "option",
-              "title": "aufgehobene Lebenspartnerschaft"
+              "title": "Aufgehobene Lebenspartnerschaft (bitte auch die Anlage UH1 ausfüllen)"
             }
           ]
         },
         {
           "name": "dateGetrennt",
           "type": "date",
-          "title": "33 – Seit wann dauernd getrennt/geschieden/aufgehoben?"
+          "title": "33 – Seit wann getrennt, geschieden oder aufgehoben? (falls zutreffend)"
         },
         {
           "name": "rtbnErwerbsfaehig",
           "type": "yesno",
-          "title": "34 – Sind Sie erwerbsfähig?",
+          "title": "34 – Können Sie gesundheitlich mindestens drei Stunden täglich arbeiten (Erwerbsfähigkeit)?",
           "yes_option_id": "0",
           "no_option_id": "1",
           "hints": [
@@ -369,7 +377,9 @@
           "no_option_id": "1",
           "hints": [
             11
-          ]
+          ],
+          "yes_no_option_hint": "Sind Sie nicht verheiratet, füllen Sie bitte auch die Anlage UH2 aus.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "dateEntbindung",
@@ -388,7 +398,9 @@
           "no_option_id": "1",
           "hints": [
             8
-          ]
+          ],
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage UH3 aus.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnSchueler",
@@ -398,7 +410,9 @@
           "no_option_id": "1",
           "hints": [
             6
-          ]
+          ],
+          "yes_no_option_hint": "Bitte legen Sie Nachweise bei.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnKostenBuecher",
@@ -408,7 +422,13 @@
           "no_option_id": "1",
           "hints": [
             7
-          ]
+          ],
+          "yes_no_option_hint": "Bitte legen Sie Nachweise bei.",
+          "yes_no_option_selected": "yes",
+          "show_when": {
+            "field": "rbtnSchueler",
+            "value": "yes"
+          }
         }
       ]
     },
@@ -424,7 +444,11 @@
           "no_option_id": "1",
           "hints": [
             6
-          ]
+          ],
+          "show_when": {
+            "field": "rbtnSchueler",
+            "value": "yes"
+          }
         },
         {
           "name": "rbtnLeistungAndere",
@@ -492,7 +516,7 @@
         {
           "name": "txtfLeistungSonstiges",
           "type": "input",
-          "title": "43 – Sonstiges Leistung (Beschreibung)",
+          "title": "43 – Sonstige Leistung (Beschreibung)",
           "show_when": {
             "field": "chbxLeistungSonstiges",
             "value": "true"
@@ -506,7 +530,9 @@
           "no_option_id": "1",
           "hints": [
             12
-          ]
+          ],
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage MEB aus.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnBehinderung",
@@ -518,24 +544,32 @@
         {
           "name": "rbtnLeistungTeilhabe",
           "type": "yesno",
-          "title": "46 – Erhalten Sie Leistungen zur Teilhabe am Arbeitsleben (§ 49 SGB IX) o. ä.?",
+          "title": "46 – Erhalten Sie Leistungen zur Teilhabe am Arbeitsleben (§ 49 SGB IX), andere Hilfen für einen geeigneten Arbeitsplatz oder Eingliederungshilfen (§ 112 SGB IX)?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie den Bescheid bei.",
+          "yes_no_option_selected": "yes",
+          "show_when": {
+            "field": "rbtnBehinderung",
+            "value": "yes"
+          }
         },
         {
           "name": "rbtnBB",
           "type": "yesno",
-          "title": "47 – Haben Sie einen unabweisbaren besonderen Bedarf?",
+          "title": "47 – Haben Sie einen unabweisbaren besonderen Bedarf (zum Beispiel Kosten für das Umgangsrecht bei getrennt lebenden Eltern)?",
           "yes_option_id": "0",
           "no_option_id": "1",
           "hints": [
             13
-          ]
+          ],
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage BB aus.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnStationaer",
           "type": "yesno",
-          "title": "48 – Befinden Sie sich (demnächst) in einer stationären Einrichtung?",
+          "title": "48 – Sind Sie derzeit oder demnächst in einer stationären Einrichtung (zum Beispiel Krankenhaus, Altenheim, Justizvollzugsanstalt)?",
           "yes_option_id": "0",
           "no_option_id": "1",
           "hints": [
@@ -554,7 +588,7 @@
         {
           "name": "dateStationaerVon",
           "type": "date",
-          "title": "50 – Dauer des Aufenthaltes von",
+          "title": "50 – Dauer des Aufenthalts von",
           "show_when": {
             "field": "rbtnStationaer",
             "value": "yes"
@@ -563,7 +597,7 @@
         {
           "name": "dateStationaerBis",
           "type": "date",
-          "title": "50 – Dauer des Aufenthaltes bis",
+          "title": "50 – Dauer des Aufenthalts bis",
           "show_when": {
             "field": "rbtnStationaer",
             "value": "yes"
@@ -583,7 +617,7 @@
         {
           "name": "rbtnBUEG",
           "type": "yesno",
-          "title": "51 – Haben Sie innerhalb der letzten drei Jahre bereits Grundsicherungsgeld, Bürgergeld oder Sozialhilfe beantragt/bezogen?",
+          "title": "51 – Haben Sie in den letzten drei Jahren schon Grundsicherungsgeld, Bürgergeld oder Sozialhilfe beantragt oder bezogen?",
           "yes_option_id": "0",
           "no_option_id": "1"
         },
@@ -705,12 +739,16 @@
         {
           "name": "rbtnLohnanspruch",
           "type": "yesno",
-          "title": "61 – Haben Sie ausstehende Lohnansprüche?",
+          "title": "61 – Schuldet Ihnen eine (ehemalige) Arbeitgeberin/ein (ehemaliger) Arbeitgeber noch Lohn?",
           "yes_option_id": "0",
           "no_option_id": "1",
           "hints": [
             10
-          ]
+          ],
+          "show_when": {
+            "field": "rbtnAngestellt",
+            "value": "yes"
+          }
         },
         {
           "name": "txtfAGName",
@@ -767,7 +805,7 @@
         {
           "name": "rbtnEntgeltersatz",
           "type": "yesno",
-          "title": "68 – Haben Sie Entgeltersatzleistungen erhalten?",
+          "title": "68 – Haben Sie Entgeltersatzleistungen erhalten (zum Beispiel Krankengeld, Arbeitslosengeld, Elterngeld)?",
           "yes_option_id": "0",
           "no_option_id": "1"
         },
@@ -821,24 +859,28 @@
         {
           "name": "txtareaLebensunterhalt",
           "type": "input",
-          "title": "73 – Wie haben Sie Ihren Lebensunterhalt bestritten? (wenn keine der obigen Aussagen zutrifft)"
+          "title": "73 – Wenn nichts davon zutrifft: Wovon haben Sie in den letzten 5 Jahren gelebt? (zum Beispiel Hilfe von Verwandten, Ersparnisse, Erbschaft)"
         },
         {
           "name": "rbtnAnspruchDritte",
           "type": "yesno",
-          "title": "74 – Haben Sie einen Anspruch gegenüber Dritten?",
+          "title": "74 – Haben Sie einen Anspruch gegenüber Dritten (zum Beispiel Schadensersatz, Erbschaft)?",
           "yes_option_id": "0",
           "no_option_id": "1",
           "hints": [
             10
-          ]
+          ],
+          "yes_no_option_hint": "Bitte legen Sie einen Nachweis über den Anspruch bei.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnSchadenDritte",
           "type": "yesno",
-          "title": "75 – Haben Sie einen Unfall oder gesundheitlichen Schaden durch einen Dritten erlitten?",
+          "title": "75 – Haben Sie in Ihrem bisherigen Leben einen Unfall oder gesundheitlichen Schaden durch andere erlitten?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage UF aus.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_header_F_ha",
@@ -865,7 +907,9 @@
           "type": "yesno",
           "title": "78 – Sind Sie privat versichert, freiwillig gesetzlich versichert oder nicht versichert?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage SV aus.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_header_G_ha",
@@ -892,41 +936,47 @@
             {
               "name": "chbxWohnenEhegatte",
               "type": "option",
-              "title": "Ehegatte/eingetragene Lebenspartner/Partner (eheähnliche Gemeinschaft)"
+              "title": "Ehegattin/Ehegatte, eingetragene Lebenspartnerin/eingetragener Lebenspartner oder Partnerin/Partner (Anlage WEP ausfüllen)"
             },
             {
               "name": "chbxWohnenKind",
               "type": "option",
-              "title": "Unverheiratete Kinder zwischen 15 und 24 Jahren"
+              "title": "Unverheiratete Kinder zwischen 15 und 24 Jahren (für jedes Kind Anlage WEP ausfüllen)"
             },
             {
               "name": "chbxWohnenKindU15",
               "type": "option",
-              "title": "Kinder unter 15 Jahren"
+              "title": "Kinder unter 15 Jahren (für jedes Kind Anlage KI ausfüllen)"
             },
             {
               "name": "chbxWohnenEltern",
               "type": "option",
-              "title": "Eltern oder ein Elternteil"
+              "title": "Eltern oder ein Elternteil (Sie sind unter 25: Anlage WEP; Sie sind 25 oder älter: Anlage HG)"
             },
             {
               "name": "chbxWohnenVerwandte",
               "type": "option",
-              "title": "Sonstige Verwandte oder Verschwägerte"
+              "title": "Andere Verwandte oder Verschwägerte, zum Beispiel Großeltern, Geschwister über 25, Tanten, Onkel (für jede Person Anlage HG ausfüllen)"
             },
             {
               "name": "chbxWohnenSonstige",
               "type": "option",
-              "title": "Sonstige Personen"
+              "title": "Sonstige Personen, zum Beispiel in einer Wohngemeinschaft"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "rbtnWohnsituation",
+            "value": "no"
+          }
         },
         {
           "name": "rbtnBedarfUnterkunft",
           "type": "yesno",
-          "title": "81 – Entstehen Ihnen Bedarfe für Unterkunft und Heizung?",
+          "title": "81 – Haben Sie Kosten für Wohnung und Heizung?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage KDU aus.",
+          "yes_no_option_selected": "yes"
         }
       ]
     }

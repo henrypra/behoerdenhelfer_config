@@ -8,6 +8,7 @@ import de.behoerdenhelfer.content.model.ManifestBundleEntry
 import de.behoerdenhelfer.content.model.ManifestFormEntry
 import de.behoerdenhelfer.content.model.ManifestHintsEntry
 import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonElement
 import java.nio.file.Files
 import java.nio.file.Path
 import java.nio.file.StandardCopyOption
@@ -27,7 +28,7 @@ sealed interface GenerateResult {
 
 /**
  * Produces `dist/`: immutable per-form version folders (language files grouped in
- * `de/`/`en/` subfolders), an immutable config snapshot `config/<config>.json` (the
+ * `de/`/`en/` subfolders, further languages from `content/i18n/` next to them), an immutable config snapshot `config/<config>.json` (the
  * manifest), and the single mutable file `latest.json` pointing at it. Validates
  * first and refuses to write anything on violations.
  *
@@ -107,9 +108,11 @@ class Generator(
         return GenerateResult.Success(manifest)
     }
 
-    private data class FilePlan(
-        val source: Path,
+    /** A file to publish: the original bytes of [source], or generated [bytes] (a translated JSON). */
+    private class FilePlan(
         val entry: FileEntry,
+        val source: Path? = null,
+        val bytes: ByteArray? = null,
     )
 
     private class DistPlans(
@@ -144,6 +147,7 @@ class Generator(
         layout: ContentLayout,
         published: Manifest?,
     ): DistPlans {
+        val languages = layout.discoverTranslationFiles().map(Translation::load)
         val forms =
             layout.discoverForms().map { bundle ->
                 val form = json.decodeFromString<FormDto>(Files.readString(bundle.jsonDe))
@@ -152,12 +156,14 @@ class Generator(
                 val enSha = Sha256.of(bundle.jsonEn)
                 val pdfSha = Sha256.of(pdf)
                 val publishedEntry = published?.forms?.find { it.formId == bundle.formId }
-                val version = derivedFormVersion(publishedEntry, deSha, enSha, pdfSha, pdf.name)
+                val texts = translated(bundle.jsonDe, TextKeys.FORM, languages)
+                val version = derivedFormVersion(publishedEntry, deSha, enSha, pdfSha, pdf.name, texts)
                 val base = "forms/${bundle.folder}/$version"
                 val jsonDe = filePlan(bundle.jsonDe, "$base/de/form.json", deSha)
                 val jsonEn = filePlan(bundle.jsonEn, "$base/en/form.json", enSha)
                 // The PDF is language-neutral and keeps its original name (pdfAssetPath).
                 val pdfPlan = filePlan(pdf, "$base/${pdf.name}", pdfSha)
+                val translations = translationPlans(texts) { "$base/$it/form.json" }
                 PlannedForm(
                     entry =
                         ManifestFormEntry(
@@ -167,8 +173,9 @@ class Generator(
                             jsonDe = jsonDe.entry,
                             jsonEn = jsonEn.entry,
                             pdf = pdfPlan.entry,
+                            translations = translations.entries(),
                         ),
-                    files = listOf(jsonDe, jsonEn, pdfPlan),
+                    files = listOf(jsonDe, jsonEn, pdfPlan) + translations.values,
                 )
             }
         val hints =
@@ -176,6 +183,7 @@ class Generator(
                 val deSha = Sha256.of(bundle.jsonDe)
                 val enSha = Sha256.of(bundle.jsonEn)
                 val publishedEntry = published?.hints?.find { it.hintsId == bundle.hintsId }
+                val texts = translated(bundle.jsonDe, TextKeys.HINTS, languages)
                 val version =
                     derivedJsonPairVersion(
                         publishedEntry?.version,
@@ -183,10 +191,12 @@ class Generator(
                         publishedEntry?.jsonEn?.sha256,
                         deSha,
                         enSha,
+                        translationsUnchanged = publishedEntry?.translations.matches(texts),
                     )
                 val base = "hints/${bundle.folder}/$version"
                 val jsonDe = filePlan(bundle.jsonDe, "$base/de/hints.json", deSha)
                 val jsonEn = filePlan(bundle.jsonEn, "$base/en/hints.json", enSha)
+                val translations = translationPlans(texts) { "$base/$it/hints.json" }
                 PlannedHints(
                     entry =
                         ManifestHintsEntry(
@@ -195,14 +205,19 @@ class Generator(
                             minContentSchema = ContentSchema.HINTS,
                             jsonDe = jsonDe.entry,
                             jsonEn = jsonEn.entry,
+                            translations = translations.entries(),
                         ),
-                    files = listOf(jsonDe, jsonEn),
+                    files = listOf(jsonDe, jsonEn) + translations.values,
                 )
             }
         val authorities =
-            layout.discoverAuthorities()?.let { planJsonPair(it, published?.authorities, ContentSchema.AUTHORITIES) }
+            layout.discoverAuthorities()?.let {
+                planJsonPair(it, published?.authorities, ContentSchema.AUTHORITIES, translated(it.jsonDe, TextKeys.AUTHORITIES, languages))
+            }
         val wegweiser =
-            layout.discoverWegweiser()?.let { planJsonPair(it, published?.wegweiser, ContentSchema.WEGWEISER) }
+            layout.discoverWegweiser()?.let {
+                planJsonPair(it, published?.wegweiser, ContentSchema.WEGWEISER, translated(it.jsonDe, TextKeys.WEGWEISER, languages))
+            }
         return DistPlans(forms, hints, authorities, wegweiser)
     }
 
@@ -215,6 +230,7 @@ class Generator(
         bundle: JsonPairBundle,
         publishedEntry: ManifestBundleEntry?,
         minContentSchema: Int,
+        texts: Map<String, ByteArray>,
     ): PlannedBundle {
         val deSha = Sha256.of(bundle.jsonDe)
         val enSha = Sha256.of(bundle.jsonEn)
@@ -225,10 +241,12 @@ class Generator(
                 publishedEntry?.jsonEn?.sha256,
                 deSha,
                 enSha,
+                translationsUnchanged = publishedEntry?.translations.matches(texts),
             )
         val base = "${bundle.name}/$version"
         val jsonDe = filePlan(bundle.jsonDe, "$base/de/${bundle.name}.json", deSha)
         val jsonEn = filePlan(bundle.jsonEn, "$base/en/${bundle.name}.json", enSha)
+        val translations = translationPlans(texts) { "$base/$it/${bundle.name}.json" }
         return PlannedBundle(
             entry =
                 ManifestBundleEntry(
@@ -236,10 +254,38 @@ class Generator(
                     minContentSchema = minContentSchema,
                     jsonDe = jsonDe.entry,
                     jsonEn = jsonEn.entry,
+                    translations = translations.entries(),
                 ),
-            files = listOf(jsonDe, jsonEn),
+            files = listOf(jsonDe, jsonEn) + translations.values,
         )
     }
+
+    /** The German file in every further language, as the exact bytes to publish. */
+    private fun translated(
+        jsonDe: Path,
+        kind: TextKeys,
+        languages: List<Translation>,
+    ): Map<String, ByteArray> {
+        if (languages.isEmpty()) return emptyMap()
+        val german = json.parseToJsonElement(Files.readString(jsonDe))
+        return languages.associate { language ->
+            val text = json.encodeToString(JsonElement.serializer(), language.apply(german, kind))
+            language.language to (text + "\n").encodeToByteArray()
+        }
+    }
+
+    private fun translationPlans(
+        texts: Map<String, ByteArray>,
+        path: (language: String) -> String,
+    ): Map<String, FilePlan> =
+        texts.mapValues { (language, bytes) ->
+            FilePlan(FileEntry(path = path(language), sha256 = Sha256.of(bytes), bytes = bytes.size.toLong()), bytes = bytes)
+        }
+
+    private fun Map<String, FilePlan>.entries(): Map<String, FileEntry>? = mapValues { it.value.entry }.ifEmpty { null }
+
+    private fun Map<String, FileEntry>?.matches(texts: Map<String, ByteArray>): Boolean =
+        orEmpty().mapValues { it.value.sha256 } == texts.mapValues { Sha256.of(it.value) }
 
     /**
      * A bundle's version is derived, never hand-maintained: identical bytes (and
@@ -253,13 +299,15 @@ class Generator(
         enSha: String,
         pdfSha: String,
         pdfName: String,
+        texts: Map<String, ByteArray>,
     ): Int {
         published ?: return 1
         val unchanged =
             deSha == published.jsonDe.sha256 &&
                 enSha == published.jsonEn.sha256 &&
                 pdfSha == published.pdf.sha256 &&
-                pdfName == published.pdf.path.substringAfterLast('/')
+                pdfName == published.pdf.path.substringAfterLast('/') &&
+                published.translations.matches(texts)
         return if (unchanged) published.version else published.version + 1
     }
 
@@ -273,9 +321,10 @@ class Generator(
         publishedEnSha: String?,
         deSha: String,
         enSha: String,
+        translationsUnchanged: Boolean,
     ): Int {
         publishedVersion ?: return 1
-        val unchanged = deSha == publishedDeSha && enSha == publishedEnSha
+        val unchanged = deSha == publishedDeSha && enSha == publishedEnSha && translationsUnchanged
         return if (unchanged) publishedVersion else publishedVersion + 1
     }
 
@@ -283,7 +332,7 @@ class Generator(
         source: Path,
         distPath: String,
         sha256: String,
-    ): FilePlan = FilePlan(source, FileEntry(path = distPath, sha256 = sha256, bytes = Files.size(source)))
+    ): FilePlan = FilePlan(FileEntry(path = distPath, sha256 = sha256, bytes = Files.size(source)), source = source)
 
     /** Manifest-level rules: unique paths + published paths are immutable. */
     private fun manifestViolations(
@@ -350,8 +399,12 @@ class Generator(
         plans.allFiles.forEach { plan ->
             val target = distDir.resolve(plan.entry.path)
             Files.createDirectories(target.parent)
-            // Publish the original bytes untouched — especially the PDFs.
-            Files.copy(plan.source, target, StandardCopyOption.COPY_ATTRIBUTES)
+            if (plan.source != null) {
+                // Publish the original bytes untouched — especially the PDFs.
+                Files.copy(plan.source, target, StandardCopyOption.COPY_ATTRIBUTES)
+            } else {
+                Files.write(target, checkNotNull(plan.bytes))
+            }
         }
         val configPath = "config/$config.json"
         val configFile = distDir.resolve(configPath)

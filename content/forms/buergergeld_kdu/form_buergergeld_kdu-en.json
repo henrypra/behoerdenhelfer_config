@@ -1,5 +1,5 @@
 {
-  "date": "04/2026",
+  "date": "10/2026",
   "pdfAssetPath": "anlage_kdu.pdf",
   "pages": [
     {
@@ -32,7 +32,7 @@
         {
           "name": "txtfBGNr",
           "type": "input",
-          "title": "4 – Benefit community number (if available)"
+          "title": "4 – Number of the Bedarfsgemeinschaft (if available)"
         },
         {
           "name": "txtfPersonStr",
@@ -127,24 +127,32 @@
             {
               "name": "chbxWohnenMiete",
               "type": "option",
-              "title": "Living in rented accommodation or another housing arrangement"
+              "title": "Renting or in other accommodation (for example hostel, refugee accommodation, guest house)"
             },
             {
               "name": "chbxWohnenEigentum",
               "type": "option",
-              "title": "Living in owned property (continue with section D)"
+              "title": "In my own flat or house"
             }
           ]
         },
         {
           "name": "section_header_C_kdu",
           "type": "section_header",
-          "title": "C. Rent"
+          "title": "C. Rent",
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenMiete"
+          }
         },
         {
           "name": "section_bedarf_kdu",
           "type": "section_header",
-          "title": "20 – Which needs for accommodation and heating arise?"
+          "title": "20 – What costs do you have? (please enclose proof, for example rental contract and utility bill)",
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenMiete"
+          }
         },
         {
           "name": "chbxBedarfGrundmiete",
@@ -156,7 +164,11 @@
               "type": "input",
               "title": "Monthly in euros"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenMiete"
+          }
         },
         {
           "name": "chbxBedarfNebenkosten",
@@ -168,7 +180,11 @@
               "type": "input",
               "title": "Monthly in euros"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenMiete"
+          }
         },
         {
           "name": "chbxBedarfHeizkosten",
@@ -180,7 +196,11 @@
               "type": "input",
               "title": "Monthly in euros"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenMiete"
+          }
         },
         {
           "name": "chbxBedarfSonstiges",
@@ -195,7 +215,11 @@
               "type": "input",
               "title": "Monthly in euros"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenMiete"
+          }
         },
         {
           "name": "chbxBedarfPauschalmiete",
@@ -207,19 +231,31 @@
               "type": "input",
               "title": "Monthly in euros"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenMiete"
+          }
         },
         {
           "name": "section_header_D_kdu",
           "type": "section_header",
-          "title": "D. Property"
+          "title": "D. Property",
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenEigentum"
+          }
         },
         {
           "name": "rbtnWohneinheit",
           "type": "yesno",
           "title": "21 – Does the home have more than one residential unit?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenEigentum"
+          }
         },
         {
           "name": "numfWohneinheitAnzahl",
@@ -293,7 +329,11 @@
               "type": "option",
               "title": "Other additional costs"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenEigentum"
+          }
         },
         {
           "name": "txtfEigentumSonstige",
@@ -312,7 +352,7 @@
         {
           "name": "multi_energiequellen",
           "type": "multiselect",
-          "title": "24 – Which fuels/energy sources are used?",
+          "title": "24 – What do you heat with?",
           "children": [
             {
               "name": "chbxEnergiequellenStrom",
@@ -374,7 +414,7 @@
           "title": "26 – Type of heating",
           "children": [
             {
-              "name": "chbxHeizungZentralheizung",
+              "name": "chbxHeizungsartZentralheizung",
               "type": "option",
               "title": "Central heating"
             },
@@ -393,7 +433,7 @@
         {
           "name": "multi_kochen",
           "type": "multiselect",
-          "title": "27 – Cooking with",
+          "title": "27 – What do you cook with?",
           "children": [
             {
               "name": "chbxKochenStrom",
@@ -415,7 +455,7 @@
         {
           "name": "txtfKochenSonstiges",
           "type": "input",
-          "title": "27 – Other cooking (description)",
+          "title": "27 – Other energy source for cooking (description)",
           "show_when": {
             "field": "chbxKochenSonstiges",
             "value": "true"
@@ -424,7 +464,7 @@
         {
           "name": "radio_warmwasser",
           "type": "radio",
-          "title": "28 – How do you generate your hot water?",
+          "title": "28 – How is your hot water heated? (please enclose proof, for example the rental contract)",
           "hints": [
             28
           ],
@@ -444,7 +484,7 @@
         {
           "name": "multi_warmwasser_dezentral",
           "type": "multiselect",
-          "title": "29 – Decentralised hot water fuel",
+          "title": "29 – What is the water heated with?",
           "children": [
             {
               "name": "chbxWarmwasserStrom",
@@ -476,12 +516,16 @@
               "type": "option",
               "title": "Other"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "radio_warmwasser",
+            "value": "chbxWasserDezentral"
+          }
         },
         {
           "name": "txtfWarmwasserSonstiges",
           "type": "input",
-          "title": "29 – Other decentralised fuel (description)",
+          "title": "29 – Other fuel for hot water (description)",
           "show_when": {
             "field": "chbxWarmwasserSonstiges",
             "value": "true"
@@ -547,7 +591,7 @@
         {
           "name": "txtfVermieterIBAN",
           "type": "input",
-          "title": "36 – IBAN (22 digits)",
+          "title": "36 – IBAN of the landlord",
           "show_when": {
             "field": "rbtnMieteDirekt",
             "value": "yes"

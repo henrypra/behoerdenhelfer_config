@@ -1,5 +1,5 @@
 {
-  "date": "04/2026",
+  "date": "10/2026",
   "pdfAssetPath": "anlage_vm.pdf",
   "pages": [
     {
@@ -32,7 +32,7 @@
         {
           "name": "txtfBGNr",
           "type": "input",
-          "title": "4 – Benefit community number (if available)"
+          "title": "4 – Number of the Bedarfsgemeinschaft (if available)"
         },
         {
           "name": "section_header_B_vm",
@@ -42,14 +42,14 @@
         {
           "name": "rbtnBGImmobBewohnt",
           "type": "yesno",
-          "title": "5 – Do you and/or the persons in the benefit community own a self-occupied house property or a self-occupied condominium?",
+          "title": "5 – Do you and/or the persons in the Bedarfsgemeinschaft own a self-occupied house property or a self-occupied condominium?",
           "yes_option_id": "0",
           "no_option_id": "1"
         },
         {
           "name": "rbtnBGImmobWeitere",
           "type": "yesno",
-          "title": "6 – Do you and/or the persons in the benefit community own house properties and/or condominiums that are not self-occupied?",
+          "title": "6 – Do you and/or the persons in the Bedarfsgemeinschaft own house properties and/or condominiums that are not self-occupied?",
           "yes_option_id": "0",
           "no_option_id": "1"
         },
@@ -77,7 +77,7 @@
         {
           "name": "rbtnBGGrund",
           "type": "yesno",
-          "title": "9 – Do you and/or the persons in the benefit community own undeveloped land?",
+          "title": "9 – Do you and/or the persons in the Bedarfsgemeinschaft own undeveloped land?",
           "yes_option_id": "0",
           "no_option_id": "1"
         },
@@ -116,9 +116,11 @@
         {
           "name": "rbtnBGKfZ",
           "type": "yesno",
-          "title": "12 – Do you and/or the persons in the benefit community own motor vehicles, for example car, motorcycle, motorhome?",
+          "title": "12 – Do you and/or the persons in the Bedarfsgemeinschaft own motor vehicles, for example car, motorcycle, motorhome?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose proof, for example vehicle registration part I, photo of the mileage, valuation from the internet.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_kfz_Z1",
@@ -149,12 +151,13 @@
         },
         {
           "name": "dateKfZBaujahrZ1",
-          "type": "date",
+          "type": "input",
           "title": "Year of manufacture",
           "show_when": {
             "field": "rbtnBGKfZ",
             "value": "yes"
-          }
+          },
+          "input_type": "number"
         },
         {
           "name": "numfKfZKmStandZ1",
@@ -203,12 +206,13 @@
         },
         {
           "name": "dateKfZBaujahrZ2",
-          "type": "date",
+          "type": "input",
           "title": "Year of manufacture",
           "show_when": {
             "field": "rbtnBGKfZ",
             "value": "yes"
-          }
+          },
+          "input_type": "number"
         },
         {
           "name": "numfKfZKmStandZ2",
@@ -257,12 +261,13 @@
         },
         {
           "name": "dateKfZBaujahrZ3",
-          "type": "date",
+          "type": "input",
           "title": "Year of manufacture",
           "show_when": {
             "field": "rbtnBGKfZ",
             "value": "yes"
-          }
+          },
+          "input_type": "number"
         },
         {
           "name": "numfKfZKmStandZ3",
@@ -311,12 +316,13 @@
         },
         {
           "name": "dateKfZBaujahrZ4",
-          "type": "date",
+          "type": "input",
           "title": "Year of manufacture",
           "show_when": {
             "field": "rbtnBGKfZ",
             "value": "yes"
-          }
+          },
+          "input_type": "number"
         },
         {
           "name": "numfKfZKmStandZ4",
@@ -365,12 +371,13 @@
         },
         {
           "name": "dateKfZBaujahrZ5",
-          "type": "date",
+          "type": "input",
           "title": "Year of manufacture",
           "show_when": {
             "field": "rbtnBGKfZ",
             "value": "yes"
-          }
+          },
+          "input_type": "number"
         },
         {
           "name": "numfKfZKmStandZ5",
@@ -419,12 +426,13 @@
         },
         {
           "name": "dateKfZBaujahrZ6",
-          "type": "date",
+          "type": "input",
           "title": "Year of manufacture",
           "show_when": {
             "field": "rbtnBGKfZ",
             "value": "yes"
-          }
+          },
+          "input_type": "number"
         },
         {
           "name": "numfKfZKmStandZ6",
@@ -452,9 +460,11 @@
         {
           "name": "rbtnSchenkung",
           "type": "yesno",
-          "title": "14 – Has a person in the benefit community given away, donated or transferred assets within the last 10 years, for example sums of money, jewellery?",
+          "title": "14 – Has a person in the Bedarfsgemeinschaft given away, donated or transferred assets within the last 10 years, for example sums of money, jewellery?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose proof, for example deed of gift or donation receipt.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "txtfBGSchenkungName",
@@ -491,7 +501,7 @@
         {
           "name": "rbtnBargeld",
           "type": "yesno",
-          "title": "18 – Do you and/or the persons in the benefit community have cash?",
+          "title": "18 – Do you and/or the persons in the Bedarfsgemeinschaft have cash?",
           "yes_option_id": "0",
           "no_option_id": "1"
         },
@@ -698,9 +708,11 @@
         {
           "name": "rbtnKonto",
           "type": "yesno",
-          "title": "19 – Do you and/or the persons in the benefit community have accounts, for example current accounts, credit card accounts, PayPal and other (online) accounts?",
+          "title": "19 – Do you and/or the persons in the Bedarfsgemeinschaft have accounts, for example current accounts, credit card accounts, PayPal and other (online) accounts?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose bank statements.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_konto_Z1",
@@ -1070,9 +1082,11 @@
         {
           "name": "rbtnSparEinlagen",
           "type": "yesno",
-          "title": "20 – Do you and/or the persons in the benefit community have savings deposits, for example savings accounts, passbooks, instant-access accounts, bonus savings?",
+          "title": "20 – Do you and/or the persons in the Bedarfsgemeinschaft have savings deposits, for example savings accounts, passbooks, instant-access accounts, bonus savings?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose proof, for example bank statements.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_spareinlage_Z1",
@@ -1376,9 +1390,11 @@
         {
           "name": "rbtnSparBrief",
           "type": "yesno",
-          "title": "21 – Do you and/or the persons in the benefit community have savings bonds or other securities, for example shares, cryptocurrencies, bonds, fund units?",
+          "title": "21 – Do you and/or the persons in the Bedarfsgemeinschaft have savings bonds or other securities, for example shares, bonds, fund units?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose proof, for example a statement of your securities account.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_sparbrief_Z1",
@@ -1568,9 +1584,11 @@
         {
           "name": "rbtnBauspar",
           "type": "yesno",
-          "title": "22 – Do you and/or the persons in the benefit community have building society contracts?",
+          "title": "22 – Do you and/or the persons in the Bedarfsgemeinschaft have building society contracts?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose the contract and the latest annual statement.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_bauspar_Z1",
@@ -1760,7 +1778,7 @@
         {
           "name": "rbtnAltersvorsorge",
           "type": "yesno",
-          "title": "23 – Do you and/or the persons in the benefit community have pension assets, for example Riester pension or insurance contracts intended for retirement provision?",
+          "title": "23 – Do you and/or the persons in the Bedarfsgemeinschaft have pension assets, for example Riester pension or insurance contracts intended for retirement provision?",
           "yes_option_id": "0",
           "no_option_id": "1"
         },
@@ -1958,7 +1976,7 @@
         {
           "name": "rbtnVersicherung",
           "type": "yesno",
-          "title": "24 – Do you and/or the persons in the benefit community have insurance with premium refund, for example occupational disability insurance, funeral expenses insurance, accident insurance?",
+          "title": "24 – Do you and/or the persons in the Bedarfsgemeinschaft have insurance with premium refund, for example occupational disability insurance, funeral expenses insurance, accident insurance?",
           "yes_option_id": "0",
           "no_option_id": "1"
         },
@@ -2114,7 +2132,7 @@
         {
           "name": "rbtnVermoegen",
           "type": "yesno",
-          "title": "25 – Do you and/or the persons in the benefit community have other assets, for example precious metals, jewellery, antiques, paintings?",
+          "title": "25 – Do you and/or the persons in the Bedarfsgemeinschaft have other assets, for example precious metals, jewellery, antiques, paintings, cryptocurrencies?",
           "yes_option_id": "0",
           "no_option_id": "1"
         },
@@ -2234,7 +2252,7 @@
         {
           "name": "rbtnSelbstaendig",
           "type": "yesno",
-          "title": "26 – Is or was a self-employed activity carried out by a person in the benefit community?",
+          "title": "26 – Is or was a self-employed activity carried out by a person in the Bedarfsgemeinschaft?",
           "yes_option_id": "0",
           "no_option_id": "1"
         },
@@ -2279,13 +2297,15 @@
         {
           "name": "rbtnSelbstaendigRVPflicht",
           "type": "yesno",
-          "title": "31 – Is or was the aforementioned person subject to compulsory insurance in the statutory pension scheme due to the self-employed activity?",
+          "title": "31 – Is or was the person exempt from compulsory pension insurance while self-employed (§ 6 SGB VI)?",
           "yes_option_id": "0",
           "no_option_id": "1",
           "show_when": {
             "field": "rbtnSelbstaendig",
             "value": "yes"
-          }
+          },
+          "yes_no_option_hint": "Please enclose the decision letter of the pension insurance.",
+          "yes_no_option_selected": "yes"
         }
       ]
     }

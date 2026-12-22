@@ -6,8 +6,8 @@ import de.behoerdenhelfer.content.model.GuideDto
 
 /**
  * Checks that the de and en JSON of one form have identical structure — same field
- * names, types, children, show_when, etc. Only `title` texts may differ. This
- * prevents translation drift.
+ * names, types, children, show_when, etc. Only the texts (`title`, `yes_no_option_hint`)
+ * may differ. This prevents translation drift.
  */
 object StructureComparator {
     /** Returns a human-readable description of the first structural difference, or null if identical. */
@@ -50,7 +50,12 @@ object StructureComparator {
         return null
     }
 
-    private fun withoutText(field: FieldDto): FieldDto = field.copy(title = "", children = emptyList())
+    private fun withoutText(field: FieldDto): FieldDto =
+        field.copy(
+            title = "",
+            yesNoOptionHint = field.yesNoOptionHint?.let { "" },
+            children = emptyList(),
+        )
 
     /** Only `label`, `whereToGet`, `steps` and `tips` are translatable. */
     private fun GuideDto.withoutText(): GuideDto =

@@ -1,5 +1,5 @@
 {
-  "date": "04/2026",
+  "date": "10/2026",
   "pdfAssetPath": "anlage_kdu.pdf",
   "pages": [
     {
@@ -127,24 +127,32 @@
             {
               "name": "chbxWohnenMiete",
               "type": "option",
-              "title": "Wohnen zur Miete oder in einem sonstigen Wohnverhältnis"
+              "title": "Zur Miete oder in einer anderen Unterkunft (zum Beispiel Wohnheim, Flüchtlingsunterkunft, Pension)"
             },
             {
               "name": "chbxWohnenEigentum",
               "type": "option",
-              "title": "Wohnen im Eigentum (weiter mit Abschnitt D)"
+              "title": "In der eigenen Wohnung oder im eigenen Haus"
             }
           ]
         },
         {
           "name": "section_header_C_kdu",
           "type": "section_header",
-          "title": "C. Miete"
+          "title": "C. Miete",
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenMiete"
+          }
         },
         {
           "name": "section_bedarf_kdu",
           "type": "section_header",
-          "title": "20 – Welche Bedarfe für die Unterkunft und Heizung entstehen?"
+          "title": "20 – Welche Kosten haben Sie? (bitte Nachweise beilegen, zum Beispiel Mietvertrag und Nebenkostenabrechnung)",
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenMiete"
+          }
         },
         {
           "name": "chbxBedarfGrundmiete",
@@ -156,7 +164,11 @@
               "type": "input",
               "title": "Monatlich in Euro"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenMiete"
+          }
         },
         {
           "name": "chbxBedarfNebenkosten",
@@ -168,7 +180,11 @@
               "type": "input",
               "title": "Monatlich in Euro"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenMiete"
+          }
         },
         {
           "name": "chbxBedarfHeizkosten",
@@ -180,7 +196,11 @@
               "type": "input",
               "title": "Monatlich in Euro"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenMiete"
+          }
         },
         {
           "name": "chbxBedarfSonstiges",
@@ -195,7 +215,11 @@
               "type": "input",
               "title": "Monatlich in Euro"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenMiete"
+          }
         },
         {
           "name": "chbxBedarfPauschalmiete",
@@ -207,19 +231,31 @@
               "type": "input",
               "title": "Monatlich in Euro"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenMiete"
+          }
         },
         {
           "name": "section_header_D_kdu",
           "type": "section_header",
-          "title": "D. Eigentum"
+          "title": "D. Eigentum",
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenEigentum"
+          }
         },
         {
           "name": "rbtnWohneinheit",
           "type": "yesno",
           "title": "21 – Verfügt das Eigenheim über mehrere Wohneinheiten?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenEigentum"
+          }
         },
         {
           "name": "numfWohneinheitAnzahl",
@@ -293,7 +329,11 @@
               "type": "option",
               "title": "Sonstige Nebenkosten"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "radio_wohnsituation",
+            "value": "chbxWohnenEigentum"
+          }
         },
         {
           "name": "txtfEigentumSonstige",
@@ -312,7 +352,7 @@
         {
           "name": "multi_energiequellen",
           "type": "multiselect",
-          "title": "24 – Welche Brennstoffe/Energiequellen werden genutzt?",
+          "title": "24 – Womit heizen Sie?",
           "children": [
             {
               "name": "chbxEnergiequellenStrom",
@@ -349,7 +389,7 @@
         {
           "name": "txtfEnergiequellenSonstiges",
           "type": "input",
-          "title": "24 – Brennstoff Sonstiges (Beschreibung)",
+          "title": "24 – Anderer Brennstoff (Beschreibung)",
           "show_when": {
             "field": "chbxEnergiequellenSonstiges",
             "value": "true"
@@ -371,10 +411,10 @@
         {
           "name": "multi_heizungsart",
           "type": "multiselect",
-          "title": "26 – Heizungsart",
+          "title": "26 – Art der Heizung",
           "children": [
             {
-              "name": "chbxHeizungZentralheizung",
+              "name": "chbxHeizungsartZentralheizung",
               "type": "option",
               "title": "Zentralheizung"
             },
@@ -393,7 +433,7 @@
         {
           "name": "multi_kochen",
           "type": "multiselect",
-          "title": "27 – Kochen mit",
+          "title": "27 – Womit kochen Sie?",
           "children": [
             {
               "name": "chbxKochenStrom",
@@ -415,7 +455,7 @@
         {
           "name": "txtfKochenSonstiges",
           "type": "input",
-          "title": "27 – Kochen Sonstiges (Beschreibung)",
+          "title": "27 – Andere Energiequelle zum Kochen (Beschreibung)",
           "show_when": {
             "field": "chbxKochenSonstiges",
             "value": "true"
@@ -424,7 +464,7 @@
         {
           "name": "radio_warmwasser",
           "type": "radio",
-          "title": "28 – Wie erzeugen Sie Ihr Warmwasser?",
+          "title": "28 – Wie wird Ihr Warmwasser erzeugt? (bitte Nachweis beilegen, zum Beispiel den Mietvertrag)",
           "hints": [
             28
           ],
@@ -444,7 +484,7 @@
         {
           "name": "multi_warmwasser_dezentral",
           "type": "multiselect",
-          "title": "29 – Dezentraler Warmwasser-Brennstoff",
+          "title": "29 – Womit wird das Wasser erhitzt?",
           "children": [
             {
               "name": "chbxWarmwasserStrom",
@@ -476,12 +516,16 @@
               "type": "option",
               "title": "Sonstiges"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "radio_warmwasser",
+            "value": "chbxWasserDezentral"
+          }
         },
         {
           "name": "txtfWarmwasserSonstiges",
           "type": "input",
-          "title": "29 – Dezentraler Brennstoff Sonstiges (Beschreibung)",
+          "title": "29 – Anderer Brennstoff für Warmwasser (Beschreibung)",
           "show_when": {
             "field": "chbxWarmwasserSonstiges",
             "value": "true"
@@ -547,7 +591,7 @@
         {
           "name": "txtfVermieterIBAN",
           "type": "input",
-          "title": "36 – IBAN (22-stellig)",
+          "title": "36 – IBAN der Vermieterin/des Vermieters",
           "show_when": {
             "field": "rbtnMieteDirekt",
             "value": "yes"

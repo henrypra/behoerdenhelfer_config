@@ -16,6 +16,19 @@
       ]
     },
     {
+      "id": "kg_kind",
+      "name": "Kindergeld – Anlage Kind",
+      "what": "Part of every Kindergeld application. Fill it in once per child.",
+      "authorityId": "familienkasse",
+      "apply": "app",
+      "formId": "KINDERGELD_ANLAGE_KIND",
+      "deadline": "Submit it together with the Kindergeld application.",
+      "documents": [
+        "TAX_ID",
+        "BIRTH_CERTIFICATE"
+      ]
+    },
+    {
       "id": "elterngeld",
       "name": "Elterngeld (parental benefit)",
       "what": "Replaces part of your income if you work less or not at all after the birth.",
@@ -83,6 +96,31 @@
       "documents": [
         "BANK_STATEMENTS",
         "ASSET_PROOF"
+      ]
+    },
+    {
+      "id": "bg_wep",
+      "name": "Partner and children aged 15 or over (Anlage WEP)",
+      "what": "For every other person aged 15 or over who receives Grundsicherungsgeld with you. Once per person.",
+      "authorityId": "jobcenter",
+      "apply": "app",
+      "formId": "BUERGERGELD_WEP",
+      "deadline": "Submit it together with the main application.",
+      "documents": [
+        "ID_CARD",
+        "INCOME_PROOF"
+      ]
+    },
+    {
+      "id": "bg_ki",
+      "name": "Children under 15 (Anlage KI)",
+      "what": "For every child under 15 who receives Grundsicherungsgeld with you. Once per child.",
+      "authorityId": "jobcenter",
+      "apply": "app",
+      "formId": "BUERGERGELD_KI",
+      "deadline": "Submit it together with the main application.",
+      "documents": [
+        "BIRTH_CERTIFICATE"
       ]
     },
     {
@@ -213,11 +251,12 @@
       "id": "kind_beides",
       "benefits": [
         "kindergeld",
+        "kg_kind",
         "elterngeld"
       ],
       "steps": [
         "Fill in Kindergeld in the app",
-        "Fill in an “Anlage Kind” for each child – the form is available from the Familienkasse",
+        "Fill in the “Anlage Kind” for each child in the app",
         "Send both to the Familienkasse",
         "Apply for Elterngeld online with your state – within 3 months",
         "Wait for the child's tax ID, it arrives automatically by post"
@@ -227,11 +266,12 @@
       "id": "kind_nur",
       "benefits": [
         "kindergeld",
+        "kg_kind",
         "kiz"
       ],
       "steps": [
         "Fill in Kindergeld in the app",
-        "Fill in an “Anlage Kind” for each child – the form is available from the Familienkasse",
+        "Fill in the “Anlage Kind” for each child in the app",
         "Send both to the Familienkasse",
         "Check Kinderzuschlag if your income is tight"
       ]
@@ -240,12 +280,15 @@
       "id": "bg_neu",
       "benefits": [
         "bg_ha",
+        "bg_vm",
+        "bg_wep",
+        "bg_ki",
         "wohngeld"
       ],
       "steps": [
         "Submit the main application today – hand in missing documents later",
         "Fill in the annexes too: KDU for housing, VM for assets, EK if you have income",
-        "Partner or children in your household? You get the annexes WEP and KI at the Jobcenter",
+        "Fill in Anlage WEP for your partner and children aged 15 or over, and Anlage KI for children under 15",
         "Ask for a receipt",
         "If Grundsicherungsgeld is refused: check Wohngeld and Kinderzuschlag"
       ]
@@ -826,6 +869,15 @@
       ],
       "target": {
         "benefit": "bg_wba"
+      }
+    },
+    {
+      "terms": [
+        "anlage ki",
+        "anlage wep"
+      ],
+      "target": {
+        "benefit": "bg_ki"
       }
     }
   ]

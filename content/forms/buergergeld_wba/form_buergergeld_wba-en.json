@@ -1,11 +1,16 @@
 {
-  "date": "04/2026",
+  "date": "10/2026",
   "pdfAssetPath": "anlage_wba.pdf",
   "pages": [
     {
       "pageNumber": 1,
-      "title": "A. Personal details & B. Information about the housing situation",
+      "title": "A. Personal details & B. Housing situation",
       "fields": [
+        {
+          "name": "txtfWBAZeitraum",
+          "type": "input",
+          "title": "When does your approval period end? (month and year from your decision letter, for example 03.2027)"
+        },
         {
           "name": "section_header_A_wba",
           "type": "section_header",
@@ -32,7 +37,7 @@
         {
           "name": "txtfBGNr",
           "type": "input",
-          "title": "4 – Benefit community number"
+          "title": "4 – Number of the Bedarfsgemeinschaft"
         },
         {
           "name": "txtfPersonStr",
@@ -85,6 +90,51 @@
           }
         },
         {
+          "name": "txtfWohnenVornameZ1",
+          "type": "input",
+          "title": "First name",
+          "show_when": {
+            "field": "rbtnWohnsituation",
+            "value": "no"
+          }
+        },
+        {
+          "name": "txtfWohnenNameZ1",
+          "type": "input",
+          "title": "Last name",
+          "show_when": {
+            "field": "rbtnWohnsituation",
+            "value": "no"
+          }
+        },
+        {
+          "name": "dateWohnenGebZ1",
+          "type": "date",
+          "title": "Date of birth",
+          "show_when": {
+            "field": "rbtnWohnsituation",
+            "value": "no"
+          }
+        },
+        {
+          "name": "txtfWohnenVerwandtZ1",
+          "type": "input",
+          "title": "Relationship",
+          "show_when": {
+            "field": "rbtnWohnsituation",
+            "value": "no"
+          }
+        },
+        {
+          "name": "section_wohnen_person2",
+          "type": "section_header",
+          "title": "10 – Person 2",
+          "show_when": {
+            "field": "rbtnWohnsituation",
+            "value": "no"
+          }
+        },
+        {
           "name": "txtfWohnenVornameZ2",
           "type": "input",
           "title": "First name",
@@ -121,9 +171,9 @@
           }
         },
         {
-          "name": "section_wohnen_person2",
+          "name": "section_wohnen_person3",
           "type": "section_header",
-          "title": "10 – Person 2",
+          "title": "10 – Person 3",
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
@@ -166,9 +216,9 @@
           }
         },
         {
-          "name": "section_wohnen_person3",
+          "name": "section_wohnen_person4",
           "type": "section_header",
-          "title": "10 – Person 3",
+          "title": "10 – Person 4",
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
@@ -211,9 +261,9 @@
           }
         },
         {
-          "name": "section_wohnen_person4",
+          "name": "section_wohnen_person5",
           "type": "section_header",
-          "title": "10 – Person 4",
+          "title": "10 – Person 5",
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
@@ -256,9 +306,9 @@
           }
         },
         {
-          "name": "section_wohnen_person5",
+          "name": "section_wohnen_person6",
           "type": "section_header",
-          "title": "10 – Person 5",
+          "title": "10 – Person 6",
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
@@ -301,9 +351,9 @@
           }
         },
         {
-          "name": "section_wohnen_person6",
+          "name": "section_wohnen_person7",
           "type": "section_header",
-          "title": "10 – Person 6",
+          "title": "10 – Person 7",
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
@@ -344,133 +394,148 @@
             "field": "rbtnWohnsituation",
             "value": "no"
           }
-        },
-        {
-          "name": "section_wohnen_person7",
-          "type": "section_header",
-          "title": "10 – Person 7",
-          "show_when": {
-            "field": "rbtnWohnsituation",
-            "value": "no"
-          }
-        },
-        {
-          "name": "txtfWohnenVornameZ8",
-          "type": "input",
-          "title": "First name",
-          "show_when": {
-            "field": "rbtnWohnsituation",
-            "value": "no"
-          }
-        },
-        {
-          "name": "txtfWohnenNameZ8",
-          "type": "input",
-          "title": "Last name",
-          "show_when": {
-            "field": "rbtnWohnsituation",
-            "value": "no"
-          }
-        },
-        {
-          "name": "dateWohnenGebZ8",
-          "type": "date",
-          "title": "Date of birth",
-          "show_when": {
-            "field": "rbtnWohnsituation",
-            "value": "no"
-          }
-        },
-        {
-          "name": "txtfWohnenVerwandtZ8",
-          "type": "input",
-          "title": "Relationship",
-          "show_when": {
-            "field": "rbtnWohnsituation",
-            "value": "no"
-          }
-        },
-        {
-          "name": "rbtnBedarfUnterkunft",
-          "type": "yesno",
-          "title": "11 – Do you have needs for accommodation and heating?",
-          "yes_option_id": "0",
-          "no_option_id": "1"
-        },
-        {
-          "name": "radio_wohnform",
-          "type": "radio",
-          "title": "12 – Please tick below what applies to your housing situation.",
-          "show_when": {
-            "field": "rbtnBedarfUnterkunft",
-            "value": "yes"
-          },
-          "children": [
-            {
-              "name": "chbxWohnenMiete",
-              "type": "option",
-              "title": "Living in rented accommodation or another housing arrangement"
-            },
-            {
-              "name": "chbxWohnenEigentum",
-              "type": "option",
-              "title": "Living in owned property (continue with section D)"
-            }
-          ]
         }
       ]
     },
     {
       "pageNumber": 2,
-      "title": "C. Rent needs & D. Property needs",
+      "title": "C. Housing and heating",
       "fields": [
+        {
+          "name": "section_header_C_wba",
+          "type": "section_header",
+          "title": "C. Costs for housing and heating"
+        },
+        {
+          "name": "rbtnBedarfUnterkunft",
+          "type": "yesno",
+          "title": "11 – Do you have costs for housing and heating?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnMiete",
+          "type": "yesno",
+          "title": "12 – Do you rent or live in other accommodation (for example guest house, refugee accommodation)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "show_when": {
+            "field": "rbtnBedarfUnterkunft",
+            "value": "yes"
+          }
+        },
         {
           "name": "section_miete",
           "type": "section_header",
-          "title": "C. Living in rented accommodation"
+          "title": "13 – What costs do you have? (please enclose proof, for example the latest utility bill)",
+          "show_when": {
+            "field": "rbtnMiete",
+            "value": "yes"
+          }
         },
         {
-          "name": "numfBedarfGrundmiete",
-          "type": "input",
-          "title": "13 – Base rent monthly in euros"
-        },
-        {
-          "name": "numfBedarfNebenkosten",
-          "type": "input",
-          "title": "13 – Additional costs monthly in euros"
-        },
-        {
-          "name": "numfBedarfHeizkosten",
-          "type": "input",
-          "title": "13 – Heating costs monthly in euros"
-        },
-        {
-          "name": "numfBedarfSonstiges",
-          "type": "input",
-          "title": "13 – Other housing costs monthly in euros",
-          "hints": [
-            26
+          "name": "chbxBedarfGrundmiete",
+          "type": "checkbox",
+          "title": "Base rent (excluding additional and heating costs)",
+          "show_when": {
+            "field": "rbtnMiete",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "numfBedarfGrundmiete",
+              "type": "input",
+              "title": "Monthly in euros",
+              "input_type": "number"
+            }
           ]
         },
         {
-          "name": "numfBedarfPauschalmiete",
-          "type": "input",
-          "title": "13 – All-inclusive rent monthly in euros"
+          "name": "chbxBedarfNebenkosten",
+          "type": "checkbox",
+          "title": "Additional costs (excluding heating)",
+          "show_when": {
+            "field": "rbtnMiete",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "numfBedarfNebenkosten",
+              "type": "input",
+              "title": "Monthly in euros",
+              "input_type": "number"
+            }
+          ]
         },
         {
-          "name": "section_eigentum",
-          "type": "section_header",
-          "title": "D. Living in owned property"
+          "name": "chbxBedarfHeizkosten",
+          "type": "checkbox",
+          "title": "Heating costs",
+          "show_when": {
+            "field": "rbtnMiete",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "numfBedarfHeizkosten",
+              "type": "input",
+              "title": "Monthly in euros",
+              "input_type": "number"
+            }
+          ]
         },
         {
-          "name": "numfEigentumWohnflaeche",
-          "type": "input",
-          "title": "14 – Living space used in square metres (m²)"
+          "name": "chbxBedarfSonstiges",
+          "type": "checkbox",
+          "title": "Other housing costs",
+          "show_when": {
+            "field": "rbtnMiete",
+            "value": "yes"
+          },
+          "hints": [
+            26
+          ],
+          "children": [
+            {
+              "name": "numfBedarfSonstiges",
+              "type": "input",
+              "title": "Monthly in euros",
+              "input_type": "number"
+            }
+          ]
+        },
+        {
+          "name": "chbxBedarfPauschalmiete",
+          "type": "checkbox",
+          "title": "Or all-inclusive rent (including all costs)",
+          "show_when": {
+            "field": "rbtnMiete",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "numfBedarfPauschalmiete",
+              "type": "input",
+              "title": "Monthly in euros",
+              "input_type": "number"
+            }
+          ]
+        },
+        {
+          "name": "rbtnEigentum",
+          "type": "yesno",
+          "title": "14 – Do you live in your own flat or house?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "show_when": {
+            "field": "rbtnBedarfUnterkunft",
+            "value": "yes"
+          }
         },
         {
           "name": "multi_eigentum_kosten",
           "type": "multiselect",
-          "title": "15 – Please specify the applicable costs for the property.",
+          "title": "15 – What costs do you have for your property? (please enclose proof)",
           "children": [
             {
               "name": "chbxEigentumZinsen",
@@ -490,33 +555,75 @@
               "type": "option",
               "title": "Heating costs"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "rbtnEigentum",
+            "value": "yes"
+          }
         }
       ]
     },
     {
       "pageNumber": 3,
-      "title": "E. Income situation of the benefit community",
+      "title": "D. Income",
       "fields": [
         {
           "name": "section_header_E_wba",
           "type": "section_header",
-          "title": "E. Income situation of the benefit community"
+          "title": "D. Income of the Bedarfsgemeinschaft"
         },
         {
           "name": "rbtnBGEinkommen",
           "type": "yesno",
-          "title": "16 – Do you or a person in the benefit community earn income from employment?",
+          "title": "16 – Do you or a person in the Bedarfsgemeinschaft have income from work (including side job, training, minijob or holiday job)?",
           "hints": [
             23
           ],
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose the payslips.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_einkommen_Z2",
           "type": "section_header",
           "title": "16 – Income 1",
+          "show_when": {
+            "field": "rbtnBGEinkommen",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfEinkNameZ1",
+          "type": "input",
+          "title": "Name of the person",
+          "show_when": {
+            "field": "rbtnBGEinkommen",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfEinkAGZ1",
+          "type": "input",
+          "title": "Name of the employer",
+          "show_when": {
+            "field": "rbtnBGEinkommen",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "numfEinkEuroZ1",
+          "type": "input",
+          "title": "Monthly amount in euros",
+          "show_when": {
+            "field": "rbtnBGEinkommen",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "section_einkommen_Z3",
+          "type": "section_header",
+          "title": "16 – Income 2",
           "show_when": {
             "field": "rbtnBGEinkommen",
             "value": "yes"
@@ -550,9 +657,9 @@
           }
         },
         {
-          "name": "section_einkommen_Z3",
+          "name": "section_einkommen_Z4",
           "type": "section_header",
-          "title": "16 – Income 2",
+          "title": "16 – Income 3",
           "show_when": {
             "field": "rbtnBGEinkommen",
             "value": "yes"
@@ -586,9 +693,9 @@
           }
         },
         {
-          "name": "section_einkommen_Z4",
+          "name": "section_einkommen_Z5",
           "type": "section_header",
-          "title": "16 – Income 3",
+          "title": "16 – Income 4",
           "show_when": {
             "field": "rbtnBGEinkommen",
             "value": "yes"
@@ -622,42 +729,6 @@
           }
         },
         {
-          "name": "section_einkommen_Z5",
-          "type": "section_header",
-          "title": "16 – Income 4",
-          "show_when": {
-            "field": "rbtnBGEinkommen",
-            "value": "yes"
-          }
-        },
-        {
-          "name": "txtfEinkNameZ5",
-          "type": "input",
-          "title": "Name of the person",
-          "show_when": {
-            "field": "rbtnBGEinkommen",
-            "value": "yes"
-          }
-        },
-        {
-          "name": "txtfEinkAGZ5",
-          "type": "input",
-          "title": "Name of the employer",
-          "show_when": {
-            "field": "rbtnBGEinkommen",
-            "value": "yes"
-          }
-        },
-        {
-          "name": "numfEinkEuroZ5",
-          "type": "input",
-          "title": "Monthly amount in euros",
-          "show_when": {
-            "field": "rbtnBGEinkommen",
-            "value": "yes"
-          }
-        },
-        {
           "name": "rbtnAusgaben",
           "type": "yesno",
           "title": "17 – Have the work-related expenses/deductions changed, for example travel costs between home and workplace?",
@@ -665,10 +736,12 @@
             25
           ],
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose current proof.",
+          "yes_no_option_selected": "yes"
         },
         {
-          "name": "txtfAusgabenNameZ2",
+          "name": "txtfAusgabenNameZ1",
           "type": "input",
           "title": "17 – Deduction 1: Name of the person",
           "show_when": {
@@ -677,7 +750,7 @@
           }
         },
         {
-          "name": "txtfAusgabenArtZ2",
+          "name": "txtfAusgabenArtZ1",
           "type": "input",
           "title": "17 – Deduction 1: Type of deduction",
           "show_when": {
@@ -686,7 +759,7 @@
           }
         },
         {
-          "name": "numfAusgabenEuroZ2",
+          "name": "numfAusgabenEuroZ1",
           "type": "input",
           "title": "17 – Deduction 1: Monthly amount of expenses in euros",
           "show_when": {
@@ -695,7 +768,7 @@
           }
         },
         {
-          "name": "dateAusgabenAenderungZ2",
+          "name": "dateAusgabenAenderungZ1",
           "type": "date",
           "title": "17 – Deduction 1: Date of change",
           "show_when": {
@@ -704,7 +777,7 @@
           }
         },
         {
-          "name": "txtfAusgabenNameZ3",
+          "name": "txtfAusgabenNameZ2",
           "type": "input",
           "title": "17 – Deduction 2: Name of the person",
           "show_when": {
@@ -713,7 +786,7 @@
           }
         },
         {
-          "name": "txtfAusgabenArtZ3",
+          "name": "txtfAusgabenArtZ2",
           "type": "input",
           "title": "17 – Deduction 2: Type of deduction",
           "show_when": {
@@ -722,7 +795,7 @@
           }
         },
         {
-          "name": "numfAusgabenEuroZ3",
+          "name": "numfAusgabenEuroZ2",
           "type": "input",
           "title": "17 – Deduction 2: Monthly amount of expenses in euros",
           "show_when": {
@@ -731,7 +804,7 @@
           }
         },
         {
-          "name": "dateAusgabenAenderungZ3",
+          "name": "dateAusgabenAenderungZ2",
           "type": "date",
           "title": "17 – Deduction 2: Date of change",
           "show_when": {
@@ -740,7 +813,7 @@
           }
         },
         {
-          "name": "txtfAusgabenNameZ4",
+          "name": "txtfAusgabenNameZ3",
           "type": "input",
           "title": "17 – Deduction 3: Name of the person",
           "show_when": {
@@ -749,7 +822,7 @@
           }
         },
         {
-          "name": "txtfAusgabenArtZ4",
+          "name": "txtfAusgabenArtZ3",
           "type": "input",
           "title": "17 – Deduction 3: Type of deduction",
           "show_when": {
@@ -758,7 +831,7 @@
           }
         },
         {
-          "name": "numfAusgabenEuroZ4",
+          "name": "numfAusgabenEuroZ3",
           "type": "input",
           "title": "17 – Deduction 3: Monthly amount of expenses in euros",
           "show_when": {
@@ -767,7 +840,7 @@
           }
         },
         {
-          "name": "dateAusgabenAenderungZ4",
+          "name": "dateAusgabenAenderungZ3",
           "type": "date",
           "title": "17 – Deduction 3: Date of change",
           "show_when": {
@@ -776,7 +849,7 @@
           }
         },
         {
-          "name": "txtfAusgabenNameZ5",
+          "name": "txtfAusgabenNameZ4",
           "type": "input",
           "title": "17 – Deduction 4: Name of the person",
           "show_when": {
@@ -785,7 +858,7 @@
           }
         },
         {
-          "name": "txtfAusgabenArtZ5",
+          "name": "txtfAusgabenArtZ4",
           "type": "input",
           "title": "17 – Deduction 4: Type of deduction",
           "show_when": {
@@ -794,7 +867,7 @@
           }
         },
         {
-          "name": "numfAusgabenEuroZ5",
+          "name": "numfAusgabenEuroZ4",
           "type": "input",
           "title": "17 – Deduction 4: Monthly amount of expenses in euros",
           "show_when": {
@@ -803,7 +876,7 @@
           }
         },
         {
-          "name": "dateAusgabenAenderungZ5",
+          "name": "dateAusgabenAenderungZ4",
           "type": "date",
           "title": "17 – Deduction 4: Date of change",
           "show_when": {
@@ -814,22 +887,26 @@
         {
           "name": "rbtnBGEinkommenFreiberuf",
           "type": "yesno",
-          "title": "18 – Do you or a person in the benefit community carry out a self-employed or freelance activity, including in agriculture and forestry?",
+          "title": "18 – Do you or a person in the Bedarfsgemeinschaft carry out a self-employed or freelance activity, including in agriculture and forestry?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please also fill in Anlage EKS.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnBGEinkommenEhrenamt",
           "type": "yesno",
-          "title": "19 – Do you or a person in the benefit community receive (tax-free) expense allowances or flat-rate expense payments from a charitable or voluntary activity?",
+          "title": "19 – Do you or a person in the Bedarfsgemeinschaft receive (tax-free) expense allowances or flat-rate expense payments from a charitable or voluntary activity?",
           "hints": [
             24
           ],
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose proof of the activity, the type and amount of the payment and its receipt.",
+          "yes_no_option_selected": "yes"
         },
         {
-          "name": "txtfAufwandNameZ2",
+          "name": "txtfAufwandNameZ1",
           "type": "input",
           "title": "19 – Expense allowance 1: Name of the person",
           "show_when": {
@@ -838,7 +915,7 @@
           }
         },
         {
-          "name": "txtfAufwandArtZ2",
+          "name": "txtfAufwandArtZ1",
           "type": "input",
           "title": "19 – Expense allowance 1: Type of activity",
           "show_when": {
@@ -847,7 +924,7 @@
           }
         },
         {
-          "name": "dateAufwandZahlungZ2",
+          "name": "dateAufwandZahlungZ1",
           "type": "date",
           "title": "19 – Expense allowance 1: Payment received on",
           "show_when": {
@@ -856,7 +933,7 @@
           }
         },
         {
-          "name": "txtfAufwandNameZ3",
+          "name": "txtfAufwandNameZ2",
           "type": "input",
           "title": "19 – Expense allowance 2: Name of the person",
           "show_when": {
@@ -865,7 +942,7 @@
           }
         },
         {
-          "name": "txtfAufwandArtZ3",
+          "name": "txtfAufwandArtZ2",
           "type": "input",
           "title": "19 – Expense allowance 2: Type of activity",
           "show_when": {
@@ -874,7 +951,7 @@
           }
         },
         {
-          "name": "dateAufwandZahlungZ3",
+          "name": "dateAufwandZahlungZ2",
           "type": "date",
           "title": "19 – Expense allowance 2: Payment received on",
           "show_when": {
@@ -886,14 +963,16 @@
     },
     {
       "pageNumber": 4,
-      "title": "E. Income (cont.) & F. Further changes",
+      "title": "D. Income (cont.) & E. Changes",
       "fields": [
         {
           "name": "rbtnBGEinkommenSozial",
           "type": "yesno",
-          "title": "20 – Do you or a person in the benefit community receive income from social benefit providers?",
+          "title": "20 – Do you or a person in the Bedarfsgemeinschaft receive income from social benefit providers?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose current proof.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "txtfEKSozialNameZ2",
@@ -1042,14 +1121,14 @@
         {
           "name": "rbtnBGEinkommenAndere",
           "type": "yesno",
-          "title": "21 – Do you or a person in the benefit community receive other (unlisted) income, for example from digital platforms or from renting or leasing?",
+          "title": "21 – Do you or a person in the Bedarfsgemeinschaft receive other (unlisted) income, for example from digital platforms or from renting or leasing?",
           "yes_option_id": "0",
           "no_option_id": "1"
         },
         {
           "name": "txtfBGEinkommenAndere",
           "type": "input",
-          "title": "22 – Please specify the type of income.",
+          "title": "22 – Type of income (you do not need to enter Grundsicherungsgeld here)",
           "show_when": {
             "field": "rbtnBGEinkommenAndere",
             "value": "yes"
@@ -1058,7 +1137,7 @@
         {
           "name": "section_header_F_wba",
           "type": "section_header",
-          "title": "F. Further changes"
+          "title": "E. Further changes"
         },
         {
           "name": "multi_aenderungen",
@@ -1068,17 +1147,17 @@
             {
               "name": "chbxAenderungFamilie",
               "type": "option",
-              "title": "My marital status or that of a person in the benefit community will change."
+              "title": "My marital status or that of a person in the Bedarfsgemeinschaft will change."
             },
             {
               "name": "chbxAenderungUmzug",
               "type": "option",
-              "title": "A move of the entire benefit community is planned within the next 6 months."
+              "title": "A move of the entire Bedarfsgemeinschaft is planned within the next 6 months."
             },
             {
               "name": "chbxAenderungAuzug",
               "type": "option",
-              "title": "One or more persons of the benefit community will move in or out."
+              "title": "One or more persons of the Bedarfsgemeinschaft will move in or out."
             },
             {
               "name": "chbxAenderungKV",
@@ -1114,27 +1193,33 @@
             10
           ],
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose proof of the claim.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnBGAenderungUnfall",
           "type": "yesno",
-          "title": "25 – Did you suffer an accident or health damage caused by a third party?",
+          "title": "25 – Have you ever had an accident or suffered harm to health caused by someone else?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please also fill in Anlage UF.",
+          "yes_no_option_selected": "yes"
         }
       ]
     },
     {
       "pageNumber": 5,
-      "title": "F. Further changes (cont.)",
+      "title": "E. Further changes",
       "fields": [
         {
           "name": "rbtnAenderungVergangen",
           "type": "yesno",
-          "title": "26 – Were there further changes to your information for the last approval period that you have not yet reported to the Jobcenter?",
+          "title": "26 – In the last approval period, were there other changes that you have not yet told the Jobcenter about (for example assets, pregnancy, new bank account, marital status)?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose current proof.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "txtfAenderungNameZ2",

@@ -1,5 +1,5 @@
 {
-  "date": "04/2026",
+  "date": "10/2026",
   "pdfAssetPath": "anlage_vm.pdf",
   "pages": [
     {
@@ -118,7 +118,9 @@
           "type": "yesno",
           "title": "12 – Besitzen Sie und/oder die Personen in der Bedarfsgemeinschaft Kraftfahrzeuge, zum Beispiel PKW, Motorrad, Wohnmobil?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie Nachweise bei, zum Beispiel Zulassungsbescheinigung Teil I, Foto vom Kilometerstand, Wertermittlung aus dem Internet.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_kfz_Z1",
@@ -149,12 +151,13 @@
         },
         {
           "name": "dateKfZBaujahrZ1",
-          "type": "date",
+          "type": "input",
           "title": "Baujahr",
           "show_when": {
             "field": "rbtnBGKfZ",
             "value": "yes"
-          }
+          },
+          "input_type": "number"
         },
         {
           "name": "numfKfZKmStandZ1",
@@ -203,12 +206,13 @@
         },
         {
           "name": "dateKfZBaujahrZ2",
-          "type": "date",
+          "type": "input",
           "title": "Baujahr",
           "show_when": {
             "field": "rbtnBGKfZ",
             "value": "yes"
-          }
+          },
+          "input_type": "number"
         },
         {
           "name": "numfKfZKmStandZ2",
@@ -257,12 +261,13 @@
         },
         {
           "name": "dateKfZBaujahrZ3",
-          "type": "date",
+          "type": "input",
           "title": "Baujahr",
           "show_when": {
             "field": "rbtnBGKfZ",
             "value": "yes"
-          }
+          },
+          "input_type": "number"
         },
         {
           "name": "numfKfZKmStandZ3",
@@ -311,12 +316,13 @@
         },
         {
           "name": "dateKfZBaujahrZ4",
-          "type": "date",
+          "type": "input",
           "title": "Baujahr",
           "show_when": {
             "field": "rbtnBGKfZ",
             "value": "yes"
-          }
+          },
+          "input_type": "number"
         },
         {
           "name": "numfKfZKmStandZ4",
@@ -365,12 +371,13 @@
         },
         {
           "name": "dateKfZBaujahrZ5",
-          "type": "date",
+          "type": "input",
           "title": "Baujahr",
           "show_when": {
             "field": "rbtnBGKfZ",
             "value": "yes"
-          }
+          },
+          "input_type": "number"
         },
         {
           "name": "numfKfZKmStandZ5",
@@ -419,12 +426,13 @@
         },
         {
           "name": "dateKfZBaujahrZ6",
-          "type": "date",
+          "type": "input",
           "title": "Baujahr",
           "show_when": {
             "field": "rbtnBGKfZ",
             "value": "yes"
-          }
+          },
+          "input_type": "number"
         },
         {
           "name": "numfKfZKmStandZ6",
@@ -454,7 +462,9 @@
           "type": "yesno",
           "title": "14 – Hat eine Person in der Bedarfsgemeinschaft innerhalb der letzten 10 Jahre Werte aus dem Vermögen verschenkt, gespendet oder übertragen, zum Beispiel Geldbeträge, Schmuck?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie Nachweise bei, zum Beispiel Schenkungsurkunde oder Spendennachweis.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "txtfBGSchenkungName",
@@ -700,7 +710,9 @@
           "type": "yesno",
           "title": "19 – Haben Sie und/oder die Personen in der Bedarfsgemeinschaft Konten, zum Beispiel Girokonten, Kreditkartenkonten, PayPal und weitere (Online-)Konten?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie Kontoauszüge bei.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_konto_Z1",
@@ -1072,7 +1084,9 @@
           "type": "yesno",
           "title": "20 – Haben Sie und/oder die Personen in der Bedarfsgemeinschaft Spareinlagen, zum Beispiel Sparkonten, Sparbücher, Tagesgeldkonten, Prämiensparen?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie Nachweise bei, zum Beispiel Kontoauszüge.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_spareinlage_Z1",
@@ -1376,9 +1390,11 @@
         {
           "name": "rbtnSparBrief",
           "type": "yesno",
-          "title": "21 – Haben Sie und/oder die Personen in der Bedarfsgemeinschaft Sparbriefe oder sonstige Wertpapiere, zum Beispiel Aktien, Kryptowährungen, Anleihen, Fondsanteile?",
+          "title": "21 – Haben Sie und/oder die Personen in der Bedarfsgemeinschaft Sparbriefe oder sonstige Wertpapiere, zum Beispiel Aktien, Anleihen, Fondsanteile?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie Nachweise bei, zum Beispiel einen Auszug aus dem Wertpapierdepot.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_sparbrief_Z1",
@@ -1570,7 +1586,9 @@
           "type": "yesno",
           "title": "22 – Haben Sie und/oder die Personen in der Bedarfsgemeinschaft Bausparverträge?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie den Vertrag und den aktuellen Jahreskontoauszug bei.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_bauspar_Z1",
@@ -2114,7 +2132,7 @@
         {
           "name": "rbtnVermoegen",
           "type": "yesno",
-          "title": "25 – Haben Sie und/oder die Personen in der Bedarfsgemeinschaft sonstiges Vermögen, zum Beispiel Edelmetalle, Schmuck, Antiquitäten, Gemälde?",
+          "title": "25 – Haben Sie und/oder die Personen in der Bedarfsgemeinschaft sonstiges Vermögen, zum Beispiel Edelmetalle, Schmuck, Antiquitäten, Gemälde, Kryptowährungen?",
           "yes_option_id": "0",
           "no_option_id": "1"
         },
@@ -2279,13 +2297,15 @@
         {
           "name": "rbtnSelbstaendigRVPflicht",
           "type": "yesno",
-          "title": "31 – Besteht oder bestand für die vorgenannte Person eine Versicherungspflicht in der gesetzlichen Rentenversicherung aufgrund der selbständigen Tätigkeit?",
+          "title": "31 – Ist oder war die Person während der Selbständigkeit von der Rentenversicherungspflicht befreit (§ 6 SGB VI)?",
           "yes_option_id": "0",
           "no_option_id": "1",
           "show_when": {
             "field": "rbtnSelbstaendig",
             "value": "yes"
-          }
+          },
+          "yes_no_option_hint": "Bitte legen Sie den Bescheid der Rentenversicherung bei.",
+          "yes_no_option_selected": "yes"
         }
       ]
     }

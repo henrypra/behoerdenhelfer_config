@@ -25,6 +25,7 @@ data class Violation(
  */
 class Validator(
     private val pdfFieldNames: (Path) -> Set<String> = PdfFieldReader::fieldNames,
+    private val pdfRadioStates: (Path) -> Map<String, Set<String>> = PdfFieldReader::radioStates,
     private val authoritiesValidator: AuthoritiesValidator = AuthoritiesValidator(),
     private val wegweiserValidator: WegweiserValidator = WegweiserValidator(),
 ) {
@@ -41,6 +42,7 @@ class Validator(
         val authorityIds = authoritiesValidator.validate(layout, formIds, violations)
         forms.forEach { bundle -> validateGuide(bundle, authorityIds, violations) }
         wegweiserValidator.validate(layout, formIds, authorityIds, violations)
+        TranslationValidator.validate(layout, violations)
         validateNoOrphanFiles(layout, violations)
         return violations
     }
@@ -127,6 +129,7 @@ class Validator(
                     violations += Violation(bundle.formId, "field '$name' not found in PDF '${de.pdfAssetPath}'")
                 }
             }
+            validateYesNoStates(bundle, de, pdf, violations)
         }
 
         val allNames = mutableSetOf<String>()
@@ -180,6 +183,35 @@ class Validator(
             } else if (field.segmentLengths != null) {
                 violations +=
                     Violation(bundle.formId, "field '${field.name}' has segment_lengths but is not an input_row")
+            }
+        }
+    }
+
+    /**
+     * Both answers of a yes/no question must name a different state of the PDF's radio group. An
+     * id the group doesn't know ticks no box: the question stays empty on the official form
+     * although the person answered it.
+     */
+    private fun validateYesNoStates(
+        bundle: FormBundle,
+        form: FormDto,
+        pdf: Path,
+        violations: MutableList<Violation>,
+    ) {
+        val statesByName = pdfRadioStates(pdf)
+        walkFields(form) { field ->
+            if (field.type != FieldType.YESNO) return@walkFields
+            val states = statesByName[field.name] ?: return@walkFields
+            val yes = field.yesOptionId
+            val no = field.noOptionId
+            listOf(yes, no).filter { it == null || it !in states }.forEach {
+                violations +=
+                    Violation(bundle.formId, "field '${field.name}': option id '$it' ticks no box, the PDF knows ${states.sorted()}")
+            }
+            if (yes != null &&
+                yes == no
+            ) {
+                violations += Violation(bundle.formId, "field '${field.name}': yes and no have the same option id")
             }
         }
     }

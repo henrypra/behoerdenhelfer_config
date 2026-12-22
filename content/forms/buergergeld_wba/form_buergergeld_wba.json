@@ -1,11 +1,16 @@
 {
-  "date": "04/2026",
+  "date": "10/2026",
   "pdfAssetPath": "anlage_wba.pdf",
   "pages": [
     {
       "pageNumber": 1,
-      "title": "A. Persönliche Daten & B. Angaben zur Wohnsituation",
+      "title": "A. Persönliche Daten & B. Wohnsituation",
       "fields": [
+        {
+          "name": "txtfWBAZeitraum",
+          "type": "input",
+          "title": "Wann endet Ihr Bewilligungszeitraum? (Monat und Jahr aus Ihrem Bescheid, zum Beispiel 03.2027)"
+        },
         {
           "name": "section_header_A_wba",
           "type": "section_header",
@@ -85,6 +90,51 @@
           }
         },
         {
+          "name": "txtfWohnenVornameZ1",
+          "type": "input",
+          "title": "Vorname",
+          "show_when": {
+            "field": "rbtnWohnsituation",
+            "value": "no"
+          }
+        },
+        {
+          "name": "txtfWohnenNameZ1",
+          "type": "input",
+          "title": "Nachname",
+          "show_when": {
+            "field": "rbtnWohnsituation",
+            "value": "no"
+          }
+        },
+        {
+          "name": "dateWohnenGebZ1",
+          "type": "date",
+          "title": "Geburtsdatum",
+          "show_when": {
+            "field": "rbtnWohnsituation",
+            "value": "no"
+          }
+        },
+        {
+          "name": "txtfWohnenVerwandtZ1",
+          "type": "input",
+          "title": "Verwandtschaftsverhältnis",
+          "show_when": {
+            "field": "rbtnWohnsituation",
+            "value": "no"
+          }
+        },
+        {
+          "name": "section_wohnen_person2",
+          "type": "section_header",
+          "title": "10 – Person 2",
+          "show_when": {
+            "field": "rbtnWohnsituation",
+            "value": "no"
+          }
+        },
+        {
           "name": "txtfWohnenVornameZ2",
           "type": "input",
           "title": "Vorname",
@@ -121,9 +171,9 @@
           }
         },
         {
-          "name": "section_wohnen_person2",
+          "name": "section_wohnen_person3",
           "type": "section_header",
-          "title": "10 – Person 2",
+          "title": "10 – Person 3",
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
@@ -166,9 +216,9 @@
           }
         },
         {
-          "name": "section_wohnen_person3",
+          "name": "section_wohnen_person4",
           "type": "section_header",
-          "title": "10 – Person 3",
+          "title": "10 – Person 4",
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
@@ -211,9 +261,9 @@
           }
         },
         {
-          "name": "section_wohnen_person4",
+          "name": "section_wohnen_person5",
           "type": "section_header",
-          "title": "10 – Person 4",
+          "title": "10 – Person 5",
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
@@ -256,9 +306,9 @@
           }
         },
         {
-          "name": "section_wohnen_person5",
+          "name": "section_wohnen_person6",
           "type": "section_header",
-          "title": "10 – Person 5",
+          "title": "10 – Person 6",
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
@@ -301,9 +351,9 @@
           }
         },
         {
-          "name": "section_wohnen_person6",
+          "name": "section_wohnen_person7",
           "type": "section_header",
-          "title": "10 – Person 6",
+          "title": "10 – Person 7",
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
@@ -344,133 +394,148 @@
             "field": "rbtnWohnsituation",
             "value": "no"
           }
-        },
-        {
-          "name": "section_wohnen_person7",
-          "type": "section_header",
-          "title": "10 – Person 7",
-          "show_when": {
-            "field": "rbtnWohnsituation",
-            "value": "no"
-          }
-        },
-        {
-          "name": "txtfWohnenVornameZ8",
-          "type": "input",
-          "title": "Vorname",
-          "show_when": {
-            "field": "rbtnWohnsituation",
-            "value": "no"
-          }
-        },
-        {
-          "name": "txtfWohnenNameZ8",
-          "type": "input",
-          "title": "Nachname",
-          "show_when": {
-            "field": "rbtnWohnsituation",
-            "value": "no"
-          }
-        },
-        {
-          "name": "dateWohnenGebZ8",
-          "type": "date",
-          "title": "Geburtsdatum",
-          "show_when": {
-            "field": "rbtnWohnsituation",
-            "value": "no"
-          }
-        },
-        {
-          "name": "txtfWohnenVerwandtZ8",
-          "type": "input",
-          "title": "Verwandtschaftsverhältnis",
-          "show_when": {
-            "field": "rbtnWohnsituation",
-            "value": "no"
-          }
-        },
-        {
-          "name": "rbtnBedarfUnterkunft",
-          "type": "yesno",
-          "title": "11 – Entstehen Ihnen Bedarfe für Unterkunft und Heizung?",
-          "yes_option_id": "0",
-          "no_option_id": "1"
-        },
-        {
-          "name": "radio_wohnform",
-          "type": "radio",
-          "title": "12 – Bitte kreuzen Sie nachfolgend an, was auf Ihre Wohnsituation zutrifft.",
-          "show_when": {
-            "field": "rbtnBedarfUnterkunft",
-            "value": "yes"
-          },
-          "children": [
-            {
-              "name": "chbxWohnenMiete",
-              "type": "option",
-              "title": "Wohnen zur Miete oder in einem sonstigen Wohnverhältnis"
-            },
-            {
-              "name": "chbxWohnenEigentum",
-              "type": "option",
-              "title": "Wohnen im Eigentum (weiter mit Abschnitt D)"
-            }
-          ]
         }
       ]
     },
     {
       "pageNumber": 2,
-      "title": "C. Bedarfe Miete & D. Bedarfe Eigentum",
+      "title": "C. Wohnung und Heizung",
       "fields": [
+        {
+          "name": "section_header_C_wba",
+          "type": "section_header",
+          "title": "C. Kosten für Wohnung und Heizung"
+        },
+        {
+          "name": "rbtnBedarfUnterkunft",
+          "type": "yesno",
+          "title": "11 – Haben Sie Kosten für Wohnung und Heizung?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnMiete",
+          "type": "yesno",
+          "title": "12 – Wohnen Sie zur Miete oder in einer anderen Unterkunft (zum Beispiel Pension, Flüchtlingsunterkunft)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "show_when": {
+            "field": "rbtnBedarfUnterkunft",
+            "value": "yes"
+          }
+        },
         {
           "name": "section_miete",
           "type": "section_header",
-          "title": "C. Wohnen zur Miete"
+          "title": "13 – Welche Kosten haben Sie? (bitte Nachweise beilegen, zum Beispiel die aktuelle Nebenkostenabrechnung)",
+          "show_when": {
+            "field": "rbtnMiete",
+            "value": "yes"
+          }
         },
         {
-          "name": "numfBedarfGrundmiete",
-          "type": "input",
-          "title": "13 – Grundmiete monatlich in Euro"
-        },
-        {
-          "name": "numfBedarfNebenkosten",
-          "type": "input",
-          "title": "13 – Nebenkosten monatlich in Euro"
-        },
-        {
-          "name": "numfBedarfHeizkosten",
-          "type": "input",
-          "title": "13 – Heizkosten monatlich in Euro"
-        },
-        {
-          "name": "numfBedarfSonstiges",
-          "type": "input",
-          "title": "13 – Sonstige Wohnkosten monatlich in Euro",
-          "hints": [
-            26
+          "name": "chbxBedarfGrundmiete",
+          "type": "checkbox",
+          "title": "Grundmiete (ohne Nebenkosten und Heizkosten)",
+          "show_when": {
+            "field": "rbtnMiete",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "numfBedarfGrundmiete",
+              "type": "input",
+              "title": "Monatlich in Euro",
+              "input_type": "number"
+            }
           ]
         },
         {
-          "name": "numfBedarfPauschalmiete",
-          "type": "input",
-          "title": "13 – Pauschalmiete monatlich in Euro"
+          "name": "chbxBedarfNebenkosten",
+          "type": "checkbox",
+          "title": "Nebenkosten (ohne Heizkosten)",
+          "show_when": {
+            "field": "rbtnMiete",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "numfBedarfNebenkosten",
+              "type": "input",
+              "title": "Monatlich in Euro",
+              "input_type": "number"
+            }
+          ]
         },
         {
-          "name": "section_eigentum",
-          "type": "section_header",
-          "title": "D. Wohnen im Eigentum"
+          "name": "chbxBedarfHeizkosten",
+          "type": "checkbox",
+          "title": "Heizkosten",
+          "show_when": {
+            "field": "rbtnMiete",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "numfBedarfHeizkosten",
+              "type": "input",
+              "title": "Monatlich in Euro",
+              "input_type": "number"
+            }
+          ]
         },
         {
-          "name": "numfEigentumWohnflaeche",
-          "type": "input",
-          "title": "14 – Genutzte Wohnfläche in Quadratmetern (m²)"
+          "name": "chbxBedarfSonstiges",
+          "type": "checkbox",
+          "title": "Sonstige Wohnkosten",
+          "show_when": {
+            "field": "rbtnMiete",
+            "value": "yes"
+          },
+          "hints": [
+            26
+          ],
+          "children": [
+            {
+              "name": "numfBedarfSonstiges",
+              "type": "input",
+              "title": "Monatlich in Euro",
+              "input_type": "number"
+            }
+          ]
+        },
+        {
+          "name": "chbxBedarfPauschalmiete",
+          "type": "checkbox",
+          "title": "Oder Pauschalmiete (Inklusivmiete mit allen Kosten)",
+          "show_when": {
+            "field": "rbtnMiete",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "numfBedarfPauschalmiete",
+              "type": "input",
+              "title": "Monatlich in Euro",
+              "input_type": "number"
+            }
+          ]
+        },
+        {
+          "name": "rbtnEigentum",
+          "type": "yesno",
+          "title": "14 – Wohnen Sie in der eigenen Wohnung oder im eigenen Haus?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "show_when": {
+            "field": "rbtnBedarfUnterkunft",
+            "value": "yes"
+          }
         },
         {
           "name": "multi_eigentum_kosten",
           "type": "multiselect",
-          "title": "15 – Bitte geben Sie die zutreffenden Kosten im Eigentum an.",
+          "title": "15 – Welche Kosten haben Sie für das Eigentum? (bitte Nachweise beilegen)",
           "children": [
             {
               "name": "chbxEigentumZinsen",
@@ -490,33 +555,75 @@
               "type": "option",
               "title": "Heizkosten"
             }
-          ]
+          ],
+          "show_when": {
+            "field": "rbtnEigentum",
+            "value": "yes"
+          }
         }
       ]
     },
     {
       "pageNumber": 3,
-      "title": "E. Einkommensverhältnisse der Bedarfsgemeinschaft",
+      "title": "D. Einkommen",
       "fields": [
         {
           "name": "section_header_E_wba",
           "type": "section_header",
-          "title": "E. Einkommensverhältnisse der Bedarfsgemeinschaft"
+          "title": "D. Einkommen der Bedarfsgemeinschaft"
         },
         {
           "name": "rbtnBGEinkommen",
           "type": "yesno",
-          "title": "16 – Erzielen Sie oder eine Person der Bedarfsgemeinschaft Einkommen aus Erwerbstätigkeit?",
+          "title": "16 – Haben Sie oder eine Person der Bedarfsgemeinschaft Einkommen aus Arbeit (auch Nebenjob, Ausbildung, Minijob oder Ferienjob)?",
           "hints": [
             23
           ],
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie die Verdienstabrechnungen bei.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "section_einkommen_Z2",
           "type": "section_header",
           "title": "16 – Einkommen 1",
+          "show_when": {
+            "field": "rbtnBGEinkommen",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfEinkNameZ1",
+          "type": "input",
+          "title": "Name der Person",
+          "show_when": {
+            "field": "rbtnBGEinkommen",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfEinkAGZ1",
+          "type": "input",
+          "title": "Name der Arbeitgeberin/des Arbeitgebers",
+          "show_when": {
+            "field": "rbtnBGEinkommen",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "numfEinkEuroZ1",
+          "type": "input",
+          "title": "Monatliche Höhe in Euro",
+          "show_when": {
+            "field": "rbtnBGEinkommen",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "section_einkommen_Z3",
+          "type": "section_header",
+          "title": "16 – Einkommen 2",
           "show_when": {
             "field": "rbtnBGEinkommen",
             "value": "yes"
@@ -550,9 +657,9 @@
           }
         },
         {
-          "name": "section_einkommen_Z3",
+          "name": "section_einkommen_Z4",
           "type": "section_header",
-          "title": "16 – Einkommen 2",
+          "title": "16 – Einkommen 3",
           "show_when": {
             "field": "rbtnBGEinkommen",
             "value": "yes"
@@ -586,9 +693,9 @@
           }
         },
         {
-          "name": "section_einkommen_Z4",
+          "name": "section_einkommen_Z5",
           "type": "section_header",
-          "title": "16 – Einkommen 3",
+          "title": "16 – Einkommen 4",
           "show_when": {
             "field": "rbtnBGEinkommen",
             "value": "yes"
@@ -622,42 +729,6 @@
           }
         },
         {
-          "name": "section_einkommen_Z5",
-          "type": "section_header",
-          "title": "16 – Einkommen 4",
-          "show_when": {
-            "field": "rbtnBGEinkommen",
-            "value": "yes"
-          }
-        },
-        {
-          "name": "txtfEinkNameZ5",
-          "type": "input",
-          "title": "Name der Person",
-          "show_when": {
-            "field": "rbtnBGEinkommen",
-            "value": "yes"
-          }
-        },
-        {
-          "name": "txtfEinkAGZ5",
-          "type": "input",
-          "title": "Name der Arbeitgeberin/des Arbeitgebers",
-          "show_when": {
-            "field": "rbtnBGEinkommen",
-            "value": "yes"
-          }
-        },
-        {
-          "name": "numfEinkEuroZ5",
-          "type": "input",
-          "title": "Monatliche Höhe in Euro",
-          "show_when": {
-            "field": "rbtnBGEinkommen",
-            "value": "yes"
-          }
-        },
-        {
           "name": "rbtnAusgaben",
           "type": "yesno",
           "title": "17 – Haben sich die Werbungskosten/Absetzungen geändert, zum Beispiel Fahrtkosten zwischen Wohnung und Arbeitsstätte?",
@@ -665,10 +736,12 @@
             25
           ],
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie aktuelle Nachweise bei.",
+          "yes_no_option_selected": "yes"
         },
         {
-          "name": "txtfAusgabenNameZ2",
+          "name": "txtfAusgabenNameZ1",
           "type": "input",
           "title": "17 – Absetzung 1: Name der Person",
           "show_when": {
@@ -677,7 +750,7 @@
           }
         },
         {
-          "name": "txtfAusgabenArtZ2",
+          "name": "txtfAusgabenArtZ1",
           "type": "input",
           "title": "17 – Absetzung 1: Art der Absetzung",
           "show_when": {
@@ -686,7 +759,7 @@
           }
         },
         {
-          "name": "numfAusgabenEuroZ2",
+          "name": "numfAusgabenEuroZ1",
           "type": "input",
           "title": "17 – Absetzung 1: Monatliche Höhe der Ausgaben in Euro",
           "show_when": {
@@ -695,7 +768,7 @@
           }
         },
         {
-          "name": "dateAusgabenAenderungZ2",
+          "name": "dateAusgabenAenderungZ1",
           "type": "date",
           "title": "17 – Absetzung 1: Tag der Änderung",
           "show_when": {
@@ -704,7 +777,7 @@
           }
         },
         {
-          "name": "txtfAusgabenNameZ3",
+          "name": "txtfAusgabenNameZ2",
           "type": "input",
           "title": "17 – Absetzung 2: Name der Person",
           "show_when": {
@@ -713,7 +786,7 @@
           }
         },
         {
-          "name": "txtfAusgabenArtZ3",
+          "name": "txtfAusgabenArtZ2",
           "type": "input",
           "title": "17 – Absetzung 2: Art der Absetzung",
           "show_when": {
@@ -722,7 +795,7 @@
           }
         },
         {
-          "name": "numfAusgabenEuroZ3",
+          "name": "numfAusgabenEuroZ2",
           "type": "input",
           "title": "17 – Absetzung 2: Monatliche Höhe der Ausgaben in Euro",
           "show_when": {
@@ -731,7 +804,7 @@
           }
         },
         {
-          "name": "dateAusgabenAenderungZ3",
+          "name": "dateAusgabenAenderungZ2",
           "type": "date",
           "title": "17 – Absetzung 2: Tag der Änderung",
           "show_when": {
@@ -740,7 +813,7 @@
           }
         },
         {
-          "name": "txtfAusgabenNameZ4",
+          "name": "txtfAusgabenNameZ3",
           "type": "input",
           "title": "17 – Absetzung 3: Name der Person",
           "show_when": {
@@ -749,7 +822,7 @@
           }
         },
         {
-          "name": "txtfAusgabenArtZ4",
+          "name": "txtfAusgabenArtZ3",
           "type": "input",
           "title": "17 – Absetzung 3: Art der Absetzung",
           "show_when": {
@@ -758,7 +831,7 @@
           }
         },
         {
-          "name": "numfAusgabenEuroZ4",
+          "name": "numfAusgabenEuroZ3",
           "type": "input",
           "title": "17 – Absetzung 3: Monatliche Höhe der Ausgaben in Euro",
           "show_when": {
@@ -767,7 +840,7 @@
           }
         },
         {
-          "name": "dateAusgabenAenderungZ4",
+          "name": "dateAusgabenAenderungZ3",
           "type": "date",
           "title": "17 – Absetzung 3: Tag der Änderung",
           "show_when": {
@@ -776,7 +849,7 @@
           }
         },
         {
-          "name": "txtfAusgabenNameZ5",
+          "name": "txtfAusgabenNameZ4",
           "type": "input",
           "title": "17 – Absetzung 4: Name der Person",
           "show_when": {
@@ -785,7 +858,7 @@
           }
         },
         {
-          "name": "txtfAusgabenArtZ5",
+          "name": "txtfAusgabenArtZ4",
           "type": "input",
           "title": "17 – Absetzung 4: Art der Absetzung",
           "show_when": {
@@ -794,7 +867,7 @@
           }
         },
         {
-          "name": "numfAusgabenEuroZ5",
+          "name": "numfAusgabenEuroZ4",
           "type": "input",
           "title": "17 – Absetzung 4: Monatliche Höhe der Ausgaben in Euro",
           "show_when": {
@@ -803,7 +876,7 @@
           }
         },
         {
-          "name": "dateAusgabenAenderungZ5",
+          "name": "dateAusgabenAenderungZ4",
           "type": "date",
           "title": "17 – Absetzung 4: Tag der Änderung",
           "show_when": {
@@ -816,7 +889,9 @@
           "type": "yesno",
           "title": "18 – Üben Sie oder eine Person der Bedarfsgemeinschaft eine selbständige oder freiberufliche Tätigkeit, auch in der Land- und Forstwirtschaft aus?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage EKS aus.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnBGEinkommenEhrenamt",
@@ -826,10 +901,12 @@
             24
           ],
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie Nachweise über Tätigkeit, Art und Höhe der Leistung und den Zahlungseingang bei.",
+          "yes_no_option_selected": "yes"
         },
         {
-          "name": "txtfAufwandNameZ2",
+          "name": "txtfAufwandNameZ1",
           "type": "input",
           "title": "19 – Aufwandsentschädigung 1: Name der Person",
           "show_when": {
@@ -838,7 +915,7 @@
           }
         },
         {
-          "name": "txtfAufwandArtZ2",
+          "name": "txtfAufwandArtZ1",
           "type": "input",
           "title": "19 – Aufwandsentschädigung 1: Art der Tätigkeit",
           "show_when": {
@@ -847,7 +924,7 @@
           }
         },
         {
-          "name": "dateAufwandZahlungZ2",
+          "name": "dateAufwandZahlungZ1",
           "type": "date",
           "title": "19 – Aufwandsentschädigung 1: Zahlungseingang am",
           "show_when": {
@@ -856,7 +933,7 @@
           }
         },
         {
-          "name": "txtfAufwandNameZ3",
+          "name": "txtfAufwandNameZ2",
           "type": "input",
           "title": "19 – Aufwandsentschädigung 2: Name der Person",
           "show_when": {
@@ -865,7 +942,7 @@
           }
         },
         {
-          "name": "txtfAufwandArtZ3",
+          "name": "txtfAufwandArtZ2",
           "type": "input",
           "title": "19 – Aufwandsentschädigung 2: Art der Tätigkeit",
           "show_when": {
@@ -874,7 +951,7 @@
           }
         },
         {
-          "name": "dateAufwandZahlungZ3",
+          "name": "dateAufwandZahlungZ2",
           "type": "date",
           "title": "19 – Aufwandsentschädigung 2: Zahlungseingang am",
           "show_when": {
@@ -886,14 +963,16 @@
     },
     {
       "pageNumber": 4,
-      "title": "E. Einkommen (Forts.) & F. Weitere Änderungen",
+      "title": "D. Einkommen (Forts.) & E. Änderungen",
       "fields": [
         {
           "name": "rbtnBGEinkommenSozial",
           "type": "yesno",
           "title": "20 – Erhalten Sie oder eine Person der Bedarfsgemeinschaft Einkommen von Sozialleistungsträgern?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie aktuelle Nachweise bei.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "txtfEKSozialNameZ2",
@@ -1049,7 +1128,7 @@
         {
           "name": "txtfBGEinkommenAndere",
           "type": "input",
-          "title": "22 – Bitte geben Sie die Art der Einnahme an.",
+          "title": "22 – Art der Einnahme (Grundsicherungsgeld brauchen Sie hier nicht einzutragen)",
           "show_when": {
             "field": "rbtnBGEinkommenAndere",
             "value": "yes"
@@ -1058,7 +1137,7 @@
         {
           "name": "section_header_F_wba",
           "type": "section_header",
-          "title": "F. Weitere Änderungen"
+          "title": "E. Weitere Änderungen"
         },
         {
           "name": "multi_aenderungen",
@@ -1114,27 +1193,33 @@
             10
           ],
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie einen Nachweis über den Anspruch bei.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "rbtnBGAenderungUnfall",
           "type": "yesno",
-          "title": "25 – Haben Sie einen Unfall oder einen gesundheitlichen Schaden durch einen Dritten erlitten?",
+          "title": "25 – Haben Sie in Ihrem bisherigen Leben einen Unfall oder gesundheitlichen Schaden durch andere erlitten?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage UF aus.",
+          "yes_no_option_selected": "yes"
         }
       ]
     },
     {
       "pageNumber": 5,
-      "title": "F. Weitere Änderungen (Forts.)",
+      "title": "E. Weitere Änderungen",
       "fields": [
         {
           "name": "rbtnAenderungVergangen",
           "type": "yesno",
-          "title": "26 – Gab es zu Ihren Angaben für den letzten Bewilligungszeitraum weitere Änderungen, welche Sie dem Jobcenter bisher nicht mitgeteilt haben?",
+          "title": "26 – Gab es im letzten Bewilligungszeitraum weitere Änderungen, die Sie dem Jobcenter noch nicht mitgeteilt haben (zum Beispiel Vermögen, Schwangerschaft, neues Konto, Familienstand)?",
           "yes_option_id": "0",
-          "no_option_id": "1"
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie aktuelle Nachweise bei.",
+          "yes_no_option_selected": "yes"
         },
         {
           "name": "txtfAenderungNameZ2",
