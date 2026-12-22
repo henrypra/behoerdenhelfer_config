@@ -34,7 +34,7 @@
       "what": "Ersetzt einen Teil des Einkommens, wenn Sie nach der Geburt weniger oder nicht arbeiten.",
       "authorityId": "elterngeldstelle",
       "apply": "online",
-      "portalUrl": "https://www.elterngeld-digital.de",
+      "portalUrl": "https://www.mein-elterngeldantrag.de",
       "deadline": "Rückwirkend nur 3 Monate.",
       "documents": [
         "BIRTH_CERTIFICATE",

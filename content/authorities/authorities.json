@@ -104,8 +104,8 @@
       "does": "Zahlt Elterngeld, ElterngeldPlus und den Partnerschaftsbonus nach der Geburt. Gehört je nach Bundesland zur Stadt, zum Landkreis oder zu einem Landesamt.",
       "doesNot": "Kein Kindergeld – das ist die Familienkasse. Kein Mutterschaftsgeld – das ist die Krankenkasse.",
       "handles": [],
-      "portalUrl": "https://www.elterngeld-digital.de",
-      "portalLabel": "ElterngeldDigital",
+      "portalUrl": "https://www.mein-elterngeldantrag.de",
+      "portalLabel": "mein-elterngeldantrag.de",
       "appointmentNeeded": false,
       "bring": [
         "Geburtsurkunde des Kindes (Ausfertigung für Elterngeld)",
@@ -121,7 +121,7 @@
         "Eine Beratung vor der Antragstellung verlangen",
         "Einen schriftlichen Bescheid verlangen und innerhalb eines Monats Widerspruch einlegen"
       ],
-      "howToFindLocal": "Suchen Sie nach „Elterngeldstelle“ und dem Namen Ihrer Stadt oder Ihres Landkreises. In vielen Bundesländern können Sie den Antrag online über ElterngeldDigital stellen – dort wird Ihre zuständige Stelle angezeigt."
+      "howToFindLocal": "Suchen Sie nach „Elterngeldstelle“ und dem Namen Ihrer Stadt oder Ihres Landkreises. In vielen Bundesländern können Sie den Antrag online über mein-elterngeldantrag.de stellen – dort wird Ihre zuständige Stelle angezeigt."
     },
     {
       "id": "familienkasse",

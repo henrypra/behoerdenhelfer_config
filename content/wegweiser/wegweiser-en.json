@@ -34,7 +34,7 @@
       "what": "Replaces part of your income if you work less or not at all after the birth.",
       "authorityId": "elterngeldstelle",
       "apply": "online",
-      "portalUrl": "https://www.elterngeld-digital.de",
+      "portalUrl": "https://www.mein-elterngeldantrag.de",
       "deadline": "Only 3 months retroactively.",
       "documents": [
         "BIRTH_CERTIFICATE",

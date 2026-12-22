@@ -104,8 +104,8 @@
       "does": "Pays parental allowance (Elterngeld, ElterngeldPlus) and the partnership bonus after a birth. Depending on the federal state it belongs to the city, the district or a state office.",
       "doesNot": "No child benefit – that is the Familienkasse. No maternity pay – that is your health insurance fund.",
       "handles": [],
-      "portalUrl": "https://www.elterngeld-digital.de",
-      "portalLabel": "ElterngeldDigital",
+      "portalUrl": "https://www.mein-elterngeldantrag.de",
+      "portalLabel": "mein-elterngeldantrag.de",
       "appointmentNeeded": false,
       "bring": [
         "Child's birth certificate (copy for parental allowance)",
@@ -121,7 +121,7 @@
         "Ask for advice before applying",
         "Ask for a written decision and object within one month"
       ],
-      "howToFindLocal": "Search for “Elterngeldstelle” and the name of your city or district. In many federal states you can apply online via ElterngeldDigital – it shows you the office responsible for you."
+      "howToFindLocal": "Search for “Elterngeldstelle” and the name of your city or district. In many federal states you can apply online via mein-elterngeldantrag.de – it shows you the office responsible for you."
     },
     {
       "id": "familienkasse",
