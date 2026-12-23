@@ -105,6 +105,9 @@ Form JSON authoring rules (the app relies on these):
   Vorname"), `address` and `relation` name the fields. The rows of a table are slots of the
   same `group`. `ageFrom` and `ageBelow` leave out people the form isn't for. Older clients
   ignore the block.
+- **`person`** (optional, on an `option`) says which members of the family the option stands
+  for ("Kinder unter 15 Jahren": `who` `child`, `ageBelow` 15), so the app can tick it for
+  the people the user has saved.
 - **`validation`** (optional, per field) is `steuer_id`, `iban`, `plz`, `date_past`,
   `date_any` or `email`. Every `date` field should have one, because dates are typed.
 
@@ -138,7 +141,8 @@ Wegweiser JSON authoring rules (`docs/android-content-contract.md` §2 as amende
   `fallback: true`, at most 3 questions deep), `result` or `checklist` (items carry
   `authorityId` *or* `benefitId`, never both). Every result must be reachable, every
   benefit referenced somewhere.
-- Synonym `terms` are per language, lowercase, trimmed, unique per file; the `target`
+- Synonym `terms` are per language, lowercase and trimmed. A term may
+  lead to several targets, each once ("bürgergeld": the forms and the office); the `target`
   lists must match in order between de and en.
 - Omit optional fields, never write `null`. Only `name`, `what`, `deadline`, `steps`,
   `title`, `question`, `text` and `terms` may differ between de and en.

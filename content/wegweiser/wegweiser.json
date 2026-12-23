@@ -828,6 +828,28 @@
     },
     {
       "terms": [
+        "bürgergeld",
+        "buergergeld",
+        "hartz",
+        "neue grundsicherung"
+      ],
+      "target": {
+        "benefit": "bg_ha"
+      }
+    },
+    {
+      "terms": [
+        "bürgergeld",
+        "buergergeld",
+        "hartz",
+        "neue grundsicherung"
+      ],
+      "target": {
+        "benefit": "bg_wba"
+      }
+    },
+    {
+      "terms": [
         "kita",
         "unterhalt",
         "sorgerecht"

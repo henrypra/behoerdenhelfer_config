@@ -147,6 +147,16 @@ data class FieldDto(
     val exclusive: Boolean? = null,
     /** How the app checks what was typed. Older clients ignore it. */
     val validation: ValidationRule? = null,
+    /** On an option of a "who lives with you" question: the members of the family it stands for. Older clients ignore it. */
+    val person: PersonMatchDto? = null,
+)
+
+/** Members of the family by their relation and age: from [ageFrom] on, younger than [ageBelow]. */
+@Serializable
+data class PersonMatchDto(
+    val who: List<PersonKind>,
+    val ageFrom: Int? = null,
+    val ageBelow: Int? = null,
 )
 
 /**

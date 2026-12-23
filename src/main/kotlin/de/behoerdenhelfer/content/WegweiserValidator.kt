@@ -2,6 +2,7 @@ package de.behoerdenhelfer.content
 
 import de.behoerdenhelfer.content.model.ApplyMode
 import de.behoerdenhelfer.content.model.NodeDto
+import de.behoerdenhelfer.content.model.SynonymTargetDto
 import de.behoerdenhelfer.content.model.WegweiserDto
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
@@ -262,7 +263,7 @@ class WegweiserValidator {
         }
 
         fun synonyms(dto: WegweiserDto) {
-            val seen = mutableSetOf<String>()
+            val seen = mutableSetOf<Pair<String, SynonymTargetDto>>()
             dto.synonyms.forEachIndexed { i, s ->
                 val where = "synonym ${i + 1}"
                 if (s.terms.isEmpty()) violation("$where has no terms")
@@ -270,7 +271,8 @@ class WegweiserValidator {
                     if (term.isBlank()) violation("$where has a blank term")
                     if (term != term.trim()) violation("$where term '$term' has surrounding whitespace")
                     if (term != term.lowercase()) violation("$where term '$term' is not lowercase")
-                    if (!seen.add(term)) violation("$where term '$term' appears more than once in the file")
+                    // One word can lead to several places: "bürgergeld" to the forms and to the office.
+                    if (!seen.add(term to s.target)) violation("$where term '$term' appears more than once for the same target")
                 }
                 val t = s.target
                 val targets =

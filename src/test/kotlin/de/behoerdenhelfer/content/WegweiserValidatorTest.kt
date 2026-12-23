@@ -257,11 +257,22 @@ class WegweiserValidatorTest {
         @TempDir contentDir: Path,
     ) {
         TestContent.writeValid(contentDir)
-        editBoth(contentDir) { it.replace("[\"amt\"]", "[\"Amt\", \"antrag\"]").replace("[\"office\"]", "[\"Office\", \"application\"]") }
+        editBoth(contentDir) {
+            it.replace("[\"amt\"]", "[\"Amt\", \"stelle\", \"stelle\"]").replace("[\"office\"]", "[\"Office\", \"place\", \"place\"]")
+        }
         val violations = violations(contentDir)
         assertEquals(4, violations.size, violations.toString())
         assertTrue(violations.any { "'Amt' is not lowercase" in it.message })
-        assertTrue(violations.any { "'antrag' appears more than once" in it.message })
+        assertTrue(violations.any { "'stelle' appears more than once" in it.message })
+    }
+
+    @Test
+    fun `validate - when a term leads to two targets then accepts it`(
+        @TempDir contentDir: Path,
+    ) {
+        TestContent.writeValid(contentDir)
+        editBoth(contentDir) { it.replace("[\"amt\"]", "[\"amt\", \"antrag\"]").replace("[\"office\"]", "[\"office\", \"application\"]") }
+        assertEquals(emptyList(), violations(contentDir))
     }
 
     @Test

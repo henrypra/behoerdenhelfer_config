@@ -1,6 +1,455 @@
 {
   "date": "10/2026",
   "pdfAssetPath": "anlage_vm.pdf",
+  "people": [
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfKfZNameZ1"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfKfZNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfKfZNameZ3"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfKfZNameZ4"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfKfZNameZ5"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfKfZNameZ6"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfBGSchenkungName"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfBargeldNameZ1",
+      "group": "bargeld"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfBargeldNameZ2",
+      "group": "bargeld"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfBargeldNameZ3",
+      "group": "bargeld"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfBargeldNameZ4",
+      "group": "bargeld"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfBargeldNameZ5",
+      "group": "bargeld"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfBargeldNameZ6",
+      "group": "bargeld"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfBargeldNameZ7",
+      "group": "bargeld"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfKontoNameZ1"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfKontoNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfKontoNameZ3"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfKontoNameZ4"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfKontoNameZ5"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfKontoNameZ6"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfKontoNameZ7"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfKontoNameZ8"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfKontoNameZ9"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfKontoNameZ10"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfSparEinlageNameZ1"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfSparEinlageNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfSparEinlageNameZ3"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfSparEinlageNameZ4"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfSparEinlageNameZ5"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfSparEinlageNameZ6"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfSparEinlageNameZ7"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfSparEinlageNameZ8"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfSparBriefNameZ1"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfSparBriefNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfSparBriefNameZ3"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfSparBriefNameZ4"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfSparBriefNameZ5"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfBausparNameZ1"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfBausparNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfBausparNameZ3"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfBausparNameZ4"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfBausparNameZ5"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAltersvorsorgeNameZ1"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAltersvorsorgeNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAltersvorsorgeNameZ3"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAltersvorsorgeNameZ4"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAltersvorsorgeNameZ5"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfVersicherungNameZ1"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfVersicherungNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfVersicherungNameZ3"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfVersicherungNameZ4"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfVermoegenNameZ1"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfVermoegenNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfVermoegenNameZ3"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfSelbstaendigName"
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,

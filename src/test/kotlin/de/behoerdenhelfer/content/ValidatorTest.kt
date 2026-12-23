@@ -67,6 +67,29 @@ class ValidatorTest {
     }
 
     @Test
+    fun `validate - when a person stands on something else than an option then reports it`(
+        @TempDir contentDir: Path,
+    ) {
+        // Given
+        val layout = TestContent.writeValid(contentDir)
+        val person = "\"person\": { \"who\": [\"child\"], \"ageBelow\": 15 }"
+        listOf("form_testform.json", "form_testform-en.json").forEach { name ->
+            edit(contentDir.resolve("forms/testform/$name")) {
+                it
+                    .replace("\"name\": \"chkbA\",", "\"name\": \"chkbA\", $person,")
+                    .replace("\"name\": \"multi_auswahl\",", "\"name\": \"multi_auswahl\", $person,")
+            }
+        }
+
+        // When
+        val messages = sut.validate(layout).map { it.message }
+
+        // Then
+        assertEquals(1, messages.size, messages.toString())
+        assertContains(messages[0], "'multi_auswahl' has a person")
+    }
+
+    @Test
     fun `validate - when an annex is a PDF and depends on a possible answer then returns no violations`(
         @TempDir contentDir: Path,
     ) {

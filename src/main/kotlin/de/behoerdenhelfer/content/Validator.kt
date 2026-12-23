@@ -309,6 +309,12 @@ class Validator(
         fun violation(message: String) {
             violations += Violation(bundle.formId, "people: $message")
         }
+        walkFields(form) { field ->
+            field.person?.let { person ->
+                if (field.type != FieldType.OPTION) violation("'${field.name}' has a person, but only an option can stand for somebody")
+                if (person.who.isEmpty()) violation("'${field.name}' says nobody it is for")
+            }
+        }
         form.people.forEach { slot ->
             if (slot.who.isEmpty()) violation("a slot says nobody it is for")
             if (slot.fields.isEmpty()) violation("a slot has no fields")

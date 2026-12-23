@@ -15,6 +15,37 @@
       "firstName": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-3[0].Vorname-Kind[0]",
       "lastName": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-2[0].Familienname-Kind[0]",
       "birthDate": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Geburtsdatum[0]"
+    },
+    {
+      "who": [
+        "self",
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-2[0].Name-Pkt-4[0]",
+      "birthDate": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-2[0].Geburtsdatum-Pkt-4[0]"
+    },
+    {
+      "who": [
+        "self",
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page3[0].Frage-5[0].#area[13].Name-Pkt-5[0]",
+      "birthDate": "topmostSubform[0].Page3[0].Frage-5[0].#area[13].Geburtsdatum-Pkt-5[0]"
+    },
+    {
+      "who": [
+        "self",
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-2[0].Name-Pkt-6[0]",
+      "birthDate": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-2[0].Geburtsdatum-Pkt-6[0]"
+    },
+    {
+      "who": [
+        "self",
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Pkt-7-Zeile-5[0].Name-Pkt-7[0]"
     }
   ],
   "pages": [

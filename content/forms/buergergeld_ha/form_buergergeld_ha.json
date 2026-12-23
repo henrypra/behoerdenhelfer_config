@@ -1111,17 +1111,35 @@
             {
               "name": "chbxWohnenEhegatte",
               "type": "option",
-              "title": "Ehegattin/Ehegatte, eingetragene Lebenspartnerin/eingetragener Lebenspartner oder Partnerin/Partner"
+              "title": "Ehegattin/Ehegatte, eingetragene Lebenspartnerin/eingetragener Lebenspartner oder Partnerin/Partner",
+              "person": {
+                "who": [
+                  "partner"
+                ]
+              }
             },
             {
               "name": "chbxWohnenKind",
               "type": "option",
-              "title": "Unverheiratete Kinder zwischen 15 und 24 Jahren"
+              "title": "Unverheiratete Kinder zwischen 15 und 24 Jahren",
+              "person": {
+                "who": [
+                  "child"
+                ],
+                "ageFrom": 15,
+                "ageBelow": 25
+              }
             },
             {
               "name": "chbxWohnenKindU15",
               "type": "option",
-              "title": "Kinder unter 15 Jahren"
+              "title": "Kinder unter 15 Jahren",
+              "person": {
+                "who": [
+                  "child"
+                ],
+                "ageBelow": 15
+              }
             },
             {
               "name": "chbxWohnenEltern",
@@ -1131,7 +1149,13 @@
             {
               "name": "chbxWohnenVerwandte",
               "type": "option",
-              "title": "Andere Verwandte oder Verschwägerte, zum Beispiel Großeltern, Geschwister über 25, Tanten, Onkel"
+              "title": "Andere Verwandte oder Verschwägerte, zum Beispiel Großeltern, Geschwister über 25, Tanten, Onkel",
+              "person": {
+                "who": [
+                  "child"
+                ],
+                "ageFrom": 25
+              }
             },
             {
               "name": "chbxWohnenSonstige",

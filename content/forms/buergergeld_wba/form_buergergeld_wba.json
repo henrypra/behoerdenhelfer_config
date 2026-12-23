@@ -103,6 +103,150 @@
       "lastName": "txtfWohnenNameZ7",
       "birthDate": "dateWohnenGebZ7",
       "relation": "txtfWohnenVerwandtZ7"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfEinkNameZ1"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfEinkNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfEinkNameZ3"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfEinkNameZ4"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAusgabenNameZ1"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAusgabenNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAusgabenNameZ3"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAusgabenNameZ4"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAufwandNameZ1"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAufwandNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfEKSozialNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfEKSozialNameZ3"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfEKSozialNameZ4"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfEKSozialNameZ5"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAenderungNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAenderungNameZ3"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAenderungNameZ4"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAenderungNameZ5"
     }
   ],
   "pages": [

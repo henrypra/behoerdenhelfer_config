@@ -1111,17 +1111,35 @@
             {
               "name": "chbxWohnenEhegatte",
               "type": "option",
-              "title": "Spouse, registered civil partner or partner"
+              "title": "Spouse, registered civil partner or partner",
+              "person": {
+                "who": [
+                  "partner"
+                ]
+              }
             },
             {
               "name": "chbxWohnenKind",
               "type": "option",
-              "title": "Unmarried children aged 15 to 24"
+              "title": "Unmarried children aged 15 to 24",
+              "person": {
+                "who": [
+                  "child"
+                ],
+                "ageFrom": 15,
+                "ageBelow": 25
+              }
             },
             {
               "name": "chbxWohnenKindU15",
               "type": "option",
-              "title": "Children under 15"
+              "title": "Children under 15",
+              "person": {
+                "who": [
+                  "child"
+                ],
+                "ageBelow": 15
+              }
             },
             {
               "name": "chbxWohnenEltern",
@@ -1131,7 +1149,13 @@
             {
               "name": "chbxWohnenVerwandte",
               "type": "option",
-              "title": "Other relatives or in-laws, for example grandparents, siblings over 25, aunts, uncles"
+              "title": "Other relatives or in-laws, for example grandparents, siblings over 25, aunts, uncles",
+              "person": {
+                "who": [
+                  "child"
+                ],
+                "ageFrom": 25
+              }
             },
             {
               "name": "chbxWohnenSonstige",

@@ -828,6 +828,26 @@
     },
     {
       "terms": [
+        "citizen's allowance",
+        "basic income",
+        "bürgergeld"
+      ],
+      "target": {
+        "benefit": "bg_ha"
+      }
+    },
+    {
+      "terms": [
+        "citizen's allowance",
+        "basic income",
+        "bürgergeld"
+      ],
+      "target": {
+        "benefit": "bg_wba"
+      }
+    },
+    {
+      "terms": [
         "daycare",
         "child support",
         "custody"

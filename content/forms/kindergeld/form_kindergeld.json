@@ -24,6 +24,13 @@
     },
     {
       "who": [
+        "self",
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Seite1[0].Punkt-3[0].Name-Kontoinhaber[0]"
+    },
+    {
+      "who": [
         "child"
       ],
       "group": "kinder",
@@ -101,6 +108,36 @@
       "group": "zaehlkinder",
       "firstName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle1[0]",
       "birthDate": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle2[0]"
+    },
+    {
+      "who": [
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle4[0]"
+    },
+    {
+      "who": [
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle4[0]"
+    },
+    {
+      "who": [
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle4[0]"
+    },
+    {
+      "who": [
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle4[0]"
+    },
+    {
+      "who": [
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle4[0]"
     }
   ],
   "pages": [
