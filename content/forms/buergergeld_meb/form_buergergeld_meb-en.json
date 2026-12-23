@@ -1,0 +1,177 @@
+{
+  "date": "10/2026",
+  "pdfAssetPath": "anlage_meb.pdf",
+  "people": [
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "firstName": "txtfAnlBGVorname",
+      "lastName": "txtfAnlBGNachname",
+      "birthDate": "dateAnlBGGebDatum"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "firstName": "txtfAeBPatVorname",
+      "lastName": "txtfAeBPatNachname",
+      "birthDate": "dateAeBPatGebDatum"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Applicant & B. Person with additional needs",
+      "fields": [
+        {
+          "name": "section_header_A_meb",
+          "type": "section_header",
+          "title": "A. Applicant"
+        },
+        {
+          "name": "txtfAnlPersonVorname",
+          "type": "input",
+          "title": "1 – First name",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfAnlPersonNachname",
+          "type": "input",
+          "title": "2 – Last name",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "dateAnlPersonGebDatum",
+          "type": "date",
+          "title": "3 – Date of birth",
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
+        },
+        {
+          "name": "txtfAnlBGNr",
+          "type": "input",
+          "title": "4 – Number of the Bedarfsgemeinschaft (if available)"
+        },
+        {
+          "name": "section_header_B_meb",
+          "type": "section_header",
+          "title": "B. Person this annex is for"
+        },
+        {
+          "name": "txtfAnlBGVorname",
+          "type": "input",
+          "title": "5 – First name of the person"
+        },
+        {
+          "name": "txtfAnlBGNachname",
+          "type": "input",
+          "title": "6 – Last name of the person"
+        },
+        {
+          "name": "dateAnlBGGebDatum",
+          "type": "date",
+          "title": "7 – Date of birth of the person",
+          "validation": "date_past"
+        },
+        {
+          "name": "section_header_C_meb",
+          "type": "section_header",
+          "title": "C. Costly diet"
+        },
+        {
+          "name": "radio_meb",
+          "type": "radio",
+          "title": "8 – Are you applying for this for the first time or again?",
+          "hints": [
+            12
+          ],
+          "children": [
+            {
+              "name": "chbxAnlBGMehrbedarfErstmalig",
+              "type": "option",
+              "title": "For the first time"
+            },
+            {
+              "name": "chbxAnlBGMehrbedarfErneut",
+              "type": "option",
+              "title": "Again"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "Medical certificate",
+      "fields": [
+        {
+          "name": "section_header_P_meb",
+          "type": "section_header",
+          "title": "Patient"
+        },
+        {
+          "name": "txtfAeBPatVorname",
+          "type": "input",
+          "title": "1 – First name (patient)"
+        },
+        {
+          "name": "txtfAeBPatNachname",
+          "type": "input",
+          "title": "2 – Last name (patient)"
+        },
+        {
+          "name": "dateAeBPatGebDatum",
+          "type": "date",
+          "title": "3 – Date of birth (patient)",
+          "validation": "date_past"
+        },
+        {
+          "name": "section_header_D_meb",
+          "type": "section_header",
+          "title": "Doctor. The practice fills in the illness on the next page of the PDF."
+        },
+        {
+          "name": "txtfAeBArztAnrede",
+          "type": "input",
+          "title": "4 – Title (practice)"
+        },
+        {
+          "name": "txtfAeBArztVorname",
+          "type": "input",
+          "title": "5 – First name (practice)"
+        },
+        {
+          "name": "txtfAeBArztNachname",
+          "type": "input",
+          "title": "6 – Last name (practice)"
+        },
+        {
+          "name": "txtfAeBArztStr",
+          "type": "input",
+          "title": "7 – Street (practice)"
+        },
+        {
+          "name": "txtfAeBArztHausNr",
+          "type": "input",
+          "title": "8 – House number (practice)"
+        },
+        {
+          "name": "txtfAeBArztPlz",
+          "type": "input",
+          "title": "9 – Postal code (practice)",
+          "input_type": "number"
+        },
+        {
+          "name": "txtfAeBArztOrt",
+          "type": "input",
+          "title": "10 – City (practice)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,53 @@
 {
   "date": "09/2025",
   "pdfAssetPath": "kg1_anlage_kind.pdf",
+  "people": [
+    {
+      "who": [
+        "self"
+      ],
+      "fullName": "topmostSubform[0].Page1[0].Kopfzeile[0].Kopfangaben[0].Name_Vorname_KGB[0]"
+    },
+    {
+      "who": [
+        "child"
+      ],
+      "firstName": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-3[0].Vorname-Kind[0]",
+      "lastName": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-2[0].Familienname-Kind[0]",
+      "birthDate": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Geburtsdatum[0]"
+    },
+    {
+      "who": [
+        "self",
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-2[0].Name-Pkt-4[0]",
+      "birthDate": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-2[0].Geburtsdatum-Pkt-4[0]"
+    },
+    {
+      "who": [
+        "self",
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page3[0].Frage-5[0].#area[13].Name-Pkt-5[0]",
+      "birthDate": "topmostSubform[0].Page3[0].Frage-5[0].#area[13].Geburtsdatum-Pkt-5[0]"
+    },
+    {
+      "who": [
+        "self",
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-2[0].Name-Pkt-6[0]",
+      "birthDate": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-2[0].Geburtsdatum-Pkt-6[0]"
+    },
+    {
+      "who": [
+        "self",
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Pkt-7-Zeile-5[0].Name-Pkt-7[0]"
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -24,7 +71,8 @@
         {
           "name": "topmostSubform[0].Page1[0].Kopfzeile[0].Überschrift[0].zum-Antrag-vom[0]",
           "type": "date",
-          "title": "Datum des Antrags auf Kindergeld"
+          "title": "Datum des Antrags auf Kindergeld",
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page1[0].Kopfzeile[0].Überschrift[0].lfd-Nr[0]",
@@ -98,7 +146,8 @@
         {
           "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Geburtsdatum[0]",
           "type": "date",
-          "title": "Geburtsdatum des Kindes"
+          "title": "Geburtsdatum des Kindes",
+          "validation": "date_past"
         },
         {
           "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Geburtsort-Kind[0]",
@@ -263,7 +312,8 @@
         {
           "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Geburtsdatum-and-Person[0]",
           "type": "date",
-          "title": "Geburtsdatum der anderen Person"
+          "title": "Geburtsdatum der anderen Person",
+          "validation": "date_past"
         },
         {
           "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Anschrift-and-Person[0]",
@@ -356,7 +406,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Ausbildung-bis-3\\.1\\.2[0]",
@@ -365,7 +416,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Bezeichnung-Ausbild-3\\.1\\.2[0]",
@@ -383,7 +435,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Ausbildung-bis-3\\.1\\.1[0]",
@@ -392,7 +445,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
@@ -419,7 +473,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbildung-bis-2[0]",
@@ -428,7 +483,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].Bezeichnung-sonst-Ausbild-2[0]",
@@ -446,7 +502,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbildung-bis-1[0]",
@@ -455,7 +512,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungsplatzsuche[0]",
@@ -473,7 +531,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungsplatzsuche[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungssuche-bis[0]",
@@ -482,7 +541,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungsplatzsuche[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst[0]",
@@ -500,7 +560,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst-bis[0]",
@@ -509,7 +570,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Überg-zeit[0]",
@@ -527,7 +589,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Überg-zeit[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Übergangszeit-bis[0]",
@@ -536,7 +599,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Überg-zeit[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].Arbeitsplatzsuche[0]",
@@ -554,7 +618,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].Arbeitsplatzsuche[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].arbeitslos-bis[0]",
@@ -563,7 +628,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].Arbeitsplatzsuche[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         }
       ]
     },
@@ -613,7 +679,8 @@
           "show_when": {
             "field": "radio_ausbildung_abgeschlossen",
             "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Ja[0]"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Berufsziel[0]",
@@ -661,7 +728,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob-bis[0]",
@@ -670,7 +738,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
@@ -688,7 +757,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstät-bis[0]",
@@ -697,7 +767,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Arbeitgeber-Pkt-3\\.2-andere-Erwerbstät\\.[0]",
@@ -715,7 +786,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-weitere-Erwerbstätigkeit[0].weitere-Erwerbstät-bis[0]",
@@ -724,7 +796,8 @@
           "show_when": {
             "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
             "value": "true"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Arbeitgeber-Pkt-3\\.2-weitere-Erwerbstätigkeit[0]",
@@ -805,7 +878,8 @@
           "show_when": {
             "field": "radio_frage4_ank",
             "value": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-2[0].Zeitraum-Pkt-4[0]",
@@ -909,7 +983,8 @@
           "show_when": {
             "field": "radio_frage5_ank",
             "value": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Ja-5\\.1[0]"
-          }
+          },
+          "validation": "date_past"
         }
       ]
     },
@@ -950,7 +1025,8 @@
           "show_when": {
             "field": "radio_frage6_ank",
             "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-3[0].Leistung-Pkt-6[0]",

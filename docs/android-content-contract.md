@@ -218,7 +218,7 @@ Node shapes (one of): `{ "question", "answers": [{ "text", "next": <node>, "fall
 - Exactly eight situations; every question path ends in a `result` within depth 3; every
   question has 2–4 answers, of which exactly one has `fallback: true`.
 - No `apply: "app"` benefit without an installed form in the same manifest.
-- Synonym terms are lowercase and unique across the file.
+- Synonym terms are lowercase. A term may lead to several targets, each once.
 - `de` and `en` files share the same ids and structure; only text differs.
 
 ### 2.3 The eight situations to author (from `wegweiser-concept.md`)

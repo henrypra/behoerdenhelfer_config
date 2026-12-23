@@ -1,6 +1,74 @@
 {
   "date": "10/2026",
   "pdfAssetPath": "anlage_ki.pdf",
+  "annexes": [
+    {
+      "formId": "BUERGERGELD_UH3",
+      "when": [
+        {
+          "field": "rbtnBGElternAusserhalb",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_UH2",
+      "when": [
+        {
+          "field": "rbtnSchwanger",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_MEB",
+      "when": [
+        {
+          "field": "rbtnMEB",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_BB",
+      "when": [
+        {
+          "field": "rbtnBB",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_SV",
+      "when": [
+        {
+          "field": "rbtnPKV",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "name": "Anlage UF",
+      "url": "https://www.arbeitsagentur.de/datei/anlageuf_ba032970.pdf",
+      "when": [
+        {
+          "field": "rbtnSchadenDritte",
+          "value": "yes"
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "who": [
+        "child"
+      ],
+      "firstName": "txtfKindVorname",
+      "lastName": "txtfKindNachname",
+      "birthDate": "dateKindGebDatum",
+      "ageBelow": 15
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -27,7 +95,8 @@
           "name": "datePersonGebDatum",
           "type": "date",
           "title": "3 – Date of birth",
-          "profile_key": "BIRTH_DATE"
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
         },
         {
           "name": "txtfBGNr",
@@ -52,7 +121,8 @@
         {
           "name": "dateKindGebDatum",
           "type": "date",
-          "title": "7 – Child's date of birth"
+          "title": "7 – Child's date of birth",
+          "validation": "date_past"
         },
         {
           "name": "txtfKindGebName",
@@ -192,7 +262,8 @@
           "show_when": {
             "field": "rbtnAsylbLG",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAZRNr",
@@ -259,9 +330,7 @@
           "no_option_id": "1",
           "hints": [
             8
-          ],
-          "yes_no_option_hint": "Please also fill in Anlage UH3.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "rbtnElternHaushalt",
@@ -280,7 +349,8 @@
         {
           "name": "dateEinschulung",
           "type": "date",
-          "title": "26 – (Expected) date of starting school"
+          "title": "26 – (Expected) date of starting school",
+          "validation": "date_any"
         },
         {
           "name": "rbtnKostenBuecher",
@@ -313,9 +383,7 @@
           "no_option_id": "nein",
           "hints": [
             11
-          ],
-          "yes_no_option_hint": "Please also fill in Anlage UH2.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "dateEntbindung",
@@ -324,7 +392,8 @@
           "show_when": {
             "field": "rbtnSchwanger",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "rbtnMEB",
@@ -334,9 +403,7 @@
           "no_option_id": "1",
           "hints": [
             12
-          ],
-          "yes_no_option_hint": "Please also fill in Anlage MEB.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "rbtnBB",
@@ -346,9 +413,7 @@
           "no_option_id": "1",
           "hints": [
             13
-          ],
-          "yes_no_option_hint": "Please also fill in Anlage BB.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "rbtnStationaer",
@@ -376,7 +441,8 @@
           "show_when": {
             "field": "rbtnStationaer",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateStationaerBis",
@@ -385,7 +451,8 @@
           "show_when": {
             "field": "rbtnStationaer",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "rbtnEinnahmen",
@@ -410,7 +477,8 @@
         {
           "name": "dateEinreise",
           "type": "date",
-          "title": "37 – Date of entry into Germany (if the child lived abroad before)"
+          "title": "37 – Date of entry into Germany (if the child lived abroad before)",
+          "validation": "date_past"
         },
         {
           "name": "rbtnBUEG",
@@ -435,7 +503,8 @@
           "show_when": {
             "field": "rbtnBUEG",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateLeistungBis",
@@ -444,7 +513,8 @@
           "show_when": {
             "field": "rbtnBUEG",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfTraegerName",
@@ -509,9 +579,7 @@
           "type": "yesno",
           "title": "47 – Has the child ever had an accident or suffered harm to health caused by someone else?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Please also fill in Anlage UF.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         },
         {
           "name": "section_header_F_ki",
@@ -538,9 +606,7 @@
           "type": "yesno",
           "title": "50 – Is the child privately insured, voluntarily insured or not insured?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Please also fill in Anlage SV.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         }
       ]
     }

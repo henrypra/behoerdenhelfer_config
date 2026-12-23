@@ -1,6 +1,31 @@
 {
   "date": "10/2026",
   "pdfAssetPath": "anlage_ek.pdf",
+  "annexes": [
+    {
+      "name": "Anlage EKS",
+      "url": "https://www.arbeitsagentur.de/datei/anlageeks_ba033540.pdf",
+      "when": [
+        {
+          "field": "rbtnEinkommenFreiberuflich",
+          "value": "yes"
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "firstName": "txtfBGVorname",
+      "lastName": "txtfBGNachname",
+      "birthDate": "dateBGGebDatum",
+      "ageFrom": 15
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -27,7 +52,8 @@
           "name": "datePersonGebDatum",
           "type": "date",
           "title": "3 – Date of birth",
-          "profile_key": "BIRTH_DATE"
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
         },
         {
           "name": "txtfBGNr",
@@ -52,7 +78,8 @@
         {
           "name": "dateBGGebDatum",
           "type": "date",
-          "title": "7 – Date of birth of the person"
+          "title": "7 – Date of birth of the person",
+          "validation": "date_past"
         },
         {
           "name": "section_header_C_ek",
@@ -212,9 +239,7 @@
           "type": "yesno",
           "title": "21 – Does the person carry out a self-employed or freelance activity?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Please also fill in Anlage EKS.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         },
         {
           "name": "rbtnAufwandEhrenamtlich",

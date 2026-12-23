@@ -1,6 +1,177 @@
 {
   "date": "10/2026",
   "pdfAssetPath": "anlage_ha.pdf",
+  "annexes": [
+    {
+      "formId": "BUERGERGELD_VM"
+    },
+    {
+      "formId": "BUERGERGELD_EK",
+      "per": "person15"
+    },
+    {
+      "formId": "BUERGERGELD_KDU",
+      "when": [
+        {
+          "field": "rbtnBedarfUnterkunft",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_KI",
+      "when": [
+        {
+          "field": "chbxWohnenKindU15",
+          "value": "true"
+        }
+      ],
+      "per": "child"
+    },
+    {
+      "formId": "BUERGERGELD_WEP",
+      "when": [
+        {
+          "field": "chbxWohnenEhegatte",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_WEP",
+      "when": [
+        {
+          "field": "chbxWohnenKind",
+          "value": "true"
+        }
+      ],
+      "per": "child"
+    },
+    {
+      "formId": "BUERGERGELD_WEP",
+      "when": [
+        {
+          "field": "chbxWohnenEltern",
+          "value": "true"
+        },
+        {
+          "field": "datePersonGebDatum",
+          "ageBelow": 25
+        }
+      ],
+      "per": "person"
+    },
+    {
+      "formId": "BUERGERGELD_HG",
+      "when": [
+        {
+          "field": "chbxWohnenEltern",
+          "value": "true"
+        },
+        {
+          "field": "datePersonGebDatum",
+          "ageFrom": 25
+        }
+      ],
+      "per": "person"
+    },
+    {
+      "formId": "BUERGERGELD_HG",
+      "when": [
+        {
+          "field": "chbxWohnenVerwandte",
+          "value": "true"
+        }
+      ],
+      "per": "person"
+    },
+    {
+      "formId": "BUERGERGELD_UH1",
+      "when": [
+        {
+          "field": "radio_famstand",
+          "value": "chbxFamStandGetrennt"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_UH1",
+      "when": [
+        {
+          "field": "radio_famstand",
+          "value": "chbxFamStandGeschieden"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_UH1",
+      "when": [
+        {
+          "field": "radio_famstand",
+          "value": "chbxFamStandAufgehoben"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_UH2",
+      "when": [
+        {
+          "field": "rbtnSchwanger",
+          "value": "yes"
+        },
+        {
+          "field": "radio_famstand",
+          "not": "chbxFamStandVerheiratet"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_UH3",
+      "when": [
+        {
+          "field": "rbtnElternAusserhalb",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_MEB",
+      "when": [
+        {
+          "field": "rbtnMEB",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_BB",
+      "when": [
+        {
+          "field": "rbtnBB",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_SV",
+      "when": [
+        {
+          "field": "rbtnPKV",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "name": "Anlage UF",
+      "url": "https://www.arbeitsagentur.de/datei/anlageuf_ba032970.pdf",
+      "when": [
+        {
+          "field": "rbtnSchadenDritte",
+          "value": "yes"
+        }
+      ]
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -27,7 +198,8 @@
           "name": "datePersonGebDatum",
           "type": "date",
           "title": "3 – Geburtsdatum",
-          "profile_key": "BIRTH_DATE"
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
         },
         {
           "name": "txtfPersonGebName",
@@ -228,7 +400,8 @@
           "show_when": {
             "field": "rbtnAsylbLG",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAZRNr",
@@ -293,12 +466,14 @@
           "show_when": {
             "field": "radio_antrag_zeit",
             "value": "chbxBUEGSpaeter"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateEinreise",
           "type": "date",
-          "title": "31 – Datum Ihrer Einreise nach Deutschland (falls zutreffend)"
+          "title": "31 – Datum Ihrer Einreise nach Deutschland (falls zutreffend)",
+          "validation": "date_past"
         },
         {
           "name": "section_header_D_ha",
@@ -333,24 +508,25 @@
             {
               "name": "chbxFamStandGetrennt",
               "type": "option",
-              "title": "Dauernd getrennt lebend (bitte auch die Anlage UH1 ausfüllen)"
+              "title": "Dauernd getrennt lebend"
             },
             {
               "name": "chbxFamStandGeschieden",
               "type": "option",
-              "title": "Geschieden (bitte auch die Anlage UH1 ausfüllen)"
+              "title": "Geschieden"
             },
             {
               "name": "chbxFamStandAufgehoben",
               "type": "option",
-              "title": "Aufgehobene Lebenspartnerschaft (bitte auch die Anlage UH1 ausfüllen)"
+              "title": "Aufgehobene Lebenspartnerschaft"
             }
           ]
         },
         {
           "name": "dateGetrennt",
           "type": "date",
-          "title": "33 – Seit wann getrennt, geschieden oder aufgehoben? (falls zutreffend)"
+          "title": "33 – Seit wann getrennt, geschieden oder aufgehoben? (falls zutreffend)",
+          "validation": "date_past"
         },
         {
           "name": "rtbnErwerbsfaehig",
@@ -377,9 +553,7 @@
           "no_option_id": "1",
           "hints": [
             11
-          ],
-          "yes_no_option_hint": "Sind Sie nicht verheiratet, füllen Sie bitte auch die Anlage UH2 aus.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "dateEntbindung",
@@ -388,7 +562,8 @@
           "show_when": {
             "field": "rbtnSchwanger",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "rbtnElternAusserhalb",
@@ -398,9 +573,7 @@
           "no_option_id": "1",
           "hints": [
             8
-          ],
-          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage UH3 aus.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "rbtnSchueler",
@@ -530,9 +703,7 @@
           "no_option_id": "1",
           "hints": [
             12
-          ],
-          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage MEB aus.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "rbtnBehinderung",
@@ -562,9 +733,7 @@
           "no_option_id": "1",
           "hints": [
             13
-          ],
-          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage BB aus.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "rbtnStationaer",
@@ -592,7 +761,8 @@
           "show_when": {
             "field": "rbtnStationaer",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateStationaerBis",
@@ -601,7 +771,8 @@
           "show_when": {
             "field": "rbtnStationaer",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         }
       ]
     },
@@ -637,7 +808,8 @@
           "show_when": {
             "field": "rbtnBUEG",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateLeistungBis",
@@ -646,7 +818,8 @@
           "show_when": {
             "field": "rbtnBUEG",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfTraegerName",
@@ -707,7 +880,8 @@
           "show_when": {
             "field": "rbtnAngestellt",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateBeschaeftigtBis",
@@ -716,7 +890,8 @@
           "show_when": {
             "field": "rbtnAngestellt",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateBeschaeftigt2Von",
@@ -725,7 +900,8 @@
           "show_when": {
             "field": "rbtnAngestellt",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateBeschaeftigt2Bis",
@@ -734,7 +910,8 @@
           "show_when": {
             "field": "rbtnAngestellt",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "rbtnLohnanspruch",
@@ -825,7 +1002,8 @@
           "show_when": {
             "field": "rbtnEntgeltersatz",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateEntgeltersatzBis",
@@ -834,7 +1012,8 @@
           "show_when": {
             "field": "rbtnEntgeltersatz",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         }
       ]
     },
@@ -878,9 +1057,7 @@
           "type": "yesno",
           "title": "75 – Haben Sie in Ihrem bisherigen Leben einen Unfall oder gesundheitlichen Schaden durch andere erlitten?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage UF aus.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         },
         {
           "name": "section_header_F_ha",
@@ -907,9 +1084,7 @@
           "type": "yesno",
           "title": "78 – Sind Sie privat versichert, freiwillig gesetzlich versichert oder nicht versichert?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage SV aus.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         },
         {
           "name": "section_header_G_ha",
@@ -936,27 +1111,51 @@
             {
               "name": "chbxWohnenEhegatte",
               "type": "option",
-              "title": "Ehegattin/Ehegatte, eingetragene Lebenspartnerin/eingetragener Lebenspartner oder Partnerin/Partner (Anlage WEP ausfüllen)"
+              "title": "Ehegattin/Ehegatte, eingetragene Lebenspartnerin/eingetragener Lebenspartner oder Partnerin/Partner",
+              "person": {
+                "who": [
+                  "partner"
+                ]
+              }
             },
             {
               "name": "chbxWohnenKind",
               "type": "option",
-              "title": "Unverheiratete Kinder zwischen 15 und 24 Jahren (für jedes Kind Anlage WEP ausfüllen)"
+              "title": "Unverheiratete Kinder zwischen 15 und 24 Jahren",
+              "person": {
+                "who": [
+                  "child"
+                ],
+                "ageFrom": 15,
+                "ageBelow": 25
+              }
             },
             {
               "name": "chbxWohnenKindU15",
               "type": "option",
-              "title": "Kinder unter 15 Jahren (für jedes Kind Anlage KI ausfüllen)"
+              "title": "Kinder unter 15 Jahren",
+              "person": {
+                "who": [
+                  "child"
+                ],
+                "ageBelow": 15
+              }
             },
             {
               "name": "chbxWohnenEltern",
               "type": "option",
-              "title": "Eltern oder ein Elternteil (Sie sind unter 25: Anlage WEP; Sie sind 25 oder älter: Anlage HG)"
+              "title": "Eltern oder ein Elternteil"
             },
             {
               "name": "chbxWohnenVerwandte",
               "type": "option",
-              "title": "Andere Verwandte oder Verschwägerte, zum Beispiel Großeltern, Geschwister über 25, Tanten, Onkel (für jede Person Anlage HG ausfüllen)"
+              "title": "Andere Verwandte oder Verschwägerte, zum Beispiel Großeltern, Geschwister über 25, Tanten, Onkel",
+              "person": {
+                "who": [
+                  "child"
+                ],
+                "ageFrom": 25
+              }
             },
             {
               "name": "chbxWohnenSonstige",
@@ -974,9 +1173,7 @@
           "type": "yesno",
           "title": "81 – Haben Sie Kosten für Wohnung und Heizung?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage KDU aus.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         }
       ]
     }

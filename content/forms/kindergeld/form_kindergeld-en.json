@@ -1,6 +1,145 @@
 {
   "date": "09/2025",
   "pdfAssetPath": "kg1_antrag_kindergeld.pdf",
+  "annexes": [
+    {
+      "formId": "KINDERGELD_ANLAGE_KIND",
+      "per": "child"
+    }
+  ],
+  "people": [
+    {
+      "who": [
+        "self"
+      ],
+      "address": "topmostSubform[0].Seite1[0].Punkt-1[0].Anschrift-Antragsteller[0]"
+    },
+    {
+      "who": [
+        "partner"
+      ],
+      "firstName": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Vorname-Partner[0]",
+      "lastName": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Name-Partner[0]",
+      "birthDate": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Geburtsdatum-Partner[0]"
+    },
+    {
+      "who": [
+        "self",
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Seite1[0].Punkt-3[0].Name-Kontoinhaber[0]"
+    },
+    {
+      "who": [
+        "child"
+      ],
+      "group": "kinder",
+      "firstName": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile1[0].Zelle1[0]",
+      "birthDate": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile1[0].Zelle2[0]"
+    },
+    {
+      "who": [
+        "child"
+      ],
+      "group": "kinder",
+      "firstName": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile2[0].Zelle1[0]",
+      "birthDate": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile2[0].Zelle2[0]"
+    },
+    {
+      "who": [
+        "child"
+      ],
+      "group": "kinder",
+      "firstName": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile3[0].Zelle1[0]",
+      "birthDate": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile3[0].Zelle2[0]"
+    },
+    {
+      "who": [
+        "child"
+      ],
+      "group": "kinder",
+      "firstName": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile4[0].Zelle1[0]",
+      "birthDate": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile4[0].Zelle2[0]"
+    },
+    {
+      "who": [
+        "child"
+      ],
+      "group": "kinder",
+      "firstName": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile5[0].Zelle1[0]",
+      "birthDate": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile5[0].Zelle2[0]"
+    },
+    {
+      "who": [
+        "child"
+      ],
+      "group": "zaehlkinder",
+      "firstName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle1[0]",
+      "birthDate": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle2[0]"
+    },
+    {
+      "who": [
+        "child"
+      ],
+      "group": "zaehlkinder",
+      "firstName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle1[0]",
+      "birthDate": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle2[0]"
+    },
+    {
+      "who": [
+        "child"
+      ],
+      "group": "zaehlkinder",
+      "firstName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle1[0]",
+      "birthDate": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle2[0]"
+    },
+    {
+      "who": [
+        "child"
+      ],
+      "group": "zaehlkinder",
+      "firstName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle1[0]",
+      "birthDate": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle2[0]"
+    },
+    {
+      "who": [
+        "child"
+      ],
+      "group": "zaehlkinder",
+      "firstName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle1[0]",
+      "birthDate": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle2[0]"
+    },
+    {
+      "who": [
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle4[0]"
+    },
+    {
+      "who": [
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle4[0]"
+    },
+    {
+      "who": [
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle4[0]"
+    },
+    {
+      "who": [
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle4[0]"
+    },
+    {
+      "who": [
+        "partner"
+      ],
+      "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle4[0]"
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -97,7 +236,8 @@
           "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-3[0].Geburtsdatum-Antragsteller[0]",
           "type": "date",
           "title": "Date of birth",
-          "profile_key": "BIRTH_DATE"
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
         },
         {
           "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-3[0].Geburtsort-Antragsteller[0]",
@@ -165,7 +305,8 @@
         {
           "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].seit[0]",
           "type": "date",
-          "title": "Marital status since"
+          "title": "Marital status since",
+          "validation": "date_past"
         }
       ]
     },
@@ -234,7 +375,8 @@
         {
           "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Geburtsdatum-Partner[0]",
           "type": "date",
-          "title": "Date of birth"
+          "title": "Date of birth",
+          "validation": "date_past"
         },
         {
           "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Staatsangehörigkeit-Partner[0]",
@@ -392,7 +534,8 @@
           "show_when": {
             "field": "ui_rbtnKinderBezug",
             "value": "yes"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile1[0].Zelle3[0]",
@@ -437,7 +580,8 @@
           "show_when": {
             "field": "ui_rbtnKinderBezug",
             "value": "yes"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile2[0].Zelle3[0]",
@@ -482,7 +626,8 @@
           "show_when": {
             "field": "ui_rbtnKinderBezug",
             "value": "yes"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile3[0].Zelle3[0]",
@@ -527,7 +672,8 @@
           "show_when": {
             "field": "ui_rbtnKinderBezug",
             "value": "yes"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile4[0].Zelle3[0]",
@@ -572,7 +718,8 @@
           "show_when": {
             "field": "ui_rbtnKinderBezug",
             "value": "yes"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile5[0].Zelle3[0]",
@@ -633,7 +780,8 @@
           "show_when": {
             "field": "ui_rbtnZaehlkinder",
             "value": "yes"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle3[0]",
@@ -687,7 +835,8 @@
           "show_when": {
             "field": "ui_rbtnZaehlkinder",
             "value": "yes"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle3[0]",
@@ -741,7 +890,8 @@
           "show_when": {
             "field": "ui_rbtnZaehlkinder",
             "value": "yes"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle3[0]",
@@ -795,7 +945,8 @@
           "show_when": {
             "field": "ui_rbtnZaehlkinder",
             "value": "yes"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle3[0]",
@@ -849,7 +1000,8 @@
           "show_when": {
             "field": "ui_rbtnZaehlkinder",
             "value": "yes"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle3[0]",
@@ -892,12 +1044,14 @@
         {
           "name": "topmostSubform[0].Page2[0].Unterschrift-1[0].Datum-1[0]",
           "type": "date",
-          "title": "Date (signature of the applicant)"
+          "title": "Date (signature of the applicant)",
+          "validation": "date_any"
         },
         {
           "name": "topmostSubform[0].Page2[0].Unterschrift-2[0].Datum-2[0]",
           "type": "date",
-          "title": "Date (signature of the person named under point 2)"
+          "title": "Date (signature of the person named under point 2)",
+          "validation": "date_any"
         }
       ]
     }

@@ -32,6 +32,116 @@ class ValidatorTest {
         assertEquals(emptyList(), violations)
     }
 
+    private fun withAnnex(
+        contentDir: Path,
+        annex: String,
+    ): ContentLayout = withBlock(contentDir, "\"annexes\": [$annex]")
+
+    private fun withBlock(
+        contentDir: Path,
+        block: String,
+    ): ContentLayout {
+        val layout = TestContent.writeValid(contentDir)
+        listOf("form_testform.json", "form_testform-en.json").forEach { name ->
+            edit(contentDir.resolve("forms/testform/$name")) {
+                it.replace("\"pdfAssetPath\": \"test.pdf\"", "\"pdfAssetPath\": \"test.pdf\", $block")
+            }
+        }
+        return layout
+    }
+
+    @Test
+    fun `validate - when a person slot names a field that holds no text then reports it`(
+        @TempDir contentDir: Path,
+    ) {
+        // Given
+        val layout = withBlock(contentDir, """"people": [{ "who": ["child"], "firstName": "rbtnJaNein", "lastName": "nope" }]""")
+
+        // When
+        val messages = sut.validate(layout).map { it.message }
+
+        // Then
+        assertEquals(2, messages.size)
+        assertContains(messages[0], "'rbtnJaNein' is a YESNO")
+        assertContains(messages[1], "unknown field 'nope'")
+    }
+
+    @Test
+    fun `validate - when a person stands on something else than an option then reports it`(
+        @TempDir contentDir: Path,
+    ) {
+        // Given
+        val layout = TestContent.writeValid(contentDir)
+        val person = "\"person\": { \"who\": [\"child\"], \"ageBelow\": 15 }"
+        listOf("form_testform.json", "form_testform-en.json").forEach { name ->
+            edit(contentDir.resolve("forms/testform/$name")) {
+                it
+                    .replace("\"name\": \"chkbA\",", "\"name\": \"chkbA\", $person,")
+                    .replace("\"name\": \"multi_auswahl\",", "\"name\": \"multi_auswahl\", $person,")
+            }
+        }
+
+        // When
+        val messages = sut.validate(layout).map { it.message }
+
+        // Then
+        assertEquals(1, messages.size, messages.toString())
+        assertContains(messages[0], "'multi_auswahl' has a person")
+    }
+
+    @Test
+    fun `validate - when an annex is a PDF and depends on a possible answer then returns no violations`(
+        @TempDir contentDir: Path,
+    ) {
+        // Given
+        val layout =
+            withAnnex(
+                contentDir,
+                """{ "name": "Anlage X", "url": "https://example.org/x.pdf", "per": "child",
+                    "when": [{ "field": "rbtnJaNein", "value": "yes" }, { "field": "chkbA", "not": "true" }] }""",
+            )
+
+        // When
+        val violations = sut.validate(layout)
+
+        // Then
+        assertEquals(emptyList(), violations)
+    }
+
+    @Test
+    fun `validate - when an annex depends on an impossible answer then reports it`(
+        @TempDir contentDir: Path,
+    ) {
+        // Given: "ja" is what the PDF calls it, the app stores "yes"
+        val layout =
+            withAnnex(
+                contentDir,
+                """{ "name": "Anlage X", "url": "https://example.org/x.pdf", "when": [{ "field": "rbtnJaNein", "value": "ja" }] }""",
+            )
+
+        // When
+        val violations = sut.validate(layout)
+
+        // Then
+        assertContains(violations.single().message, "not one of its answers")
+    }
+
+    @Test
+    fun `validate - when an annex names an unknown form or field then reports both`(
+        @TempDir contentDir: Path,
+    ) {
+        // Given
+        val layout = withAnnex(contentDir, """{ "formId": "NOPE", "when": [{ "field": "nope", "value": "yes" }] }""")
+
+        // When
+        val messages = sut.validate(layout).map { it.message }
+
+        // Then
+        assertEquals(2, messages.size)
+        assertContains(messages[0], "not another form")
+        assertContains(messages[1], "unknown field 'nope'")
+    }
+
     @Test
     fun `validate - when an en hints file has no de counterpart then reports the orphan`(
         @TempDir contentDir: Path,

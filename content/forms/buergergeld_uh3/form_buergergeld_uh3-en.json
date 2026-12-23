@@ -1,0 +1,582 @@
+{
+  "date": "10/2026",
+  "pdfAssetPath": "anlage_uh3.pdf",
+  "people": [
+    {
+      "who": [
+        "child"
+      ],
+      "firstName": "txtfUHBVorname",
+      "lastName": "txtfUHBNachname",
+      "birthDate": "dateUHBGebDatum",
+      "ageBelow": 25
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Applicant & B. Child",
+      "fields": [
+        {
+          "name": "section_header_A_uh3",
+          "type": "section_header",
+          "title": "A. Applicant"
+        },
+        {
+          "name": "txtfPersonVorname",
+          "type": "input",
+          "title": "1 – First name",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfPersonNachname",
+          "type": "input",
+          "title": "2 – Last name",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "datePersonGebDatum",
+          "type": "date",
+          "title": "3 – Date of birth",
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
+        },
+        {
+          "name": "txtfBGNr",
+          "type": "input",
+          "title": "4 – Number of the Bedarfsgemeinschaft (if available)"
+        },
+        {
+          "name": "section_header_B_uh3",
+          "type": "section_header",
+          "title": "B. Child or young person under 25 entitled to maintenance"
+        },
+        {
+          "name": "txtfUHBVorname",
+          "type": "input",
+          "title": "5 – Child's first name"
+        },
+        {
+          "name": "txtfUHBNachname",
+          "type": "input",
+          "title": "6 – Child's last name"
+        },
+        {
+          "name": "dateUHBGebDatum",
+          "type": "date",
+          "title": "7 – Child's date of birth",
+          "validation": "date_past"
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "C. First parent",
+      "fields": [
+        {
+          "name": "section_header_C_uh3",
+          "type": "section_header",
+          "title": "C. First parent"
+        },
+        {
+          "name": "radio_uh3_eltern1",
+          "type": "radio",
+          "title": "8 – Is one parent known?",
+          "children": [
+            {
+              "name": "chbxElternBekannt",
+              "type": "option",
+              "title": "Yes, known"
+            },
+            {
+              "name": "chbxElternUnbekannt",
+              "type": "option",
+              "title": "No, unknown"
+            },
+            {
+              "name": "chbxElternVerstorben",
+              "type": "option",
+              "title": "Deceased (please name the heir with contact details under “Other information”)"
+            }
+          ]
+        },
+        {
+          "name": "txtfElternVorname",
+          "type": "input",
+          "title": "9 – First name (parent)"
+        },
+        {
+          "name": "txtfElternNachname",
+          "type": "input",
+          "title": "10 – Last name (parent)"
+        },
+        {
+          "name": "dateElternGebDatum",
+          "type": "date",
+          "title": "11 – Date of birth (parent)",
+          "validation": "date_past"
+        },
+        {
+          "name": "txtfElternGebName",
+          "type": "input",
+          "title": "12 – Birth name (if different)"
+        },
+        {
+          "name": "txtfElternStr",
+          "type": "input",
+          "title": "13 – Street (last known address)"
+        },
+        {
+          "name": "txtfElternHausNr",
+          "type": "input",
+          "title": "14 – House number (last known address)"
+        },
+        {
+          "name": "txtfElternPlz",
+          "type": "input",
+          "title": "15 – Postal code (last known address)",
+          "input_type": "number"
+        },
+        {
+          "name": "txtfElternOrt",
+          "type": "input",
+          "title": "16 – City (last known address)"
+        },
+        {
+          "name": "txtfElternLand",
+          "type": "input",
+          "title": "17 – Country (last known address)"
+        },
+        {
+          "name": "txtareaElternAnschrift",
+          "type": "input",
+          "title": "18 – Lives with (name and address, if applicable)"
+        }
+      ]
+    },
+    {
+      "pageNumber": 3,
+      "title": "C. Second parent",
+      "fields": [
+        {
+          "name": "section_header_C2_uh3",
+          "type": "section_header",
+          "title": "C. Second parent"
+        },
+        {
+          "name": "radio_uh3_eltern2",
+          "type": "radio",
+          "title": "19 – Is the other parent known?",
+          "children": [
+            {
+              "name": "chbxEltern2Bekannt",
+              "type": "option",
+              "title": "Yes, known"
+            },
+            {
+              "name": "chbxEltern2Unbekannt",
+              "type": "option",
+              "title": "No, unknown"
+            },
+            {
+              "name": "chbxEltern2Verstorben",
+              "type": "option",
+              "title": "Deceased (please name the heir with contact details under “Other information”)"
+            }
+          ]
+        },
+        {
+          "name": "txtfEltern2Vorname",
+          "type": "input",
+          "title": "20 – First name (parent)"
+        },
+        {
+          "name": "txtfEltern2Nachname",
+          "type": "input",
+          "title": "21 – Last name (parent)"
+        },
+        {
+          "name": "dateEltern2GebDatum",
+          "type": "date",
+          "title": "22 – Date of birth (parent)",
+          "validation": "date_past"
+        },
+        {
+          "name": "txtfEltern2GebName",
+          "type": "input",
+          "title": "23 – Birth name (if different)"
+        },
+        {
+          "name": "txtfEltern2Str",
+          "type": "input",
+          "title": "24 – Street (last known address)"
+        },
+        {
+          "name": "txtfEltern2HausNr",
+          "type": "input",
+          "title": "25 – House number (last known address)"
+        },
+        {
+          "name": "txtfEltern2Plz",
+          "type": "input",
+          "title": "26 – Postal code (last known address)",
+          "input_type": "number"
+        },
+        {
+          "name": "txtfEltern2Ort",
+          "type": "input",
+          "title": "27 – City (last known address)"
+        },
+        {
+          "name": "txtfEltern2Land",
+          "type": "input",
+          "title": "28 – Country (last known address)"
+        },
+        {
+          "name": "txtareaEltern2Anschrift",
+          "type": "input",
+          "title": "29 – Lives with (name and address, if applicable)"
+        }
+      ]
+    },
+    {
+      "pageNumber": 4,
+      "title": "D. Paternity & E. Shared care",
+      "fields": [
+        {
+          "name": "section_header_D_uh3",
+          "type": "section_header",
+          "title": "D. Further details of the child"
+        },
+        {
+          "name": "rbtnUHBElternVerheiratet",
+          "type": "yesno",
+          "title": "30 – Were the parents married at the time of birth?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnUHBVaterschaft",
+          "type": "yesno",
+          "title": "31 – Has paternity been recognised or established by a court?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose proof, for example the recognition with the consent of the mother.",
+          "yes_no_option_selected": "yes",
+          "show_when": {
+            "field": "rbtnUHBElternVerheiratet",
+            "value": "no"
+          }
+        },
+        {
+          "name": "dateUHBVaterschaft",
+          "type": "date",
+          "title": "32 – Date of the recognition or decision",
+          "show_when": {
+            "field": "rbtnUHBVaterschaft",
+            "value": "yes"
+          },
+          "validation": "date_past"
+        },
+        {
+          "name": "rbtnUHBVerfahren",
+          "type": "yesno",
+          "title": "33 – Are there ongoing proceedings to establish paternity?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "show_when": {
+            "field": "rbtnUHBVaterschaft",
+            "value": "no"
+          }
+        },
+        {
+          "name": "txtfUHBVerfahrenGericht",
+          "type": "input",
+          "title": "34 – Responsible court",
+          "show_when": {
+            "field": "rbtnUHBVerfahren",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfUHBVerfahrenJugendamt",
+          "type": "input",
+          "title": "35 – Responsible youth welfare office (Jugendamt)",
+          "show_when": {
+            "field": "rbtnUHBVerfahren",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "section_header_E_uh3",
+          "type": "section_header",
+          "title": "E. Shared care"
+        },
+        {
+          "name": "rbtnWechselmodell",
+          "type": "yesno",
+          "title": "36 – Only under the age of 18: does the child regularly live alternately with both parents?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose proof.",
+          "yes_no_option_selected": "yes"
+        }
+      ]
+    },
+    {
+      "pageNumber": 5,
+      "title": "F. Maintenance & G. Advance maintenance",
+      "fields": [
+        {
+          "name": "section_header_F_uh3",
+          "type": "section_header",
+          "title": "F. Maintenance"
+        },
+        {
+          "name": "rbtnUH",
+          "type": "yesno",
+          "title": "37 – Is maintenance paid regularly, also in kind or as pocket money?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose proof, for example bank statements or receipts.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "numfUHZahlung",
+          "type": "input",
+          "title": "38 – Actual amount per month in euros",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnUH",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnUHVereinbarung",
+          "type": "yesno",
+          "title": "39 – Is there a written maintenance agreement, a maintenance order or a court decision on maintenance?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            29
+          ],
+          "yes_no_option_hint": "Please enclose proof.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "numfUHZahlungVereinbart",
+          "type": "input",
+          "title": "40 – Agreed amount per month in euros",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnUHVereinbarung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "section_header_G_uh3",
+          "type": "section_header",
+          "title": "G. Advance maintenance from the Jugendamt"
+        },
+        {
+          "name": "rbtnUHVS",
+          "type": "yesno",
+          "title": "41 – Does the Jugendamt currently pay advance maintenance (Unterhaltsvorschuss)?",
+          "yes_option_id": "ja, fuegen Sie Nachweise bei, zum Beispiel Bescheid des Jugendamts - weiter mit Abschnitt H",
+          "no_option_id": "nein",
+          "yes_no_option_hint": "Please enclose the decision letter of the Jugendamt.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnUHVSBeantragt",
+          "type": "yesno",
+          "title": "42 – Has advance maintenance been applied for?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose proof.",
+          "yes_no_option_selected": "yes",
+          "show_when": {
+            "field": "rbtnUHVS",
+            "value": "no"
+          }
+        },
+        {
+          "name": "rbtnUHVSEingestellt",
+          "type": "yesno",
+          "title": "43 – Has advance maintenance been stopped or refused?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose proof.",
+          "yes_no_option_selected": "yes",
+          "show_when": {
+            "field": "rbtnUHVS",
+            "value": "no"
+          }
+        }
+      ]
+    },
+    {
+      "pageNumber": 6,
+      "title": "H. Representation & I. Education",
+      "fields": [
+        {
+          "name": "section_header_V_uh3",
+          "type": "section_header",
+          "title": "H. Representation"
+        },
+        {
+          "name": "rbtnVertretung",
+          "type": "yesno",
+          "title": "44 – Does someone represent you in ongoing maintenance proceedings?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            30
+          ]
+        },
+        {
+          "name": "multi_vertretung",
+          "type": "multiselect",
+          "title": "45 – Who represents you?",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "chbxVertretungRechtsanwalt",
+              "type": "option",
+              "title": "Lawyer"
+            },
+            {
+              "name": "chbxVertretungBetreuer",
+              "type": "option",
+              "title": "Legal guardian"
+            },
+            {
+              "name": "chbxVertretungJugendamt",
+              "type": "option",
+              "title": "Youth welfare office (Jugendamt)"
+            },
+            {
+              "name": "chbxVertretungSonstigeStelle",
+              "type": "option",
+              "title": "Other office"
+            }
+          ]
+        },
+        {
+          "name": "txtfVertretungName",
+          "type": "input",
+          "title": "46 – Name of the representative",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfVertretungStr",
+          "type": "input",
+          "title": "47 – Street (representative)",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfVertretungHausNr",
+          "type": "input",
+          "title": "48 – House number (representative)",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfVertretungPlz",
+          "type": "input",
+          "title": "49 – Postal code (representative)",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfVertretungOrt",
+          "type": "input",
+          "title": "50 – City (representative)",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "section_header_I_uh3",
+          "type": "section_header",
+          "title": "I. School or training of the child"
+        },
+        {
+          "name": "rbtnBerufsausbildung",
+          "type": "yesno",
+          "title": "51 – Does the child go to school, or is it in training or at university?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "txtfSchuleName",
+          "type": "input",
+          "title": "52 – Name of the school",
+          "show_when": {
+            "field": "rbtnBerufsausbildung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfAusbildungsberuf",
+          "type": "input",
+          "title": "53 – Occupation or subject studied",
+          "show_when": {
+            "field": "rbtnBerufsausbildung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfSchuleEnde",
+          "type": "input",
+          "title": "54 – Expected end",
+          "show_when": {
+            "field": "rbtnBerufsausbildung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnAusbildung",
+          "type": "yesno",
+          "title": "55 – Is the child expected to start training or a degree?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "txtfAusbildungBeginn",
+          "type": "input",
+          "title": "56 – Expected start",
+          "show_when": {
+            "field": "rbtnAusbildung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "section_header_S_uh3",
+          "type": "section_header",
+          "title": "J. Other information"
+        },
+        {
+          "name": "txtareaSonstiges",
+          "type": "input",
+          "title": "57 – Is there anything else you would like to tell the office?"
+        }
+      ]
+    }
+  ]
+}

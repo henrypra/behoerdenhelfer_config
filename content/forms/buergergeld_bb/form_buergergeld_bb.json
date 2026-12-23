@@ -1,0 +1,211 @@
+{
+  "date": "10/2026",
+  "pdfAssetPath": "anlage_bb.pdf",
+  "people": [
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "firstName": "txtfBGVorname",
+      "lastName": "txtfBGNachname",
+      "birthDate": "dateBGGebDatum"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Antragstellende Person & B. Person mit Bedarf",
+      "fields": [
+        {
+          "name": "section_header_A_bb",
+          "type": "section_header",
+          "title": "A. Antragstellende Person"
+        },
+        {
+          "name": "txtfPersonVorname",
+          "type": "input",
+          "title": "1 – Vorname",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfPersonNachname",
+          "type": "input",
+          "title": "2 – Nachname",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "datePersonGebDatum",
+          "type": "date",
+          "title": "3 – Geburtsdatum",
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
+        },
+        {
+          "name": "txtfBGNr",
+          "type": "input",
+          "title": "4 – Nummer der Bedarfsgemeinschaft (falls vorhanden)"
+        },
+        {
+          "name": "section_header_B_bb",
+          "type": "section_header",
+          "title": "B. Person, für die Sie diese Anlage ausfüllen"
+        },
+        {
+          "name": "txtfBGVorname",
+          "type": "input",
+          "title": "5 – Vorname der Person"
+        },
+        {
+          "name": "txtfBGNachname",
+          "type": "input",
+          "title": "6 – Nachname der Person"
+        },
+        {
+          "name": "dateBGGebDatum",
+          "type": "date",
+          "title": "7 – Geburtsdatum der Person",
+          "validation": "date_past"
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "C. Besonderer Bedarf",
+      "fields": [
+        {
+          "name": "section_header_C_bb",
+          "type": "section_header",
+          "title": "C. Unabweisbarer besonderer Bedarf"
+        },
+        {
+          "name": "txtAreaBGBedarf",
+          "type": "input",
+          "title": "8 – Wofür brauchen Sie das Geld?",
+          "hints": [
+            13
+          ]
+        },
+        {
+          "name": "radio_bb_wann",
+          "type": "radio",
+          "title": "9 – Wann entstehen die Kosten?",
+          "children": [
+            {
+              "name": "chbxBedarfEinmalig",
+              "type": "option",
+              "title": "Einmalig"
+            },
+            {
+              "name": "chbxBedarfMonatlich",
+              "type": "option",
+              "title": "Monatlich"
+            },
+            {
+              "name": "chbxBedarfVierteljaehrlich",
+              "type": "option",
+              "title": "Vierteljährlich"
+            },
+            {
+              "name": "chbxBedarfHalbjaehrlich",
+              "type": "option",
+              "title": "Halbjährlich"
+            },
+            {
+              "name": "chbxBedarfZahlungsrhythmus",
+              "type": "option",
+              "title": "Anders"
+            }
+          ]
+        },
+        {
+          "name": "dateBedarfEinmalig",
+          "type": "input",
+          "title": "9 – Monat und Jahr (MM.JJJJ)",
+          "show_when": {
+            "field": "radio_bb_wann",
+            "value": "chbxBedarfEinmalig"
+          }
+        },
+        {
+          "name": "dateBedarfMonatlich",
+          "type": "input",
+          "title": "9 – Jeweils zum (TT.MM)",
+          "show_when": {
+            "field": "radio_bb_wann",
+            "value": "chbxBedarfMonatlich"
+          }
+        },
+        {
+          "name": "dateBedarfVierteljaehrlich",
+          "type": "input",
+          "title": "9 – Jeweils zum (TT.MM)",
+          "show_when": {
+            "field": "radio_bb_wann",
+            "value": "chbxBedarfVierteljaehrlich"
+          }
+        },
+        {
+          "name": "dateBedarfHalbjaehrlich",
+          "type": "input",
+          "title": "9 – Jeweils zum (TT.MM)",
+          "show_when": {
+            "field": "radio_bb_wann",
+            "value": "chbxBedarfHalbjaehrlich"
+          }
+        },
+        {
+          "name": "txtfBedarfZahlungsrhythmus",
+          "type": "input",
+          "title": "9 – Wie oft?",
+          "show_when": {
+            "field": "radio_bb_wann",
+            "value": "chbxBedarfZahlungsrhythmus"
+          }
+        },
+        {
+          "name": "txtAreaBedarfGrund",
+          "type": "input",
+          "title": "10 – Warum brauchen Sie es? Bei einmaligen Kosten: Warum geht kein Darlehen vom Jobcenter?"
+        },
+        {
+          "name": "rbtnBedarfHoeheFest",
+          "type": "yesno",
+          "title": "11 – Wissen Sie schon, wie viel es kostet?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie einen Kostenvoranschlag oder einen anderen Nachweis bei.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "txtfBedarfHoehe",
+          "type": "input",
+          "title": "12 – Höhe in Euro",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnBedarfHoeheFest",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnBedarfVorschuss",
+          "type": "yesno",
+          "title": "13 – Brauchen Sie einen Vorschuss?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "txtfBedarfVorschussHoehe",
+          "type": "input",
+          "title": "14 – Höhe des Vorschusses in Euro",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnBedarfVorschuss",
+            "value": "yes"
+          }
+        }
+      ]
+    }
+  ]
+}

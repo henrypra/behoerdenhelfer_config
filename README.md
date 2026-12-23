@@ -92,6 +92,24 @@ Form JSON authoring rules (the app relies on these):
   whereToGet}]` with `id` from the closed document set, `steps[]`, `tips[]`. Only
   `label`, `whereToGet`, `steps` and `tips` may differ between de and en. Older clients
   ignore the block, so it does not raise `minContentSchema`.
+- **`annexes`** (optional, top level) names the further forms that belong to this one:
+  `formId` (a form of this repo) *or* `name` + https `url` (an official PDF the app only
+  links to). `when` lists conditions on this form's answers, all of which must hold:
+  `field` plus one of `value`, `not`, `ageBelow`, `ageFrom` (the last two for a date of
+  birth). `per` is `child`, `person` or `person15` when each of them needs an own copy.
+  The app shows the annex next to the answer that makes it necessary, so don't write
+  "bitte auch Anlage … ausfüllen" into a title. Older clients ignore the block.
+- **`people`** (optional, top level) says which fields ask for a member of the family, so the
+  app can offer the people the user has saved. `who` lists who can be meant (`self`,
+  `partner`, `child`); `firstName`, `lastName`, `birthDate`, `fullName` ("Familienname,
+  Vorname"), `address` and `relation` name the fields. The rows of a table are slots of the
+  same `group`. `ageFrom` and `ageBelow` leave out people the form isn't for. Older clients
+  ignore the block.
+- **`person`** (optional, on an `option`) says which members of the family the option stands
+  for ("Kinder unter 15 Jahren": `who` `child`, `ageBelow` 15), so the app can tick it for
+  the people the user has saved.
+- **`validation`** (optional, per field) is `steuer_id`, `iban`, `plz`, `date_past`,
+  `date_any` or `email`. Every `date` field should have one, because dates are typed.
 
 Authorities JSON authoring rules (`docs/android-content-contract.md` §1):
 
@@ -113,6 +131,9 @@ Wegweiser JSON authoring rules (`docs/android-content-contract.md` §2 as amende
 - Three id spaces (`benefits`, `results`, `situations`), lowercase `^[a-z][a-z0-9_]*$`;
   `formId` values are manifest form ids, `authorityId` values are authorities-bundle ids.
 - `apply` is `app` (needs `formId`), `online` (needs https `portalUrl`) or `paper`.
+- `portalUrlByState` (optional, only with `online`) names another portal for single
+  states, keyed by the two-letter code (`BY`, `HE`, …). `portalUrl` serves all others and
+  every older client. The app asks for the state only when a benefit has this block.
 - `documents` and `icon` are **closed sets for `schema: 1`** (16 document names, 8 icons,
   listed in `WegweiserValidator`). Adding a value means `schema: 2` in the file *and*
   `ContentSchema.WEGWEISER = 3`, so older apps keep the previous bundle.
@@ -120,7 +141,8 @@ Wegweiser JSON authoring rules (`docs/android-content-contract.md` §2 as amende
   `fallback: true`, at most 3 questions deep), `result` or `checklist` (items carry
   `authorityId` *or* `benefitId`, never both). Every result must be reachable, every
   benefit referenced somewhere.
-- Synonym `terms` are per language, lowercase, trimmed, unique per file; the `target`
+- Synonym `terms` are per language, lowercase and trimmed. A term may
+  lead to several targets, each once ("bürgergeld": the forms and the office); the `target`
   lists must match in order between de and en.
 - Omit optional fields, never write `null`. Only `name`, `what`, `deadline`, `steps`,
   `title`, `question`, `text` and `terms` may differ between de and en.

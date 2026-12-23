@@ -34,7 +34,14 @@
       "what": "Ersetzt einen Teil des Einkommens, wenn Sie nach der Geburt weniger oder nicht arbeiten.",
       "authorityId": "elterngeldstelle",
       "apply": "online",
-      "portalUrl": "https://www.elterngeld-digital.de",
+      "portalUrl": "https://www.mein-elterngeldantrag.de",
+      "portalUrlByState": {
+        "BY": "https://www.elterngeld.bayern.de/onlineantrag",
+        "HE": "https://elterngeld.hessen.de/elterngeld-onlineantrag/default.aspx",
+        "NW": "https://familienportal.nrw/elterngeld",
+        "SL": "https://service.buergerdienste-saar.de/Elterngeld-Onlineantrag/",
+        "SN": "https://amt24.sachsen.de/zufi/leistungen/6000384"
+      },
       "deadline": "Rückwirkend nur 3 Monate.",
       "documents": [
         "BIRTH_CERTIFICATE",
@@ -148,11 +155,41 @@
       ]
     },
     {
+      "id": "bg_ane",
+      "name": "Abwesenheit melden",
+      "what": "Urlaub oder ein anderer Grund, warum Sie für das Jobcenter nicht erreichbar sind. In der Regel bis zu 3 Wochen im Jahr.",
+      "authorityId": "jobcenter",
+      "apply": "app",
+      "formId": "BUERGERGELD_ANE",
+      "deadline": "Spätestens 5 Werktage vorher. Erst fahren, wenn das Jobcenter zugestimmt hat."
+    },
+    {
+      "id": "bg_bb",
+      "name": "Besonderer Bedarf (Anlage BB)",
+      "what": "Für notwendige Kosten, die das Grundsicherungsgeld nicht abdeckt, zum Beispiel Fahrten zu Ihrem Kind nach einer Trennung.",
+      "authorityId": "jobcenter",
+      "apply": "app",
+      "formId": "BUERGERGELD_BB",
+      "deadline": "Beantragen, bevor Sie das Geld ausgeben."
+    },
+    {
+      "id": "bg_meb",
+      "name": "Teure Ernährung bei Krankheit (Anlage MEB)",
+      "what": "Mehr Geld, wenn Sie wegen einer Krankheit besonderes Essen brauchen. Die Arztpraxis füllt einen Teil aus.",
+      "authorityId": "jobcenter",
+      "apply": "app",
+      "formId": "BUERGERGELD_MEB",
+      "documents": [
+        "MEDICAL_REPORTS"
+      ]
+    },
+    {
       "id": "wohngeld",
       "name": "Wohngeld",
       "what": "Zuschuss zur Miete, wenn Sie kein Grundsicherungsgeld bekommen und die Miete einen großen Teil Ihres Einkommens kostet.",
       "authorityId": "wohngeldstelle",
-      "apply": "paper",
+      "apply": "online",
+      "portalUrl": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99107023037000",
       "deadline": "Gilt ab dem Antragsmonat.",
       "documents": [
         "ID_CARD",
@@ -251,28 +288,22 @@
       "id": "kind_beides",
       "benefits": [
         "kindergeld",
-        "kg_kind",
         "elterngeld"
       ],
       "steps": [
-        "Kindergeld in der App ausfüllen",
-        "Für jedes Kind die „Anlage Kind“ in der App ausfüllen",
-        "Beides an die Familienkasse schicken",
-        "Elterngeld online beim Land beantragen – innerhalb von 3 Monaten",
-        "Steuer-ID des Kindes abwarten, sie kommt automatisch per Post"
+        "Kindergeld in der App ausfüllen und an die Familienkasse schicken",
+        "Elterngeld online beantragen – innerhalb von 3 Monaten",
+        "Die Steuer-ID des Kindes kommt automatisch per Post"
       ]
     },
     {
       "id": "kind_nur",
       "benefits": [
         "kindergeld",
-        "kg_kind",
         "kiz"
       ],
       "steps": [
-        "Kindergeld in der App ausfüllen",
-        "Für jedes Kind die „Anlage Kind“ in der App ausfüllen",
-        "Beides an die Familienkasse schicken",
+        "Kindergeld in der App ausfüllen und an die Familienkasse schicken",
         "Kinderzuschlag prüfen, wenn das Einkommen knapp ist"
       ]
     },
@@ -280,28 +311,21 @@
       "id": "bg_neu",
       "benefits": [
         "bg_ha",
-        "bg_vm",
-        "bg_wep",
-        "bg_ki",
         "wohngeld"
       ],
       "steps": [
-        "Hauptantrag heute abgeben – fehlende Unterlagen nachreichen",
-        "Anlagen dazu ausfüllen: KDU für die Wohnung, VM für Vermögen, EK bei Einkommen",
-        "Für Partner und Kinder ab 15 die Anlage WEP ausfüllen, für Kinder unter 15 die Anlage KI",
+        "Hauptantrag heute abgeben – Anlagen und Unterlagen können Sie nachreichen",
         "Eingangsbestätigung verlangen",
-        "Wenn Sie kein Grundsicherungsgeld bekommen: Wohngeld und Kinderzuschlag prüfen"
+        "Kein Grundsicherungsgeld? Dann Wohngeld und Kinderzuschlag prüfen"
       ]
     },
     {
       "id": "bg_wba",
       "benefits": [
-        "bg_wba",
-        "bg_vm"
+        "bg_wba"
       ],
       "steps": [
-        "Weiterbewilligungsantrag in der App ausfüllen",
-        "Anlage VM (Vermögen) dazu ausfüllen – seit 1. Juli 2026 nötig",
+        "Weiterbewilligungsantrag mit Anlage VM in der App ausfüllen",
         "Beides beim Jobcenter abgeben, Eingangsbestätigung verlangen"
       ]
     },
@@ -314,6 +338,27 @@
       "steps": [
         "Änderung sofort melden – sonst drohen Rückforderungen",
         "Nachweise beilegen"
+      ]
+    },
+    {
+      "id": "bg_extra",
+      "benefits": [
+        "bg_bb",
+        "bg_meb"
+      ],
+      "steps": [
+        "Passende Anlage in der App ausfüllen",
+        "Nachweise beilegen, zum Beispiel einen Kostenvoranschlag"
+      ]
+    },
+    {
+      "id": "bg_weg",
+      "benefits": [
+        "bg_ane"
+      ],
+      "steps": [
+        "Abwesenheit in der App ausfüllen und ans Jobcenter schicken",
+        "Auf die Zustimmung warten, dann erst fahren"
       ]
     },
     {
@@ -332,7 +377,7 @@
         "wohngeld"
       ],
       "steps": [
-        "Formular bei der Wohngeldstelle holen oder online herunterladen",
+        "Wohngeld online oder bei der Wohngeldstelle beantragen",
         "Mietvertrag und Einkommensnachweise beilegen"
       ]
     },
@@ -487,18 +532,45 @@
           {
             "text": "Ja",
             "next": {
-              "question": "Endet Ihr Bewilligungszeitraum in den nächsten Wochen?",
+              "question": "Worum geht es?",
               "answers": [
                 {
-                  "text": "Ja",
+                  "text": "Mein Bewilligungszeitraum endet bald",
                   "next": {
                     "result": "bg_wba"
                   }
                 },
                 {
-                  "text": "Nein, etwas hat sich geändert",
+                  "text": "Etwas hat sich geändert, zum Beispiel Arbeit oder Wohnung",
                   "next": {
                     "result": "bg_aend"
+                  }
+                },
+                {
+                  "text": "Etwas anderes",
+                  "next": {
+                    "question": "Was haben Sie vor?",
+                    "answers": [
+                      {
+                        "text": "Ich brauche Geld für besondere Kosten",
+                        "next": {
+                          "result": "bg_extra"
+                        }
+                      },
+                      {
+                        "text": "Ich möchte verreisen",
+                        "next": {
+                          "result": "bg_weg"
+                        }
+                      },
+                      {
+                        "text": "Weiß ich nicht",
+                        "next": {
+                          "result": "bg_aend"
+                        },
+                        "fallback": true
+                      }
+                    ]
                   }
                 },
                 {
@@ -756,6 +828,28 @@
     },
     {
       "terms": [
+        "bürgergeld",
+        "buergergeld",
+        "hartz",
+        "neue grundsicherung"
+      ],
+      "target": {
+        "benefit": "bg_ha"
+      }
+    },
+    {
+      "terms": [
+        "bürgergeld",
+        "buergergeld",
+        "hartz",
+        "neue grundsicherung"
+      ],
+      "target": {
+        "benefit": "bg_wba"
+      }
+    },
+    {
+      "terms": [
         "kita",
         "unterhalt",
         "sorgerecht"
@@ -875,11 +969,58 @@
     },
     {
       "terms": [
-        "anlage ki",
-        "anlage wep"
+        "anlage ki"
       ],
       "target": {
         "benefit": "bg_ki"
+      }
+    },
+    {
+      "terms": [
+        "anlage wep"
+      ],
+      "target": {
+        "benefit": "bg_wep"
+      }
+    },
+    {
+      "terms": [
+        "anlage kind"
+      ],
+      "target": {
+        "benefit": "kg_kind"
+      }
+    },
+    {
+      "terms": [
+        "urlaub",
+        "verreisen",
+        "abwesenheit",
+        "ortsabwesenheit"
+      ],
+      "target": {
+        "benefit": "bg_ane"
+      }
+    },
+    {
+      "terms": [
+        "mehrbedarf",
+        "besonderer bedarf",
+        "anlage bb"
+      ],
+      "target": {
+        "benefit": "bg_bb"
+      }
+    },
+    {
+      "terms": [
+        "krankenkost",
+        "zöliakie",
+        "ernährung",
+        "anlage meb"
+      ],
+      "target": {
+        "benefit": "bg_meb"
       }
     }
   ]

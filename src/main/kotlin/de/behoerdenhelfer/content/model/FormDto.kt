@@ -14,7 +14,89 @@ data class FormDto(
      * clients, so it does not raise `minContentSchema`.
      */
     val guide: GuideDto? = null,
+    /**
+     * The further official forms ("Anlagen") that belong to this one, some always, some only after certain answers.
+     * Ignored by older clients, so it does not raise `minContentSchema`.
+     */
+    val annexes: List<AnnexDto> = emptyList(),
+    /**
+     * Which fields ask for a member of the family, so the app can offer the people the user has saved.
+     * Ignored by older clients, so it does not raise `minContentSchema`.
+     */
+    val people: List<PersonSlotDto> = emptyList(),
 )
+
+/** The fields for one person. The rows of a table are several slots of the same [group], in the order of the rows. */
+@Serializable
+data class PersonSlotDto(
+    /** Who can be meant. `self` alone means always the applicant; the app then fills it in with the rest of the profile. */
+    val who: List<PersonKind>,
+    val group: String? = null,
+    val firstName: String? = null,
+    val lastName: String? = null,
+    val birthDate: String? = null,
+    /** One field for "Familienname, Vorname". */
+    val fullName: String? = null,
+    /** One field for the whole address. */
+    val address: String? = null,
+    /** How the person is related to the applicant, as free text. */
+    val relation: String? = null,
+    val ageFrom: Int? = null,
+    val ageBelow: Int? = null,
+) {
+    val fields: List<String> get() = listOfNotNull(firstName, lastName, birthDate, fullName, address, relation)
+}
+
+@Serializable
+enum class PersonKind {
+    @SerialName("self")
+    SELF,
+
+    @SerialName("partner")
+    PARTNER,
+
+    @SerialName("child")
+    CHILD,
+}
+
+/** One annex: either a form of this repo ([formId]) or an official PDF the app cannot fill in yet ([name] and [url]). */
+@Serializable
+data class AnnexDto(
+    val formId: String? = null,
+    /** The official short name, e.g. "Anlage UF". Printed on the form, so it is the same in every language. */
+    val name: String? = null,
+    val url: String? = null,
+    /** All of them must hold. Without a condition the annex is always needed. */
+    @SerialName("when") val conditions: List<AnnexConditionDto> = emptyList(),
+    /** Set when one annex is needed for each child or person, not one for the whole application. */
+    val per: AnnexPer? = null,
+)
+
+/** [field] plus exactly one of the four checks. */
+@Serializable
+data class AnnexConditionDto(
+    val field: String,
+    /** The same values as in `show_when`. */
+    val value: String? = null,
+    /** Holds when the question has any other answer than this one. */
+    val not: String? = null,
+    /** For a date of birth: the person is younger than this many years. */
+    val ageBelow: Int? = null,
+    val ageFrom: Int? = null,
+)
+
+@Serializable
+enum class AnnexPer {
+    @SerialName("child")
+    CHILD,
+
+    @SerialName("person")
+    PERSON,
+
+    /** Everyone in the household community from the age of 15. */
+    @SerialName("person15")
+    PERSON_15,
+}
 
 @Serializable
 data class GuideDto(
@@ -63,6 +145,18 @@ data class FieldDto(
     @SerialName("show_when") val showWhen: ShowWhenDto? = null,
     val hints: List<Int> = emptyList(),
     val exclusive: Boolean? = null,
+    /** How the app checks what was typed. Older clients ignore it. */
+    val validation: ValidationRule? = null,
+    /** On an option of a "who lives with you" question: the members of the family it stands for. Older clients ignore it. */
+    val person: PersonMatchDto? = null,
+)
+
+/** Members of the family by their relation and age: from [ageFrom] on, younger than [ageBelow]. */
+@Serializable
+data class PersonMatchDto(
+    val who: List<PersonKind>,
+    val ageFrom: Int? = null,
+    val ageBelow: Int? = null,
 )
 
 /**
@@ -125,6 +219,28 @@ enum class InputType {
 
     @SerialName("phone")
     PHONE,
+}
+
+@Serializable
+enum class ValidationRule {
+    @SerialName("steuer_id")
+    STEUER_ID,
+
+    @SerialName("iban")
+    IBAN,
+
+    @SerialName("plz")
+    PLZ,
+
+    /** A date up to today, such as a date of birth. */
+    @SerialName("date_past")
+    DATE_PAST,
+
+    @SerialName("date_any")
+    DATE_ANY,
+
+    @SerialName("email")
+    EMAIL,
 }
 
 @Serializable

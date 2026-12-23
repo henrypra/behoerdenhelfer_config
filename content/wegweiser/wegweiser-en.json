@@ -34,7 +34,14 @@
       "what": "Replaces part of your income if you work less or not at all after the birth.",
       "authorityId": "elterngeldstelle",
       "apply": "online",
-      "portalUrl": "https://www.elterngeld-digital.de",
+      "portalUrl": "https://www.mein-elterngeldantrag.de",
+      "portalUrlByState": {
+        "BY": "https://www.elterngeld.bayern.de/onlineantrag",
+        "HE": "https://elterngeld.hessen.de/elterngeld-onlineantrag/default.aspx",
+        "NW": "https://familienportal.nrw/elterngeld",
+        "SL": "https://service.buergerdienste-saar.de/Elterngeld-Onlineantrag/",
+        "SN": "https://amt24.sachsen.de/zufi/leistungen/6000384"
+      },
       "deadline": "Only 3 months retroactively.",
       "documents": [
         "BIRTH_CERTIFICATE",
@@ -148,11 +155,41 @@
       ]
     },
     {
+      "id": "bg_ane",
+      "name": "Report an absence",
+      "what": "A holiday or another reason why the Jobcenter cannot reach you. Usually up to 3 weeks per year.",
+      "authorityId": "jobcenter",
+      "apply": "app",
+      "formId": "BUERGERGELD_ANE",
+      "deadline": "At least 5 working days before. Only leave once the Jobcenter has agreed."
+    },
+    {
+      "id": "bg_bb",
+      "name": "Special need (Anlage BB)",
+      "what": "For necessary costs that the Grundsicherungsgeld does not cover, for example trips to see your child after a separation.",
+      "authorityId": "jobcenter",
+      "apply": "app",
+      "formId": "BUERGERGELD_BB",
+      "deadline": "Apply before you spend the money."
+    },
+    {
+      "id": "bg_meb",
+      "name": "Costly diet due to illness (Anlage MEB)",
+      "what": "More money if you need special food because of an illness. The doctor fills in one part.",
+      "authorityId": "jobcenter",
+      "apply": "app",
+      "formId": "BUERGERGELD_MEB",
+      "documents": [
+        "MEDICAL_REPORTS"
+      ]
+    },
+    {
       "id": "wohngeld",
       "name": "Wohngeld (housing benefit)",
       "what": "Rent subsidy if you do not receive Grundsicherungsgeld and rent takes a large part of your income.",
       "authorityId": "wohngeldstelle",
-      "apply": "paper",
+      "apply": "online",
+      "portalUrl": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99107023037000",
       "deadline": "Starts in the month of application.",
       "documents": [
         "ID_CARD",
@@ -251,28 +288,22 @@
       "id": "kind_beides",
       "benefits": [
         "kindergeld",
-        "kg_kind",
         "elterngeld"
       ],
       "steps": [
-        "Fill in Kindergeld in the app",
-        "Fill in the “Anlage Kind” for each child in the app",
-        "Send both to the Familienkasse",
-        "Apply for Elterngeld online with your state – within 3 months",
-        "Wait for the child's tax ID, it arrives automatically by post"
+        "Fill in Kindergeld in the app and send it to the Familienkasse",
+        "Apply for Elterngeld online – within 3 months",
+        "The tax ID of the child arrives automatically by post"
       ]
     },
     {
       "id": "kind_nur",
       "benefits": [
         "kindergeld",
-        "kg_kind",
         "kiz"
       ],
       "steps": [
-        "Fill in Kindergeld in the app",
-        "Fill in the “Anlage Kind” for each child in the app",
-        "Send both to the Familienkasse",
+        "Fill in Kindergeld in the app and send it to the Familienkasse",
         "Check Kinderzuschlag if your income is tight"
       ]
     },
@@ -280,29 +311,22 @@
       "id": "bg_neu",
       "benefits": [
         "bg_ha",
-        "bg_vm",
-        "bg_wep",
-        "bg_ki",
         "wohngeld"
       ],
       "steps": [
-        "Submit the main application today – hand in missing documents later",
-        "Fill in the annexes too: KDU for housing, VM for assets, EK if you have income",
-        "Fill in Anlage WEP for your partner and children aged 15 or over, and Anlage KI for children under 15",
-        "Ask for a receipt",
-        "If Grundsicherungsgeld is refused: check Wohngeld and Kinderzuschlag"
+        "Hand in the main application today – you can submit annexes and documents later",
+        "Ask for confirmation of receipt",
+        "No Grundsicherungsgeld? Then check Wohngeld and Kinderzuschlag"
       ]
     },
     {
       "id": "bg_wba",
       "benefits": [
-        "bg_wba",
-        "bg_vm"
+        "bg_wba"
       ],
       "steps": [
-        "Fill in the renewal in the app",
-        "Fill in Anlage VM (assets) as well – required since 1 July 2026",
-        "Submit both at the Jobcenter, ask for a receipt"
+        "Fill in the renewal application with Anlage VM in the app",
+        "Hand both in at the Jobcenter and ask for confirmation of receipt"
       ]
     },
     {
@@ -314,6 +338,27 @@
       "steps": [
         "Report the change immediately – otherwise repayments may follow",
         "Attach proof"
+      ]
+    },
+    {
+      "id": "bg_extra",
+      "benefits": [
+        "bg_bb",
+        "bg_meb"
+      ],
+      "steps": [
+        "Fill in the right annex in the app",
+        "Enclose proof, for example a cost estimate"
+      ]
+    },
+    {
+      "id": "bg_weg",
+      "benefits": [
+        "bg_ane"
+      ],
+      "steps": [
+        "Fill in the absence form in the app and send it to the Jobcenter",
+        "Wait for the approval before you leave"
       ]
     },
     {
@@ -332,8 +377,8 @@
         "wohngeld"
       ],
       "steps": [
-        "Get the form at the Wohngeldstelle or download it",
-        "Attach rental contract and proof of income"
+        "Apply for Wohngeld online or at the Wohngeld office",
+        "Enclose the rental contract and proof of income"
       ]
     },
     {
@@ -487,18 +532,45 @@
           {
             "text": "Yes",
             "next": {
-              "question": "Does your approval period end in the next few weeks?",
+              "question": "What is it about?",
               "answers": [
                 {
-                  "text": "Yes",
+                  "text": "My approval period ends soon",
                   "next": {
                     "result": "bg_wba"
                   }
                 },
                 {
-                  "text": "No, something has changed",
+                  "text": "Something has changed, for example work or home",
                   "next": {
                     "result": "bg_aend"
+                  }
+                },
+                {
+                  "text": "Something else",
+                  "next": {
+                    "question": "What are you planning?",
+                    "answers": [
+                      {
+                        "text": "I need money for special costs",
+                        "next": {
+                          "result": "bg_extra"
+                        }
+                      },
+                      {
+                        "text": "I would like to travel",
+                        "next": {
+                          "result": "bg_weg"
+                        }
+                      },
+                      {
+                        "text": "I don't know",
+                        "next": {
+                          "result": "bg_aend"
+                        },
+                        "fallback": true
+                      }
+                    ]
                   }
                 },
                 {
@@ -756,6 +828,26 @@
     },
     {
       "terms": [
+        "citizen's allowance",
+        "basic income",
+        "bürgergeld"
+      ],
+      "target": {
+        "benefit": "bg_ha"
+      }
+    },
+    {
+      "terms": [
+        "citizen's allowance",
+        "basic income",
+        "bürgergeld"
+      ],
+      "target": {
+        "benefit": "bg_wba"
+      }
+    },
+    {
+      "terms": [
         "daycare",
         "child support",
         "custody"
@@ -873,11 +965,58 @@
     },
     {
       "terms": [
-        "anlage ki",
-        "anlage wep"
+        "anlage ki"
       ],
       "target": {
         "benefit": "bg_ki"
+      }
+    },
+    {
+      "terms": [
+        "anlage wep"
+      ],
+      "target": {
+        "benefit": "bg_wep"
+      }
+    },
+    {
+      "terms": [
+        "anlage kind"
+      ],
+      "target": {
+        "benefit": "kg_kind"
+      }
+    },
+    {
+      "terms": [
+        "holiday",
+        "travel",
+        "absence",
+        "vacation"
+      ],
+      "target": {
+        "benefit": "bg_ane"
+      }
+    },
+    {
+      "terms": [
+        "additional needs",
+        "special need",
+        "anlage bb"
+      ],
+      "target": {
+        "benefit": "bg_bb"
+      }
+    },
+    {
+      "terms": [
+        "special diet",
+        "coeliac disease",
+        "diet",
+        "anlage meb"
+      ],
+      "target": {
+        "benefit": "bg_meb"
       }
     }
   ]

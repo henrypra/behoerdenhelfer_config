@@ -1,6 +1,254 @@
 {
   "date": "10/2026",
   "pdfAssetPath": "anlage_wba.pdf",
+  "annexes": [
+    {
+      "formId": "BUERGERGELD_VM"
+    },
+    {
+      "name": "Anlage EKS",
+      "url": "https://www.arbeitsagentur.de/datei/anlageeks_ba033540.pdf",
+      "when": [
+        {
+          "field": "rbtnBGEinkommenFreiberuf",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "name": "Anlage UF",
+      "url": "https://www.arbeitsagentur.de/datei/anlageuf_ba032970.pdf",
+      "when": [
+        {
+          "field": "rbtnBGAenderungUnfall",
+          "value": "yes"
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "who": [
+        "partner",
+        "child"
+      ],
+      "group": "haushalt",
+      "firstName": "txtfWohnenVornameZ1",
+      "lastName": "txtfWohnenNameZ1",
+      "birthDate": "dateWohnenGebZ1",
+      "relation": "txtfWohnenVerwandtZ1"
+    },
+    {
+      "who": [
+        "partner",
+        "child"
+      ],
+      "group": "haushalt",
+      "firstName": "txtfWohnenVornameZ2",
+      "lastName": "txtfWohnenNameZ2",
+      "birthDate": "dateWohnenGebZ2",
+      "relation": "txtfWohnenVerwandtZ2"
+    },
+    {
+      "who": [
+        "partner",
+        "child"
+      ],
+      "group": "haushalt",
+      "firstName": "txtfWohnenVornameZ3",
+      "lastName": "txtfWohnenNameZ3",
+      "birthDate": "dateWohnenGebZ3",
+      "relation": "txtfWohnenVerwandtZ3"
+    },
+    {
+      "who": [
+        "partner",
+        "child"
+      ],
+      "group": "haushalt",
+      "firstName": "txtfWohnenVornameZ4",
+      "lastName": "txtfWohnenNameZ4",
+      "birthDate": "dateWohnenGebZ4",
+      "relation": "txtfWohnenVerwandtZ4"
+    },
+    {
+      "who": [
+        "partner",
+        "child"
+      ],
+      "group": "haushalt",
+      "firstName": "txtfWohnenVornameZ5",
+      "lastName": "txtfWohnenNameZ5",
+      "birthDate": "dateWohnenGebZ5",
+      "relation": "txtfWohnenVerwandtZ5"
+    },
+    {
+      "who": [
+        "partner",
+        "child"
+      ],
+      "group": "haushalt",
+      "firstName": "txtfWohnenVornameZ6",
+      "lastName": "txtfWohnenNameZ6",
+      "birthDate": "dateWohnenGebZ6",
+      "relation": "txtfWohnenVerwandtZ6"
+    },
+    {
+      "who": [
+        "partner",
+        "child"
+      ],
+      "group": "haushalt",
+      "firstName": "txtfWohnenVornameZ7",
+      "lastName": "txtfWohnenNameZ7",
+      "birthDate": "dateWohnenGebZ7",
+      "relation": "txtfWohnenVerwandtZ7"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfEinkNameZ1"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfEinkNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfEinkNameZ3"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfEinkNameZ4"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAusgabenNameZ1"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAusgabenNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAusgabenNameZ3"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAusgabenNameZ4"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAufwandNameZ1"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAufwandNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfEKSozialNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfEKSozialNameZ3"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfEKSozialNameZ4"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfEKSozialNameZ5"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAenderungNameZ2"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAenderungNameZ3"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAenderungNameZ4"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "fullName": "txtfAenderungNameZ5"
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -32,7 +280,8 @@
           "name": "datePersonGebDatum",
           "type": "date",
           "title": "3 – Geburtsdatum",
-          "profile_key": "BIRTH_DATE"
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
         },
         {
           "name": "txtfBGNr",
@@ -114,7 +363,8 @@
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "txtfWohnenVerwandtZ1",
@@ -159,7 +409,8 @@
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "txtfWohnenVerwandtZ2",
@@ -204,7 +455,8 @@
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "txtfWohnenVerwandtZ3",
@@ -249,7 +501,8 @@
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "txtfWohnenVerwandtZ4",
@@ -294,7 +547,8 @@
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "txtfWohnenVerwandtZ5",
@@ -339,7 +593,8 @@
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "txtfWohnenVerwandtZ6",
@@ -384,7 +639,8 @@
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "txtfWohnenVerwandtZ7",
@@ -774,7 +1030,8 @@
           "show_when": {
             "field": "rbtnAusgaben",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAusgabenNameZ2",
@@ -810,7 +1067,8 @@
           "show_when": {
             "field": "rbtnAusgaben",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAusgabenNameZ3",
@@ -846,7 +1104,8 @@
           "show_when": {
             "field": "rbtnAusgaben",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAusgabenNameZ4",
@@ -882,16 +1141,15 @@
           "show_when": {
             "field": "rbtnAusgaben",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "rbtnBGEinkommenFreiberuf",
           "type": "yesno",
           "title": "18 – Üben Sie oder eine Person der Bedarfsgemeinschaft eine selbständige oder freiberufliche Tätigkeit, auch in der Land- und Forstwirtschaft aus?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage EKS aus.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         },
         {
           "name": "rbtnBGEinkommenEhrenamt",
@@ -930,7 +1188,8 @@
           "show_when": {
             "field": "rbtnBGEinkommenEhrenamt",
             "value": "yes"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "txtfAufwandNameZ2",
@@ -957,7 +1216,8 @@
           "show_when": {
             "field": "rbtnBGEinkommenEhrenamt",
             "value": "yes"
-          }
+          },
+          "validation": "date_past"
         }
       ]
     },
@@ -1202,9 +1462,7 @@
           "type": "yesno",
           "title": "25 – Haben Sie in Ihrem bisherigen Leben einen Unfall oder gesundheitlichen Schaden durch andere erlitten?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Bitte füllen Sie auch die Anlage UF aus.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         }
       ]
     },
@@ -1246,7 +1504,8 @@
           "show_when": {
             "field": "rbtnAenderungVergangen",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAenderungNameZ3",
@@ -1273,7 +1532,8 @@
           "show_when": {
             "field": "rbtnAenderungVergangen",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAenderungNameZ4",
@@ -1300,7 +1560,8 @@
           "show_when": {
             "field": "rbtnAenderungVergangen",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAenderungNameZ5",
@@ -1327,7 +1588,8 @@
           "show_when": {
             "field": "rbtnAenderungVergangen",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         }
       ]
     }

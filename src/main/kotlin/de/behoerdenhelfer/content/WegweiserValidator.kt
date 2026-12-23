@@ -2,6 +2,7 @@ package de.behoerdenhelfer.content
 
 import de.behoerdenhelfer.content.model.ApplyMode
 import de.behoerdenhelfer.content.model.NodeDto
+import de.behoerdenhelfer.content.model.SynonymTargetDto
 import de.behoerdenhelfer.content.model.WegweiserDto
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
@@ -156,6 +157,11 @@ class WegweiserValidator {
                 if (b.formId != null && b.apply != ApplyMode.APP) violation("$where has a formId but apply is not 'app'")
                 b.formId?.let { if (it !in formIds) violation("$where references unknown form id '$it'") }
                 b.portalUrl?.let { if (!isHttpsUrl(it)) violation("$where portalUrl '$it' must be an https:// URL without whitespace") }
+                if (b.portalUrlByState.isNotEmpty() && b.portalUrl == null) violation("$where has portals by state but no portalUrl")
+                b.portalUrlByState.forEach { (state, url) ->
+                    if (state !in STATES) violation("$where has a portal for unknown state '$state'")
+                    if (!isHttpsUrl(url)) violation("$where portal of '$state' must be an https:// URL without whitespace")
+                }
                 b.documents
                     .groupBy { it }
                     .filterValues { it.size > 1 }
@@ -257,7 +263,7 @@ class WegweiserValidator {
         }
 
         fun synonyms(dto: WegweiserDto) {
-            val seen = mutableSetOf<String>()
+            val seen = mutableSetOf<Pair<String, SynonymTargetDto>>()
             dto.synonyms.forEachIndexed { i, s ->
                 val where = "synonym ${i + 1}"
                 if (s.terms.isEmpty()) violation("$where has no terms")
@@ -265,7 +271,8 @@ class WegweiserValidator {
                     if (term.isBlank()) violation("$where has a blank term")
                     if (term != term.trim()) violation("$where term '$term' has surrounding whitespace")
                     if (term != term.lowercase()) violation("$where term '$term' is not lowercase")
-                    if (!seen.add(term)) violation("$where term '$term' appears more than once in the file")
+                    // One word can lead to several places: "bürgergeld" to the forms and to the office.
+                    if (!seen.add(term to s.target)) violation("$where term '$term' appears more than once for the same target")
                 }
                 val t = s.target
                 val targets =
@@ -392,6 +399,9 @@ class WegweiserValidator {
                 "REGISTRATION_CERTIFICATE",
                 "MEDICAL_REPORTS",
             )
+
+        /** The 16 federal states, ISO 3166-2:DE. */
+        val STATES = setOf("BW", "BY", "BE", "BB", "HB", "HH", "HE", "MV", "NI", "NW", "RP", "SL", "SN", "ST", "SH", "TH")
         val ICONS = setOf("child", "wallet", "home", "globe", "work", "hospital", "people", "clock")
 
         private fun isHttpsUrl(url: String): Boolean = url.startsWith("https://") && url.length > 8 && url.none { it.isWhitespace() }

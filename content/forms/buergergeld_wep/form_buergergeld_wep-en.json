@@ -1,6 +1,132 @@
 {
   "date": "10/2026",
   "pdfAssetPath": "anlage_wep.pdf",
+  "annexes": [
+    {
+      "formId": "BUERGERGELD_EK"
+    },
+    {
+      "formId": "BUERGERGELD_VE",
+      "when": [
+        {
+          "field": "radio_person_beziehung",
+          "value": "chbxPartner"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_HG",
+      "when": [
+        {
+          "field": "radio_person_beziehung",
+          "value": "chbxVerwandt"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_VE",
+      "when": [
+        {
+          "field": "radio_person_beziehung",
+          "value": "chbxSonstige"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_UH1",
+      "when": [
+        {
+          "field": "radio_famstand",
+          "value": "chbxFamStandGetrennt"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_UH1",
+      "when": [
+        {
+          "field": "radio_famstand",
+          "value": "chbxFamStandGeschieden"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_UH1",
+      "when": [
+        {
+          "field": "radio_famstand",
+          "value": "chbxFamStandAufgehoben"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_UH2",
+      "when": [
+        {
+          "field": "ui_rbtnVaterInBG",
+          "value": "no"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_UH3",
+      "when": [
+        {
+          "field": "rbtnBGElternAusserhalb",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_MEB",
+      "when": [
+        {
+          "field": "rbtnMEB",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_BB",
+      "when": [
+        {
+          "field": "rbtnBB",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_SV",
+      "when": [
+        {
+          "field": "rbtnPKV",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "name": "Anlage UF",
+      "url": "https://www.arbeitsagentur.de/datei/anlageuf_ba032970.pdf",
+      "when": [
+        {
+          "field": "rbtnSchadenDritte",
+          "value": "yes"
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "who": [
+        "partner",
+        "child"
+      ],
+      "firstName": "txtfBGVorname",
+      "lastName": "txtfBGNachname",
+      "birthDate": "dateBGGebDatum",
+      "ageFrom": 15
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -27,7 +153,8 @@
           "name": "datePersonGebDatum",
           "type": "date",
           "title": "3 – Date of birth",
-          "profile_key": "BIRTH_DATE"
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
         },
         {
           "name": "txtfBGNr",
@@ -52,7 +179,8 @@
         {
           "name": "dateBGGebDatum",
           "type": "date",
-          "title": "7 – Date of birth of the person"
+          "title": "7 – Date of birth of the person",
+          "validation": "date_past"
         },
         {
           "name": "txtfBGGebName",
@@ -122,17 +250,17 @@
             {
               "name": "chbxPartner",
               "type": "option",
-              "title": "Partner (please also fill in Anlage VE)"
+              "title": "Partner"
             },
             {
               "name": "chbxVerwandt",
               "type": "option",
-              "title": "Relative or in-law, for example siblings, grandparents (please fill in Anlage HG, you can skip the remaining questions)"
+              "title": "Relative or in-law, for example siblings, grandparents (the remaining questions do not apply)"
             },
             {
               "name": "chbxSonstige",
               "type": "option",
-              "title": "Other person (please fill in Anlage VE, you can skip the remaining questions)"
+              "title": "Other person (the remaining questions do not apply)"
             }
           ]
         }
@@ -227,7 +355,8 @@
           "show_when": {
             "field": "rbtnAsylbLG",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAZRNr",
@@ -293,24 +422,25 @@
             {
               "name": "chbxFamStandGetrennt",
               "type": "option",
-              "title": "Permanently separated (please also fill in Anlage UH1)"
+              "title": "Permanently separated"
             },
             {
               "name": "chbxFamStandGeschieden",
               "type": "option",
-              "title": "Divorced (please also fill in Anlage UH1)"
+              "title": "Divorced"
             },
             {
               "name": "chbxFamStandAufgehoben",
               "type": "option",
-              "title": "Dissolved civil partnership (please also fill in Anlage UH1)"
+              "title": "Dissolved civil partnership"
             }
           ]
         },
         {
           "name": "dateGetrennt",
           "type": "date",
-          "title": "24 – Separated, divorced or dissolved since when? (if applicable)"
+          "title": "24 – Separated, divorced or dissolved since when? (if applicable)",
+          "validation": "date_past"
         },
         {
           "name": "rbtnErwerbsfaehig",
@@ -330,9 +460,16 @@
           "no_option_id": "1",
           "hints": [
             11
-          ],
-          "yes_no_option_hint": "If the child’s father does not live in the Bedarfsgemeinschaft, please also fill in Anlage UH2.",
-          "yes_no_option_selected": "yes"
+          ]
+        },
+        {
+          "name": "ui_rbtnVaterInBG",
+          "type": "yesno",
+          "title": "Does the father of the child live in the Bedarfsgemeinschaft?",
+          "show_when": {
+            "field": "rbtnSchwanger",
+            "value": "yes"
+          }
         },
         {
           "name": "dateEntbindung",
@@ -341,7 +478,8 @@
           "show_when": {
             "field": "rbtnSchwanger",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "rbtnElternHaushalt",
@@ -358,9 +496,7 @@
           "no_option_id": "1",
           "hints": [
             8
-          ],
-          "yes_no_option_hint": "Please also fill in Anlage UH3.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "rbtnSchueler",
@@ -488,9 +624,7 @@
           "no_option_id": "1",
           "hints": [
             12
-          ],
-          "yes_no_option_hint": "Please also fill in Anlage MEB.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "rbtnMEBBehinderung",
@@ -532,9 +666,7 @@
           "no_option_id": "1",
           "hints": [
             13
-          ],
-          "yes_no_option_hint": "Please also fill in Anlage BB.",
-          "yes_no_option_selected": "yes"
+          ]
         },
         {
           "name": "rbtnStationaer",
@@ -562,7 +694,8 @@
           "show_when": {
             "field": "rbtnStationaer",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateStationaerBis",
@@ -571,7 +704,8 @@
           "show_when": {
             "field": "rbtnStationaer",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "section_header_E_wep",
@@ -581,7 +715,8 @@
         {
           "name": "dateEinreise",
           "type": "date",
-          "title": "43 – Date of entry into Germany (if the person lived abroad before)"
+          "title": "43 – Date of entry into Germany (if the person lived abroad before)",
+          "validation": "date_past"
         },
         {
           "name": "rbtnBUEG",
@@ -606,7 +741,8 @@
           "show_when": {
             "field": "rbtnBUEG",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateLeistungBis",
@@ -615,7 +751,8 @@
           "show_when": {
             "field": "rbtnBUEG",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfTraegerName",
@@ -688,7 +825,8 @@
           "show_when": {
             "field": "rbtnAngestellt",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateBeschaeftigtBis",
@@ -697,7 +835,8 @@
           "show_when": {
             "field": "rbtnAngestellt",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateBeschaeftigt2Von",
@@ -706,7 +845,8 @@
           "show_when": {
             "field": "rbtnAngestellt",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateBeschaeftigtV2Bis",
@@ -715,7 +855,8 @@
           "show_when": {
             "field": "rbtnAngestellt",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "rbtnLohnanspruch",
@@ -807,7 +948,8 @@
           "show_when": {
             "field": "rbtnEntgeltersatz",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateEntgeltersatzBis",
@@ -816,7 +958,8 @@
           "show_when": {
             "field": "rbtnEntgeltersatz",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "rbtnWehrdienst",
@@ -860,9 +1003,7 @@
           "type": "yesno",
           "title": "68 – Has the person ever had an accident or suffered harm to health caused by someone else?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Please also fill in Anlage UF.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         },
         {
           "name": "section_header_F_wep",
@@ -889,9 +1030,7 @@
           "type": "yesno",
           "title": "71 – Is the person privately insured, voluntarily insured or not insured?",
           "yes_option_id": "0",
-          "no_option_id": "1",
-          "yes_no_option_hint": "Please also fill in Anlage SV.",
-          "yes_no_option_selected": "yes"
+          "no_option_id": "1"
         }
       ]
     }

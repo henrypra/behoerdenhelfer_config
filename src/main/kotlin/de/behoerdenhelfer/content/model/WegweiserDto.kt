@@ -30,6 +30,11 @@ data class BenefitDto(
     val formId: String? = null,
     /** Required iff `apply == online`. */
     val portalUrl: String? = null,
+    /**
+     * Federal states with a portal of their own: ISO 3166-2 code without "DE-" → URL. All other states use [portalUrl].
+     * The app asks for the state only where this is set.
+     */
+    val portalUrlByState: Map<String, String> = emptyMap(),
     val deadline: String? = null,
     /** Names from the closed `documents` set of the current schema. */
     val documents: List<String> = emptyList(),
