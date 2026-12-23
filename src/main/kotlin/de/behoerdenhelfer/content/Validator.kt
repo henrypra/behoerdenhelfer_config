@@ -42,6 +42,7 @@ class Validator(
         val authorityIds = authoritiesValidator.validate(layout, formIds, violations)
         forms.forEach { bundle -> validateGuide(bundle, authorityIds, violations) }
         forms.forEach { bundle -> validateAnnexes(bundle, formIds, violations) }
+        forms.forEach { bundle -> validatePeople(bundle, violations) }
         wegweiserValidator.validate(layout, formIds, authorityIds, violations)
         TranslationValidator.validate(layout, violations)
         validateNoOrphanFiles(layout, violations)
@@ -293,6 +294,43 @@ class Validator(
                     if (answer == null && field.type != FieldType.DATE) violation("needs a date for the age, not '${condition.field}'")
                 }
             }
+        }
+    }
+
+    /** A person slot names fields of this form that hold text or a date, and the slots of a group ask for the same people. */
+    private fun validatePeople(
+        bundle: FormBundle,
+        violations: MutableList<Violation>,
+    ) {
+        val form = parseForm(bundle.jsonDe, bundle.formId, mutableListOf()) ?: return
+        val fields = mutableMapOf<String, FieldDto>()
+        walkFields(form) { fields[it.name] = it }
+
+        fun violation(message: String) {
+            violations += Violation(bundle.formId, "people: $message")
+        }
+        form.people.forEach { slot ->
+            if (slot.who.isEmpty()) violation("a slot says nobody it is for")
+            if (slot.fields.isEmpty()) violation("a slot has no fields")
+            slot.fields.forEach { name ->
+                val expected = if (name == slot.birthDate) FieldType.DATE else FieldType.INPUT
+                val field = fields[name]
+                if (field == null) {
+                    violation("unknown field '$name'")
+                } else if (field.type != expected) {
+                    violation("'$name' is a ${field.type}, not a $expected")
+                }
+            }
+        }
+        form.people
+            .flatMap { it.fields }
+            .groupingBy { it }
+            .eachCount()
+            .filterValues { it > 1 }
+            .keys
+            .forEach { violation("'$it' is used twice") }
+        form.people.filter { it.group != null }.groupBy { it.group }.forEach { (group, slots) ->
+            if (slots.map { it.who.toSet() }.distinct().size > 1) violation("group '$group' is for different people")
         }
     }
 

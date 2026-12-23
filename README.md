@@ -99,6 +99,14 @@ Form JSON authoring rules (the app relies on these):
   birth). `per` is `child`, `person` or `person15` when each of them needs an own copy.
   The app shows the annex next to the answer that makes it necessary, so don't write
   "bitte auch Anlage … ausfüllen" into a title. Older clients ignore the block.
+- **`people`** (optional, top level) says which fields ask for a member of the family, so the
+  app can offer the people the user has saved. `who` lists who can be meant (`self`,
+  `partner`, `child`); `firstName`, `lastName`, `birthDate`, `fullName` ("Familienname,
+  Vorname"), `address` and `relation` name the fields. The rows of a table are slots of the
+  same `group`. `ageFrom` and `ageBelow` leave out people the form isn't for. Older clients
+  ignore the block.
+- **`validation`** (optional, per field) is `steuer_id`, `iban`, `plz`, `date_past`,
+  `date_any` or `email`. Every `date` field should have one, because dates are typed.
 
 Authorities JSON authoring rules (`docs/android-content-contract.md` §1):
 

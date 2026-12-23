@@ -58,6 +58,17 @@
       ]
     }
   ],
+  "people": [
+    {
+      "who": [
+        "child"
+      ],
+      "firstName": "txtfKindVorname",
+      "lastName": "txtfKindNachname",
+      "birthDate": "dateKindGebDatum",
+      "ageBelow": 15
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -84,7 +95,8 @@
           "name": "datePersonGebDatum",
           "type": "date",
           "title": "3 – Date of birth",
-          "profile_key": "BIRTH_DATE"
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
         },
         {
           "name": "txtfBGNr",
@@ -109,7 +121,8 @@
         {
           "name": "dateKindGebDatum",
           "type": "date",
-          "title": "7 – Child's date of birth"
+          "title": "7 – Child's date of birth",
+          "validation": "date_past"
         },
         {
           "name": "txtfKindGebName",
@@ -249,7 +262,8 @@
           "show_when": {
             "field": "rbtnAsylbLG",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAZRNr",
@@ -335,7 +349,8 @@
         {
           "name": "dateEinschulung",
           "type": "date",
-          "title": "26 – (Expected) date of starting school"
+          "title": "26 – (Expected) date of starting school",
+          "validation": "date_any"
         },
         {
           "name": "rbtnKostenBuecher",
@@ -377,7 +392,8 @@
           "show_when": {
             "field": "rbtnSchwanger",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "rbtnMEB",
@@ -425,7 +441,8 @@
           "show_when": {
             "field": "rbtnStationaer",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateStationaerBis",
@@ -434,7 +451,8 @@
           "show_when": {
             "field": "rbtnStationaer",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "rbtnEinnahmen",
@@ -459,7 +477,8 @@
         {
           "name": "dateEinreise",
           "type": "date",
-          "title": "37 – Date of entry into Germany (if the child lived abroad before)"
+          "title": "37 – Date of entry into Germany (if the child lived abroad before)",
+          "validation": "date_past"
         },
         {
           "name": "rbtnBUEG",
@@ -484,7 +503,8 @@
           "show_when": {
             "field": "rbtnBUEG",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateLeistungBis",
@@ -493,7 +513,8 @@
           "show_when": {
             "field": "rbtnBUEG",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfTraegerName",

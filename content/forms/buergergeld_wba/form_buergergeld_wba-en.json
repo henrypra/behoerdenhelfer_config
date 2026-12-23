@@ -26,6 +26,85 @@
       ]
     }
   ],
+  "people": [
+    {
+      "who": [
+        "partner",
+        "child"
+      ],
+      "group": "haushalt",
+      "firstName": "txtfWohnenVornameZ1",
+      "lastName": "txtfWohnenNameZ1",
+      "birthDate": "dateWohnenGebZ1",
+      "relation": "txtfWohnenVerwandtZ1"
+    },
+    {
+      "who": [
+        "partner",
+        "child"
+      ],
+      "group": "haushalt",
+      "firstName": "txtfWohnenVornameZ2",
+      "lastName": "txtfWohnenNameZ2",
+      "birthDate": "dateWohnenGebZ2",
+      "relation": "txtfWohnenVerwandtZ2"
+    },
+    {
+      "who": [
+        "partner",
+        "child"
+      ],
+      "group": "haushalt",
+      "firstName": "txtfWohnenVornameZ3",
+      "lastName": "txtfWohnenNameZ3",
+      "birthDate": "dateWohnenGebZ3",
+      "relation": "txtfWohnenVerwandtZ3"
+    },
+    {
+      "who": [
+        "partner",
+        "child"
+      ],
+      "group": "haushalt",
+      "firstName": "txtfWohnenVornameZ4",
+      "lastName": "txtfWohnenNameZ4",
+      "birthDate": "dateWohnenGebZ4",
+      "relation": "txtfWohnenVerwandtZ4"
+    },
+    {
+      "who": [
+        "partner",
+        "child"
+      ],
+      "group": "haushalt",
+      "firstName": "txtfWohnenVornameZ5",
+      "lastName": "txtfWohnenNameZ5",
+      "birthDate": "dateWohnenGebZ5",
+      "relation": "txtfWohnenVerwandtZ5"
+    },
+    {
+      "who": [
+        "partner",
+        "child"
+      ],
+      "group": "haushalt",
+      "firstName": "txtfWohnenVornameZ6",
+      "lastName": "txtfWohnenNameZ6",
+      "birthDate": "dateWohnenGebZ6",
+      "relation": "txtfWohnenVerwandtZ6"
+    },
+    {
+      "who": [
+        "partner",
+        "child"
+      ],
+      "group": "haushalt",
+      "firstName": "txtfWohnenVornameZ7",
+      "lastName": "txtfWohnenNameZ7",
+      "birthDate": "dateWohnenGebZ7",
+      "relation": "txtfWohnenVerwandtZ7"
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -57,7 +136,8 @@
           "name": "datePersonGebDatum",
           "type": "date",
           "title": "3 – Date of birth",
-          "profile_key": "BIRTH_DATE"
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
         },
         {
           "name": "txtfBGNr",
@@ -139,7 +219,8 @@
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "txtfWohnenVerwandtZ1",
@@ -184,7 +265,8 @@
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "txtfWohnenVerwandtZ2",
@@ -229,7 +311,8 @@
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "txtfWohnenVerwandtZ3",
@@ -274,7 +357,8 @@
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "txtfWohnenVerwandtZ4",
@@ -319,7 +403,8 @@
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "txtfWohnenVerwandtZ5",
@@ -364,7 +449,8 @@
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "txtfWohnenVerwandtZ6",
@@ -409,7 +495,8 @@
           "show_when": {
             "field": "rbtnWohnsituation",
             "value": "no"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "txtfWohnenVerwandtZ7",
@@ -799,7 +886,8 @@
           "show_when": {
             "field": "rbtnAusgaben",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAusgabenNameZ2",
@@ -835,7 +923,8 @@
           "show_when": {
             "field": "rbtnAusgaben",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAusgabenNameZ3",
@@ -871,7 +960,8 @@
           "show_when": {
             "field": "rbtnAusgaben",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAusgabenNameZ4",
@@ -907,7 +997,8 @@
           "show_when": {
             "field": "rbtnAusgaben",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "rbtnBGEinkommenFreiberuf",
@@ -953,7 +1044,8 @@
           "show_when": {
             "field": "rbtnBGEinkommenEhrenamt",
             "value": "yes"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "txtfAufwandNameZ2",
@@ -980,7 +1072,8 @@
           "show_when": {
             "field": "rbtnBGEinkommenEhrenamt",
             "value": "yes"
-          }
+          },
+          "validation": "date_past"
         }
       ]
     },
@@ -1267,7 +1360,8 @@
           "show_when": {
             "field": "rbtnAenderungVergangen",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAenderungNameZ3",
@@ -1294,7 +1388,8 @@
           "show_when": {
             "field": "rbtnAenderungVergangen",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAenderungNameZ4",
@@ -1321,7 +1416,8 @@
           "show_when": {
             "field": "rbtnAenderungVergangen",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAenderungNameZ5",
@@ -1348,7 +1444,8 @@
           "show_when": {
             "field": "rbtnAenderungVergangen",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         }
       ]
     }

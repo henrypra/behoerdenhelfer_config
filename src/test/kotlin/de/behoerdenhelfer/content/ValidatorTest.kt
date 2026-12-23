@@ -35,14 +35,35 @@ class ValidatorTest {
     private fun withAnnex(
         contentDir: Path,
         annex: String,
+    ): ContentLayout = withBlock(contentDir, "\"annexes\": [$annex]")
+
+    private fun withBlock(
+        contentDir: Path,
+        block: String,
     ): ContentLayout {
         val layout = TestContent.writeValid(contentDir)
         listOf("form_testform.json", "form_testform-en.json").forEach { name ->
             edit(contentDir.resolve("forms/testform/$name")) {
-                it.replace("\"pdfAssetPath\": \"test.pdf\"", "\"pdfAssetPath\": \"test.pdf\", \"annexes\": [$annex]")
+                it.replace("\"pdfAssetPath\": \"test.pdf\"", "\"pdfAssetPath\": \"test.pdf\", $block")
             }
         }
         return layout
+    }
+
+    @Test
+    fun `validate - when a person slot names a field that holds no text then reports it`(
+        @TempDir contentDir: Path,
+    ) {
+        // Given
+        val layout = withBlock(contentDir, """"people": [{ "who": ["child"], "firstName": "rbtnJaNein", "lastName": "nope" }]""")
+
+        // When
+        val messages = sut.validate(layout).map { it.message }
+
+        // Then
+        assertEquals(2, messages.size)
+        assertContains(messages[0], "'rbtnJaNein' is a YESNO")
+        assertContains(messages[1], "unknown field 'nope'")
     }
 
     @Test

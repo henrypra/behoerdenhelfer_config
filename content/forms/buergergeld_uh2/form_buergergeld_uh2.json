@@ -1,6 +1,18 @@
 {
   "date": "10/2026",
   "pdfAssetPath": "anlage_uh2.pdf",
+  "people": [
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "firstName": "txtfBGVorname",
+      "lastName": "txtfBGNachname",
+      "birthDate": "dateBGGebDatum"
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -27,7 +39,8 @@
           "name": "datePersonGebDatum",
           "type": "date",
           "title": "3 – Geburtsdatum",
-          "profile_key": "BIRTH_DATE"
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
         },
         {
           "name": "txtfBGNr",
@@ -52,7 +65,8 @@
         {
           "name": "dateBGGebDatum",
           "type": "date",
-          "title": "7 – Geburtsdatum der Person"
+          "title": "7 – Geburtsdatum der Person",
+          "validation": "date_past"
         },
         {
           "name": "section_header_C_uh2",
@@ -62,7 +76,8 @@
         {
           "name": "dateBGEntbindung",
           "type": "date",
-          "title": "8 – Voraussichtlicher Entbindungstermin"
+          "title": "8 – Voraussichtlicher Entbindungstermin",
+          "validation": "date_any"
         }
       ]
     },
@@ -115,7 +130,8 @@
         {
           "name": "dateKindsvaterGebDatum",
           "type": "date",
-          "title": "12 – Geburtsdatum (Vater)"
+          "title": "12 – Geburtsdatum (Vater)",
+          "validation": "date_past"
         },
         {
           "name": "txtfKindsvaterGebName",
@@ -180,7 +196,8 @@
           "show_when": {
             "field": "rbtnVaterschaft",
             "value": "yes"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "section_header_F_uh2",

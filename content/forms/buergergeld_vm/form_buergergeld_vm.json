@@ -27,7 +27,8 @@
           "name": "datePersonGebDatum",
           "type": "date",
           "title": "3 – Geburtsdatum",
-          "profile_key": "BIRTH_DATE"
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
         },
         {
           "name": "txtfBGNr",

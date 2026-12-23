@@ -115,6 +115,18 @@
       ]
     }
   ],
+  "people": [
+    {
+      "who": [
+        "partner",
+        "child"
+      ],
+      "firstName": "txtfBGVorname",
+      "lastName": "txtfBGNachname",
+      "birthDate": "dateBGGebDatum",
+      "ageFrom": 15
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -141,7 +153,8 @@
           "name": "datePersonGebDatum",
           "type": "date",
           "title": "3 – Date of birth",
-          "profile_key": "BIRTH_DATE"
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
         },
         {
           "name": "txtfBGNr",
@@ -166,7 +179,8 @@
         {
           "name": "dateBGGebDatum",
           "type": "date",
-          "title": "7 – Date of birth of the person"
+          "title": "7 – Date of birth of the person",
+          "validation": "date_past"
         },
         {
           "name": "txtfBGGebName",
@@ -341,7 +355,8 @@
           "show_when": {
             "field": "rbtnAsylbLG",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfAZRNr",
@@ -424,7 +439,8 @@
         {
           "name": "dateGetrennt",
           "type": "date",
-          "title": "24 – Separated, divorced or dissolved since when? (if applicable)"
+          "title": "24 – Separated, divorced or dissolved since when? (if applicable)",
+          "validation": "date_past"
         },
         {
           "name": "rbtnErwerbsfaehig",
@@ -462,7 +478,8 @@
           "show_when": {
             "field": "rbtnSchwanger",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "rbtnElternHaushalt",
@@ -677,7 +694,8 @@
           "show_when": {
             "field": "rbtnStationaer",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateStationaerBis",
@@ -686,7 +704,8 @@
           "show_when": {
             "field": "rbtnStationaer",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "section_header_E_wep",
@@ -696,7 +715,8 @@
         {
           "name": "dateEinreise",
           "type": "date",
-          "title": "43 – Date of entry into Germany (if the person lived abroad before)"
+          "title": "43 – Date of entry into Germany (if the person lived abroad before)",
+          "validation": "date_past"
         },
         {
           "name": "rbtnBUEG",
@@ -721,7 +741,8 @@
           "show_when": {
             "field": "rbtnBUEG",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateLeistungBis",
@@ -730,7 +751,8 @@
           "show_when": {
             "field": "rbtnBUEG",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "txtfTraegerName",
@@ -803,7 +825,8 @@
           "show_when": {
             "field": "rbtnAngestellt",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateBeschaeftigtBis",
@@ -812,7 +835,8 @@
           "show_when": {
             "field": "rbtnAngestellt",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateBeschaeftigt2Von",
@@ -821,7 +845,8 @@
           "show_when": {
             "field": "rbtnAngestellt",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateBeschaeftigtV2Bis",
@@ -830,7 +855,8 @@
           "show_when": {
             "field": "rbtnAngestellt",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "rbtnLohnanspruch",
@@ -922,7 +948,8 @@
           "show_when": {
             "field": "rbtnEntgeltersatz",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "dateEntgeltersatzBis",
@@ -931,7 +958,8 @@
           "show_when": {
             "field": "rbtnEntgeltersatz",
             "value": "yes"
-          }
+          },
+          "validation": "date_any"
         },
         {
           "name": "rbtnWehrdienst",

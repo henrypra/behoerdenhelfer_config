@@ -1,6 +1,26 @@
 {
   "date": "10/2026",
   "pdfAssetPath": "anlage_hg.pdf",
+  "people": [
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "firstName": "txtfBGVorname",
+      "lastName": "txtfBGNachname"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "firstName": "txtfUnterstuetzterVorname",
+      "lastName": "txtfUnterstuetzterNachname"
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -27,7 +47,8 @@
           "name": "datePersonGebDatum",
           "type": "date",
           "title": "3 – Date of birth",
-          "profile_key": "BIRTH_DATE"
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
         },
         {
           "name": "txtfBGNr",

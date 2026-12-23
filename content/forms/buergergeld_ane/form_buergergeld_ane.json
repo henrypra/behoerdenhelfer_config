@@ -27,7 +27,8 @@
           "name": "datePersonGebDatum",
           "type": "date",
           "title": "3 – Geburtsdatum",
-          "profile_key": "BIRTH_DATE"
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
         },
         {
           "name": "txtfPersonKdNr",
@@ -47,12 +48,14 @@
         {
           "name": "dateNichterreichbarkeitVon",
           "type": "date",
-          "title": "6 – Abwesend von"
+          "title": "6 – Abwesend von",
+          "validation": "date_any"
         },
         {
           "name": "dateNichterreichbarkeitBis",
           "type": "date",
-          "title": "6 – Abwesend bis"
+          "title": "6 – Abwesend bis",
+          "validation": "date_any"
         },
         {
           "name": "radio_ane_grund",

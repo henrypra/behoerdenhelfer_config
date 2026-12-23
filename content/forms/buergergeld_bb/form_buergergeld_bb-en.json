@@ -1,6 +1,18 @@
 {
   "date": "10/2026",
   "pdfAssetPath": "anlage_bb.pdf",
+  "people": [
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "firstName": "txtfBGVorname",
+      "lastName": "txtfBGNachname",
+      "birthDate": "dateBGGebDatum"
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -27,7 +39,8 @@
           "name": "datePersonGebDatum",
           "type": "date",
           "title": "3 – Date of birth",
-          "profile_key": "BIRTH_DATE"
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
         },
         {
           "name": "txtfBGNr",
@@ -52,7 +65,8 @@
         {
           "name": "dateBGGebDatum",
           "type": "date",
-          "title": "7 – Date of birth of the person"
+          "title": "7 – Date of birth of the person",
+          "validation": "date_past"
         }
       ]
     },

@@ -1,6 +1,28 @@
 {
   "date": "10/2026",
   "pdfAssetPath": "anlage_meb.pdf",
+  "people": [
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "firstName": "txtfAnlBGVorname",
+      "lastName": "txtfAnlBGNachname",
+      "birthDate": "dateAnlBGGebDatum"
+    },
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "firstName": "txtfAeBPatVorname",
+      "lastName": "txtfAeBPatNachname",
+      "birthDate": "dateAeBPatGebDatum"
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -27,7 +49,8 @@
           "name": "dateAnlPersonGebDatum",
           "type": "date",
           "title": "3 – Geburtsdatum",
-          "profile_key": "BIRTH_DATE"
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
         },
         {
           "name": "txtfAnlBGNr",
@@ -52,7 +75,8 @@
         {
           "name": "dateAnlBGGebDatum",
           "type": "date",
-          "title": "7 – Geburtsdatum der Person"
+          "title": "7 – Geburtsdatum der Person",
+          "validation": "date_past"
         },
         {
           "name": "section_header_C_meb",
@@ -103,7 +127,8 @@
         {
           "name": "dateAeBPatGebDatum",
           "type": "date",
-          "title": "3 – Geburtsdatum (Patientin/Patient)"
+          "title": "3 – Geburtsdatum (Patientin/Patient)",
+          "validation": "date_past"
         },
         {
           "name": "section_header_D_meb",

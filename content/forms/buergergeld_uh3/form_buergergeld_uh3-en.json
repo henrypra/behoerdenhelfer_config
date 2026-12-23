@@ -1,6 +1,17 @@
 {
   "date": "10/2026",
   "pdfAssetPath": "anlage_uh3.pdf",
+  "people": [
+    {
+      "who": [
+        "child"
+      ],
+      "firstName": "txtfUHBVorname",
+      "lastName": "txtfUHBNachname",
+      "birthDate": "dateUHBGebDatum",
+      "ageBelow": 25
+    }
+  ],
   "pages": [
     {
       "pageNumber": 1,
@@ -27,7 +38,8 @@
           "name": "datePersonGebDatum",
           "type": "date",
           "title": "3 – Date of birth",
-          "profile_key": "BIRTH_DATE"
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
         },
         {
           "name": "txtfBGNr",
@@ -52,7 +64,8 @@
         {
           "name": "dateUHBGebDatum",
           "type": "date",
-          "title": "7 – Child's date of birth"
+          "title": "7 – Child's date of birth",
+          "validation": "date_past"
         }
       ]
     },
@@ -100,7 +113,8 @@
         {
           "name": "dateElternGebDatum",
           "type": "date",
-          "title": "11 – Date of birth (parent)"
+          "title": "11 – Date of birth (parent)",
+          "validation": "date_past"
         },
         {
           "name": "txtfElternGebName",
@@ -184,7 +198,8 @@
         {
           "name": "dateEltern2GebDatum",
           "type": "date",
-          "title": "22 – Date of birth (parent)"
+          "title": "22 – Date of birth (parent)",
+          "validation": "date_past"
         },
         {
           "name": "txtfEltern2GebName",
@@ -260,7 +275,8 @@
           "show_when": {
             "field": "rbtnUHBVaterschaft",
             "value": "yes"
-          }
+          },
+          "validation": "date_past"
         },
         {
           "name": "rbtnUHBVerfahren",

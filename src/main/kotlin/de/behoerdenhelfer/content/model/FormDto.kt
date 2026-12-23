@@ -19,7 +19,45 @@ data class FormDto(
      * Ignored by older clients, so it does not raise `minContentSchema`.
      */
     val annexes: List<AnnexDto> = emptyList(),
+    /**
+     * Which fields ask for a member of the family, so the app can offer the people the user has saved.
+     * Ignored by older clients, so it does not raise `minContentSchema`.
+     */
+    val people: List<PersonSlotDto> = emptyList(),
 )
+
+/** The fields for one person. The rows of a table are several slots of the same [group], in the order of the rows. */
+@Serializable
+data class PersonSlotDto(
+    /** Who can be meant. `self` alone means always the applicant; the app then fills it in with the rest of the profile. */
+    val who: List<PersonKind>,
+    val group: String? = null,
+    val firstName: String? = null,
+    val lastName: String? = null,
+    val birthDate: String? = null,
+    /** One field for "Familienname, Vorname". */
+    val fullName: String? = null,
+    /** One field for the whole address. */
+    val address: String? = null,
+    /** How the person is related to the applicant, as free text. */
+    val relation: String? = null,
+    val ageFrom: Int? = null,
+    val ageBelow: Int? = null,
+) {
+    val fields: List<String> get() = listOfNotNull(firstName, lastName, birthDate, fullName, address, relation)
+}
+
+@Serializable
+enum class PersonKind {
+    @SerialName("self")
+    SELF,
+
+    @SerialName("partner")
+    PARTNER,
+
+    @SerialName("child")
+    CHILD,
+}
 
 /** One annex: either a form of this repo ([formId]) or an official PDF the app cannot fill in yet ([name] and [url]). */
 @Serializable
@@ -107,6 +145,8 @@ data class FieldDto(
     @SerialName("show_when") val showWhen: ShowWhenDto? = null,
     val hints: List<Int> = emptyList(),
     val exclusive: Boolean? = null,
+    /** How the app checks what was typed. Older clients ignore it. */
+    val validation: ValidationRule? = null,
 )
 
 /**
@@ -169,6 +209,28 @@ enum class InputType {
 
     @SerialName("phone")
     PHONE,
+}
+
+@Serializable
+enum class ValidationRule {
+    @SerialName("steuer_id")
+    STEUER_ID,
+
+    @SerialName("iban")
+    IBAN,
+
+    @SerialName("plz")
+    PLZ,
+
+    /** A date up to today, such as a date of birth. */
+    @SerialName("date_past")
+    DATE_PAST,
+
+    @SerialName("date_any")
+    DATE_ANY,
+
+    @SerialName("email")
+    EMAIL,
 }
 
 @Serializable
