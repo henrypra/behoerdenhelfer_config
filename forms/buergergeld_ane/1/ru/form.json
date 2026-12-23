@@ -1,0 +1,182 @@
+{
+    "date": "05/2026",
+    "pdfAssetPath": "anfrage_nichterreichbarkeit.pdf",
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. Человек и B. Период",
+            "fields": [
+                {
+                    "name": "section_header_A_ane",
+                    "type": "section_header",
+                    "title": "A. Сведения о человеке"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – Имя",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonName",
+                    "type": "input",
+                    "title": "2 – Фамилия",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – Дата рождения",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfPersonKdNr",
+                    "type": "input",
+                    "title": "4 – Номер клиента (Kundennummer, если известен)"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "5 – Номер семейной общности (BG-Nummer, если известен)"
+                },
+                {
+                    "name": "section_header_B_ane",
+                    "type": "section_header",
+                    "title": "B. Планируемое отсутствие"
+                },
+                {
+                    "name": "dateNichterreichbarkeitVon",
+                    "type": "date",
+                    "title": "6 – Отсутствие с",
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateNichterreichbarkeitBis",
+                    "type": "date",
+                    "title": "6 – Отсутствие до",
+                    "validation": "date_any"
+                },
+                {
+                    "name": "radio_ane_grund",
+                    "type": "radio",
+                    "title": "7 – Почему вы будете недоступны?",
+                    "children": [
+                        {
+                            "name": "chbxNichterreichbarkeitUrlaub",
+                            "type": "option",
+                            "title": "Отпуск"
+                        },
+                        {
+                            "name": "chbxNichterreichbarkeitArzt",
+                            "type": "option",
+                            "title": "Лечение или реабилитация по назначению врача (приложите документ)"
+                        },
+                        {
+                            "name": "chbxNichterreichbarkeitKirche",
+                            "type": "option",
+                            "title": "Церковное, профсоюзное или другое общественно важное мероприятие (приложите информацию)"
+                        },
+                        {
+                            "name": "chbxNichterreichbarkeitWohin",
+                            "type": "option",
+                            "title": "Поиск обучения или работы в другом месте"
+                        },
+                        {
+                            "name": "chbxNichterreichbarkeitEhre",
+                            "type": "option",
+                            "title": "Волонтёрская работа в другом месте (приложите документ)"
+                        },
+                        {
+                            "name": "chbxNichterreichbarkeitSonst",
+                            "type": "option",
+                            "title": "Другая причина, например уход за близкими (по возможности приложите документ)"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtareaNichterreichbarkeitWohin",
+                    "type": "input",
+                    "title": "7 – Куда вы едете и о каком месте обучения или работы идёт речь?",
+                    "show_when": {
+                        "field": "radio_ane_grund",
+                        "value": "chbxNichterreichbarkeitWohin"
+                    }
+                },
+                {
+                    "name": "txtareaNichterreichbarkeitSonst",
+                    "type": "input",
+                    "title": "7 – Какая это причина?",
+                    "show_when": {
+                        "field": "radio_ane_grund",
+                        "value": "chbxNichterreichbarkeitSonst"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "Связь и право на выплаты",
+            "fields": [
+                {
+                    "name": "section_header_kontakt_ane",
+                    "type": "section_header",
+                    "title": "Только если это не отпуск: связь во время отсутствия"
+                },
+                {
+                    "name": "radio_ane_kontakt",
+                    "type": "radio",
+                    "title": "8 – Как Jobcenter может с вами связаться? Без связи Grundsicherungsgeld за это время не платят.",
+                    "children": [
+                        {
+                            "name": "chbxKontaktOnline",
+                            "type": "option",
+                            "title": "Онлайн через почтовый ящик (Postfach): я согласился(-ась) на онлайн-сотрудничество"
+                        },
+                        {
+                            "name": "chbxKontaktSonst",
+                            "type": "option",
+                            "title": "По электронной почте, телефону или другим способом"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfKontakt",
+                    "type": "input",
+                    "title": "8 – Электронная почта, номер телефона или другой способ",
+                    "show_when": {
+                        "field": "radio_ane_kontakt",
+                        "value": "chbxKontaktSonst"
+                    }
+                },
+                {
+                    "name": "section_header_anspruch_ane",
+                    "type": "section_header",
+                    "title": "Если Jobcenter не согласится или согласится только на более короткий срок"
+                },
+                {
+                    "name": "radio_ane_anspruch",
+                    "type": "radio",
+                    "title": "9 – Что вы тогда сделаете?",
+                    "children": [
+                        {
+                            "name": "chbxLeistungsanspruchDa",
+                            "type": "option",
+                            "title": "Я не поеду."
+                        },
+                        {
+                            "name": "chbxLeistungsanspruchWeg",
+                            "type": "option",
+                            "title": "Я уеду только на то время, за которое получаю выплаты."
+                        },
+                        {
+                            "name": "chbxLeistungsanspruchLang",
+                            "type": "option",
+                            "title": "Я всё равно уеду на всё время. Я знаю: с 4-й недели не будет ни денег, ни государственной медицинской страховки."
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

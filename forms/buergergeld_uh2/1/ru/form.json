@@ -1,0 +1,355 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_uh2.pdf",
+    "people": [
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "firstName": "txtfBGVorname",
+            "lastName": "txtfBGNachname",
+            "birthDate": "dateBGGebDatum"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. Заявитель и B. Беременная женщина",
+            "fields": [
+                {
+                    "name": "section_header_A_uh2",
+                    "type": "section_header",
+                    "title": "A. Заявитель"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – Имя",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – Фамилия",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – Дата рождения",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – Номер семейной общности (BG-Nummer, если есть)"
+                },
+                {
+                    "name": "section_header_B_uh2",
+                    "type": "section_header",
+                    "title": "B. Беременная женщина"
+                },
+                {
+                    "name": "txtfBGVorname",
+                    "type": "input",
+                    "title": "5 – Имя человека"
+                },
+                {
+                    "name": "txtfBGNachname",
+                    "type": "input",
+                    "title": "6 – Фамилия человека"
+                },
+                {
+                    "name": "dateBGGebDatum",
+                    "type": "date",
+                    "title": "7 – Дата рождения человека",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "section_header_C_uh2",
+                    "type": "section_header",
+                    "title": "C. Дата родов"
+                },
+                {
+                    "name": "dateBGEntbindung",
+                    "type": "date",
+                    "title": "8 – Предполагаемая дата родов",
+                    "validation": "date_any"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "D. Отец ребёнка",
+            "fields": [
+                {
+                    "name": "section_header_D_uh2",
+                    "type": "section_header",
+                    "title": "D. Отец ребёнка, который не входит в семейную общность (Bedarfsgemeinschaft)"
+                },
+                {
+                    "name": "radio_uh2_vater",
+                    "type": "radio",
+                    "title": "9 – Известен ли отец?",
+                    "children": [
+                        {
+                            "name": "chbxKindsvaterBekannt",
+                            "type": "option",
+                            "title": "Да, известен"
+                        },
+                        {
+                            "name": "chbxKindsvaterUnbekannt",
+                            "type": "option",
+                            "title": "Нет, неизвестен"
+                        },
+                        {
+                            "name": "chbxKindsvaterVerstorben",
+                            "type": "option",
+                            "title": "Он умер (в пункте «Другие сообщения» укажите наследников и их контакты)"
+                        }
+                    ]
+                },
+                {
+                    "name": "section_header_D2_uh2",
+                    "type": "section_header",
+                    "title": "Сведения об отце, если он известен или умер"
+                },
+                {
+                    "name": "txtfKindsvaterVorname",
+                    "type": "input",
+                    "title": "10 – Имя (отец)"
+                },
+                {
+                    "name": "txtfKindsvaterNachname",
+                    "type": "input",
+                    "title": "11 – Фамилия (отец)"
+                },
+                {
+                    "name": "dateKindsvaterGebDatum",
+                    "type": "date",
+                    "title": "12 – Дата рождения (отец)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfKindsvaterGebName",
+                    "type": "input",
+                    "title": "13 – Фамилия при рождении (если другая)"
+                },
+                {
+                    "name": "txtfKindsvaterStr",
+                    "type": "input",
+                    "title": "14 – Улица (последний известный адрес)"
+                },
+                {
+                    "name": "txtfKindsvaterHausNr",
+                    "type": "input",
+                    "title": "15 – Номер дома (последний известный адрес)"
+                },
+                {
+                    "name": "txtfKindsvaterPlz",
+                    "type": "input",
+                    "title": "16 – Почтовый индекс (последний известный адрес)",
+                    "input_type": "number"
+                },
+                {
+                    "name": "txtfKindsvaterOrt",
+                    "type": "input",
+                    "title": "17 – Город (последний известный адрес)"
+                },
+                {
+                    "name": "txtfKindsvaterLand",
+                    "type": "input",
+                    "title": "18 – Страна (последний известный адрес)"
+                },
+                {
+                    "name": "txtareaKindsvaterAnschrift",
+                    "type": "input",
+                    "title": "19 – Живёт у (имя и адрес, если применимо)"
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "E. Отцовство и F. Алименты",
+            "fields": [
+                {
+                    "name": "section_header_E_uh2",
+                    "type": "section_header",
+                    "title": "E. Отцовство"
+                },
+                {
+                    "name": "rbtnVaterschaft",
+                    "type": "yesno",
+                    "title": "20 – Отцовство уже признано?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "Приложите документ, например признание отцовства с согласием матери.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "dateVaterschaft",
+                    "type": "date",
+                    "title": "21 – Дата признания",
+                    "show_when": {
+                        "field": "rbtnVaterschaft",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "section_header_F_uh2",
+                    "type": "section_header",
+                    "title": "F. Алименты"
+                },
+                {
+                    "name": "rbtnUH",
+                    "type": "yesno",
+                    "title": "22 – Отец уже платит алименты или даёт вещи (например, для младенца)?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "multi_uh2_art",
+                    "type": "multiselect",
+                    "title": "23 – Что получает беременная женщина? Приложите документы.",
+                    "show_when": {
+                        "field": "rbtnUH",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "chbxUHBarunterhalt",
+                            "type": "option",
+                            "title": "Деньги"
+                        },
+                        {
+                            "name": "chbxUHAusstattung",
+                            "type": "option",
+                            "title": "Вещи для младенца"
+                        },
+                        {
+                            "name": "chbxUHBekleidung",
+                            "type": "option",
+                            "title": "Одежду для беременных"
+                        }
+                    ]
+                },
+                {
+                    "name": "numfUHBarunterhalt",
+                    "type": "input",
+                    "title": "23 – Сумма в месяц, в евро",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "chbxUHBarunterhalt",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "section_header_V_uh2",
+                    "type": "section_header",
+                    "title": "G. Представитель"
+                },
+                {
+                    "name": "rbtnVertretung",
+                    "type": "yesno",
+                    "title": "24 – Представляет ли вас кто-то в текущем деле об алиментах?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        30
+                    ]
+                },
+                {
+                    "name": "multi_vertretung",
+                    "type": "multiselect",
+                    "title": "25 – Кто вас представляет?",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "chbxVertretungRechtsanwalt",
+                            "type": "option",
+                            "title": "Адвокат"
+                        },
+                        {
+                            "name": "chbxVertretungBetreuer",
+                            "type": "option",
+                            "title": "Попечитель"
+                        },
+                        {
+                            "name": "chbxVertretungJugendamt",
+                            "type": "option",
+                            "title": "Jugendamt (Beistandschaft)"
+                        },
+                        {
+                            "name": "chbxVertretungSonstigeStelle",
+                            "type": "option",
+                            "title": "Другое учреждение"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfVertretungName",
+                    "type": "input",
+                    "title": "26 – Имя/название представителя",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungStr",
+                    "type": "input",
+                    "title": "27 – Улица (представитель)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungHausNr",
+                    "type": "input",
+                    "title": "28 – Номер дома (представитель)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungPlz",
+                    "type": "input",
+                    "title": "29 – Почтовый индекс (представитель)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungOrt",
+                    "type": "input",
+                    "title": "30 – Город (представитель)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_S_uh2",
+                    "type": "section_header",
+                    "title": "H. Другие сообщения"
+                },
+                {
+                    "name": "txtareaSonstigeMitteilungen",
+                    "type": "input",
+                    "title": "31 – Хотите ли вы сообщить что-то ещё?"
+                }
+            ]
+        }
+    ]
+}

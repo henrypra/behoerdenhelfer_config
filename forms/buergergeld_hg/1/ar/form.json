@@ -1,0 +1,205 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_hg.pdf",
+    "people": [
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "firstName": "txtfBGVorname",
+            "lastName": "txtfBGNachname"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "firstName": "txtfUnterstuetzterVorname",
+            "lastName": "txtfUnterstuetzterNachname"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. مقدّم الطلب – B. القريب",
+            "fields": [
+                {
+                    "name": "section_header_A_hg",
+                    "type": "section_header",
+                    "title": "A. مقدّم الطلب"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – الاسم الأول",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – اسم العائلة",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاريخ الميلاد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – رقم مجموعة الاحتياج (Bedarfsgemeinschaft، إن وجد)"
+                },
+                {
+                    "name": "section_header_B_hg",
+                    "type": "section_header",
+                    "title": "B. قريب أو صهر في المنزل"
+                },
+                {
+                    "name": "txtfDritteVorname",
+                    "type": "input",
+                    "title": "5 – الاسم الأول للقريب"
+                },
+                {
+                    "name": "txtfDritteNachname",
+                    "type": "input",
+                    "title": "6 – اسم عائلة القريب"
+                },
+                {
+                    "name": "txtfBGVorname",
+                    "type": "input",
+                    "title": "7 – من هو الشخص في مجموعة الاحتياج الذي تربطه به قرابة؟ الاسم الأول"
+                },
+                {
+                    "name": "txtfBGNachname",
+                    "type": "input",
+                    "title": "8 – من هو الشخص في مجموعة الاحتياج الذي تربطه به قرابة؟ اسم العائلة"
+                },
+                {
+                    "name": "txtfVerwandschaftsverhaeltnis",
+                    "type": "input",
+                    "title": "9 – ما صلة القرابة أو المصاهرة بينهما؟ (مثل الجدة أو الصهر)"
+                },
+                {
+                    "name": "rbtnUnterstuetzung",
+                    "type": "yesno",
+                    "title": "10 – هل يعطي القريب مالًا لأحد في مجموعة الاحتياج (مثل مصروف البيت)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfUnterstuetzterVorname",
+                    "type": "input",
+                    "title": "11 – من يحصل على المال؟ الاسم الأول",
+                    "show_when": {
+                        "field": "rbtnUnterstuetzung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfUnterstuetzterNachname",
+                    "type": "input",
+                    "title": "12 – من يحصل على المال؟ اسم العائلة",
+                    "show_when": {
+                        "field": "rbtnUnterstuetzung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfUnterstuetzung",
+                    "type": "input",
+                    "title": "13 – المبلغ باليورو",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnUnterstuetzung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfZahlungsrhythmus",
+                    "type": "input",
+                    "title": "14 – كم مرة؟ (مثل شهريًا)",
+                    "show_when": {
+                        "field": "rbtnUnterstuetzung",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. السكن",
+            "fields": [
+                {
+                    "name": "section_header_C_hg",
+                    "type": "section_header",
+                    "title": "C. بيانات السكن"
+                },
+                {
+                    "name": "rbtnUnterkunftEigentuemer",
+                    "type": "yesno",
+                    "title": "15 – هل القريب هو مالك المسكن المشترك أو مستأجره؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnUnterkunftKostenlos",
+                    "type": "yesno",
+                    "title": "16 – هل يسكن القريب في المسكن مجانًا؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "show_when": {
+                        "field": "rbtnUnterkunftEigentuemer",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "numfUnterkunftKostenBeteiligung",
+                    "type": "input",
+                    "title": "17 – كم يدفع القريب شهريًا للمسكن؟ (يورو)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnUnterkunftKostenlos",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "rbtnBGUnterkunftKostenlos",
+                    "type": "yesno",
+                    "title": "18 – هل تسكن أنت ومجموعة الاحتياج في المسكن مجانًا؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "show_when": {
+                        "field": "rbtnUnterkunftEigentuemer",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfUnterkunftKosten",
+                    "type": "input",
+                    "title": "19 – كم تدفع للقريب شهريًا؟ (يورو)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnBGUnterkunftKostenlos",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "numfUnterkunftGesamtzahlung",
+                    "type": "input",
+                    "title": "20 – كم يكلف المسكن كله شهريًا، إن كنت تعرف؟ (يورو)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnBGUnterkunftKostenlos",
+                        "value": "no"
+                    }
+                }
+            ]
+        }
+    ]
+}

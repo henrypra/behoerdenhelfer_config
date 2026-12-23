@@ -1,0 +1,356 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_uh1.pdf",
+    "people": [
+        {
+            "who": [
+                "self",
+                "partner"
+            ],
+            "firstName": "txtfUHBVorname",
+            "lastName": "txtfUHBNachname",
+            "birthDate": "dateUHBGebDatum"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. مقدّم الطلب – B. الشخص المنفصل",
+            "fields": [
+                {
+                    "name": "section_header_A_uh1",
+                    "type": "section_header",
+                    "title": "A. مقدّم الطلب"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – الاسم الأول",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – اسم العائلة",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاريخ الميلاد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – رقم مجموعة الاحتياج (Bedarfsgemeinschaft، إن وجد)"
+                },
+                {
+                    "name": "section_header_B_uh1",
+                    "type": "section_header",
+                    "title": "B. شخص منفصل أو مطلّق"
+                },
+                {
+                    "name": "txtfUHBVorname",
+                    "type": "input",
+                    "title": "5 – الاسم الأول للشخص"
+                },
+                {
+                    "name": "txtfUHBNachname",
+                    "type": "input",
+                    "title": "6 – اسم عائلة الشخص"
+                },
+                {
+                    "name": "dateUHBGebDatum",
+                    "type": "date",
+                    "title": "7 – تاريخ ميلاد الشخص",
+                    "validation": "date_past"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. الانفصال أو الطلاق",
+            "fields": [
+                {
+                    "name": "section_header_C_uh1",
+                    "type": "section_header",
+                    "title": "C. الوضع العائلي (يمكن اختيار أكثر من إجابة)"
+                },
+                {
+                    "name": "chbxUHBVerheiratet",
+                    "type": "checkbox",
+                    "title": "8 – متزوج أو في شراكة مسجّلة، لكن منفصل بشكل دائم"
+                },
+                {
+                    "name": "dateUHBVerheiratet",
+                    "type": "date",
+                    "title": "8 – متزوج/في شراكة مسجّلة منذ",
+                    "show_when": {
+                        "field": "chbxUHBVerheiratet",
+                        "value": "true"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "dateUHBGetrennt",
+                    "type": "date",
+                    "title": "8 – منفصل بشكل دائم منذ",
+                    "show_when": {
+                        "field": "chbxUHBVerheiratet",
+                        "value": "true"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "chbxUHBScheidungAntrag",
+                    "type": "checkbox",
+                    "title": "8 – تم تقديم طلب الطلاق أو إنهاء الشراكة"
+                },
+                {
+                    "name": "dateUHBScheidungAntrag",
+                    "type": "date",
+                    "title": "8 – تاريخ تقديم الطلب",
+                    "show_when": {
+                        "field": "chbxUHBScheidungAntrag",
+                        "value": "true"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "chbxUHBScheidung",
+                    "type": "checkbox",
+                    "title": "8 – مطلّق أو انتهت شراكة الحياة"
+                },
+                {
+                    "name": "dateUHBScheidung",
+                    "type": "date",
+                    "title": "8 – تاريخ الطلاق/الإنهاء",
+                    "show_when": {
+                        "field": "chbxUHBScheidung",
+                        "value": "true"
+                    },
+                    "validation": "date_past"
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "D. الشريك السابق",
+            "fields": [
+                {
+                    "name": "section_header_D_uh1",
+                    "type": "section_header",
+                    "title": "D. الشخص من الزواج (السابق) أو شراكة الحياة (السابقة)"
+                },
+                {
+                    "name": "txtfUHBEheVorname",
+                    "type": "input",
+                    "title": "9 – الاسم الأول (الشريك السابق)"
+                },
+                {
+                    "name": "txtfUHBEheNachname",
+                    "type": "input",
+                    "title": "10 – اسم العائلة (الشريك السابق)"
+                },
+                {
+                    "name": "dataUHBEheGebDatum",
+                    "type": "date",
+                    "title": "11 – تاريخ الميلاد (الشريك السابق)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfUHBEheGebName",
+                    "type": "input",
+                    "title": "12 – اسم العائلة عند الولادة (إن كان مختلفًا)"
+                },
+                {
+                    "name": "chbxUHBEheVerstorben",
+                    "type": "checkbox",
+                    "title": "13 – الشخص متوفى (يرجى ذكر الوريث وبيانات التواصل معه في «Sonstige Mitteilungen»)"
+                },
+                {
+                    "name": "txtfUHBEheStr",
+                    "type": "input",
+                    "title": "14 – الشارع (آخر عنوان معروف)"
+                },
+                {
+                    "name": "txtfUHBEheHausNr",
+                    "type": "input",
+                    "title": "15 – رقم المنزل (آخر عنوان معروف)"
+                },
+                {
+                    "name": "txtfUHBEhePlz",
+                    "type": "input",
+                    "title": "16 – الرمز البريدي (آخر عنوان معروف)",
+                    "input_type": "number"
+                },
+                {
+                    "name": "txtfUHBEheOrt",
+                    "type": "input",
+                    "title": "17 – المدينة (آخر عنوان معروف)"
+                },
+                {
+                    "name": "txtfUHBEheLand",
+                    "type": "input",
+                    "title": "18 – البلد (آخر عنوان معروف)"
+                },
+                {
+                    "name": "txtareaUHBEheAnschrift",
+                    "type": "input",
+                    "title": "19 – يسكن عند (الاسم والعنوان، إن انطبق ذلك)"
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "E. النفقة – F. التمثيل",
+            "fields": [
+                {
+                    "name": "section_header_E_uh1",
+                    "type": "section_header",
+                    "title": "E. النفقة"
+                },
+                {
+                    "name": "rbtnUH",
+                    "type": "yesno",
+                    "title": "20 – هل تُدفع نفقة، أو تُقدَّم عينًا مثل السكن المجاني؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق الإثباتات، مثل كشوف الحساب أو الإيصالات.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "numfUHZahlung",
+                    "type": "input",
+                    "title": "21 – المبلغ الفعلي شهريًا باليورو",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnUH",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnUHVereinbarung",
+                    "type": "yesno",
+                    "title": "22 – هل يوجد اتفاق مكتوب على النفقة أو سند نفقة (Unterhaltstitel) أو قرار محكمة بالنفقة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        29
+                    ],
+                    "yes_no_option_hint": "يرجى إرفاق الإثباتات.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "numfUHZahlungVereinbart",
+                    "type": "input",
+                    "title": "23 – المبلغ المتفق عليه شهريًا باليورو",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnUHVereinbarung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_V_uh1",
+                    "type": "section_header",
+                    "title": "F. التمثيل"
+                },
+                {
+                    "name": "rbtnVertretung",
+                    "type": "yesno",
+                    "title": "24 – هل يمثلك أحد في قضية نفقة جارية؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        30
+                    ]
+                },
+                {
+                    "name": "multi_vertretung",
+                    "type": "multiselect",
+                    "title": "25 – من يمثلك؟",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "chbxVertretungRechtsanwalt",
+                            "type": "option",
+                            "title": "محامٍ/محامية"
+                        },
+                        {
+                            "name": "chbxVertretungBetreuer",
+                            "type": "option",
+                            "title": "مشرف قانوني"
+                        },
+                        {
+                            "name": "chbxVertretungSonstigeStelle",
+                            "type": "option",
+                            "title": "جهة أخرى"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfVertretungName",
+                    "type": "input",
+                    "title": "26 – اسم الممثل",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungStr",
+                    "type": "input",
+                    "title": "27 – الشارع (الممثل)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungHausNr",
+                    "type": "input",
+                    "title": "28 – رقم المنزل (الممثل)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungPlz",
+                    "type": "input",
+                    "title": "29 – الرمز البريدي (الممثل)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungOrt",
+                    "type": "input",
+                    "title": "30 – المدينة (الممثل)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_S_uh1",
+                    "type": "section_header",
+                    "title": "G. معلومات أخرى (Sonstige Mitteilungen)"
+                },
+                {
+                    "name": "txtareaSonstiges",
+                    "type": "input",
+                    "title": "31 – هل تريد إضافة شيء آخر؟"
+                }
+            ]
+        }
+    ]
+}

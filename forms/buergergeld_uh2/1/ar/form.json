@@ -1,0 +1,355 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_uh2.pdf",
+    "people": [
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "firstName": "txtfBGVorname",
+            "lastName": "txtfBGNachname",
+            "birthDate": "dateBGGebDatum"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. مقدّم الطلب – B. الحامل",
+            "fields": [
+                {
+                    "name": "section_header_A_uh2",
+                    "type": "section_header",
+                    "title": "A. مقدّم الطلب"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – الاسم الأول",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – اسم العائلة",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاريخ الميلاد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – رقم مجموعة الاحتياج (Bedarfsgemeinschaft، إن وجد)"
+                },
+                {
+                    "name": "section_header_B_uh2",
+                    "type": "section_header",
+                    "title": "B. الحامل"
+                },
+                {
+                    "name": "txtfBGVorname",
+                    "type": "input",
+                    "title": "5 – الاسم الأول للشخص"
+                },
+                {
+                    "name": "txtfBGNachname",
+                    "type": "input",
+                    "title": "6 – اسم عائلة الشخص"
+                },
+                {
+                    "name": "dateBGGebDatum",
+                    "type": "date",
+                    "title": "7 – تاريخ ميلاد الشخص",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "section_header_C_uh2",
+                    "type": "section_header",
+                    "title": "C. موعد الولادة"
+                },
+                {
+                    "name": "dateBGEntbindung",
+                    "type": "date",
+                    "title": "8 – تاريخ الولادة المتوقع",
+                    "validation": "date_any"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "D. والد الطفل",
+            "fields": [
+                {
+                    "name": "section_header_D_uh2",
+                    "type": "section_header",
+                    "title": "D. والد الطفل الذي لا يعيش في مجموعة الاحتياج"
+                },
+                {
+                    "name": "radio_uh2_vater",
+                    "type": "radio",
+                    "title": "9 – هل الوالد معروف؟",
+                    "children": [
+                        {
+                            "name": "chbxKindsvaterBekannt",
+                            "type": "option",
+                            "title": "نعم، هو معروف"
+                        },
+                        {
+                            "name": "chbxKindsvaterUnbekannt",
+                            "type": "option",
+                            "title": "لا، هو غير معروف"
+                        },
+                        {
+                            "name": "chbxKindsvaterVerstorben",
+                            "type": "option",
+                            "title": "هو متوفى (يرجى ذكر الوريث وبيانات التواصل معه في «Sonstige Mitteilungen»)"
+                        }
+                    ]
+                },
+                {
+                    "name": "section_header_D2_uh2",
+                    "type": "section_header",
+                    "title": "بيانات الوالد، إن كان معروفًا أو متوفى"
+                },
+                {
+                    "name": "txtfKindsvaterVorname",
+                    "type": "input",
+                    "title": "10 – الاسم الأول (الوالد)"
+                },
+                {
+                    "name": "txtfKindsvaterNachname",
+                    "type": "input",
+                    "title": "11 – اسم العائلة (الوالد)"
+                },
+                {
+                    "name": "dateKindsvaterGebDatum",
+                    "type": "date",
+                    "title": "12 – تاريخ الميلاد (الوالد)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfKindsvaterGebName",
+                    "type": "input",
+                    "title": "13 – اسم العائلة عند الولادة (إن كان مختلفًا)"
+                },
+                {
+                    "name": "txtfKindsvaterStr",
+                    "type": "input",
+                    "title": "14 – الشارع (آخر عنوان معروف)"
+                },
+                {
+                    "name": "txtfKindsvaterHausNr",
+                    "type": "input",
+                    "title": "15 – رقم المنزل (آخر عنوان معروف)"
+                },
+                {
+                    "name": "txtfKindsvaterPlz",
+                    "type": "input",
+                    "title": "16 – الرمز البريدي (آخر عنوان معروف)",
+                    "input_type": "number"
+                },
+                {
+                    "name": "txtfKindsvaterOrt",
+                    "type": "input",
+                    "title": "17 – المدينة (آخر عنوان معروف)"
+                },
+                {
+                    "name": "txtfKindsvaterLand",
+                    "type": "input",
+                    "title": "18 – البلد (آخر عنوان معروف)"
+                },
+                {
+                    "name": "txtareaKindsvaterAnschrift",
+                    "type": "input",
+                    "title": "19 – يسكن عند (الاسم والعنوان، إن انطبق ذلك)"
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "E. الأبوة – F. النفقة",
+            "fields": [
+                {
+                    "name": "section_header_E_uh2",
+                    "type": "section_header",
+                    "title": "E. الأبوة"
+                },
+                {
+                    "name": "rbtnVaterschaft",
+                    "type": "yesno",
+                    "title": "20 – هل تم الاعتراف بالأبوة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق إثبات، مثل الاعتراف بالأبوة مع موافقة الأم.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "dateVaterschaft",
+                    "type": "date",
+                    "title": "21 – تاريخ الاعتراف",
+                    "show_when": {
+                        "field": "rbtnVaterschaft",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "section_header_F_uh2",
+                    "type": "section_header",
+                    "title": "F. النفقة"
+                },
+                {
+                    "name": "rbtnUH",
+                    "type": "yesno",
+                    "title": "22 – هل يدفع الوالد نفقة الآن أو يعطي أشياء (مثل مستلزمات المولود)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "multi_uh2_art",
+                    "type": "multiselect",
+                    "title": "23 – على ماذا تحصل الحامل؟ يرجى إرفاق الإثباتات.",
+                    "show_when": {
+                        "field": "rbtnUH",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "chbxUHBarunterhalt",
+                            "type": "option",
+                            "title": "مال"
+                        },
+                        {
+                            "name": "chbxUHAusstattung",
+                            "type": "option",
+                            "title": "مستلزمات المولود"
+                        },
+                        {
+                            "name": "chbxUHBekleidung",
+                            "type": "option",
+                            "title": "ملابس الحمل"
+                        }
+                    ]
+                },
+                {
+                    "name": "numfUHBarunterhalt",
+                    "type": "input",
+                    "title": "23 – المبلغ الشهري باليورو",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "chbxUHBarunterhalt",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "section_header_V_uh2",
+                    "type": "section_header",
+                    "title": "G. التمثيل"
+                },
+                {
+                    "name": "rbtnVertretung",
+                    "type": "yesno",
+                    "title": "24 – هل يمثلك أحد في قضية نفقة جارية؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        30
+                    ]
+                },
+                {
+                    "name": "multi_vertretung",
+                    "type": "multiselect",
+                    "title": "25 – من يمثلك؟",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "chbxVertretungRechtsanwalt",
+                            "type": "option",
+                            "title": "محامٍ/محامية"
+                        },
+                        {
+                            "name": "chbxVertretungBetreuer",
+                            "type": "option",
+                            "title": "مشرف قانوني"
+                        },
+                        {
+                            "name": "chbxVertretungJugendamt",
+                            "type": "option",
+                            "title": "دائرة رعاية الشباب (Jugendamt، Beistandschaft)"
+                        },
+                        {
+                            "name": "chbxVertretungSonstigeStelle",
+                            "type": "option",
+                            "title": "جهة أخرى"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfVertretungName",
+                    "type": "input",
+                    "title": "26 – اسم الممثل",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungStr",
+                    "type": "input",
+                    "title": "27 – الشارع (الممثل)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungHausNr",
+                    "type": "input",
+                    "title": "28 – رقم المنزل (الممثل)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungPlz",
+                    "type": "input",
+                    "title": "29 – الرمز البريدي (الممثل)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungOrt",
+                    "type": "input",
+                    "title": "30 – المدينة (الممثل)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_S_uh2",
+                    "type": "section_header",
+                    "title": "H. معلومات أخرى (Sonstige Mitteilungen)"
+                },
+                {
+                    "name": "txtareaSonstigeMitteilungen",
+                    "type": "input",
+                    "title": "31 – هل تريد إضافة شيء آخر؟"
+                }
+            ]
+        }
+    ]
+}

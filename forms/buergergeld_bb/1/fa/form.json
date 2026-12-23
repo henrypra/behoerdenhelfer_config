@@ -1,0 +1,211 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_bb.pdf",
+    "people": [
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "firstName": "txtfBGVorname",
+            "lastName": "txtfBGNachname",
+            "birthDate": "dateBGGebDatum"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. درخواست‌کننده و B. شخص نیازمند",
+            "fields": [
+                {
+                    "name": "section_header_A_bb",
+                    "type": "section_header",
+                    "title": "A. درخواست‌کننده"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – نام",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – نام خانوادگی",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاریخ تولد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – شمارهٔ خانوار مشترک (Bedarfsgemeinschaft، در صورت وجود)"
+                },
+                {
+                    "name": "section_header_B_bb",
+                    "type": "section_header",
+                    "title": "B. شخصی که این پیوست را برایش پر می‌کنید"
+                },
+                {
+                    "name": "txtfBGVorname",
+                    "type": "input",
+                    "title": "5 – نام این شخص"
+                },
+                {
+                    "name": "txtfBGNachname",
+                    "type": "input",
+                    "title": "6 – نام خانوادگی این شخص"
+                },
+                {
+                    "name": "dateBGGebDatum",
+                    "type": "date",
+                    "title": "7 – تاریخ تولد این شخص",
+                    "validation": "date_past"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. نیاز ویژه",
+            "fields": [
+                {
+                    "name": "section_header_C_bb",
+                    "type": "section_header",
+                    "title": "C. نیاز ویژهٔ اجتناب‌ناپذیر"
+                },
+                {
+                    "name": "txtAreaBGBedarf",
+                    "type": "input",
+                    "title": "8 – پول را برای چه لازم دارید؟",
+                    "hints": [
+                        13
+                    ]
+                },
+                {
+                    "name": "radio_bb_wann",
+                    "type": "radio",
+                    "title": "9 – هزینه‌ها چه زمانی پیش می‌آید؟",
+                    "children": [
+                        {
+                            "name": "chbxBedarfEinmalig",
+                            "type": "option",
+                            "title": "یک‌بار"
+                        },
+                        {
+                            "name": "chbxBedarfMonatlich",
+                            "type": "option",
+                            "title": "ماهانه"
+                        },
+                        {
+                            "name": "chbxBedarfVierteljaehrlich",
+                            "type": "option",
+                            "title": "هر سه ماه"
+                        },
+                        {
+                            "name": "chbxBedarfHalbjaehrlich",
+                            "type": "option",
+                            "title": "هر شش ماه"
+                        },
+                        {
+                            "name": "chbxBedarfZahlungsrhythmus",
+                            "type": "option",
+                            "title": "به شکل دیگر"
+                        }
+                    ]
+                },
+                {
+                    "name": "dateBedarfEinmalig",
+                    "type": "input",
+                    "title": "9 – ماه و سال (MM.JJJJ)",
+                    "show_when": {
+                        "field": "radio_bb_wann",
+                        "value": "chbxBedarfEinmalig"
+                    }
+                },
+                {
+                    "name": "dateBedarfMonatlich",
+                    "type": "input",
+                    "title": "9 – سررسید (TT.MM)",
+                    "show_when": {
+                        "field": "radio_bb_wann",
+                        "value": "chbxBedarfMonatlich"
+                    }
+                },
+                {
+                    "name": "dateBedarfVierteljaehrlich",
+                    "type": "input",
+                    "title": "9 – سررسید (TT.MM)",
+                    "show_when": {
+                        "field": "radio_bb_wann",
+                        "value": "chbxBedarfVierteljaehrlich"
+                    }
+                },
+                {
+                    "name": "dateBedarfHalbjaehrlich",
+                    "type": "input",
+                    "title": "9 – سررسید (TT.MM)",
+                    "show_when": {
+                        "field": "radio_bb_wann",
+                        "value": "chbxBedarfHalbjaehrlich"
+                    }
+                },
+                {
+                    "name": "txtfBedarfZahlungsrhythmus",
+                    "type": "input",
+                    "title": "9 – هر چند وقت؟",
+                    "show_when": {
+                        "field": "radio_bb_wann",
+                        "value": "chbxBedarfZahlungsrhythmus"
+                    }
+                },
+                {
+                    "name": "txtAreaBedarfGrund",
+                    "type": "input",
+                    "title": "10 – چرا به آن نیاز دارید؟ برای هزینهٔ یک‌باره: چرا وام از Jobcenter ممکن نیست؟"
+                },
+                {
+                    "name": "rbtnBedarfHoeheFest",
+                    "type": "yesno",
+                    "title": "11 – آیا مبلغ هزینه را از حالا می‌دانید؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً پیش‌فاکتور یا مدرک دیگری پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "txtfBedarfHoehe",
+                    "type": "input",
+                    "title": "12 – مبلغ به یورو",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnBedarfHoeheFest",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnBedarfVorschuss",
+                    "type": "yesno",
+                    "title": "13 – آیا پیش‌پرداخت لازم دارید؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfBedarfVorschussHoehe",
+                    "type": "input",
+                    "title": "14 – مبلغ پیش‌پرداخت به یورو",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnBedarfVorschuss",
+                        "value": "yes"
+                    }
+                }
+            ]
+        }
+    ]
+}

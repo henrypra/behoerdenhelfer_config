@@ -1,0 +1,211 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_bb.pdf",
+    "people": [
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "firstName": "txtfBGVorname",
+            "lastName": "txtfBGNachname",
+            "birthDate": "dateBGGebDatum"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. مقدّم الطلب – B. الشخص المحتاج",
+            "fields": [
+                {
+                    "name": "section_header_A_bb",
+                    "type": "section_header",
+                    "title": "A. مقدّم الطلب"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – الاسم الأول",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – اسم العائلة",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاريخ الميلاد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – رقم مجموعة الاحتياج (Bedarfsgemeinschaft، إن وجد)"
+                },
+                {
+                    "name": "section_header_B_bb",
+                    "type": "section_header",
+                    "title": "B. الشخص الذي تعبّئ له هذا الملحق"
+                },
+                {
+                    "name": "txtfBGVorname",
+                    "type": "input",
+                    "title": "5 – الاسم الأول للشخص"
+                },
+                {
+                    "name": "txtfBGNachname",
+                    "type": "input",
+                    "title": "6 – اسم عائلة الشخص"
+                },
+                {
+                    "name": "dateBGGebDatum",
+                    "type": "date",
+                    "title": "7 – تاريخ ميلاد الشخص",
+                    "validation": "date_past"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. احتياج خاص",
+            "fields": [
+                {
+                    "name": "section_header_C_bb",
+                    "type": "section_header",
+                    "title": "C. احتياج خاص لا يمكن الاستغناء عنه"
+                },
+                {
+                    "name": "txtAreaBGBedarf",
+                    "type": "input",
+                    "title": "8 – لماذا تحتاج المال؟",
+                    "hints": [
+                        13
+                    ]
+                },
+                {
+                    "name": "radio_bb_wann",
+                    "type": "radio",
+                    "title": "9 – متى تنشأ التكاليف؟",
+                    "children": [
+                        {
+                            "name": "chbxBedarfEinmalig",
+                            "type": "option",
+                            "title": "مرة واحدة"
+                        },
+                        {
+                            "name": "chbxBedarfMonatlich",
+                            "type": "option",
+                            "title": "شهريًا"
+                        },
+                        {
+                            "name": "chbxBedarfVierteljaehrlich",
+                            "type": "option",
+                            "title": "كل ثلاثة أشهر"
+                        },
+                        {
+                            "name": "chbxBedarfHalbjaehrlich",
+                            "type": "option",
+                            "title": "كل ستة أشهر"
+                        },
+                        {
+                            "name": "chbxBedarfZahlungsrhythmus",
+                            "type": "option",
+                            "title": "غير ذلك"
+                        }
+                    ]
+                },
+                {
+                    "name": "dateBedarfEinmalig",
+                    "type": "input",
+                    "title": "9 – الشهر والسنة (MM.JJJJ)",
+                    "show_when": {
+                        "field": "radio_bb_wann",
+                        "value": "chbxBedarfEinmalig"
+                    }
+                },
+                {
+                    "name": "dateBedarfMonatlich",
+                    "type": "input",
+                    "title": "9 – في موعد (TT.MM)",
+                    "show_when": {
+                        "field": "radio_bb_wann",
+                        "value": "chbxBedarfMonatlich"
+                    }
+                },
+                {
+                    "name": "dateBedarfVierteljaehrlich",
+                    "type": "input",
+                    "title": "9 – في موعد (TT.MM)",
+                    "show_when": {
+                        "field": "radio_bb_wann",
+                        "value": "chbxBedarfVierteljaehrlich"
+                    }
+                },
+                {
+                    "name": "dateBedarfHalbjaehrlich",
+                    "type": "input",
+                    "title": "9 – في موعد (TT.MM)",
+                    "show_when": {
+                        "field": "radio_bb_wann",
+                        "value": "chbxBedarfHalbjaehrlich"
+                    }
+                },
+                {
+                    "name": "txtfBedarfZahlungsrhythmus",
+                    "type": "input",
+                    "title": "9 – كم مرة؟",
+                    "show_when": {
+                        "field": "radio_bb_wann",
+                        "value": "chbxBedarfZahlungsrhythmus"
+                    }
+                },
+                {
+                    "name": "txtAreaBedarfGrund",
+                    "type": "input",
+                    "title": "10 – لماذا تحتاج إليه؟ للتكاليف التي تُدفع مرة واحدة: لماذا لا يكفي قرض من Jobcenter؟"
+                },
+                {
+                    "name": "rbtnBedarfHoeheFest",
+                    "type": "yesno",
+                    "title": "11 – هل تعرف التكلفة الآن؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق عرض أسعار أو إثبات آخر.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "txtfBedarfHoehe",
+                    "type": "input",
+                    "title": "12 – المبلغ باليورو",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnBedarfHoeheFest",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnBedarfVorschuss",
+                    "type": "yesno",
+                    "title": "13 – هل تحتاج إلى دفعة مقدمة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfBedarfVorschussHoehe",
+                    "type": "input",
+                    "title": "14 – مبلغ الدفعة المقدمة باليورو",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnBedarfVorschuss",
+                        "value": "yes"
+                    }
+                }
+            ]
+        }
+    ]
+}

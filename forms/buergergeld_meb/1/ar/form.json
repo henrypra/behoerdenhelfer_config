@@ -1,0 +1,177 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_meb.pdf",
+    "people": [
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "firstName": "txtfAnlBGVorname",
+            "lastName": "txtfAnlBGNachname",
+            "birthDate": "dateAnlBGGebDatum"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "firstName": "txtfAeBPatVorname",
+            "lastName": "txtfAeBPatNachname",
+            "birthDate": "dateAeBPatGebDatum"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. مقدّم الطلب – B. الشخص ذو الاحتياج الإضافي",
+            "fields": [
+                {
+                    "name": "section_header_A_meb",
+                    "type": "section_header",
+                    "title": "A. مقدّم الطلب"
+                },
+                {
+                    "name": "txtfAnlPersonVorname",
+                    "type": "input",
+                    "title": "1 – الاسم الأول",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfAnlPersonNachname",
+                    "type": "input",
+                    "title": "2 – اسم العائلة",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "dateAnlPersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاريخ الميلاد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfAnlBGNr",
+                    "type": "input",
+                    "title": "4 – رقم مجموعة الاحتياج (Bedarfsgemeinschaft، إن وجد)"
+                },
+                {
+                    "name": "section_header_B_meb",
+                    "type": "section_header",
+                    "title": "B. الشخص الذي تعبّئ له هذا الملحق"
+                },
+                {
+                    "name": "txtfAnlBGVorname",
+                    "type": "input",
+                    "title": "5 – الاسم الأول للشخص"
+                },
+                {
+                    "name": "txtfAnlBGNachname",
+                    "type": "input",
+                    "title": "6 – اسم عائلة الشخص"
+                },
+                {
+                    "name": "dateAnlBGGebDatum",
+                    "type": "date",
+                    "title": "7 – تاريخ ميلاد الشخص",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "section_header_C_meb",
+                    "type": "section_header",
+                    "title": "C. تغذية مكلفة"
+                },
+                {
+                    "name": "radio_meb",
+                    "type": "radio",
+                    "title": "8 – هل تطلب الاحتياج الإضافي لأول مرة أم من جديد؟",
+                    "hints": [
+                        12
+                    ],
+                    "children": [
+                        {
+                            "name": "chbxAnlBGMehrbedarfErstmalig",
+                            "type": "option",
+                            "title": "لأول مرة"
+                        },
+                        {
+                            "name": "chbxAnlBGMehrbedarfErneut",
+                            "type": "option",
+                            "title": "من جديد"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "شهادة طبية",
+            "fields": [
+                {
+                    "name": "section_header_P_meb",
+                    "type": "section_header",
+                    "title": "بيانات المريض"
+                },
+                {
+                    "name": "txtfAeBPatVorname",
+                    "type": "input",
+                    "title": "1 – الاسم الأول (المريض)"
+                },
+                {
+                    "name": "txtfAeBPatNachname",
+                    "type": "input",
+                    "title": "2 – اسم العائلة (المريض)"
+                },
+                {
+                    "name": "dateAeBPatGebDatum",
+                    "type": "date",
+                    "title": "3 – تاريخ الميلاد (المريض)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "section_header_D_meb",
+                    "type": "section_header",
+                    "title": "بيانات الطبيب. تكتب العيادة المرض في الصفحة التالية من ملف PDF."
+                },
+                {
+                    "name": "txtfAeBArztAnrede",
+                    "type": "input",
+                    "title": "4 – اللقب (العيادة)"
+                },
+                {
+                    "name": "txtfAeBArztVorname",
+                    "type": "input",
+                    "title": "5 – الاسم الأول (العيادة)"
+                },
+                {
+                    "name": "txtfAeBArztNachname",
+                    "type": "input",
+                    "title": "6 – اسم العائلة (العيادة)"
+                },
+                {
+                    "name": "txtfAeBArztStr",
+                    "type": "input",
+                    "title": "7 – الشارع (العيادة)"
+                },
+                {
+                    "name": "txtfAeBArztHausNr",
+                    "type": "input",
+                    "title": "8 – رقم المنزل (العيادة)"
+                },
+                {
+                    "name": "txtfAeBArztPlz",
+                    "type": "input",
+                    "title": "9 – الرمز البريدي (العيادة)",
+                    "input_type": "number"
+                },
+                {
+                    "name": "txtfAeBArztOrt",
+                    "type": "input",
+                    "title": "10 – المدينة (العيادة)"
+                }
+            ]
+        }
+    ]
+}

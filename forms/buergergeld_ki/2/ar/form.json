@@ -1,0 +1,614 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_ki.pdf",
+    "annexes": [
+        {
+            "formId": "BUERGERGELD_UH3",
+            "when": [
+                {
+                    "field": "rbtnBGElternAusserhalb",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_UH2",
+            "when": [
+                {
+                    "field": "rbtnSchwanger",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_MEB",
+            "when": [
+                {
+                    "field": "rbtnMEB",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_BB",
+            "when": [
+                {
+                    "field": "rbtnBB",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_SV",
+            "when": [
+                {
+                    "field": "rbtnPKV",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "name": "Anlage UF",
+            "url": "https://www.arbeitsagentur.de/datei/anlageuf_ba032970.pdf",
+            "when": [
+                {
+                    "field": "rbtnSchadenDritte",
+                    "value": "yes"
+                }
+            ]
+        }
+    ],
+    "people": [
+        {
+            "who": [
+                "child"
+            ],
+            "firstName": "txtfKindVorname",
+            "lastName": "txtfKindNachname",
+            "birthDate": "dateKindGebDatum",
+            "ageBelow": 15
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. مقدّم الطلب – B. الطفل",
+            "fields": [
+                {
+                    "name": "section_header_A_ki",
+                    "type": "section_header",
+                    "title": "A. مقدّم الطلب"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – الاسم الأول",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – اسم العائلة",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاريخ الميلاد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – رقم مجموعة الاحتياج (Bedarfsgemeinschaft، إن وجد)"
+                },
+                {
+                    "name": "section_header_B_ki",
+                    "type": "section_header",
+                    "title": "B. البيانات الشخصية للطفل"
+                },
+                {
+                    "name": "txtfKindVorname",
+                    "type": "input",
+                    "title": "5 – الاسم الأول للطفل"
+                },
+                {
+                    "name": "txtfKindNachname",
+                    "type": "input",
+                    "title": "6 – اسم عائلة الطفل"
+                },
+                {
+                    "name": "dateKindGebDatum",
+                    "type": "date",
+                    "title": "7 – تاريخ ميلاد الطفل",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfKindGebName",
+                    "type": "input",
+                    "title": "8 – اسم العائلة عند الولادة أو الاسم السابق (إن كان مختلفًا)"
+                },
+                {
+                    "name": "txtfKindGebOrt",
+                    "type": "input",
+                    "title": "9 – مكان الميلاد"
+                },
+                {
+                    "name": "txtfKindGebLand",
+                    "type": "input",
+                    "title": "10 – بلد الميلاد"
+                },
+                {
+                    "name": "txtfKindStaatsangehoerigkeit",
+                    "type": "input",
+                    "title": "11 – الجنسية"
+                },
+                {
+                    "name": "radio_kind_geschlecht",
+                    "type": "radio",
+                    "title": "12 – الجنس",
+                    "children": [
+                        {
+                            "name": "chbxKindMaennlich",
+                            "type": "option",
+                            "title": "ذكر"
+                        },
+                        {
+                            "name": "chbxKindWeiblich",
+                            "type": "option",
+                            "title": "أنثى"
+                        },
+                        {
+                            "name": "chbxKindDivers",
+                            "type": "option",
+                            "title": "جنس آخر (divers)"
+                        },
+                        {
+                            "name": "chbxKindKeine",
+                            "type": "option",
+                            "title": "بدون تحديد"
+                        }
+                    ]
+                },
+                {
+                    "name": "radio_kind_rv",
+                    "type": "radio",
+                    "title": "13 – رقم التأمين التقاعدي / الاجتماعي للطفل (Rentenversicherungsnummer)",
+                    "hints": [
+                        2
+                    ],
+                    "children": [
+                        {
+                            "name": "chbxKindRVVorhanden",
+                            "type": "option",
+                            "title": "الرقم موجود"
+                        },
+                        {
+                            "name": "chbxKindRVKeine",
+                            "type": "option",
+                            "title": "الرقم غير موجود"
+                        },
+                        {
+                            "name": "chbxKindRVBeantragt",
+                            "type": "option",
+                            "title": "تم طلب الرقم"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfKindRVNr",
+                    "type": "input",
+                    "title": "13 – رقم التأمين التقاعدي / الاجتماعي (Rentenversicherungsnummer)",
+                    "show_when": {
+                        "field": "radio_kind_rv",
+                        "value": "chbxKindRVVorhanden"
+                    }
+                },
+                {
+                    "name": "numfStIDNr",
+                    "type": "input",
+                    "title": "14 – الرقم التعريفي الضريبي للطفل (Identifikationsnummer)",
+                    "input_type": "number",
+                    "hints": [
+                        2
+                    ]
+                },
+                {
+                    "name": "rbtnKindVormund",
+                    "type": "yesno",
+                    "title": "15 – هل للطفل وصي قانوني؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق نسخة من وثيقة التعيين.",
+                    "yes_no_option_selected": "yes"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. الجنسية – D. الوضع المعيشي",
+            "fields": [
+                {
+                    "name": "section_header_C_ki",
+                    "type": "section_header",
+                    "title": "C. بيانات أخرى عن الجنسية"
+                },
+                {
+                    "name": "rbtnAufenthalt",
+                    "type": "yesno",
+                    "title": "16 – هل لدى الطفل تصريح إقامة (Aufenthaltstitel) ساري المفعول؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق نسخة من تصريح الإقامة.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnAsylbLG",
+                    "type": "yesno",
+                    "title": "17 – هل يحصل الطفل على إعانات بموجب قانون إعانات طالبي اللجوء (Asylbewerberleistungsgesetz)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        9
+                    ],
+                    "yes_no_option_hint": "يرجى إرفاق إثبات لوضع الإقامة وقرار الإعانة.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "dateAsylbLG",
+                    "type": "date",
+                    "title": "18 – حتى متى يحصل الطفل على إعانات طالبي اللجوء؟",
+                    "show_when": {
+                        "field": "rbtnAsylbLG",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "txtfAZRNr",
+                    "type": "input",
+                    "title": "19 – رقم السجل المركزي للأجانب للطفل (AZR-Nummer، إن وجد)"
+                },
+                {
+                    "name": "rbtnKostenUebernahme",
+                    "type": "yesno",
+                    "title": "20 – هل تعهّد أحد بتحمّل جميع التكاليف أثناء إقامة الطفل في ألمانيا (Verpflichtungserklärung)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        3
+                    ],
+                    "yes_no_option_hint": "يرجى إرفاق إقرار التعهد أو إثبات آخر.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "txtfNatIDNr",
+                    "type": "input",
+                    "title": "21 – رقم الهوية الوطنية في البلد الأصلي (إن وجد)",
+                    "hints": [
+                        2
+                    ]
+                },
+                {
+                    "name": "section_header_D_ki",
+                    "type": "section_header",
+                    "title": "D. وضعك المعيشي الحالي"
+                },
+                {
+                    "name": "radio_kind_beziehung",
+                    "type": "radio",
+                    "title": "22 – ما هي علاقتك بالطفل؟",
+                    "children": [
+                        {
+                            "name": "chbxBeziehungAdoptiv",
+                            "type": "option",
+                            "title": "ابني/ابنتي أو طفل بالتبني"
+                        },
+                        {
+                            "name": "chbxBeziehungPartner",
+                            "type": "option",
+                            "title": "ابن/ابنة شريكي أو شريكتي"
+                        },
+                        {
+                            "name": "chbxBeziehungBruder",
+                            "type": "option",
+                            "title": "أخ أو أخت أو ابن/ابنة أخ أو أخت"
+                        },
+                        {
+                            "name": "chbxBeziehungSonstiges",
+                            "type": "option",
+                            "title": "غير ذلك"
+                        }
+                    ]
+                },
+                {
+                    "name": "rbtnBGElternAusserhalb",
+                    "type": "yesno",
+                    "title": "23 – هل يعيش أحد والدي الطفل خارج مجموعة الاحتياج (Bedarfsgemeinschaft)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        8
+                    ]
+                },
+                {
+                    "name": "rbtnElternHaushalt",
+                    "type": "yesno",
+                    "title": "24 – هل يعيش الطفل بالتناوب المنتظم عندك وعند الوالد الآخر؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnSchueler",
+                    "type": "yesno",
+                    "title": "25 – هل الطفل تلميذ في المدرسة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "dateEinschulung",
+                    "type": "date",
+                    "title": "26 – تاريخ دخول المدرسة (المتوقع)",
+                    "validation": "date_any"
+                },
+                {
+                    "name": "rbtnKostenBuecher",
+                    "type": "yesno",
+                    "title": "27 – هل هناك تكاليف للكتب المدرسية أو دفاتر التمارين؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        7
+                    ]
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "D. الوضع المعيشي (تتمة)",
+            "fields": [
+                {
+                    "name": "rbtnSchulbedarf",
+                    "type": "yesno",
+                    "title": "28 – هل طُلبت أو دُفعت في هذا العام الدراسي إعانات للاحتياجات المدرسية الشخصية لدى جهة أخرى؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnSchwanger",
+                    "type": "yesno",
+                    "title": "29 – هل الطفلة حامل؟",
+                    "yes_option_id": "ja",
+                    "no_option_id": "nein",
+                    "hints": [
+                        11
+                    ]
+                },
+                {
+                    "name": "dateEntbindung",
+                    "type": "date",
+                    "title": "30 – تاريخ الولادة المتوقع",
+                    "show_when": {
+                        "field": "rbtnSchwanger",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "rbtnMEB",
+                    "type": "yesno",
+                    "title": "31 – هل يحتاج الطفل لأسباب طبية إلى تغذية مرتفعة التكلفة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        12
+                    ]
+                },
+                {
+                    "name": "rbtnBB",
+                    "type": "yesno",
+                    "title": "32 – هل لدى الطفل احتياج خاص لا يمكن الاستغناء عنه (مثل تكاليف حق الزيارة عند انفصال الوالدين)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        13
+                    ]
+                },
+                {
+                    "name": "rbtnStationaer",
+                    "type": "yesno",
+                    "title": "33 – هل الطفل حاليًا أو قريبًا في مؤسسة إقامة داخلية (مثل المستشفى أو مركز إعادة التأهيل)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        14
+                    ]
+                },
+                {
+                    "name": "txtfStationaerArt",
+                    "type": "input",
+                    "title": "34 – نوع المؤسسة",
+                    "show_when": {
+                        "field": "rbtnStationaer",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateStationaerVon",
+                    "type": "date",
+                    "title": "35 – مدة الإقامة من",
+                    "show_when": {
+                        "field": "rbtnStationaer",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateStationaerBis",
+                    "type": "date",
+                    "title": "35 – مدة الإقامة حتى",
+                    "show_when": {
+                        "field": "rbtnStationaer",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "rbtnEinnahmen",
+                    "type": "yesno",
+                    "title": "36 – هل لدى الطفل إيرادات (مثل Kindergeld أو Kinderzuschlag أو النفقة أو معاش اليتيم)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق إثباتات لجميع الإيرادات. ويجب أن يظهر فيها نوع الإيراد واستلام المبلغ.",
+                    "yes_no_option_selected": "yes"
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "E. الوضع المعيشي السابق – F. التأمين الصحي",
+            "fields": [
+                {
+                    "name": "section_header_E_ki",
+                    "type": "section_header",
+                    "title": "E. الوضع المعيشي السابق"
+                },
+                {
+                    "name": "dateEinreise",
+                    "type": "date",
+                    "title": "37 – تاريخ الدخول إلى ألمانيا (إذا كان الطفل يعيش في الخارج سابقًا)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "rbtnBUEG",
+                    "type": "yesno",
+                    "title": "38 – هل طُلبت للطفل أو صُرفت له خلال السنوات الثلاث الأخيرة إعانة الضمان الأساسي (Grundsicherungsgeld) أو Bürgergeld أو المساعدة الاجتماعية (Sozialhilfe)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfLeistungArt",
+                    "type": "input",
+                    "title": "39 – نوع الإعانة",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateLeistungVon",
+                    "type": "date",
+                    "title": "40 – الفترة من",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateLeistungBis",
+                    "type": "date",
+                    "title": "40 – الفترة حتى",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "txtfTraegerName",
+                    "type": "input",
+                    "title": "41 – اسم الجهة المانحة للإعانة (مثل Jobcenter)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerStr",
+                    "type": "input",
+                    "title": "42 – الشارع (الجهة المانحة)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerHausNr",
+                    "type": "input",
+                    "title": "43 – رقم المنزل (الجهة المانحة)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerPlz",
+                    "type": "input",
+                    "title": "44 – الرمز البريدي (الجهة المانحة)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerOrt",
+                    "type": "input",
+                    "title": "45 – المدينة (الجهة المانحة)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnAnspruchDritte",
+                    "type": "yesno",
+                    "title": "46 – هل للطفل حق مالي تجاه الغير (مثل تعويض عن ضرر أو ميراث)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        10
+                    ],
+                    "yes_no_option_hint": "يرجى إرفاق إثبات لهذا الحق.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnSchadenDritte",
+                    "type": "yesno",
+                    "title": "47 – هل تعرض الطفل في حياته لحادث أو ضرر صحي بسبب شخص آخر؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "section_header_F_ki",
+                    "type": "section_header",
+                    "title": "F. التأمين الصحي وتأمين الرعاية"
+                },
+                {
+                    "name": "rbtnKVPV",
+                    "type": "yesno",
+                    "title": "48 – هل الطفل مؤمَّن عليه، أو كان مؤخرًا، في التأمين الصحي وتأمين الرعاية القانوني؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        15
+                    ]
+                },
+                {
+                    "name": "txtfKV",
+                    "type": "input",
+                    "title": "49 – اسم شركة التأمين الصحي للطفل (Krankenkasse)"
+                },
+                {
+                    "name": "rbtnPKV",
+                    "type": "yesno",
+                    "title": "50 – هل لدى الطفل تأمين خاص أو تأمين قانوني اختياري أو هو غير مؤمَّن عليه؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                }
+            ]
+        }
+    ]
+}

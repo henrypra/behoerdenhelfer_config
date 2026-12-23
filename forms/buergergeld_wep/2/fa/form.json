@@ -1,0 +1,1038 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_wep.pdf",
+    "annexes": [
+        {
+            "formId": "BUERGERGELD_EK"
+        },
+        {
+            "formId": "BUERGERGELD_VE",
+            "when": [
+                {
+                    "field": "radio_person_beziehung",
+                    "value": "chbxPartner"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_HG",
+            "when": [
+                {
+                    "field": "radio_person_beziehung",
+                    "value": "chbxVerwandt"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_VE",
+            "when": [
+                {
+                    "field": "radio_person_beziehung",
+                    "value": "chbxSonstige"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_UH1",
+            "when": [
+                {
+                    "field": "radio_famstand",
+                    "value": "chbxFamStandGetrennt"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_UH1",
+            "when": [
+                {
+                    "field": "radio_famstand",
+                    "value": "chbxFamStandGeschieden"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_UH1",
+            "when": [
+                {
+                    "field": "radio_famstand",
+                    "value": "chbxFamStandAufgehoben"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_UH2",
+            "when": [
+                {
+                    "field": "ui_rbtnVaterInBG",
+                    "value": "no"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_UH3",
+            "when": [
+                {
+                    "field": "rbtnBGElternAusserhalb",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_MEB",
+            "when": [
+                {
+                    "field": "rbtnMEB",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_BB",
+            "when": [
+                {
+                    "field": "rbtnBB",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_SV",
+            "when": [
+                {
+                    "field": "rbtnPKV",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "name": "Anlage UF",
+            "url": "https://www.arbeitsagentur.de/datei/anlageuf_ba032970.pdf",
+            "when": [
+                {
+                    "field": "rbtnSchadenDritte",
+                    "value": "yes"
+                }
+            ]
+        }
+    ],
+    "people": [
+        {
+            "who": [
+                "partner",
+                "child"
+            ],
+            "firstName": "txtfBGVorname",
+            "lastName": "txtfBGNachname",
+            "birthDate": "dateBGGebDatum",
+            "ageFrom": 15
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. درخواست‌کننده و B. شخص دیگر",
+            "fields": [
+                {
+                    "name": "section_header_A_wep",
+                    "type": "section_header",
+                    "title": "A. درخواست‌کننده"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – نام",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – نام خانوادگی",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاریخ تولد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – شمارهٔ خانوار مشترک (Bedarfsgemeinschaft، در صورت وجود)"
+                },
+                {
+                    "name": "section_header_B_wep",
+                    "type": "section_header",
+                    "title": "B. شخصی که این پیوست را برایش پر می‌کنید"
+                },
+                {
+                    "name": "txtfBGVorname",
+                    "type": "input",
+                    "title": "5 – نام این شخص"
+                },
+                {
+                    "name": "txtfBGNachname",
+                    "type": "input",
+                    "title": "6 – نام خانوادگی این شخص"
+                },
+                {
+                    "name": "dateBGGebDatum",
+                    "type": "date",
+                    "title": "7 – تاریخ تولد این شخص",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGGebName",
+                    "type": "input",
+                    "title": "8 – نام خانوادگی هنگام تولد یا نام پیشین (اگر فرق دارد)"
+                },
+                {
+                    "name": "txtfBGGebOrt",
+                    "type": "input",
+                    "title": "9 – محل تولد"
+                },
+                {
+                    "name": "txtfBGGebLand",
+                    "type": "input",
+                    "title": "10 – کشور محل تولد"
+                },
+                {
+                    "name": "txtfBGStaatsangehoerigkeit",
+                    "type": "input",
+                    "title": "11 – تابعیت"
+                },
+                {
+                    "name": "radio_person_geschlecht",
+                    "type": "radio",
+                    "title": "12 – جنسیت",
+                    "children": [
+                        {
+                            "name": "chbxBGMaennlich",
+                            "type": "option",
+                            "title": "مرد"
+                        },
+                        {
+                            "name": "chbxBGWeiblich",
+                            "type": "option",
+                            "title": "زن"
+                        },
+                        {
+                            "name": "chbxBGDivers",
+                            "type": "option",
+                            "title": "جنسیت دیگر (divers)"
+                        },
+                        {
+                            "name": "chbxBGKeine",
+                            "type": "option",
+                            "title": "بدون پاسخ"
+                        }
+                    ]
+                },
+                {
+                    "name": "radio_person_beziehung",
+                    "type": "radio",
+                    "title": "13 – نسبت شما با این شخص چیست؟",
+                    "hints": [
+                        8
+                    ],
+                    "children": [
+                        {
+                            "name": "chbxAdoptiv",
+                            "type": "option",
+                            "title": "فرزند خودم، فرزند شریک زندگی‌ام یا فرزندخوانده"
+                        },
+                        {
+                            "name": "chbxEhegatte",
+                            "type": "option",
+                            "title": "همسر یا شریک زندگی ثبت‌شده"
+                        },
+                        {
+                            "name": "chbxPartner",
+                            "type": "option",
+                            "title": "شریک زندگی"
+                        },
+                        {
+                            "name": "chbxVerwandt",
+                            "type": "option",
+                            "title": "خویشاوند سببی یا نسبی، مثلاً خواهر و برادر، پدربزرگ و مادربزرگ (بقیهٔ پرسش‌ها لازم نیست)"
+                        },
+                        {
+                            "name": "chbxSonstige",
+                            "type": "option",
+                            "title": "شخص دیگر (بقیهٔ پرسش‌ها لازم نیست)"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "B. شخص دیگر (ادامه) و C. تابعیت",
+            "fields": [
+                {
+                    "name": "radio_person_rv",
+                    "type": "radio",
+                    "title": "14 – شمارهٔ بیمهٔ بازنشستگی / تأمین اجتماعی این شخص (Rentenversicherungsnummer)",
+                    "hints": [
+                        2
+                    ],
+                    "children": [
+                        {
+                            "name": "chbxBGRVVorhanden",
+                            "type": "option",
+                            "title": "شماره را دارم"
+                        },
+                        {
+                            "name": "chbxBGRVKeine",
+                            "type": "option",
+                            "title": "شماره را ندارم"
+                        },
+                        {
+                            "name": "chbxBGRVBeantragt",
+                            "type": "option",
+                            "title": "شماره درخواست شده است"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfBGRVNr",
+                    "type": "input",
+                    "title": "14 – شمارهٔ بیمهٔ بازنشستگی / تأمین اجتماعی (Rentenversicherungsnummer)",
+                    "show_when": {
+                        "field": "radio_person_rv",
+                        "value": "chbxBGRVVorhanden"
+                    }
+                },
+                {
+                    "name": "numfStIDNr",
+                    "type": "input",
+                    "title": "15 – شمارهٔ شناسایی مالیاتی این شخص (Identifikationsnummer)",
+                    "input_type": "number",
+                    "hints": [
+                        2
+                    ]
+                },
+                {
+                    "name": "rbtnBGBetreuer",
+                    "type": "yesno",
+                    "title": "16 – آیا این شخص سرپرست قانونی، وکیل یا قیم دارد؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً حکم انتصاب، وکالت‌نامه یا کارت سرپرست را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "section_header_C_wep",
+                    "type": "section_header",
+                    "title": "C. اطلاعات بیشتر دربارهٔ تابعیت"
+                },
+                {
+                    "name": "rbtnAufenthalt",
+                    "type": "yesno",
+                    "title": "17 – آیا این شخص مجوز اقامت (Aufenthaltstitel) معتبر دارد؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً کپی مجوز اقامت را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnAsylbLG",
+                    "type": "yesno",
+                    "title": "18 – آیا این شخص طبق قانون کمک به پناهجویان (Asylbewerberleistungsgesetz) کمک دریافت می‌کند؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        9
+                    ],
+                    "yes_no_option_hint": "لطفاً مدرک وضعیت اقامت و نامهٔ تصمیم اداره را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "dateAsylbLG",
+                    "type": "date",
+                    "title": "19 – این شخص تا چه تاریخی کمک پناهجویان را دریافت می‌کند؟",
+                    "show_when": {
+                        "field": "rbtnAsylbLG",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "txtfAZRNr",
+                    "type": "input",
+                    "title": "20 – شمارهٔ ثبت مرکزی اتباع خارجی این شخص (AZR-Nummer، در صورت وجود)"
+                },
+                {
+                    "name": "rbtnKostenUebernahme",
+                    "type": "yesno",
+                    "title": "21 – آیا کسی تعهد داده است که همهٔ هزینه‌های اقامت این شخص در آلمان را بپردازد (Verpflichtungserklärung)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        3
+                    ],
+                    "yes_no_option_hint": "لطفاً تعهدنامه یا مدرک دیگری را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "txtfNatIDNr",
+                    "type": "input",
+                    "title": "22 – شمارهٔ ملی کشور مبدأ (در صورت وجود)",
+                    "hints": [
+                        2
+                    ]
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "D. وضعیت فعلی زندگی",
+            "fields": [
+                {
+                    "name": "section_header_D_wep",
+                    "type": "section_header",
+                    "title": "D. وضعیت فعلی زندگی"
+                },
+                {
+                    "name": "radio_famstand",
+                    "type": "radio",
+                    "title": "23 – وضعیت تأهل این شخص (Familienstand)",
+                    "children": [
+                        {
+                            "name": "chbxFamStandLedig",
+                            "type": "option",
+                            "title": "مجرد"
+                        },
+                        {
+                            "name": "chbxFamStandVerheiratet",
+                            "type": "option",
+                            "title": "متأهل"
+                        },
+                        {
+                            "name": "chbxFamStandVerwitwet",
+                            "type": "option",
+                            "title": "همسر فوت‌شده"
+                        },
+                        {
+                            "name": "chbxFamStandEingetragen",
+                            "type": "option",
+                            "title": "شراکت زندگی ثبت‌شده"
+                        },
+                        {
+                            "name": "chbxFamStandGetrennt",
+                            "type": "option",
+                            "title": "جداشده به‌طور دائم"
+                        },
+                        {
+                            "name": "chbxFamStandGeschieden",
+                            "type": "option",
+                            "title": "طلاق‌گرفته"
+                        },
+                        {
+                            "name": "chbxFamStandAufgehoben",
+                            "type": "option",
+                            "title": "شراکت زندگی پایان‌یافته"
+                        }
+                    ]
+                },
+                {
+                    "name": "dateGetrennt",
+                    "type": "date",
+                    "title": "24 – جدایی، طلاق یا پایان شراکت از چه تاریخی بوده است؟ (در صورت لزوم)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "rbtnErwerbsfaehig",
+                    "type": "yesno",
+                    "title": "25 – آیا این شخص از نظر سلامتی می‌تواند دست‌کم سه ساعت در روز کار کند (توانایی کار، Erwerbsfähigkeit)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        5
+                    ]
+                },
+                {
+                    "name": "rbtnSchwanger",
+                    "type": "yesno",
+                    "title": "26 – آیا این شخص باردار است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        11
+                    ]
+                },
+                {
+                    "name": "ui_rbtnVaterInBG",
+                    "type": "yesno",
+                    "title": "آیا پدر کودک در خانوار مشترک زندگی می‌کند؟",
+                    "show_when": {
+                        "field": "rbtnSchwanger",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateEntbindung",
+                    "type": "date",
+                    "title": "27 – تاریخ احتمالی زایمان",
+                    "show_when": {
+                        "field": "rbtnSchwanger",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "rbtnElternHaushalt",
+                    "type": "yesno",
+                    "title": "28 – فقط برای افراد ۱۵ تا ۱۸ ساله: آیا این شخص به‌طور منظم به نوبت نزد شما و والد دیگر زندگی می‌کند؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnBGElternAusserhalb",
+                    "type": "yesno",
+                    "title": "29 – آیا این شخص کمتر از ۲۵ سال دارد و دست‌کم یکی از والدینش بیرون از خانوار مشترک (Bedarfsgemeinschaft) زندگی می‌کند؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        8
+                    ]
+                },
+                {
+                    "name": "rbtnSchueler",
+                    "type": "yesno",
+                    "title": "30 – آیا این شخص دانش‌آموز، دانشجو یا کارآموز است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        6
+                    ],
+                    "yes_no_option_hint": "لطفاً مدارک را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnKostenBuecher",
+                    "type": "yesno",
+                    "title": "31 – آیا هزینهٔ کتاب درسی یا کتاب کار دارید؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        7
+                    ],
+                    "show_when": {
+                        "field": "rbtnSchueler",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnAusbildungUnterkunft",
+                    "type": "yesno",
+                    "title": "32 – آیا این شخص در دورهٔ آموزش بیرون از خانه اسکان داده شده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        6
+                    ],
+                    "show_when": {
+                        "field": "rbtnSchueler",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnLeistungAndere",
+                    "type": "yesno",
+                    "title": "33 – آیا این شخص کمک‌های دیگری درخواست کرده یا می‌خواهد درخواست کند؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "multi_leistungen",
+                    "type": "multiselect",
+                    "title": "34 – کدام کمک‌ها؟ لطفاً در صورت امکان مدارک را پیوست کنید.",
+                    "show_when": {
+                        "field": "rbtnLeistungAndere",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "chbxLeistungBafoeg",
+                            "type": "option",
+                            "title": "BAföG (کمک‌هزینهٔ تحصیلی)"
+                        },
+                        {
+                            "name": "chbxLeistungBAB",
+                            "type": "option",
+                            "title": "BAB (کمک‌هزینهٔ آموزش حرفه‌ای)"
+                        },
+                        {
+                            "name": "chbxLeistungWohngeld",
+                            "type": "option",
+                            "title": "کمک‌هزینهٔ مسکن (Wohngeld)"
+                        },
+                        {
+                            "name": "chbxLeistungArbeitslosengeld",
+                            "type": "option",
+                            "title": "بیمهٔ بیکاری (Arbeitslosengeld)"
+                        },
+                        {
+                            "name": "chbxLeistungRente",
+                            "type": "option",
+                            "title": "حقوق بازنشستگی (Rente)"
+                        },
+                        {
+                            "name": "chbxLeistungKRG",
+                            "type": "option",
+                            "title": "غرامت بیماری (Krankengeld)"
+                        },
+                        {
+                            "name": "chbxLeistungKG",
+                            "type": "option",
+                            "title": "کمک‌هزینهٔ فرزند (Kindergeld)"
+                        },
+                        {
+                            "name": "chbxLeistungKIZ",
+                            "type": "option",
+                            "title": "کمک تکمیلی فرزند (Kinderzuschlag)"
+                        },
+                        {
+                            "name": "chbxLeistungSonstiges",
+                            "type": "option",
+                            "title": "موارد دیگر"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfLeistungSonstiges",
+                    "type": "input",
+                    "title": "34 – کمک دیگر (توضیح)",
+                    "show_when": {
+                        "field": "chbxLeistungSonstiges",
+                        "value": "true"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "D. وضعیت زندگی (ادامه) و E. وضعیت پیشین",
+            "fields": [
+                {
+                    "name": "rbtnMEB",
+                    "type": "yesno",
+                    "title": "35 – آیا این شخص به دلایل پزشکی به تغذیهٔ پرهزینه نیاز دارد؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        12
+                    ]
+                },
+                {
+                    "name": "rbtnMEBBehinderung",
+                    "type": "yesno",
+                    "title": "36 – آیا این شخص توانایی کار ندارد و کارت معلولیت شدید با علامت G دارد؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        21
+                    ],
+                    "yes_no_option_hint": "لطفاً مدرکی پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnBehinderung",
+                    "type": "yesno",
+                    "title": "37 – آیا این شخص معلولیت دارد؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnLeistungTeilhabe",
+                    "type": "yesno",
+                    "title": "38 – آیا این شخص کمک برای مشارکت در زندگی شغلی (§ 49 SGB IX)، کمک‌های دیگر برای شغل مناسب یا کمک‌های ادغام (§ 112 SGB IX) دریافت می‌کند؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً نامهٔ تصمیم اداره (Bescheid) را پیوست کنید.",
+                    "yes_no_option_selected": "yes",
+                    "show_when": {
+                        "field": "rbtnBehinderung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnBB",
+                    "type": "yesno",
+                    "title": "39 – آیا این شخص نیاز ویژهٔ اجتناب‌ناپذیری دارد (مثلاً هزینهٔ ملاقات فرزند پس از جدایی والدین)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        13
+                    ]
+                },
+                {
+                    "name": "rbtnStationaer",
+                    "type": "yesno",
+                    "title": "40 – آیا این شخص اکنون یا به‌زودی در مؤسسه‌ای شبانه‌روزی است (مثلاً بیمارستان، خانهٔ سالمندان، زندان)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        14
+                    ]
+                },
+                {
+                    "name": "txtfStationaerArt",
+                    "type": "input",
+                    "title": "41 – نوع مؤسسه",
+                    "show_when": {
+                        "field": "rbtnStationaer",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateStationaerVon",
+                    "type": "date",
+                    "title": "42 – مدت اقامت از",
+                    "show_when": {
+                        "field": "rbtnStationaer",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateStationaerBis",
+                    "type": "date",
+                    "title": "42 – مدت اقامت تا",
+                    "show_when": {
+                        "field": "rbtnStationaer",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "section_header_E_wep",
+                    "type": "section_header",
+                    "title": "E. وضعیت پیشین زندگی"
+                },
+                {
+                    "name": "dateEinreise",
+                    "type": "date",
+                    "title": "43 – تاریخ ورود به آلمان (اگر این شخص پیش‌تر خارج از کشور زندگی می‌کرده است)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "rbtnBUEG",
+                    "type": "yesno",
+                    "title": "44 – آیا این شخص در سه سال گذشته کمک‌هزینهٔ تأمین پایه (Grundsicherungsgeld)، Bürgergeld یا کمک اجتماعی (Sozialhilfe) درخواست یا دریافت کرده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfLeistungArt",
+                    "type": "input",
+                    "title": "45 – نوع کمک",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateLeistungVon",
+                    "type": "date",
+                    "title": "46 – دوره از",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateLeistungBis",
+                    "type": "date",
+                    "title": "46 – دوره تا",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "txtfTraegerName",
+                    "type": "input",
+                    "title": "47 – نام نهاد پرداخت‌کننده (مثلاً Jobcenter)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerStr",
+                    "type": "input",
+                    "title": "48 – خیابان (نهاد پرداخت‌کننده)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerHausNr",
+                    "type": "input",
+                    "title": "49 – پلاک (نهاد پرداخت‌کننده)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerPlz",
+                    "type": "input",
+                    "title": "50 – کد پستی (نهاد پرداخت‌کننده)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerOrt",
+                    "type": "input",
+                    "title": "51 – شهر (نهاد پرداخت‌کننده)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 5,
+            "title": "E. پنج سال گذشته",
+            "fields": [
+                {
+                    "name": "section_header_E2_wep",
+                    "type": "section_header",
+                    "title": "در پنج سال گذشته چه مواردی دربارهٔ این شخص درست است؟ لطفاً مدارک را پیوست کنید."
+                },
+                {
+                    "name": "rbtnAngestellt",
+                    "type": "yesno",
+                    "title": "52 – آیا این شخص استخدام یا شاغل بوده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "dateBeschaeftigtVon",
+                    "type": "date",
+                    "title": "53 – شاغل از",
+                    "show_when": {
+                        "field": "rbtnAngestellt",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateBeschaeftigtBis",
+                    "type": "date",
+                    "title": "53 – شاغل تا",
+                    "show_when": {
+                        "field": "rbtnAngestellt",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateBeschaeftigt2Von",
+                    "type": "date",
+                    "title": "53 – دورهٔ دوم از",
+                    "show_when": {
+                        "field": "rbtnAngestellt",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateBeschaeftigtV2Bis",
+                    "type": "date",
+                    "title": "53 – دورهٔ دوم تا",
+                    "show_when": {
+                        "field": "rbtnAngestellt",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "rbtnLohnanspruch",
+                    "type": "yesno",
+                    "title": "54 – آیا کارفرمای (پیشین) هنوز به این شخص دستمزد بدهکار است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        10
+                    ],
+                    "show_when": {
+                        "field": "rbtnAngestellt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGName",
+                    "type": "input",
+                    "title": "55 – نام کارفرما",
+                    "show_when": {
+                        "field": "rbtnLohnanspruch",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGStr",
+                    "type": "input",
+                    "title": "56 – خیابان (کارفرما)",
+                    "show_when": {
+                        "field": "rbtnLohnanspruch",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGHausNr",
+                    "type": "input",
+                    "title": "57 – پلاک (کارفرما)",
+                    "show_when": {
+                        "field": "rbtnLohnanspruch",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGPlz",
+                    "type": "input",
+                    "title": "58 – کد پستی (کارفرما)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnLohnanspruch",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGOrt",
+                    "type": "input",
+                    "title": "59 – شهر (کارفرما)",
+                    "show_when": {
+                        "field": "rbtnLohnanspruch",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnSelbstaendig",
+                    "type": "yesno",
+                    "title": "60 – آیا این شخص خویش‌فرما یا دارای شغل آزاد بوده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnEntgeltersatz",
+                    "type": "yesno",
+                    "title": "61 – آیا این شخص کمک‌های جایگزین دستمزد دریافت کرده است (مثلاً غرامت بیماری، بیمهٔ بیکاری، کمک‌هزینهٔ والدین)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfEntgeltersatz",
+                    "type": "input",
+                    "title": "62 – نوع کمک جایگزین دستمزد",
+                    "show_when": {
+                        "field": "rbtnEntgeltersatz",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateEntgeltersatzVon",
+                    "type": "date",
+                    "title": "63 – دوره از",
+                    "show_when": {
+                        "field": "rbtnEntgeltersatz",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateEntgeltersatzBis",
+                    "type": "date",
+                    "title": "63 – دوره تا",
+                    "show_when": {
+                        "field": "rbtnEntgeltersatz",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "rbtnWehrdienst",
+                    "type": "yesno",
+                    "title": "64 – آیا این شخص خدمت سربازی یا خدمت داوطلبانه انجام داده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnPflege",
+                    "type": "yesno",
+                    "title": "65 – آیا این شخص از خویشاوندی مراقبت کرده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtareaLebensunterhalt",
+                    "type": "input",
+                    "title": "66 – اگر هیچ‌یک درست نیست: این شخص هزینهٔ زندگی را از کجا تأمین کرده است؟ (مثلاً کمک خویشاوندان، پس‌انداز، ارث)"
+                }
+            ]
+        },
+        {
+            "pageNumber": 6,
+            "title": "E. حقوق مالی و F. بیمهٔ درمانی",
+            "fields": [
+                {
+                    "name": "rbtnAnspruchDritte",
+                    "type": "yesno",
+                    "title": "67 – آیا این شخص از شخص دیگری طلب یا حقی دارد (مثلاً خسارت، ارث)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        10
+                    ],
+                    "yes_no_option_hint": "لطفاً مدرک این حق را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnSchadenDritte",
+                    "type": "yesno",
+                    "title": "68 – آیا این شخص تاکنون در اثر کار دیگران دچار حادثه یا آسیب جسمی شده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "section_header_F_wep",
+                    "type": "section_header",
+                    "title": "F. بیمهٔ درمان و مراقبت"
+                },
+                {
+                    "name": "rbtnKVPV",
+                    "type": "yesno",
+                    "title": "69 – آیا این شخص در بیمهٔ قانونی درمان و مراقبت بیمه است یا آخرین بار بوده است (بیمهٔ خانوادگی یا اجباری)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        15
+                    ]
+                },
+                {
+                    "name": "txtfKV",
+                    "type": "input",
+                    "title": "70 – نام صندوق بیمهٔ درمانی این شخص (Krankenkasse)"
+                },
+                {
+                    "name": "rbtnPKV",
+                    "type": "yesno",
+                    "title": "71 – آیا این شخص بیمهٔ خصوصی یا بیمهٔ قانونی اختیاری دارد یا بیمه نیست؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                }
+            ]
+        }
+    ]
+}

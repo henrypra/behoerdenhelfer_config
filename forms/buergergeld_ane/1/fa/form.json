@@ -1,0 +1,182 @@
+{
+    "date": "05/2026",
+    "pdfAssetPath": "anfrage_nichterreichbarkeit.pdf",
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. شخص و B. مدت",
+            "fields": [
+                {
+                    "name": "section_header_A_ane",
+                    "type": "section_header",
+                    "title": "A. مشخصات فردی"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – نام",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonName",
+                    "type": "input",
+                    "title": "2 – نام خانوادگی",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاریخ تولد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfPersonKdNr",
+                    "type": "input",
+                    "title": "4 – شمارهٔ مشتری (اگر می‌دانید)"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "5 – شمارهٔ خانوار مشترک (Bedarfsgemeinschaft، اگر می‌دانید)"
+                },
+                {
+                    "name": "section_header_B_ane",
+                    "type": "section_header",
+                    "title": "B. غیبت برنامه‌ریزی‌شده"
+                },
+                {
+                    "name": "dateNichterreichbarkeitVon",
+                    "type": "date",
+                    "title": "6 – غیبت از",
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateNichterreichbarkeitBis",
+                    "type": "date",
+                    "title": "6 – غیبت تا",
+                    "validation": "date_any"
+                },
+                {
+                    "name": "radio_ane_grund",
+                    "type": "radio",
+                    "title": "7 – چرا در دسترس نیستید؟",
+                    "children": [
+                        {
+                            "name": "chbxNichterreichbarkeitUrlaub",
+                            "type": "option",
+                            "title": "تعطیلات"
+                        },
+                        {
+                            "name": "chbxNichterreichbarkeitArzt",
+                            "type": "option",
+                            "title": "پیشگیری یا توان‌بخشی با تجویز پزشک (مدرک را پیوست کنید)"
+                        },
+                        {
+                            "name": "chbxNichterreichbarkeitKirche",
+                            "type": "option",
+                            "title": "مراسم کلیسا، اتحادیهٔ کارگری یا رویداد دیگری به نفع عموم (اطلاعات آن را پیوست کنید)"
+                        },
+                        {
+                            "name": "chbxNichterreichbarkeitWohin",
+                            "type": "option",
+                            "title": "جستجوی دورهٔ آموزشی یا کار در شهری دیگر"
+                        },
+                        {
+                            "name": "chbxNichterreichbarkeitEhre",
+                            "type": "option",
+                            "title": "کار داوطلبانه در جایی دیگر (مدرک را پیوست کنید)"
+                        },
+                        {
+                            "name": "chbxNichterreichbarkeitSonst",
+                            "type": "option",
+                            "title": "دلیل دیگر، مثلاً مراقبت از بستگان (در صورت امکان مدرک را پیوست کنید)"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtareaNichterreichbarkeitWohin",
+                    "type": "input",
+                    "title": "7 – کجا می‌روید و موضوع کدام محل آموزش یا کار است؟",
+                    "show_when": {
+                        "field": "radio_ane_grund",
+                        "value": "chbxNichterreichbarkeitWohin"
+                    }
+                },
+                {
+                    "name": "txtareaNichterreichbarkeitSonst",
+                    "type": "input",
+                    "title": "7 – دلیل چیست؟",
+                    "show_when": {
+                        "field": "radio_ane_grund",
+                        "value": "chbxNichterreichbarkeitSonst"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "راه تماس و حق دریافت کمک",
+            "fields": [
+                {
+                    "name": "section_header_kontakt_ane",
+                    "type": "section_header",
+                    "title": "فقط اگر تعطیلات نیست: راه تماس در زمان غیبت"
+                },
+                {
+                    "name": "radio_ane_kontakt",
+                    "type": "radio",
+                    "title": "8 – Jobcenter چطور به شما دسترسی دارد؟ بدون راه تماس، در این مدت Grundsicherungsgeld پرداخت نمی‌شود.",
+                    "children": [
+                        {
+                            "name": "chbxKontaktOnline",
+                            "type": "option",
+                            "title": "آنلاین از طریق صندوق پیام؛ با همکاری آنلاین موافقت کرده‌ام"
+                        },
+                        {
+                            "name": "chbxKontaktSonst",
+                            "type": "option",
+                            "title": "با ایمیل، تلفن یا راه دیگر"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfKontakt",
+                    "type": "input",
+                    "title": "8 – ایمیل، شمارهٔ تلفن یا راه دیگر",
+                    "show_when": {
+                        "field": "radio_ane_kontakt",
+                        "value": "chbxKontaktSonst"
+                    }
+                },
+                {
+                    "name": "section_header_anspruch_ane",
+                    "type": "section_header",
+                    "title": "اگر Jobcenter موافقت نکند یا فقط با مدت کوتاه‌تری موافقت کند"
+                },
+                {
+                    "name": "radio_ane_anspruch",
+                    "type": "radio",
+                    "title": "9 – در این صورت چه می‌کنید؟",
+                    "children": [
+                        {
+                            "name": "chbxLeistungsanspruchDa",
+                            "type": "option",
+                            "title": "نمی‌روم."
+                        },
+                        {
+                            "name": "chbxLeistungsanspruchWeg",
+                            "type": "option",
+                            "title": "فقط تا زمانی که کمک دریافت می‌کنم غایب می‌مانم."
+                        },
+                        {
+                            "name": "chbxLeistungsanspruchLang",
+                            "type": "option",
+                            "title": "با این حال تمام مدت غایب می‌مانم. می‌دانم که از هفتهٔ چهارم نه پولی پرداخت می‌شود و نه بیمهٔ درمانی قانونی دارم."
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

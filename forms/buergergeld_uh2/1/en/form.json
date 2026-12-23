@@ -1,0 +1,355 @@
+{
+  "date": "10/2026",
+  "pdfAssetPath": "anlage_uh2.pdf",
+  "people": [
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "firstName": "txtfBGVorname",
+      "lastName": "txtfBGNachname",
+      "birthDate": "dateBGGebDatum"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Applicant & B. Pregnant person",
+      "fields": [
+        {
+          "name": "section_header_A_uh2",
+          "type": "section_header",
+          "title": "A. Applicant"
+        },
+        {
+          "name": "txtfPersonVorname",
+          "type": "input",
+          "title": "1 – First name",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfPersonNachname",
+          "type": "input",
+          "title": "2 – Last name",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "datePersonGebDatum",
+          "type": "date",
+          "title": "3 – Date of birth",
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
+        },
+        {
+          "name": "txtfBGNr",
+          "type": "input",
+          "title": "4 – Number of the Bedarfsgemeinschaft (if available)"
+        },
+        {
+          "name": "section_header_B_uh2",
+          "type": "section_header",
+          "title": "B. Pregnant person"
+        },
+        {
+          "name": "txtfBGVorname",
+          "type": "input",
+          "title": "5 – First name of the person"
+        },
+        {
+          "name": "txtfBGNachname",
+          "type": "input",
+          "title": "6 – Last name of the person"
+        },
+        {
+          "name": "dateBGGebDatum",
+          "type": "date",
+          "title": "7 – Date of birth of the person",
+          "validation": "date_past"
+        },
+        {
+          "name": "section_header_C_uh2",
+          "type": "section_header",
+          "title": "C. Expected date of delivery"
+        },
+        {
+          "name": "dateBGEntbindung",
+          "type": "date",
+          "title": "8 – Expected date of delivery",
+          "validation": "date_any"
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "D. Father of the child",
+      "fields": [
+        {
+          "name": "section_header_D_uh2",
+          "type": "section_header",
+          "title": "D. Father of the child who does not live in the Bedarfsgemeinschaft"
+        },
+        {
+          "name": "radio_uh2_vater",
+          "type": "radio",
+          "title": "9 – Is the father known?",
+          "children": [
+            {
+              "name": "chbxKindsvaterBekannt",
+              "type": "option",
+              "title": "Yes, he is known"
+            },
+            {
+              "name": "chbxKindsvaterUnbekannt",
+              "type": "option",
+              "title": "No, he is unknown"
+            },
+            {
+              "name": "chbxKindsvaterVerstorben",
+              "type": "option",
+              "title": "He has died (please name the heir with contact details under “Other information”)"
+            }
+          ]
+        },
+        {
+          "name": "section_header_D2_uh2",
+          "type": "section_header",
+          "title": "Details of the father, if known or deceased"
+        },
+        {
+          "name": "txtfKindsvaterVorname",
+          "type": "input",
+          "title": "10 – First name (father)"
+        },
+        {
+          "name": "txtfKindsvaterNachname",
+          "type": "input",
+          "title": "11 – Last name (father)"
+        },
+        {
+          "name": "dateKindsvaterGebDatum",
+          "type": "date",
+          "title": "12 – Date of birth (father)",
+          "validation": "date_past"
+        },
+        {
+          "name": "txtfKindsvaterGebName",
+          "type": "input",
+          "title": "13 – Birth name (if different)"
+        },
+        {
+          "name": "txtfKindsvaterStr",
+          "type": "input",
+          "title": "14 – Street (last known address)"
+        },
+        {
+          "name": "txtfKindsvaterHausNr",
+          "type": "input",
+          "title": "15 – House number (last known address)"
+        },
+        {
+          "name": "txtfKindsvaterPlz",
+          "type": "input",
+          "title": "16 – Postal code (last known address)",
+          "input_type": "number"
+        },
+        {
+          "name": "txtfKindsvaterOrt",
+          "type": "input",
+          "title": "17 – City (last known address)"
+        },
+        {
+          "name": "txtfKindsvaterLand",
+          "type": "input",
+          "title": "18 – Country (last known address)"
+        },
+        {
+          "name": "txtareaKindsvaterAnschrift",
+          "type": "input",
+          "title": "19 – Lives with (name and address, if applicable)"
+        }
+      ]
+    },
+    {
+      "pageNumber": 3,
+      "title": "E. Paternity & F. Maintenance",
+      "fields": [
+        {
+          "name": "section_header_E_uh2",
+          "type": "section_header",
+          "title": "E. Paternity"
+        },
+        {
+          "name": "rbtnVaterschaft",
+          "type": "yesno",
+          "title": "20 – Has paternity already been recognised?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose proof, for example the recognition with the consent of the mother.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "dateVaterschaft",
+          "type": "date",
+          "title": "21 – Date of recognition",
+          "show_when": {
+            "field": "rbtnVaterschaft",
+            "value": "yes"
+          },
+          "validation": "date_past"
+        },
+        {
+          "name": "section_header_F_uh2",
+          "type": "section_header",
+          "title": "F. Maintenance"
+        },
+        {
+          "name": "rbtnUH",
+          "type": "yesno",
+          "title": "22 – Does the father already pay maintenance or provide things (for example baby equipment)?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "multi_uh2_art",
+          "type": "multiselect",
+          "title": "23 – What does the pregnant person receive? Please enclose proof.",
+          "show_when": {
+            "field": "rbtnUH",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "chbxUHBarunterhalt",
+              "type": "option",
+              "title": "Money"
+            },
+            {
+              "name": "chbxUHAusstattung",
+              "type": "option",
+              "title": "Baby equipment"
+            },
+            {
+              "name": "chbxUHBekleidung",
+              "type": "option",
+              "title": "Maternity clothes"
+            }
+          ]
+        },
+        {
+          "name": "numfUHBarunterhalt",
+          "type": "input",
+          "title": "23 – Amount per month in euros",
+          "input_type": "number",
+          "show_when": {
+            "field": "chbxUHBarunterhalt",
+            "value": "true"
+          }
+        },
+        {
+          "name": "section_header_V_uh2",
+          "type": "section_header",
+          "title": "G. Representation"
+        },
+        {
+          "name": "rbtnVertretung",
+          "type": "yesno",
+          "title": "24 – Does someone represent you in ongoing maintenance proceedings?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            30
+          ]
+        },
+        {
+          "name": "multi_vertretung",
+          "type": "multiselect",
+          "title": "25 – Who represents you?",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "chbxVertretungRechtsanwalt",
+              "type": "option",
+              "title": "Lawyer"
+            },
+            {
+              "name": "chbxVertretungBetreuer",
+              "type": "option",
+              "title": "Legal guardian"
+            },
+            {
+              "name": "chbxVertretungJugendamt",
+              "type": "option",
+              "title": "Youth welfare office (Jugendamt)"
+            },
+            {
+              "name": "chbxVertretungSonstigeStelle",
+              "type": "option",
+              "title": "Other office"
+            }
+          ]
+        },
+        {
+          "name": "txtfVertretungName",
+          "type": "input",
+          "title": "26 – Name of the representative",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfVertretungStr",
+          "type": "input",
+          "title": "27 – Street (representative)",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfVertretungHausNr",
+          "type": "input",
+          "title": "28 – House number (representative)",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfVertretungPlz",
+          "type": "input",
+          "title": "29 – Postal code (representative)",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfVertretungOrt",
+          "type": "input",
+          "title": "30 – City (representative)",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "section_header_S_uh2",
+          "type": "section_header",
+          "title": "H. Other information"
+        },
+        {
+          "name": "txtareaSonstigeMitteilungen",
+          "type": "input",
+          "title": "31 – Is there anything else you would like to tell the office?"
+        }
+      ]
+    }
+  ]
+}

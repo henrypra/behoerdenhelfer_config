@@ -1,0 +1,582 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_uh3.pdf",
+    "people": [
+        {
+            "who": [
+                "child"
+            ],
+            "firstName": "txtfUHBVorname",
+            "lastName": "txtfUHBNachname",
+            "birthDate": "dateUHBGebDatum",
+            "ageBelow": 25
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. مقدّم الطلب – B. الطفل",
+            "fields": [
+                {
+                    "name": "section_header_A_uh3",
+                    "type": "section_header",
+                    "title": "A. مقدّم الطلب"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – الاسم الأول",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – اسم العائلة",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاريخ الميلاد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – رقم مجموعة الاحتياج (Bedarfsgemeinschaft، إن وجد)"
+                },
+                {
+                    "name": "section_header_B_uh3",
+                    "type": "section_header",
+                    "title": "B. طفل أو شاب دون 25 عامًا له حق في النفقة"
+                },
+                {
+                    "name": "txtfUHBVorname",
+                    "type": "input",
+                    "title": "5 – الاسم الأول للطفل"
+                },
+                {
+                    "name": "txtfUHBNachname",
+                    "type": "input",
+                    "title": "6 – اسم عائلة الطفل"
+                },
+                {
+                    "name": "dateUHBGebDatum",
+                    "type": "date",
+                    "title": "7 – تاريخ ميلاد الطفل",
+                    "validation": "date_past"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. الوالد الأول",
+            "fields": [
+                {
+                    "name": "section_header_C_uh3",
+                    "type": "section_header",
+                    "title": "C. الوالد الأول"
+                },
+                {
+                    "name": "radio_uh3_eltern1",
+                    "type": "radio",
+                    "title": "8 – هل أحد الوالدين معروف؟",
+                    "children": [
+                        {
+                            "name": "chbxElternBekannt",
+                            "type": "option",
+                            "title": "نعم، معروف"
+                        },
+                        {
+                            "name": "chbxElternUnbekannt",
+                            "type": "option",
+                            "title": "لا، غير معروف"
+                        },
+                        {
+                            "name": "chbxElternVerstorben",
+                            "type": "option",
+                            "title": "متوفى (يرجى ذكر الوريث وبيانات التواصل معه في «Sonstige Mitteilungen»)"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfElternVorname",
+                    "type": "input",
+                    "title": "9 – الاسم الأول (أحد الوالدين)"
+                },
+                {
+                    "name": "txtfElternNachname",
+                    "type": "input",
+                    "title": "10 – اسم العائلة (أحد الوالدين)"
+                },
+                {
+                    "name": "dateElternGebDatum",
+                    "type": "date",
+                    "title": "11 – تاريخ الميلاد (أحد الوالدين)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfElternGebName",
+                    "type": "input",
+                    "title": "12 – اسم العائلة عند الولادة (إن كان مختلفًا)"
+                },
+                {
+                    "name": "txtfElternStr",
+                    "type": "input",
+                    "title": "13 – الشارع (آخر عنوان معروف)"
+                },
+                {
+                    "name": "txtfElternHausNr",
+                    "type": "input",
+                    "title": "14 – رقم المنزل (آخر عنوان معروف)"
+                },
+                {
+                    "name": "txtfElternPlz",
+                    "type": "input",
+                    "title": "15 – الرمز البريدي (آخر عنوان معروف)",
+                    "input_type": "number"
+                },
+                {
+                    "name": "txtfElternOrt",
+                    "type": "input",
+                    "title": "16 – المدينة (آخر عنوان معروف)"
+                },
+                {
+                    "name": "txtfElternLand",
+                    "type": "input",
+                    "title": "17 – البلد (آخر عنوان معروف)"
+                },
+                {
+                    "name": "txtareaElternAnschrift",
+                    "type": "input",
+                    "title": "18 – يسكن عند (الاسم والعنوان، إن انطبق ذلك)"
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "C. الوالد الثاني",
+            "fields": [
+                {
+                    "name": "section_header_C2_uh3",
+                    "type": "section_header",
+                    "title": "C. الوالد الثاني"
+                },
+                {
+                    "name": "radio_uh3_eltern2",
+                    "type": "radio",
+                    "title": "19 – هل الوالد الآخر معروف؟",
+                    "children": [
+                        {
+                            "name": "chbxEltern2Bekannt",
+                            "type": "option",
+                            "title": "نعم، معروف"
+                        },
+                        {
+                            "name": "chbxEltern2Unbekannt",
+                            "type": "option",
+                            "title": "لا، غير معروف"
+                        },
+                        {
+                            "name": "chbxEltern2Verstorben",
+                            "type": "option",
+                            "title": "متوفى (يرجى ذكر الوريث وبيانات التواصل معه في «Sonstige Mitteilungen»)"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfEltern2Vorname",
+                    "type": "input",
+                    "title": "20 – الاسم الأول (أحد الوالدين)"
+                },
+                {
+                    "name": "txtfEltern2Nachname",
+                    "type": "input",
+                    "title": "21 – اسم العائلة (أحد الوالدين)"
+                },
+                {
+                    "name": "dateEltern2GebDatum",
+                    "type": "date",
+                    "title": "22 – تاريخ الميلاد (أحد الوالدين)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfEltern2GebName",
+                    "type": "input",
+                    "title": "23 – اسم العائلة عند الولادة (إن كان مختلفًا)"
+                },
+                {
+                    "name": "txtfEltern2Str",
+                    "type": "input",
+                    "title": "24 – الشارع (آخر عنوان معروف)"
+                },
+                {
+                    "name": "txtfEltern2HausNr",
+                    "type": "input",
+                    "title": "25 – رقم المنزل (آخر عنوان معروف)"
+                },
+                {
+                    "name": "txtfEltern2Plz",
+                    "type": "input",
+                    "title": "26 – الرمز البريدي (آخر عنوان معروف)",
+                    "input_type": "number"
+                },
+                {
+                    "name": "txtfEltern2Ort",
+                    "type": "input",
+                    "title": "27 – المدينة (آخر عنوان معروف)"
+                },
+                {
+                    "name": "txtfEltern2Land",
+                    "type": "input",
+                    "title": "28 – البلد (آخر عنوان معروف)"
+                },
+                {
+                    "name": "txtareaEltern2Anschrift",
+                    "type": "input",
+                    "title": "29 – يسكن عند (الاسم والعنوان، إن انطبق ذلك)"
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "D. الأبوة – E. الإقامة بالتناوب",
+            "fields": [
+                {
+                    "name": "section_header_D_uh3",
+                    "type": "section_header",
+                    "title": "D. بيانات أخرى عن الطفل"
+                },
+                {
+                    "name": "rbtnUHBElternVerheiratet",
+                    "type": "yesno",
+                    "title": "30 – هل كان الوالدان متزوجين عند الولادة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnUHBVaterschaft",
+                    "type": "yesno",
+                    "title": "31 – هل تم الاعتراف بالأبوة أو إثباتها في المحكمة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق إثبات، مثل الاعتراف بالأبوة مع موافقة الأم.",
+                    "yes_no_option_selected": "yes",
+                    "show_when": {
+                        "field": "rbtnUHBElternVerheiratet",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "dateUHBVaterschaft",
+                    "type": "date",
+                    "title": "32 – تاريخ الاعتراف أو الإثبات",
+                    "show_when": {
+                        "field": "rbtnUHBVaterschaft",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "rbtnUHBVerfahren",
+                    "type": "yesno",
+                    "title": "33 – هل هناك إجراء جارٍ لإثبات الأبوة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "show_when": {
+                        "field": "rbtnUHBVaterschaft",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "txtfUHBVerfahrenGericht",
+                    "type": "input",
+                    "title": "34 – المحكمة المختصة",
+                    "show_when": {
+                        "field": "rbtnUHBVerfahren",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfUHBVerfahrenJugendamt",
+                    "type": "input",
+                    "title": "35 – دائرة رعاية الشباب المختصة (Jugendamt)",
+                    "show_when": {
+                        "field": "rbtnUHBVerfahren",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_E_uh3",
+                    "type": "section_header",
+                    "title": "E. الإقامة بالتناوب"
+                },
+                {
+                    "name": "rbtnWechselmodell",
+                    "type": "yesno",
+                    "title": "36 – فقط دون 18 عامًا: هل يعيش الطفل بالتناوب المنتظم عند الوالدين؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق الإثباتات.",
+                    "yes_no_option_selected": "yes"
+                }
+            ]
+        },
+        {
+            "pageNumber": 5,
+            "title": "F. النفقة – G. سلفة النفقة",
+            "fields": [
+                {
+                    "name": "section_header_F_uh3",
+                    "type": "section_header",
+                    "title": "F. النفقة"
+                },
+                {
+                    "name": "rbtnUH",
+                    "type": "yesno",
+                    "title": "37 – هل تُدفع نفقة بانتظام، ولو عينًا أو كمصروف جيب؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق الإثباتات، مثل كشوف الحساب أو الإيصالات.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "numfUHZahlung",
+                    "type": "input",
+                    "title": "38 – المبلغ الفعلي شهريًا باليورو",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnUH",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnUHVereinbarung",
+                    "type": "yesno",
+                    "title": "39 – هل يوجد اتفاق مكتوب على النفقة أو سند نفقة (Unterhaltstitel) أو قرار محكمة بالنفقة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        29
+                    ],
+                    "yes_no_option_hint": "يرجى إرفاق الإثباتات.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "numfUHZahlungVereinbart",
+                    "type": "input",
+                    "title": "40 – المبلغ المتفق عليه شهريًا باليورو",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnUHVereinbarung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_G_uh3",
+                    "type": "section_header",
+                    "title": "G. سلفة النفقة من Jugendamt"
+                },
+                {
+                    "name": "rbtnUHVS",
+                    "type": "yesno",
+                    "title": "41 – هل يدفع Jugendamt حاليًا سلفة النفقة (Unterhaltsvorschuss)؟",
+                    "yes_option_id": "ja, fuegen Sie Nachweise bei, zum Beispiel Bescheid des Jugendamts - weiter mit Abschnitt H",
+                    "no_option_id": "nein",
+                    "yes_no_option_hint": "يرجى إرفاق قرار Jugendamt.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnUHVSBeantragt",
+                    "type": "yesno",
+                    "title": "42 – هل تم طلب سلفة النفقة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق الإثباتات.",
+                    "yes_no_option_selected": "yes",
+                    "show_when": {
+                        "field": "rbtnUHVS",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "rbtnUHVSEingestellt",
+                    "type": "yesno",
+                    "title": "43 – هل تم إيقاف سلفة النفقة أو رفضها؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "يرجى إرفاق الإثباتات.",
+                    "yes_no_option_selected": "yes",
+                    "show_when": {
+                        "field": "rbtnUHVS",
+                        "value": "no"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 6,
+            "title": "H. التمثيل – I. التعليم",
+            "fields": [
+                {
+                    "name": "section_header_V_uh3",
+                    "type": "section_header",
+                    "title": "H. التمثيل"
+                },
+                {
+                    "name": "rbtnVertretung",
+                    "type": "yesno",
+                    "title": "44 – هل يمثلك أحد في قضية نفقة جارية؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        30
+                    ]
+                },
+                {
+                    "name": "multi_vertretung",
+                    "type": "multiselect",
+                    "title": "45 – من يمثلك؟",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "chbxVertretungRechtsanwalt",
+                            "type": "option",
+                            "title": "محامٍ/محامية"
+                        },
+                        {
+                            "name": "chbxVertretungBetreuer",
+                            "type": "option",
+                            "title": "مشرف قانوني"
+                        },
+                        {
+                            "name": "chbxVertretungJugendamt",
+                            "type": "option",
+                            "title": "دائرة رعاية الشباب (Jugendamt، Beistandschaft)"
+                        },
+                        {
+                            "name": "chbxVertretungSonstigeStelle",
+                            "type": "option",
+                            "title": "جهة أخرى"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfVertretungName",
+                    "type": "input",
+                    "title": "46 – اسم الممثل",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungStr",
+                    "type": "input",
+                    "title": "47 – الشارع (الممثل)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungHausNr",
+                    "type": "input",
+                    "title": "48 – رقم المنزل (الممثل)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungPlz",
+                    "type": "input",
+                    "title": "49 – الرمز البريدي (الممثل)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungOrt",
+                    "type": "input",
+                    "title": "50 – المدينة (الممثل)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_I_uh3",
+                    "type": "section_header",
+                    "title": "I. مدرسة الطفل أو تدريبه"
+                },
+                {
+                    "name": "rbtnBerufsausbildung",
+                    "type": "yesno",
+                    "title": "51 – هل يذهب الطفل إلى المدرسة أو يتلقى تدريبًا مهنيًا أو يدرس في الجامعة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfSchuleName",
+                    "type": "input",
+                    "title": "52 – اسم المدرسة",
+                    "show_when": {
+                        "field": "rbtnBerufsausbildung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAusbildungsberuf",
+                    "type": "input",
+                    "title": "53 – المهنة أو التخصص الدراسي",
+                    "show_when": {
+                        "field": "rbtnBerufsausbildung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSchuleEnde",
+                    "type": "input",
+                    "title": "54 – النهاية المتوقعة",
+                    "show_when": {
+                        "field": "rbtnBerufsausbildung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnAusbildung",
+                    "type": "yesno",
+                    "title": "55 – هل من المتوقع أن يبدأ الطفل تدريبًا مهنيًا أو دراسة جامعية؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfAusbildungBeginn",
+                    "type": "input",
+                    "title": "56 – البداية المتوقعة",
+                    "show_when": {
+                        "field": "rbtnAusbildung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_S_uh3",
+                    "type": "section_header",
+                    "title": "J. معلومات أخرى (Sonstige Mitteilungen)"
+                },
+                {
+                    "name": "txtareaSonstiges",
+                    "type": "input",
+                    "title": "57 – هل تريد إضافة شيء آخر؟"
+                }
+            ]
+        }
+    ]
+}

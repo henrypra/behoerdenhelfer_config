@@ -1,0 +1,116 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_ve.pdf",
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. مقدّم الطلب – B. الشخص الآخر",
+            "fields": [
+                {
+                    "name": "section_header_A_ve",
+                    "type": "section_header",
+                    "title": "A. مقدّم الطلب"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – الاسم الأول",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – اسم العائلة",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاريخ الميلاد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – رقم مجموعة الاحتياج (Bedarfsgemeinschaft، إن وجد)"
+                },
+                {
+                    "name": "section_header_B_ve",
+                    "type": "section_header",
+                    "title": "B. شخص غير قريب يعيش في منزلك"
+                },
+                {
+                    "name": "txtfVerwandterVorname",
+                    "type": "input",
+                    "title": "5 – الاسم الأول للشخص"
+                },
+                {
+                    "name": "txtfVerwandterNachname",
+                    "type": "input",
+                    "title": "6 – اسم عائلة الشخص"
+                },
+                {
+                    "name": "dateVerwandterGebDatum",
+                    "type": "date",
+                    "title": "7 – تاريخ ميلاد الشخص",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "rbtnPartner",
+                    "type": "yesno",
+                    "title": "8 – هل هذا الشخص شريكك/شريكتك؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        17
+                    ]
+                },
+                {
+                    "name": "rbtnGleicherHaushalt",
+                    "type": "yesno",
+                    "title": "9 – هل تسكن مع هذا الشخص منذ أكثر من سنة؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnGemeinsamesKind",
+                    "type": "yesno",
+                    "title": "10 – هل تعيش مع هذا الشخص ومع طفل مشترك واحد على الأقل؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnAngehoeriger",
+                    "type": "yesno",
+                    "title": "11 – هل ترعيان معًا طفلًا أو قريبًا في المنزل؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnVermoegen",
+                    "type": "yesno",
+                    "title": "12 – هل يحق لك التصرف في دخل هذا الشخص أو ممتلكاته؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. الاعتراض",
+            "fields": [
+                {
+                    "name": "section_header_C_ve",
+                    "type": "section_header",
+                    "title": "C. إذا لم تكونا شريكين"
+                },
+                {
+                    "name": "txtfEinstehensgemeinschaft",
+                    "type": "input",
+                    "title": "13 – إذا اخترت «نعم» مرة واحدة أعلاه، يفترض Jobcenter أن كلًا منكما مسؤول عن الآخر. لماذا هذا غير صحيح؟"
+                }
+            ]
+        }
+    ]
+}

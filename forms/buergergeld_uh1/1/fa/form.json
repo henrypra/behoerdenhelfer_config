@@ -1,0 +1,356 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_uh1.pdf",
+    "people": [
+        {
+            "who": [
+                "self",
+                "partner"
+            ],
+            "firstName": "txtfUHBVorname",
+            "lastName": "txtfUHBNachname",
+            "birthDate": "dateUHBGebDatum"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. درخواست‌کننده و B. شخص جداشده",
+            "fields": [
+                {
+                    "name": "section_header_A_uh1",
+                    "type": "section_header",
+                    "title": "A. درخواست‌کننده"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – نام",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – نام خانوادگی",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاریخ تولد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – شمارهٔ خانوار مشترک (Bedarfsgemeinschaft، در صورت وجود)"
+                },
+                {
+                    "name": "section_header_B_uh1",
+                    "type": "section_header",
+                    "title": "B. شخصی که جدا شده یا طلاق گرفته است"
+                },
+                {
+                    "name": "txtfUHBVorname",
+                    "type": "input",
+                    "title": "5 – نام این شخص"
+                },
+                {
+                    "name": "txtfUHBNachname",
+                    "type": "input",
+                    "title": "6 – نام خانوادگی این شخص"
+                },
+                {
+                    "name": "dateUHBGebDatum",
+                    "type": "date",
+                    "title": "7 – تاریخ تولد این شخص",
+                    "validation": "date_past"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. جدایی یا طلاق",
+            "fields": [
+                {
+                    "name": "section_header_C_uh1",
+                    "type": "section_header",
+                    "title": "C. وضعیت خانوادگی (چند انتخاب ممکن است)"
+                },
+                {
+                    "name": "chbxUHBVerheiratet",
+                    "type": "checkbox",
+                    "title": "8 – متأهل یا در شراکت ثبت‌شده، اما جداشده به‌طور دائم"
+                },
+                {
+                    "name": "dateUHBVerheiratet",
+                    "type": "date",
+                    "title": "8 – متأهل/در شراکت ثبت‌شده از",
+                    "show_when": {
+                        "field": "chbxUHBVerheiratet",
+                        "value": "true"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "dateUHBGetrennt",
+                    "type": "date",
+                    "title": "8 – جداشده به‌طور دائم از",
+                    "show_when": {
+                        "field": "chbxUHBVerheiratet",
+                        "value": "true"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "chbxUHBScheidungAntrag",
+                    "type": "checkbox",
+                    "title": "8 – طلاق یا پایان شراکت درخواست شده است"
+                },
+                {
+                    "name": "dateUHBScheidungAntrag",
+                    "type": "date",
+                    "title": "8 – تاریخ درخواست",
+                    "show_when": {
+                        "field": "chbxUHBScheidungAntrag",
+                        "value": "true"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "chbxUHBScheidung",
+                    "type": "checkbox",
+                    "title": "8 – طلاق‌گرفته یا شراکت زندگی پایان یافته است"
+                },
+                {
+                    "name": "dateUHBScheidung",
+                    "type": "date",
+                    "title": "8 – تاریخ طلاق/پایان شراکت",
+                    "show_when": {
+                        "field": "chbxUHBScheidung",
+                        "value": "true"
+                    },
+                    "validation": "date_past"
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "D. همسر یا شریک پیشین",
+            "fields": [
+                {
+                    "name": "section_header_D_uh1",
+                    "type": "section_header",
+                    "title": "D. طرف ازدواج یا شراکت زندگی (پیشین)"
+                },
+                {
+                    "name": "txtfUHBEheVorname",
+                    "type": "input",
+                    "title": "9 – نام (همسر یا شریک پیشین)"
+                },
+                {
+                    "name": "txtfUHBEheNachname",
+                    "type": "input",
+                    "title": "10 – نام خانوادگی (همسر یا شریک پیشین)"
+                },
+                {
+                    "name": "dataUHBEheGebDatum",
+                    "type": "date",
+                    "title": "11 – تاریخ تولد (همسر یا شریک پیشین)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfUHBEheGebName",
+                    "type": "input",
+                    "title": "12 – نام خانوادگی هنگام تولد (اگر متفاوت است)"
+                },
+                {
+                    "name": "chbxUHBEheVerstorben",
+                    "type": "checkbox",
+                    "title": "13 – این شخص فوت کرده است (لطفاً وارث و راه تماس او را در «Sonstige Mitteilungen» بنویسید)"
+                },
+                {
+                    "name": "txtfUHBEheStr",
+                    "type": "input",
+                    "title": "14 – خیابان (آخرین نشانی شناخته‌شده)"
+                },
+                {
+                    "name": "txtfUHBEheHausNr",
+                    "type": "input",
+                    "title": "15 – پلاک (آخرین نشانی شناخته‌شده)"
+                },
+                {
+                    "name": "txtfUHBEhePlz",
+                    "type": "input",
+                    "title": "16 – کد پستی (آخرین نشانی شناخته‌شده)",
+                    "input_type": "number"
+                },
+                {
+                    "name": "txtfUHBEheOrt",
+                    "type": "input",
+                    "title": "17 – شهر (آخرین نشانی شناخته‌شده)"
+                },
+                {
+                    "name": "txtfUHBEheLand",
+                    "type": "input",
+                    "title": "18 – کشور (آخرین نشانی شناخته‌شده)"
+                },
+                {
+                    "name": "txtareaUHBEheAnschrift",
+                    "type": "input",
+                    "title": "19 – نزد چه کسی زندگی می‌کند (نام و نشانی، در صورت وجود)"
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "E. نفقه و F. نمایندگی",
+            "fields": [
+                {
+                    "name": "section_header_E_uh1",
+                    "type": "section_header",
+                    "title": "E. نفقه"
+                },
+                {
+                    "name": "rbtnUH",
+                    "type": "yesno",
+                    "title": "20 – آیا نفقه پرداخت می‌شود، حتی غیرنقدی، مثلاً سکونت رایگان؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً مدارک را پیوست کنید، مثلاً صورت‌حساب بانکی یا رسید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "numfUHZahlung",
+                    "type": "input",
+                    "title": "21 – مبلغ واقعی ماهانه به یورو",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnUH",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnUHVereinbarung",
+                    "type": "yesno",
+                    "title": "22 – آیا توافق کتبی دربارهٔ نفقه، سند نفقه (Unterhaltstitel) یا رأی دادگاه دربارهٔ نفقه وجود دارد؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        29
+                    ],
+                    "yes_no_option_hint": "لطفاً مدارک را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "numfUHZahlungVereinbart",
+                    "type": "input",
+                    "title": "23 – مبلغ توافق‌شدهٔ ماهانه به یورو",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnUHVereinbarung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_V_uh1",
+                    "type": "section_header",
+                    "title": "F. نمایندگی"
+                },
+                {
+                    "name": "rbtnVertretung",
+                    "type": "yesno",
+                    "title": "24 – آیا در پروندهٔ جاری نفقه کسی نمایندهٔ شماست؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        30
+                    ]
+                },
+                {
+                    "name": "multi_vertretung",
+                    "type": "multiselect",
+                    "title": "25 – چه کسی نمایندهٔ شماست؟",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "chbxVertretungRechtsanwalt",
+                            "type": "option",
+                            "title": "وکیل"
+                        },
+                        {
+                            "name": "chbxVertretungBetreuer",
+                            "type": "option",
+                            "title": "سرپرست قانونی"
+                        },
+                        {
+                            "name": "chbxVertretungSonstigeStelle",
+                            "type": "option",
+                            "title": "نهاد دیگر"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfVertretungName",
+                    "type": "input",
+                    "title": "26 – نام نماینده",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungStr",
+                    "type": "input",
+                    "title": "27 – خیابان (نماینده)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungHausNr",
+                    "type": "input",
+                    "title": "28 – پلاک (نماینده)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungPlz",
+                    "type": "input",
+                    "title": "29 – کد پستی (نماینده)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungOrt",
+                    "type": "input",
+                    "title": "30 – شهر (نماینده)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_S_uh1",
+                    "type": "section_header",
+                    "title": "G. توضیحات دیگر (Sonstige Mitteilungen)"
+                },
+                {
+                    "name": "txtareaSonstiges",
+                    "type": "input",
+                    "title": "31 – آیا می‌خواهید چیز دیگری اطلاع دهید؟"
+                }
+            ]
+        }
+    ]
+}

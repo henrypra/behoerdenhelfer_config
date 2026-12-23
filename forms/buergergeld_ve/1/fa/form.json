@@ -1,0 +1,116 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_ve.pdf",
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. درخواست‌کننده و B. شخص دیگر",
+            "fields": [
+                {
+                    "name": "section_header_A_ve",
+                    "type": "section_header",
+                    "title": "A. درخواست‌کننده"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – نام",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – نام خانوادگی",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاریخ تولد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – شمارهٔ خانوار مشترک (Bedarfsgemeinschaft، در صورت وجود)"
+                },
+                {
+                    "name": "section_header_B_ve",
+                    "type": "section_header",
+                    "title": "B. شخص غیرخویشاوند در خانهٔ شما"
+                },
+                {
+                    "name": "txtfVerwandterVorname",
+                    "type": "input",
+                    "title": "5 – نام این شخص"
+                },
+                {
+                    "name": "txtfVerwandterNachname",
+                    "type": "input",
+                    "title": "6 – نام خانوادگی این شخص"
+                },
+                {
+                    "name": "dateVerwandterGebDatum",
+                    "type": "date",
+                    "title": "7 – تاریخ تولد این شخص",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "rbtnPartner",
+                    "type": "yesno",
+                    "title": "8 – آیا این شخص شریک زندگی شماست؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        17
+                    ]
+                },
+                {
+                    "name": "rbtnGleicherHaushalt",
+                    "type": "yesno",
+                    "title": "9 – آیا بیش از یک سال است که با این شخص زندگی می‌کنید؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnGemeinsamesKind",
+                    "type": "yesno",
+                    "title": "10 – آیا با این شخص و دست‌کم یک فرزند مشترک زندگی می‌کنید؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnAngehoeriger",
+                    "type": "yesno",
+                    "title": "11 – آیا با هم از کودک یا خویشاوندی در خانه مراقبت می‌کنید؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnVermoegen",
+                    "type": "yesno",
+                    "title": "12 – آیا اجازه دارید از درآمد یا دارایی این شخص استفاده کنید؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. اعتراض",
+            "fields": [
+                {
+                    "name": "section_header_C_ve",
+                    "type": "section_header",
+                    "title": "C. اگر زوج نیستید"
+                },
+                {
+                    "name": "txtfEinstehensgemeinschaft",
+                    "type": "input",
+                    "title": "13 – اگر بالا یک بار «بله» را انتخاب کرده‌اید، Jobcenter فرض می‌کند که مسئولیت یکدیگر را بر عهده دارید. چرا این درست نیست؟"
+                }
+            ]
+        }
+    ]
+}

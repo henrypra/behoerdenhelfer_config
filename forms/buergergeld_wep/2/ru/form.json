@@ -1,0 +1,1038 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_wep.pdf",
+    "annexes": [
+        {
+            "formId": "BUERGERGELD_EK"
+        },
+        {
+            "formId": "BUERGERGELD_VE",
+            "when": [
+                {
+                    "field": "radio_person_beziehung",
+                    "value": "chbxPartner"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_HG",
+            "when": [
+                {
+                    "field": "radio_person_beziehung",
+                    "value": "chbxVerwandt"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_VE",
+            "when": [
+                {
+                    "field": "radio_person_beziehung",
+                    "value": "chbxSonstige"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_UH1",
+            "when": [
+                {
+                    "field": "radio_famstand",
+                    "value": "chbxFamStandGetrennt"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_UH1",
+            "when": [
+                {
+                    "field": "radio_famstand",
+                    "value": "chbxFamStandGeschieden"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_UH1",
+            "when": [
+                {
+                    "field": "radio_famstand",
+                    "value": "chbxFamStandAufgehoben"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_UH2",
+            "when": [
+                {
+                    "field": "ui_rbtnVaterInBG",
+                    "value": "no"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_UH3",
+            "when": [
+                {
+                    "field": "rbtnBGElternAusserhalb",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_MEB",
+            "when": [
+                {
+                    "field": "rbtnMEB",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_BB",
+            "when": [
+                {
+                    "field": "rbtnBB",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_SV",
+            "when": [
+                {
+                    "field": "rbtnPKV",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "name": "Anlage UF",
+            "url": "https://www.arbeitsagentur.de/datei/anlageuf_ba032970.pdf",
+            "when": [
+                {
+                    "field": "rbtnSchadenDritte",
+                    "value": "yes"
+                }
+            ]
+        }
+    ],
+    "people": [
+        {
+            "who": [
+                "partner",
+                "child"
+            ],
+            "firstName": "txtfBGVorname",
+            "lastName": "txtfBGNachname",
+            "birthDate": "dateBGGebDatum",
+            "ageFrom": 15
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. Заявитель и B. Другой человек",
+            "fields": [
+                {
+                    "name": "section_header_A_wep",
+                    "type": "section_header",
+                    "title": "A. Заявитель"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – Имя",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – Фамилия",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – Дата рождения",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – Номер семейной общности (BG-Nummer, если есть)"
+                },
+                {
+                    "name": "section_header_B_wep",
+                    "type": "section_header",
+                    "title": "B. Человек, для которого вы заполняете это приложение"
+                },
+                {
+                    "name": "txtfBGVorname",
+                    "type": "input",
+                    "title": "5 – Имя человека"
+                },
+                {
+                    "name": "txtfBGNachname",
+                    "type": "input",
+                    "title": "6 – Фамилия человека"
+                },
+                {
+                    "name": "dateBGGebDatum",
+                    "type": "date",
+                    "title": "7 – Дата рождения человека",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGGebName",
+                    "type": "input",
+                    "title": "8 – Фамилия при рождении или прежняя фамилия (если другая)"
+                },
+                {
+                    "name": "txtfBGGebOrt",
+                    "type": "input",
+                    "title": "9 – Место рождения"
+                },
+                {
+                    "name": "txtfBGGebLand",
+                    "type": "input",
+                    "title": "10 – Страна рождения"
+                },
+                {
+                    "name": "txtfBGStaatsangehoerigkeit",
+                    "type": "input",
+                    "title": "11 – Гражданство"
+                },
+                {
+                    "name": "radio_person_geschlecht",
+                    "type": "radio",
+                    "title": "12 – Пол",
+                    "children": [
+                        {
+                            "name": "chbxBGMaennlich",
+                            "type": "option",
+                            "title": "Мужской"
+                        },
+                        {
+                            "name": "chbxBGWeiblich",
+                            "type": "option",
+                            "title": "Женский"
+                        },
+                        {
+                            "name": "chbxBGDivers",
+                            "type": "option",
+                            "title": "Другой (divers)"
+                        },
+                        {
+                            "name": "chbxBGKeine",
+                            "type": "option",
+                            "title": "Не указывать"
+                        }
+                    ]
+                },
+                {
+                    "name": "radio_person_beziehung",
+                    "type": "radio",
+                    "title": "13 – Кем вам приходится этот человек?",
+                    "hints": [
+                        8
+                    ],
+                    "children": [
+                        {
+                            "name": "chbxAdoptiv",
+                            "type": "option",
+                            "title": "Родной ребёнок, ребёнок моего партнёра или усыновлённый ребёнок"
+                        },
+                        {
+                            "name": "chbxEhegatte",
+                            "type": "option",
+                            "title": "Супруг(а) или зарегистрированный партнёр"
+                        },
+                        {
+                            "name": "chbxPartner",
+                            "type": "option",
+                            "title": "Партнёр"
+                        },
+                        {
+                            "name": "chbxVerwandt",
+                            "type": "option",
+                            "title": "Родственник или свойственник, например брат, сестра, бабушка, дедушка (остальные вопросы не нужны)"
+                        },
+                        {
+                            "name": "chbxSonstige",
+                            "type": "option",
+                            "title": "Другой человек (остальные вопросы не нужны)"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "B. Другой человек (продолжение) и C. Гражданство",
+            "fields": [
+                {
+                    "name": "radio_person_rv",
+                    "type": "radio",
+                    "title": "14 – Номер пенсионного/социального страхования человека",
+                    "hints": [
+                        2
+                    ],
+                    "children": [
+                        {
+                            "name": "chbxBGRVVorhanden",
+                            "type": "option",
+                            "title": "Номер есть"
+                        },
+                        {
+                            "name": "chbxBGRVKeine",
+                            "type": "option",
+                            "title": "Номера нет"
+                        },
+                        {
+                            "name": "chbxBGRVBeantragt",
+                            "type": "option",
+                            "title": "Номер запрошен"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfBGRVNr",
+                    "type": "input",
+                    "title": "14 – Номер пенсионного/социального страхования",
+                    "show_when": {
+                        "field": "radio_person_rv",
+                        "value": "chbxBGRVVorhanden"
+                    }
+                },
+                {
+                    "name": "numfStIDNr",
+                    "type": "input",
+                    "title": "15 – Налоговый идентификационный номер человека",
+                    "input_type": "number",
+                    "hints": [
+                        2
+                    ]
+                },
+                {
+                    "name": "rbtnBGBetreuer",
+                    "type": "yesno",
+                    "title": "16 – Есть ли у человека назначенный по закону попечитель, доверенное лицо или опекун?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "Приложите документ о назначении, доверенность или удостоверение попечителя.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "section_header_C_wep",
+                    "type": "section_header",
+                    "title": "C. Дополнительные сведения о гражданстве"
+                },
+                {
+                    "name": "rbtnAufenthalt",
+                    "type": "yesno",
+                    "title": "17 – Есть ли у человека действующий вид на жительство (Aufenthaltstitel)?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "Приложите копию вида на жительство.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnAsylbLG",
+                    "type": "yesno",
+                    "title": "18 – Получает ли человек выплаты по закону о пособиях для просителей убежища (Asylbewerberleistungsgesetz)?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        9
+                    ],
+                    "yes_no_option_hint": "Приложите подтверждение статуса пребывания и решение (Bescheid).",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "dateAsylbLG",
+                    "type": "date",
+                    "title": "19 – До какого числа человек получает пособие для просителей убежища?",
+                    "show_when": {
+                        "field": "rbtnAsylbLG",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "txtfAZRNr",
+                    "type": "input",
+                    "title": "20 – Номер человека в Центральном реестре иностранцев (AZR-Nummer, если есть)"
+                },
+                {
+                    "name": "rbtnKostenUebernahme",
+                    "type": "yesno",
+                    "title": "21 – Обязался ли кто-то оплачивать все расходы на время пребывания человека в Германии (Verpflichtungserklärung)?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        3
+                    ],
+                    "yes_no_option_hint": "Приложите это обязательство (Verpflichtungserklärung) или другое подтверждение.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "txtfNatIDNr",
+                    "type": "input",
+                    "title": "22 – Национальный личный номер страны происхождения (если есть)",
+                    "hints": [
+                        2
+                    ]
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "D. Текущая жизненная ситуация",
+            "fields": [
+                {
+                    "name": "section_header_D_wep",
+                    "type": "section_header",
+                    "title": "D. Текущая жизненная ситуация"
+                },
+                {
+                    "name": "radio_famstand",
+                    "type": "radio",
+                    "title": "23 – Семейное положение человека",
+                    "children": [
+                        {
+                            "name": "chbxFamStandLedig",
+                            "type": "option",
+                            "title": "Не состою в браке"
+                        },
+                        {
+                            "name": "chbxFamStandVerheiratet",
+                            "type": "option",
+                            "title": "Состою в браке"
+                        },
+                        {
+                            "name": "chbxFamStandVerwitwet",
+                            "type": "option",
+                            "title": "Вдова/вдовец"
+                        },
+                        {
+                            "name": "chbxFamStandEingetragen",
+                            "type": "option",
+                            "title": "Зарегистрированное партнёрство"
+                        },
+                        {
+                            "name": "chbxFamStandGetrennt",
+                            "type": "option",
+                            "title": "Постоянно живём раздельно"
+                        },
+                        {
+                            "name": "chbxFamStandGeschieden",
+                            "type": "option",
+                            "title": "В разводе"
+                        },
+                        {
+                            "name": "chbxFamStandAufgehoben",
+                            "type": "option",
+                            "title": "Партнёрство расторгнуто"
+                        }
+                    ]
+                },
+                {
+                    "name": "dateGetrennt",
+                    "type": "date",
+                    "title": "24 – С какого времени вы живёте раздельно, в разводе или партнёрство расторгнуто? (если применимо)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "rbtnErwerbsfaehig",
+                    "type": "yesno",
+                    "title": "25 – Позволяет ли человеку здоровье работать не меньше трёх часов в день (трудоспособность)?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        5
+                    ]
+                },
+                {
+                    "name": "rbtnSchwanger",
+                    "type": "yesno",
+                    "title": "26 – Беременна ли этот человек?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        11
+                    ]
+                },
+                {
+                    "name": "ui_rbtnVaterInBG",
+                    "type": "yesno",
+                    "title": "Входит ли отец ребёнка в семейную общность (Bedarfsgemeinschaft)?",
+                    "show_when": {
+                        "field": "rbtnSchwanger",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateEntbindung",
+                    "type": "date",
+                    "title": "27 – Предполагаемая дата родов",
+                    "show_when": {
+                        "field": "rbtnSchwanger",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "rbtnElternHaushalt",
+                    "type": "yesno",
+                    "title": "28 – Только для людей от 15 до 18 лет: живёт ли человек регулярно по очереди у вас и у другого родителя?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnBGElternAusserhalb",
+                    "type": "yesno",
+                    "title": "29 – Человеку меньше 25 лет и хотя бы один из родителей живёт вне семейной общности (Bedarfsgemeinschaft)?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        8
+                    ]
+                },
+                {
+                    "name": "rbtnSchueler",
+                    "type": "yesno",
+                    "title": "30 – Учится ли человек в школе, в вузе или проходит профессиональное обучение?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        6
+                    ],
+                    "yes_no_option_hint": "Приложите подтверждающие документы.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnKostenBuecher",
+                    "type": "yesno",
+                    "title": "31 – Есть ли у вас расходы на учебники/рабочие тетради?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        7
+                    ],
+                    "show_when": {
+                        "field": "rbtnSchueler",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnAusbildungUnterkunft",
+                    "type": "yesno",
+                    "title": "32 – Живёт ли человек на время обучения вне дома?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        6
+                    ],
+                    "show_when": {
+                        "field": "rbtnSchueler",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnLeistungAndere",
+                    "type": "yesno",
+                    "title": "33 – Подавал ли человек заявления на другие выплаты или хочет подать?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "multi_leistungen",
+                    "type": "multiselect",
+                    "title": "34 – Какие выплаты? По возможности приложите документы.",
+                    "show_when": {
+                        "field": "rbtnLeistungAndere",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "chbxLeistungBafoeg",
+                            "type": "option",
+                            "title": "BAföG (помощь на учёбу)"
+                        },
+                        {
+                            "name": "chbxLeistungBAB",
+                            "type": "option",
+                            "title": "BAB (пособие на профессиональное обучение)"
+                        },
+                        {
+                            "name": "chbxLeistungWohngeld",
+                            "type": "option",
+                            "title": "Жилищное пособие (Wohngeld)"
+                        },
+                        {
+                            "name": "chbxLeistungArbeitslosengeld",
+                            "type": "option",
+                            "title": "Пособие по безработице (Arbeitslosengeld)"
+                        },
+                        {
+                            "name": "chbxLeistungRente",
+                            "type": "option",
+                            "title": "Пенсия"
+                        },
+                        {
+                            "name": "chbxLeistungKRG",
+                            "type": "option",
+                            "title": "Пособие по болезни (Krankengeld)"
+                        },
+                        {
+                            "name": "chbxLeistungKG",
+                            "type": "option",
+                            "title": "Детское пособие (Kindergeld)"
+                        },
+                        {
+                            "name": "chbxLeistungKIZ",
+                            "type": "option",
+                            "title": "Доплата на ребёнка (Kinderzuschlag)"
+                        },
+                        {
+                            "name": "chbxLeistungSonstiges",
+                            "type": "option",
+                            "title": "Другое"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfLeistungSonstiges",
+                    "type": "input",
+                    "title": "34 – Другая выплата (описание)",
+                    "show_when": {
+                        "field": "chbxLeistungSonstiges",
+                        "value": "true"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "D. Жизненная ситуация (продолжение) и E. Прежняя ситуация",
+            "fields": [
+                {
+                    "name": "rbtnMEB",
+                    "type": "yesno",
+                    "title": "35 – Нужно ли человеку по медицинским причинам более дорогое питание?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        12
+                    ]
+                },
+                {
+                    "name": "rbtnMEBBehinderung",
+                    "type": "yesno",
+                    "title": "36 – Человек нетрудоспособен и имеет удостоверение инвалида (Schwerbehindertenausweis) с отметкой G?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        21
+                    ],
+                    "yes_no_option_hint": "Приложите подтверждающий документ.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnBehinderung",
+                    "type": "yesno",
+                    "title": "37 – Есть ли у человека инвалидность?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnLeistungTeilhabe",
+                    "type": "yesno",
+                    "title": "38 – Получает ли человек помощь для участия в трудовой жизни (§ 49 SGB IX), другую помощь для подходящего рабочего места или помощь в интеграции (§ 112 SGB IX)?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "Приложите решение (Bescheid).",
+                    "yes_no_option_selected": "yes",
+                    "show_when": {
+                        "field": "rbtnBehinderung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnBB",
+                    "type": "yesno",
+                    "title": "39 – Есть ли у человека особая потребность, без которой нельзя обойтись (например, расходы на встречи с ребёнком, если родители живут раздельно)?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        13
+                    ]
+                },
+                {
+                    "name": "rbtnStationaer",
+                    "type": "yesno",
+                    "title": "40 – Находится ли человек сейчас или вскоре будет находиться в стационарном учреждении (например, больница, дом престарелых, тюрьма)?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        14
+                    ]
+                },
+                {
+                    "name": "txtfStationaerArt",
+                    "type": "input",
+                    "title": "41 – Вид стационарного учреждения",
+                    "show_when": {
+                        "field": "rbtnStationaer",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateStationaerVon",
+                    "type": "date",
+                    "title": "42 – Пребывание с",
+                    "show_when": {
+                        "field": "rbtnStationaer",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateStationaerBis",
+                    "type": "date",
+                    "title": "42 – Пребывание до",
+                    "show_when": {
+                        "field": "rbtnStationaer",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "section_header_E_wep",
+                    "type": "section_header",
+                    "title": "E. Прежняя жизненная ситуация"
+                },
+                {
+                    "name": "dateEinreise",
+                    "type": "date",
+                    "title": "43 – Дата въезда в Германию (если человек раньше жил за границей)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "rbtnBUEG",
+                    "type": "yesno",
+                    "title": "44 – Подавал ли человек за последние три года заявление на Grundsicherungsgeld, Bürgergeld или социальную помощь (Sozialhilfe) или получал их?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfLeistungArt",
+                    "type": "input",
+                    "title": "45 – Вид выплаты",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateLeistungVon",
+                    "type": "date",
+                    "title": "46 – Период с",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateLeistungBis",
+                    "type": "date",
+                    "title": "46 – Период до",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "txtfTraegerName",
+                    "type": "input",
+                    "title": "47 – Название учреждения, которое платило (например, Jobcenter)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerStr",
+                    "type": "input",
+                    "title": "48 – Улица (учреждение)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerHausNr",
+                    "type": "input",
+                    "title": "49 – Номер дома (учреждение)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerPlz",
+                    "type": "input",
+                    "title": "50 – Почтовый индекс (учреждение)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerOrt",
+                    "type": "input",
+                    "title": "51 – Город (учреждение)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 5,
+            "title": "E. Последние пять лет",
+            "fields": [
+                {
+                    "name": "section_header_E2_wep",
+                    "type": "section_header",
+                    "title": "Что подходит человеку за последние пять лет? Приложите документы."
+                },
+                {
+                    "name": "rbtnAngestellt",
+                    "type": "yesno",
+                    "title": "52 – Работал ли человек по найму?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "dateBeschaeftigtVon",
+                    "type": "date",
+                    "title": "53 – Работал(а) с",
+                    "show_when": {
+                        "field": "rbtnAngestellt",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateBeschaeftigtBis",
+                    "type": "date",
+                    "title": "53 – Работал(а) до",
+                    "show_when": {
+                        "field": "rbtnAngestellt",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateBeschaeftigt2Von",
+                    "type": "date",
+                    "title": "53 – Второй период с",
+                    "show_when": {
+                        "field": "rbtnAngestellt",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateBeschaeftigtV2Bis",
+                    "type": "date",
+                    "title": "53 – Второй период до",
+                    "show_when": {
+                        "field": "rbtnAngestellt",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "rbtnLohnanspruch",
+                    "type": "yesno",
+                    "title": "54 – Должен ли (бывший) работодатель человеку ещё зарплату?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        10
+                    ],
+                    "show_when": {
+                        "field": "rbtnAngestellt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGName",
+                    "type": "input",
+                    "title": "55 – Имя/название работодателя",
+                    "show_when": {
+                        "field": "rbtnLohnanspruch",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGStr",
+                    "type": "input",
+                    "title": "56 – Улица (работодатель)",
+                    "show_when": {
+                        "field": "rbtnLohnanspruch",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGHausNr",
+                    "type": "input",
+                    "title": "57 – Номер дома (работодатель)",
+                    "show_when": {
+                        "field": "rbtnLohnanspruch",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGPlz",
+                    "type": "input",
+                    "title": "58 – Почтовый индекс (работодатель)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnLohnanspruch",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGOrt",
+                    "type": "input",
+                    "title": "59 – Город (работодатель)",
+                    "show_when": {
+                        "field": "rbtnLohnanspruch",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnSelbstaendig",
+                    "type": "yesno",
+                    "title": "60 – Работал ли человек на себя или как фрилансер?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnEntgeltersatz",
+                    "type": "yesno",
+                    "title": "61 – Получал ли человек выплаты вместо зарплаты (например, пособие по болезни, по безработице, родительское пособие)?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfEntgeltersatz",
+                    "type": "input",
+                    "title": "62 – Вид такой выплаты",
+                    "show_when": {
+                        "field": "rbtnEntgeltersatz",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateEntgeltersatzVon",
+                    "type": "date",
+                    "title": "63 – Период с",
+                    "show_when": {
+                        "field": "rbtnEntgeltersatz",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateEntgeltersatzBis",
+                    "type": "date",
+                    "title": "63 – Период до",
+                    "show_when": {
+                        "field": "rbtnEntgeltersatz",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "rbtnWehrdienst",
+                    "type": "yesno",
+                    "title": "64 – Проходил ли человек военную или добровольную службу?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnPflege",
+                    "type": "yesno",
+                    "title": "65 – Ухаживал ли человек за близкими?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtareaLebensunterhalt",
+                    "type": "input",
+                    "title": "66 – Если ничего из этого не подходит: на что человек жил? (например, помощь родных, сбережения, наследство)"
+                }
+            ]
+        },
+        {
+            "pageNumber": 6,
+            "title": "E. Требования и F. Медицинское страхование",
+            "fields": [
+                {
+                    "name": "rbtnAnspruchDritte",
+                    "type": "yesno",
+                    "title": "67 – Есть ли у человека требования к третьим лицам (например, возмещение ущерба, наследство)?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        10
+                    ],
+                    "yes_no_option_hint": "Приложите подтверждение этого требования.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnSchadenDritte",
+                    "type": "yesno",
+                    "title": "68 – Был ли в жизни человека несчастный случай или вред здоровью по вине других?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "section_header_F_wep",
+                    "type": "section_header",
+                    "title": "F. Медицинское страхование и страхование по уходу"
+                },
+                {
+                    "name": "rbtnKVPV",
+                    "type": "yesno",
+                    "title": "69 – Застрахован ли человек сейчас (или был в последнее время) в государственном медицинском страховании и страховании по уходу – обязательно или через семью?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        15
+                    ]
+                },
+                {
+                    "name": "txtfKV",
+                    "type": "input",
+                    "title": "70 – Название больничной кассы человека"
+                },
+                {
+                    "name": "rbtnPKV",
+                    "type": "yesno",
+                    "title": "71 – Человек застрахован частно, добровольно в государственной кассе или не застрахован?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                }
+            ]
+        }
+    ]
+}

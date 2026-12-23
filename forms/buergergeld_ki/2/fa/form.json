@@ -1,0 +1,614 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_ki.pdf",
+    "annexes": [
+        {
+            "formId": "BUERGERGELD_UH3",
+            "when": [
+                {
+                    "field": "rbtnBGElternAusserhalb",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_UH2",
+            "when": [
+                {
+                    "field": "rbtnSchwanger",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_MEB",
+            "when": [
+                {
+                    "field": "rbtnMEB",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_BB",
+            "when": [
+                {
+                    "field": "rbtnBB",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "formId": "BUERGERGELD_SV",
+            "when": [
+                {
+                    "field": "rbtnPKV",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "name": "Anlage UF",
+            "url": "https://www.arbeitsagentur.de/datei/anlageuf_ba032970.pdf",
+            "when": [
+                {
+                    "field": "rbtnSchadenDritte",
+                    "value": "yes"
+                }
+            ]
+        }
+    ],
+    "people": [
+        {
+            "who": [
+                "child"
+            ],
+            "firstName": "txtfKindVorname",
+            "lastName": "txtfKindNachname",
+            "birthDate": "dateKindGebDatum",
+            "ageBelow": 15
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. درخواست‌کننده و B. کودک",
+            "fields": [
+                {
+                    "name": "section_header_A_ki",
+                    "type": "section_header",
+                    "title": "A. درخواست‌کننده"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – نام",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – نام خانوادگی",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاریخ تولد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – شمارهٔ خانوار مشترک (Bedarfsgemeinschaft، در صورت وجود)"
+                },
+                {
+                    "name": "section_header_B_ki",
+                    "type": "section_header",
+                    "title": "B. مشخصات فردی کودک"
+                },
+                {
+                    "name": "txtfKindVorname",
+                    "type": "input",
+                    "title": "5 – نام کودک"
+                },
+                {
+                    "name": "txtfKindNachname",
+                    "type": "input",
+                    "title": "6 – نام خانوادگی کودک"
+                },
+                {
+                    "name": "dateKindGebDatum",
+                    "type": "date",
+                    "title": "7 – تاریخ تولد کودک",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfKindGebName",
+                    "type": "input",
+                    "title": "8 – نام خانوادگی هنگام تولد یا نام پیشین (اگر فرق دارد)"
+                },
+                {
+                    "name": "txtfKindGebOrt",
+                    "type": "input",
+                    "title": "9 – محل تولد"
+                },
+                {
+                    "name": "txtfKindGebLand",
+                    "type": "input",
+                    "title": "10 – کشور محل تولد"
+                },
+                {
+                    "name": "txtfKindStaatsangehoerigkeit",
+                    "type": "input",
+                    "title": "11 – تابعیت"
+                },
+                {
+                    "name": "radio_kind_geschlecht",
+                    "type": "radio",
+                    "title": "12 – جنسیت",
+                    "children": [
+                        {
+                            "name": "chbxKindMaennlich",
+                            "type": "option",
+                            "title": "مرد"
+                        },
+                        {
+                            "name": "chbxKindWeiblich",
+                            "type": "option",
+                            "title": "زن"
+                        },
+                        {
+                            "name": "chbxKindDivers",
+                            "type": "option",
+                            "title": "جنسیت دیگر (divers)"
+                        },
+                        {
+                            "name": "chbxKindKeine",
+                            "type": "option",
+                            "title": "بدون پاسخ"
+                        }
+                    ]
+                },
+                {
+                    "name": "radio_kind_rv",
+                    "type": "radio",
+                    "title": "13 – شمارهٔ بیمهٔ بازنشستگی / تأمین اجتماعی کودک (Rentenversicherungsnummer)",
+                    "hints": [
+                        2
+                    ],
+                    "children": [
+                        {
+                            "name": "chbxKindRVVorhanden",
+                            "type": "option",
+                            "title": "شماره را دارم"
+                        },
+                        {
+                            "name": "chbxKindRVKeine",
+                            "type": "option",
+                            "title": "شماره را ندارم"
+                        },
+                        {
+                            "name": "chbxKindRVBeantragt",
+                            "type": "option",
+                            "title": "شماره درخواست شده است"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfKindRVNr",
+                    "type": "input",
+                    "title": "13 – شمارهٔ بیمهٔ بازنشستگی / تأمین اجتماعی (Rentenversicherungsnummer)",
+                    "show_when": {
+                        "field": "radio_kind_rv",
+                        "value": "chbxKindRVVorhanden"
+                    }
+                },
+                {
+                    "name": "numfStIDNr",
+                    "type": "input",
+                    "title": "14 – شمارهٔ شناسایی مالیاتی کودک (Identifikationsnummer)",
+                    "input_type": "number",
+                    "hints": [
+                        2
+                    ]
+                },
+                {
+                    "name": "rbtnKindVormund",
+                    "type": "yesno",
+                    "title": "15 – آیا کودک قیم دارد؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً کپی حکم انتصاب را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. تابعیت و D. وضعیت زندگی",
+            "fields": [
+                {
+                    "name": "section_header_C_ki",
+                    "type": "section_header",
+                    "title": "C. اطلاعات بیشتر دربارهٔ تابعیت"
+                },
+                {
+                    "name": "rbtnAufenthalt",
+                    "type": "yesno",
+                    "title": "16 – آیا کودک مجوز اقامت (Aufenthaltstitel) معتبر دارد؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً کپی مجوز اقامت را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnAsylbLG",
+                    "type": "yesno",
+                    "title": "17 – آیا کودک طبق قانون کمک به پناهجویان (Asylbewerberleistungsgesetz) کمک دریافت می‌کند؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        9
+                    ],
+                    "yes_no_option_hint": "لطفاً مدرک وضعیت اقامت و نامهٔ تصمیم اداره را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "dateAsylbLG",
+                    "type": "date",
+                    "title": "18 – کودک تا چه تاریخی کمک پناهجویان را دریافت می‌کند؟",
+                    "show_when": {
+                        "field": "rbtnAsylbLG",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "txtfAZRNr",
+                    "type": "input",
+                    "title": "19 – شمارهٔ ثبت مرکزی اتباع خارجی کودک (AZR-Nummer، در صورت وجود)"
+                },
+                {
+                    "name": "rbtnKostenUebernahme",
+                    "type": "yesno",
+                    "title": "20 – آیا کسی تعهد داده است که همهٔ هزینه‌های اقامت کودک در آلمان را بپردازد (Verpflichtungserklärung)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        3
+                    ],
+                    "yes_no_option_hint": "لطفاً تعهدنامه یا مدرک دیگری را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "txtfNatIDNr",
+                    "type": "input",
+                    "title": "21 – شمارهٔ ملی کشور مبدأ (در صورت وجود)",
+                    "hints": [
+                        2
+                    ]
+                },
+                {
+                    "name": "section_header_D_ki",
+                    "type": "section_header",
+                    "title": "D. وضعیت فعلی زندگی"
+                },
+                {
+                    "name": "radio_kind_beziehung",
+                    "type": "radio",
+                    "title": "22 – نسبت شما با کودک چیست؟",
+                    "children": [
+                        {
+                            "name": "chbxBeziehungAdoptiv",
+                            "type": "option",
+                            "title": "فرزند خودم یا فرزندخوانده"
+                        },
+                        {
+                            "name": "chbxBeziehungPartner",
+                            "type": "option",
+                            "title": "فرزند شریک زندگی‌ام"
+                        },
+                        {
+                            "name": "chbxBeziehungBruder",
+                            "type": "option",
+                            "title": "برادر، خواهر یا فرزند برادر/خواهر"
+                        },
+                        {
+                            "name": "chbxBeziehungSonstiges",
+                            "type": "option",
+                            "title": "موارد دیگر"
+                        }
+                    ]
+                },
+                {
+                    "name": "rbtnBGElternAusserhalb",
+                    "type": "yesno",
+                    "title": "23 – آیا یکی از والدین کودک بیرون از خانوار مشترک (Bedarfsgemeinschaft) زندگی می‌کند؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        8
+                    ]
+                },
+                {
+                    "name": "rbtnElternHaushalt",
+                    "type": "yesno",
+                    "title": "24 – آیا کودک به‌طور منظم به نوبت نزد شما و والد دیگر زندگی می‌کند؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnSchueler",
+                    "type": "yesno",
+                    "title": "25 – آیا کودک دانش‌آموز است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "dateEinschulung",
+                    "type": "date",
+                    "title": "26 – تاریخ (احتمالی) شروع مدرسه",
+                    "validation": "date_any"
+                },
+                {
+                    "name": "rbtnKostenBuecher",
+                    "type": "yesno",
+                    "title": "27 – آیا هزینهٔ کتاب درسی یا کتاب کار دارید؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        7
+                    ]
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "D. وضعیت زندگی (ادامه)",
+            "fields": [
+                {
+                    "name": "rbtnSchulbedarf",
+                    "type": "yesno",
+                    "title": "28 – آیا در این سال تحصیلی برای لوازم مدرسه نزد نهاد دیگری کمک درخواست یا پرداخت شده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnSchwanger",
+                    "type": "yesno",
+                    "title": "29 – آیا کودک باردار است؟",
+                    "yes_option_id": "ja",
+                    "no_option_id": "nein",
+                    "hints": [
+                        11
+                    ]
+                },
+                {
+                    "name": "dateEntbindung",
+                    "type": "date",
+                    "title": "30 – تاریخ احتمالی زایمان",
+                    "show_when": {
+                        "field": "rbtnSchwanger",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "rbtnMEB",
+                    "type": "yesno",
+                    "title": "31 – آیا کودک به دلایل پزشکی به تغذیهٔ پرهزینه نیاز دارد؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        12
+                    ]
+                },
+                {
+                    "name": "rbtnBB",
+                    "type": "yesno",
+                    "title": "32 – آیا کودک نیاز ویژهٔ اجتناب‌ناپذیری دارد (مثلاً هزینهٔ ملاقات پس از جدایی والدین)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        13
+                    ]
+                },
+                {
+                    "name": "rbtnStationaer",
+                    "type": "yesno",
+                    "title": "33 – آیا کودک اکنون یا به‌زودی در مؤسسه‌ای شبانه‌روزی است (مثلاً بیمارستان، مرکز توان‌بخشی)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        14
+                    ]
+                },
+                {
+                    "name": "txtfStationaerArt",
+                    "type": "input",
+                    "title": "34 – نوع مؤسسه",
+                    "show_when": {
+                        "field": "rbtnStationaer",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateStationaerVon",
+                    "type": "date",
+                    "title": "35 – مدت اقامت از",
+                    "show_when": {
+                        "field": "rbtnStationaer",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateStationaerBis",
+                    "type": "date",
+                    "title": "35 – مدت اقامت تا",
+                    "show_when": {
+                        "field": "rbtnStationaer",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "rbtnEinnahmen",
+                    "type": "yesno",
+                    "title": "36 – آیا کودک درآمد دارد (مثلاً Kindergeld، Kinderzuschlag، نفقه، مستمری یتیمی)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً برای همهٔ درآمدها مدرک پیوست کنید. نوع درآمد و دریافت پول باید در آن مشخص باشد.",
+                    "yes_no_option_selected": "yes"
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "E. وضعیت پیشین زندگی و F. بیمهٔ درمانی",
+            "fields": [
+                {
+                    "name": "section_header_E_ki",
+                    "type": "section_header",
+                    "title": "E. وضعیت پیشین زندگی"
+                },
+                {
+                    "name": "dateEinreise",
+                    "type": "date",
+                    "title": "37 – تاریخ ورود به آلمان (اگر کودک پیش‌تر خارج از کشور زندگی می‌کرده است)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "rbtnBUEG",
+                    "type": "yesno",
+                    "title": "38 – آیا در سه سال گذشته برای کودک کمک‌هزینهٔ تأمین پایه (Grundsicherungsgeld)، Bürgergeld یا کمک اجتماعی (Sozialhilfe) درخواست یا دریافت شده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfLeistungArt",
+                    "type": "input",
+                    "title": "39 – نوع کمک",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateLeistungVon",
+                    "type": "date",
+                    "title": "40 – دوره از",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateLeistungBis",
+                    "type": "date",
+                    "title": "40 – دوره تا",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "txtfTraegerName",
+                    "type": "input",
+                    "title": "41 – نام نهاد پرداخت‌کننده (مثلاً Jobcenter)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerStr",
+                    "type": "input",
+                    "title": "42 – خیابان (نهاد پرداخت‌کننده)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerHausNr",
+                    "type": "input",
+                    "title": "43 – پلاک (نهاد پرداخت‌کننده)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerPlz",
+                    "type": "input",
+                    "title": "44 – کد پستی (نهاد پرداخت‌کننده)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfTraegerOrt",
+                    "type": "input",
+                    "title": "45 – شهر (نهاد پرداخت‌کننده)",
+                    "show_when": {
+                        "field": "rbtnBUEG",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnAnspruchDritte",
+                    "type": "yesno",
+                    "title": "46 – آیا کودک از شخص دیگری طلب یا حقی دارد (مثلاً خسارت، ارث)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        10
+                    ],
+                    "yes_no_option_hint": "لطفاً مدرک این حق را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnSchadenDritte",
+                    "type": "yesno",
+                    "title": "47 – آیا کودک تاکنون در اثر کار دیگران دچار حادثه یا آسیب جسمی شده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "section_header_F_ki",
+                    "type": "section_header",
+                    "title": "F. بیمهٔ درمان و مراقبت"
+                },
+                {
+                    "name": "rbtnKVPV",
+                    "type": "yesno",
+                    "title": "48 – آیا کودک در بیمهٔ قانونی درمان و مراقبت بیمه است یا آخرین بار بوده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        15
+                    ]
+                },
+                {
+                    "name": "txtfKV",
+                    "type": "input",
+                    "title": "49 – نام صندوق بیمهٔ درمانی کودک (Krankenkasse)"
+                },
+                {
+                    "name": "rbtnPKV",
+                    "type": "yesno",
+                    "title": "50 – آیا کودک بیمهٔ خصوصی یا بیمهٔ قانونی اختیاری دارد یا بیمه نیست؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                }
+            ]
+        }
+    ]
+}

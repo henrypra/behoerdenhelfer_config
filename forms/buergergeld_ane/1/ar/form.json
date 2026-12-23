@@ -1,0 +1,182 @@
+{
+    "date": "05/2026",
+    "pdfAssetPath": "anfrage_nichterreichbarkeit.pdf",
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. الشخص – B. الفترة",
+            "fields": [
+                {
+                    "name": "section_header_A_ane",
+                    "type": "section_header",
+                    "title": "A. بيانات الشخص"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – الاسم الأول",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonName",
+                    "type": "input",
+                    "title": "2 – اسم العائلة",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاريخ الميلاد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfPersonKdNr",
+                    "type": "input",
+                    "title": "4 – رقم العميل (إن كان معروفًا)"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "5 – رقم مجموعة الاحتياج (Bedarfsgemeinschaft، إن كان معروفًا)"
+                },
+                {
+                    "name": "section_header_B_ane",
+                    "type": "section_header",
+                    "title": "B. الغياب المخطط له"
+                },
+                {
+                    "name": "dateNichterreichbarkeitVon",
+                    "type": "date",
+                    "title": "6 – غائب من",
+                    "validation": "date_any"
+                },
+                {
+                    "name": "dateNichterreichbarkeitBis",
+                    "type": "date",
+                    "title": "6 – غائب حتى",
+                    "validation": "date_any"
+                },
+                {
+                    "name": "radio_ane_grund",
+                    "type": "radio",
+                    "title": "7 – لماذا لا يمكن الوصول إليك؟",
+                    "children": [
+                        {
+                            "name": "chbxNichterreichbarkeitUrlaub",
+                            "type": "option",
+                            "title": "إجازة"
+                        },
+                        {
+                            "name": "chbxNichterreichbarkeitArzt",
+                            "type": "option",
+                            "title": "وقاية أو إعادة تأهيل بوصفة طبية (أرفق إثباتًا)"
+                        },
+                        {
+                            "name": "chbxNichterreichbarkeitKirche",
+                            "type": "option",
+                            "title": "مناسبة كنسية أو نقابية أو غيرها للصالح العام (أرفق معلومات عنها)"
+                        },
+                        {
+                            "name": "chbxNichterreichbarkeitWohin",
+                            "type": "option",
+                            "title": "البحث عن تدريب مهني أو عمل في مكان آخر"
+                        },
+                        {
+                            "name": "chbxNichterreichbarkeitEhre",
+                            "type": "option",
+                            "title": "عمل تطوعي في مكان آخر (أرفق إثباتًا)"
+                        },
+                        {
+                            "name": "chbxNichterreichbarkeitSonst",
+                            "type": "option",
+                            "title": "سبب آخر، مثل رعاية أحد الأقارب (أرفق إثباتًا إن أمكن)"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtareaNichterreichbarkeitWohin",
+                    "type": "input",
+                    "title": "7 – إلى أين تذهب، وما مكان التدريب أو العمل المقصود؟",
+                    "show_when": {
+                        "field": "radio_ane_grund",
+                        "value": "chbxNichterreichbarkeitWohin"
+                    }
+                },
+                {
+                    "name": "txtareaNichterreichbarkeitSonst",
+                    "type": "input",
+                    "title": "7 – ما هو السبب؟",
+                    "show_when": {
+                        "field": "radio_ane_grund",
+                        "value": "chbxNichterreichbarkeitSonst"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "التواصل – الحق في الإعانة",
+            "fields": [
+                {
+                    "name": "section_header_kontakt_ane",
+                    "type": "section_header",
+                    "title": "فقط إذا لم تكن إجازة: التواصل أثناء الغياب"
+                },
+                {
+                    "name": "radio_ane_kontakt",
+                    "type": "radio",
+                    "title": "8 – كيف يصل إليك Jobcenter؟ من دون وسيلة تواصل لا يُدفع Grundsicherungsgeld في هذه الفترة.",
+                    "children": [
+                        {
+                            "name": "chbxKontaktOnline",
+                            "type": "option",
+                            "title": "عبر صندوق البريد الإلكتروني للـJobcenter، وقد وافقت على التواصل عبر الإنترنت"
+                        },
+                        {
+                            "name": "chbxKontaktSonst",
+                            "type": "option",
+                            "title": "عبر البريد الإلكتروني أو الهاتف أو وسيلة أخرى"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfKontakt",
+                    "type": "input",
+                    "title": "8 – البريد الإلكتروني أو رقم الهاتف أو وسيلة أخرى",
+                    "show_when": {
+                        "field": "radio_ane_kontakt",
+                        "value": "chbxKontaktSonst"
+                    }
+                },
+                {
+                    "name": "section_header_anspruch_ane",
+                    "type": "section_header",
+                    "title": "إذا لم يوافق Jobcenter أو وافق على مدة أقصر فقط"
+                },
+                {
+                    "name": "radio_ane_anspruch",
+                    "type": "radio",
+                    "title": "9 – ماذا ستفعل عندئذ؟",
+                    "children": [
+                        {
+                            "name": "chbxLeistungsanspruchDa",
+                            "type": "option",
+                            "title": "لن أسافر."
+                        },
+                        {
+                            "name": "chbxLeistungsanspruchWeg",
+                            "type": "option",
+                            "title": "سأغيب فقط ما دمت أحصل على الإعانة."
+                        },
+                        {
+                            "name": "chbxLeistungsanspruchLang",
+                            "type": "option",
+                            "title": "سأغيب المدة كلها رغم ذلك. أعلم أنه ابتداءً من الأسبوع الرابع لا أحصل على المال ولا على التأمين الصحي القانوني."
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

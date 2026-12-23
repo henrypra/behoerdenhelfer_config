@@ -1,0 +1,356 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_uh1.pdf",
+    "people": [
+        {
+            "who": [
+                "self",
+                "partner"
+            ],
+            "firstName": "txtfUHBVorname",
+            "lastName": "txtfUHBNachname",
+            "birthDate": "dateUHBGebDatum"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. Заявитель и B. Человек, живущий раздельно",
+            "fields": [
+                {
+                    "name": "section_header_A_uh1",
+                    "type": "section_header",
+                    "title": "A. Заявитель"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – Имя",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – Фамилия",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – Дата рождения",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – Номер семейной общности (BG-Nummer, если есть)"
+                },
+                {
+                    "name": "section_header_B_uh1",
+                    "type": "section_header",
+                    "title": "B. Человек, который живёт раздельно или в разводе"
+                },
+                {
+                    "name": "txtfUHBVorname",
+                    "type": "input",
+                    "title": "5 – Имя человека"
+                },
+                {
+                    "name": "txtfUHBNachname",
+                    "type": "input",
+                    "title": "6 – Фамилия человека"
+                },
+                {
+                    "name": "dateUHBGebDatum",
+                    "type": "date",
+                    "title": "7 – Дата рождения человека",
+                    "validation": "date_past"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. Расставание или развод",
+            "fields": [
+                {
+                    "name": "section_header_C_uh1",
+                    "type": "section_header",
+                    "title": "C. Семейная ситуация (можно выбрать несколько)"
+                },
+                {
+                    "name": "chbxUHBVerheiratet",
+                    "type": "checkbox",
+                    "title": "8 – В браке или партнёрстве, но постоянно живём раздельно"
+                },
+                {
+                    "name": "dateUHBVerheiratet",
+                    "type": "date",
+                    "title": "8 – В браке/партнёрстве с",
+                    "show_when": {
+                        "field": "chbxUHBVerheiratet",
+                        "value": "true"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "dateUHBGetrennt",
+                    "type": "date",
+                    "title": "8 – Постоянно живём раздельно с",
+                    "show_when": {
+                        "field": "chbxUHBVerheiratet",
+                        "value": "true"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "chbxUHBScheidungAntrag",
+                    "type": "checkbox",
+                    "title": "8 – Подано заявление на развод или расторжение"
+                },
+                {
+                    "name": "dateUHBScheidungAntrag",
+                    "type": "date",
+                    "title": "8 – Дата заявления",
+                    "show_when": {
+                        "field": "chbxUHBScheidungAntrag",
+                        "value": "true"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "chbxUHBScheidung",
+                    "type": "checkbox",
+                    "title": "8 – Развод состоялся или партнёрство расторгнуто"
+                },
+                {
+                    "name": "dateUHBScheidung",
+                    "type": "date",
+                    "title": "8 – Дата развода/расторжения",
+                    "show_when": {
+                        "field": "chbxUHBScheidung",
+                        "value": "true"
+                    },
+                    "validation": "date_past"
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "D. Бывший партнёр",
+            "fields": [
+                {
+                    "name": "section_header_D_uh1",
+                    "type": "section_header",
+                    "title": "D. Человек из (бывшего) брака или партнёрства"
+                },
+                {
+                    "name": "txtfUHBEheVorname",
+                    "type": "input",
+                    "title": "9 – Имя (бывший партнёр)"
+                },
+                {
+                    "name": "txtfUHBEheNachname",
+                    "type": "input",
+                    "title": "10 – Фамилия (бывший партнёр)"
+                },
+                {
+                    "name": "dataUHBEheGebDatum",
+                    "type": "date",
+                    "title": "11 – Дата рождения (бывший партнёр)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfUHBEheGebName",
+                    "type": "input",
+                    "title": "12 – Фамилия при рождении (если другая)"
+                },
+                {
+                    "name": "chbxUHBEheVerstorben",
+                    "type": "checkbox",
+                    "title": "13 – Человек умер (в пункте «Другие сообщения» укажите наследников и их контакты)"
+                },
+                {
+                    "name": "txtfUHBEheStr",
+                    "type": "input",
+                    "title": "14 – Улица (последний известный адрес)"
+                },
+                {
+                    "name": "txtfUHBEheHausNr",
+                    "type": "input",
+                    "title": "15 – Номер дома (последний известный адрес)"
+                },
+                {
+                    "name": "txtfUHBEhePlz",
+                    "type": "input",
+                    "title": "16 – Почтовый индекс (последний известный адрес)",
+                    "input_type": "number"
+                },
+                {
+                    "name": "txtfUHBEheOrt",
+                    "type": "input",
+                    "title": "17 – Город (последний известный адрес)"
+                },
+                {
+                    "name": "txtfUHBEheLand",
+                    "type": "input",
+                    "title": "18 – Страна (последний известный адрес)"
+                },
+                {
+                    "name": "txtareaUHBEheAnschrift",
+                    "type": "input",
+                    "title": "19 – Живёт у (имя и адрес, если применимо)"
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "E. Алименты и F. Представитель",
+            "fields": [
+                {
+                    "name": "section_header_E_uh1",
+                    "type": "section_header",
+                    "title": "E. Алименты"
+                },
+                {
+                    "name": "rbtnUH",
+                    "type": "yesno",
+                    "title": "20 – Платятся ли алименты, в том числе в другой форме, например бесплатное жильё?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "Приложите документы, например выписки со счёта или квитанции.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "numfUHZahlung",
+                    "type": "input",
+                    "title": "21 – Фактическая сумма в месяц, в евро",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnUH",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnUHVereinbarung",
+                    "type": "yesno",
+                    "title": "22 – Есть ли письменное соглашение, исполнительный документ или решение об алиментах?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        29
+                    ],
+                    "yes_no_option_hint": "Приложите подтверждающие документы.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "numfUHZahlungVereinbart",
+                    "type": "input",
+                    "title": "23 – Согласованная сумма в месяц, в евро",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnUHVereinbarung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_V_uh1",
+                    "type": "section_header",
+                    "title": "F. Представитель"
+                },
+                {
+                    "name": "rbtnVertretung",
+                    "type": "yesno",
+                    "title": "24 – Представляет ли вас кто-то в текущем деле об алиментах?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        30
+                    ]
+                },
+                {
+                    "name": "multi_vertretung",
+                    "type": "multiselect",
+                    "title": "25 – Кто вас представляет?",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "chbxVertretungRechtsanwalt",
+                            "type": "option",
+                            "title": "Адвокат"
+                        },
+                        {
+                            "name": "chbxVertretungBetreuer",
+                            "type": "option",
+                            "title": "Попечитель"
+                        },
+                        {
+                            "name": "chbxVertretungSonstigeStelle",
+                            "type": "option",
+                            "title": "Другое учреждение"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfVertretungName",
+                    "type": "input",
+                    "title": "26 – Имя/название представителя",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungStr",
+                    "type": "input",
+                    "title": "27 – Улица (представитель)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungHausNr",
+                    "type": "input",
+                    "title": "28 – Номер дома (представитель)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungPlz",
+                    "type": "input",
+                    "title": "29 – Почтовый индекс (представитель)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungOrt",
+                    "type": "input",
+                    "title": "30 – Город (представитель)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_S_uh1",
+                    "type": "section_header",
+                    "title": "G. Другие сообщения"
+                },
+                {
+                    "name": "txtareaSonstiges",
+                    "type": "input",
+                    "title": "31 – Хотите ли вы сообщить что-то ещё?"
+                }
+            ]
+        }
+    ]
+}

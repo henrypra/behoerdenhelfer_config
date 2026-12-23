@@ -1,0 +1,1027 @@
+{
+    "schema": 1,
+    "benefits": [
+        {
+            "id": "kindergeld",
+            "name": "Детское пособие (Kindergeld)",
+            "what": "На каждого ребёнка, независимо от дохода, минимум до 18 лет.",
+            "authorityId": "familienkasse",
+            "apply": "app",
+            "formId": "KINDERGELD",
+            "deadline": "Задним числом только за 6 месяцев – подайте заявление скорее.",
+            "documents": [
+                "TAX_ID",
+                "BIRTH_CERTIFICATE",
+                "BANK_DETAILS"
+            ]
+        },
+        {
+            "id": "kg_kind",
+            "name": "Детское пособие – приложение на ребёнка (Anlage Kind)",
+            "what": "Нужно к каждому заявлению на Kindergeld. Заполните один раз на каждого ребёнка.",
+            "authorityId": "familienkasse",
+            "apply": "app",
+            "formId": "KINDERGELD_ANLAGE_KIND",
+            "deadline": "Подайте вместе с заявлением на Kindergeld.",
+            "documents": [
+                "TAX_ID",
+                "BIRTH_CERTIFICATE"
+            ]
+        },
+        {
+            "id": "elterngeld",
+            "name": "Родительское пособие (Elterngeld)",
+            "what": "Заменяет часть дохода, если после рождения ребёнка вы работаете меньше или не работаете.",
+            "authorityId": "elterngeldstelle",
+            "apply": "online",
+            "portalUrl": "https://www.mein-elterngeldantrag.de",
+            "portalUrlByState": {
+                "BY": "https://www.elterngeld.bayern.de/onlineantrag",
+                "HE": "https://elterngeld.hessen.de/elterngeld-onlineantrag/default.aspx",
+                "NW": "https://familienportal.nrw/elterngeld",
+                "SL": "https://service.buergerdienste-saar.de/Elterngeld-Onlineantrag/",
+                "SN": "https://amt24.sachsen.de/zufi/leistungen/6000384"
+            },
+            "deadline": "Задним числом только за 3 месяца.",
+            "documents": [
+                "BIRTH_CERTIFICATE",
+                "INCOME_PROOF",
+                "MATERNITY_CERTIFICATE",
+                "BANK_DETAILS"
+            ]
+        },
+        {
+            "id": "kiz",
+            "name": "Доплата на ребёнка (Kinderzuschlag)",
+            "what": "Для семей со своим доходом, которого чуть-чуть не хватает. О нём часто забывают.",
+            "authorityId": "familienkasse",
+            "apply": "online",
+            "portalUrl": "https://www.arbeitsagentur.de/familie-und-kinder",
+            "documents": [
+                "INCOME_PROOF",
+                "RENTAL_CONTRACT",
+                "BANK_DETAILS"
+            ]
+        },
+        {
+            "id": "bg_ha",
+            "name": "Базовое пособие – первое заявление (Grundsicherungsgeld)",
+            "what": "Раньше Bürgergeld. Деньги на жизнь и аренду, если дохода и имущества не хватает.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_HA",
+            "deadline": "Действует с месяца, когда заявление пришло в Jobcenter, – подайте сразу, документы можно принести позже.",
+            "documents": [
+                "ID_CARD",
+                "REGISTRATION_CERTIFICATE",
+                "RENTAL_CONTRACT",
+                "BANK_STATEMENTS",
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "bg_wba",
+            "name": "Базовое пособие – продление (Grundsicherungsgeld)",
+            "what": "Раньше Bürgergeld. Чтобы выплаты не прекратились, когда закончится период выплат.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_WBA",
+            "deadline": "За несколько недель до конца периода выплат.",
+            "documents": [
+                "BANK_STATEMENTS",
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "bg_vm",
+            "name": "Указать имущество (Anlage VM)",
+            "what": "Счета, автомобиль, страховки и другое имущество. Один раз на всех, кто вместе получает Grundsicherungsgeld.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_VM",
+            "deadline": "Подайте вместе с заявлением. С 1 июля 2026 года нужно и при продлении.",
+            "documents": [
+                "BANK_STATEMENTS",
+                "ASSET_PROOF"
+            ]
+        },
+        {
+            "id": "bg_wep",
+            "name": "Партнёр и дети от 15 лет (Anlage WEP)",
+            "what": "На каждого человека от 15 лет, который вместе с вами получает Grundsicherungsgeld. Один раз на человека.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_WEP",
+            "deadline": "Подайте вместе с основным заявлением.",
+            "documents": [
+                "ID_CARD",
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "bg_ki",
+            "name": "Дети до 15 лет (Anlage KI)",
+            "what": "На каждого ребёнка младше 15 лет, который вместе с вами получает Grundsicherungsgeld. Один раз на ребёнка.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_KI",
+            "deadline": "Подайте вместе с основным заявлением.",
+            "documents": [
+                "BIRTH_CERTIFICATE"
+            ]
+        },
+        {
+            "id": "bg_ek",
+            "name": "Сообщить об изменении (доход / жильё)",
+            "what": "Обязательно, пока вы получаете выплаты. Anlage EK – доход, Anlage KDU – жильё.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_EK",
+            "deadline": "Сразу, как только что-то изменилось.",
+            "documents": [
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "kdu",
+            "name": "Расходы на жильё в Jobcenter (Anlage KDU)",
+            "what": "Сообщите о новой аренде. Перед переездом получите согласие Jobcenter (Zusicherung).",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_KDU",
+            "deadline": "До переезда.",
+            "documents": [
+                "RENTAL_CONTRACT"
+            ]
+        },
+        {
+            "id": "bg_ane",
+            "name": "Сообщить об отсутствии",
+            "what": "Отпуск или другая причина, почему вы недоступны для Jobcenter. Обычно до 3 недель в год.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_ANE",
+            "deadline": "Не позже чем за 5 рабочих дней. Уезжайте только после согласия Jobcenter."
+        },
+        {
+            "id": "bg_bb",
+            "name": "Особая потребность (Anlage BB)",
+            "what": "На необходимые расходы, которые не покрывает Grundsicherungsgeld, например поездки к ребёнку после расставания.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_BB",
+            "deadline": "Подайте заявление до того, как потратите деньги."
+        },
+        {
+            "id": "bg_meb",
+            "name": "Дорогое питание при болезни (Anlage MEB)",
+            "what": "Больше денег, если из-за болезни вам нужно особое питание. Часть заполняет врач.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_MEB",
+            "documents": [
+                "MEDICAL_REPORTS"
+            ]
+        },
+        {
+            "id": "wohngeld",
+            "name": "Жилищное пособие (Wohngeld)",
+            "what": "Помощь на аренду, если вы не получаете Grundsicherungsgeld, а аренда забирает большую часть дохода.",
+            "authorityId": "wohngeldstelle",
+            "apply": "online",
+            "portalUrl": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99107023037000",
+            "deadline": "Действует с месяца подачи.",
+            "documents": [
+                "ID_CARD",
+                "REGISTRATION_CERTIFICATE",
+                "RENTAL_CONTRACT",
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "alg1",
+            "name": "Пособие по безработице (Arbeitslosengeld I)",
+            "what": "Если за последние 30 месяцев вы не меньше 12 месяцев работали со страховкой.",
+            "authorityId": "agentur_fuer_arbeit",
+            "apply": "online",
+            "portalUrl": "https://www.arbeitsagentur.de",
+            "deadline": "Встаньте на учёт как безработный не позже 1-го дня без работы, а как ищущий работу – за 3 месяца до конца договора.",
+            "documents": [
+                "ID_CARD",
+                "EMPLOYMENT_TERMINATION",
+                "BANK_DETAILS"
+            ]
+        },
+        {
+            "id": "krankengeld",
+            "name": "Пособие по болезни (Krankengeld)",
+            "what": "С 7-й недели болезни платит больничная касса, а не работодатель.",
+            "authorityId": "krankenkasse",
+            "apply": "paper",
+            "deadline": "Подавайте больничные листы без перерывов."
+        },
+        {
+            "id": "pflegegrad",
+            "name": "Степень потребности в уходе (Pflegegrad)",
+            "what": "Если человеку постоянно нужна помощь в быту. Достаточно простого обращения в Pflegekasse.",
+            "authorityId": "pflegekasse",
+            "apply": "paper",
+            "deadline": "Выплаты с месяца подачи – сначала позвоните, потом ждите визита эксперта.",
+            "documents": [
+                "MEDICAL_REPORTS"
+            ]
+        },
+        {
+            "id": "sba",
+            "name": "Удостоверение инвалида (Schwerbehindertenausweis)",
+            "what": "Льготы при постоянных нарушениях здоровья: защита от увольнения, дополнительный отпуск, налоги.",
+            "authorityId": "versorgungsamt",
+            "apply": "paper",
+            "documents": [
+                "MEDICAL_REPORTS",
+                "ID_CARD"
+            ]
+        },
+        {
+            "id": "uvg",
+            "name": "Аванс алиментов (Unterhaltsvorschuss)",
+            "what": "Если другой родитель не платит алименты или платит слишком мало. Для одиноких родителей.",
+            "authorityId": "jugendamt",
+            "apply": "paper",
+            "deadline": "Задним числом только за 1 месяц.",
+            "documents": [
+                "BIRTH_CERTIFICATE",
+                "ID_CARD",
+                "REGISTRATION_CERTIFICATE"
+            ]
+        },
+        {
+            "id": "grusi",
+            "name": "Базовое обеспечение в старости (Grundsicherung im Alter)",
+            "what": "Если пенсии не хватает на жизнь. Дети обычно ничего не возвращают.",
+            "authorityId": "sozialamt",
+            "apply": "paper",
+            "deadline": "Действует с месяца подачи.",
+            "documents": [
+                "ID_CARD",
+                "RENTAL_CONTRACT",
+                "BANK_STATEMENTS",
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "rente",
+            "name": "Пенсия по старости (Altersrente)",
+            "what": "С пенсионного возраста по закону, раньше – с вычетами. Не приходит сама – нужно подать заявление.",
+            "authorityId": "rentenversicherung",
+            "apply": "online",
+            "portalUrl": "https://www.deutsche-rentenversicherung.de",
+            "deadline": "За 3 месяца до начала пенсии.",
+            "documents": [
+                "ID_CARD",
+                "BANK_DETAILS"
+            ]
+        }
+    ],
+    "results": [
+        {
+            "id": "kind_beides",
+            "benefits": [
+                "kindergeld",
+                "elterngeld"
+            ],
+            "steps": [
+                "Заполните Kindergeld в приложении и отправьте в Familienkasse",
+                "Подайте заявление на Elterngeld онлайн – в течение 3 месяцев",
+                "Налоговый номер ребёнка (Steuer-ID) придёт по почте автоматически"
+            ]
+        },
+        {
+            "id": "kind_nur",
+            "benefits": [
+                "kindergeld",
+                "kiz"
+            ],
+            "steps": [
+                "Заполните Kindergeld в приложении и отправьте в Familienkasse",
+                "Проверьте Kinderzuschlag, если дохода едва хватает"
+            ]
+        },
+        {
+            "id": "bg_neu",
+            "benefits": [
+                "bg_ha",
+                "wohngeld"
+            ],
+            "steps": [
+                "Подайте основное заявление сегодня – приложения и документы можно принести позже",
+                "Попросите подтверждение о получении (Eingangsbestätigung)",
+                "Нет права на Grundsicherungsgeld? Тогда проверьте Wohngeld и Kinderzuschlag"
+            ]
+        },
+        {
+            "id": "bg_wba",
+            "benefits": [
+                "bg_wba"
+            ],
+            "steps": [
+                "Заполните в приложении заявление на продление и Anlage VM",
+                "Подайте оба документа в Jobcenter и попросите подтверждение о получении"
+            ]
+        },
+        {
+            "id": "bg_aend",
+            "benefits": [
+                "bg_ek",
+                "kdu"
+            ],
+            "steps": [
+                "Сразу сообщите об изменении – иначе деньги могут потребовать назад",
+                "Приложите документы"
+            ]
+        },
+        {
+            "id": "bg_extra",
+            "benefits": [
+                "bg_bb",
+                "bg_meb"
+            ],
+            "steps": [
+                "Заполните в приложении подходящую Anlage",
+                "Приложите документы, например смету"
+            ]
+        },
+        {
+            "id": "bg_weg",
+            "benefits": [
+                "bg_ane"
+            ],
+            "steps": [
+                "Заполните в приложении сообщение об отсутствии и отправьте в Jobcenter",
+                "Дождитесь согласия и только потом уезжайте"
+            ]
+        },
+        {
+            "id": "wohnen_kdu",
+            "benefits": [
+                "kdu"
+            ],
+            "steps": [
+                "Перед переездом: получите согласие Jobcenter (Zusicherung)",
+                "Подайте Anlage KDU с новым договором аренды"
+            ]
+        },
+        {
+            "id": "wohnen_wg",
+            "benefits": [
+                "wohngeld"
+            ],
+            "steps": [
+                "Подайте заявление на Wohngeld онлайн или в Wohngeldstelle",
+                "Приложите договор аренды и подтверждение дохода"
+            ]
+        },
+        {
+            "id": "arbeit_alg",
+            "benefits": [
+                "alg1"
+            ],
+            "steps": [
+                "Сразу встаньте на учёт как ищущий работу – онлайн или по телефону",
+                "В 1-й день без работы лично встаньте на учёт как безработный"
+            ]
+        },
+        {
+            "id": "arbeit_bg",
+            "benefits": [
+                "bg_ha"
+            ],
+            "steps": [
+                "Подайте основное заявление в Jobcenter",
+                "Приложите увольнение"
+            ]
+        },
+        {
+            "id": "arbeit_unklar",
+            "benefits": [
+                "alg1",
+                "bg_ha"
+            ],
+            "steps": [
+                "Обратитесь в Agentur für Arbeit – там проверят, положено ли Arbeitslosengeld I",
+                "Если его не хватает, Jobcenter доплатит Grundsicherungsgeld"
+            ]
+        },
+        {
+            "id": "krank_kg",
+            "benefits": [
+                "krankengeld"
+            ],
+            "steps": [
+                "Отправляйте больничные листы в кассу без перерывов",
+                "Касса пришлёт вам формуляр"
+            ]
+        },
+        {
+            "id": "krank_pflege",
+            "benefits": [
+                "pflegegrad"
+            ],
+            "steps": [
+                "Позвоните в Pflegekasse и подайте заявление на Pflegegrad",
+                "Подготовьтесь к визиту Medizinischer Dienst: ведите дневник ухода"
+            ]
+        },
+        {
+            "id": "krank_sb",
+            "benefits": [
+                "sba"
+            ],
+            "steps": [
+                "Заявление в Versorgungsamt",
+                "Приложите заключения врачей"
+            ]
+        },
+        {
+            "id": "familie_uvg",
+            "benefits": [
+                "uvg"
+            ],
+            "steps": [
+                "Подайте заявление в Jugendamt – запишитесь на приём",
+                "Сообщите об изменении по Kindergeld в Familienkasse"
+            ]
+        },
+        {
+            "id": "familie_beratung",
+            "benefits": [],
+            "steps": [
+                "Jugendamt бесплатно консультирует о встречах с ребёнком, алиментах и опеке",
+                "Beratungshilfe в суде (Amtsgericht): консультация адвоката за 15 €"
+            ],
+            "extraAuthorityId": "jugendamt"
+        },
+        {
+            "id": "alter_grusi",
+            "benefits": [
+                "grusi",
+                "wohngeld"
+            ],
+            "steps": [
+                "Подайте заявление на Grundsicherung в Sozialamt",
+                "Приложите решение о пенсии и выписки со счёта"
+            ]
+        },
+        {
+            "id": "alter_rente",
+            "benefits": [
+                "rente"
+            ],
+            "steps": [
+                "Запросите справку о пенсии (Rentenauskunft)",
+                "Подайте заявление за 3 месяца до начала пенсии"
+            ]
+        },
+        {
+            "id": "krank_unklar",
+            "benefits": [],
+            "steps": [
+                "Позвоните в больничную кассу – там скажут, какая помощь подходит и кто за неё отвечает",
+                "При постоянной инвалидности обращайтесь в Versorgungsamt"
+            ],
+            "extraAuthorityId": "krankenkasse"
+        }
+    ],
+    "situations": [
+        {
+            "id": "kind",
+            "title": "У меня будет или уже есть ребёнок",
+            "icon": "child",
+            "root": {
+                "question": "Хотите ли вы после рождения ребёнка работать меньше или совсем не работать?",
+                "answers": [
+                    {
+                        "text": "Да",
+                        "next": {
+                            "result": "kind_beides"
+                        }
+                    },
+                    {
+                        "text": "Нет",
+                        "next": {
+                            "result": "kind_nur"
+                        }
+                    },
+                    {
+                        "text": "Не знаю",
+                        "next": {
+                            "result": "kind_beides"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "geld",
+            "title": "У меня нет денег или их не хватает",
+            "icon": "wallet",
+            "root": {
+                "question": "Вы уже получаете базовое пособие (Grundsicherungsgeld, раньше Bürgergeld)?",
+                "answers": [
+                    {
+                        "text": "Да",
+                        "next": {
+                            "question": "О чём речь?",
+                            "answers": [
+                                {
+                                    "text": "Мой период выплат скоро закончится",
+                                    "next": {
+                                        "result": "bg_wba"
+                                    }
+                                },
+                                {
+                                    "text": "Что-то изменилось, например работа или жильё",
+                                    "next": {
+                                        "result": "bg_aend"
+                                    }
+                                },
+                                {
+                                    "text": "Что-то другое",
+                                    "next": {
+                                        "question": "Что вы хотите сделать?",
+                                        "answers": [
+                                            {
+                                                "text": "Мне нужны деньги на особые расходы",
+                                                "next": {
+                                                    "result": "bg_extra"
+                                                }
+                                            },
+                                            {
+                                                "text": "Я хочу уехать",
+                                                "next": {
+                                                    "result": "bg_weg"
+                                                }
+                                            },
+                                            {
+                                                "text": "Не знаю",
+                                                "next": {
+                                                    "result": "bg_aend"
+                                                },
+                                                "fallback": true
+                                            }
+                                        ]
+                                    }
+                                },
+                                {
+                                    "text": "Не знаю",
+                                    "next": {
+                                        "result": "bg_wba"
+                                    },
+                                    "fallback": true
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "text": "Нет",
+                        "next": {
+                            "result": "bg_neu"
+                        }
+                    },
+                    {
+                        "text": "Не знаю",
+                        "next": {
+                            "result": "bg_neu"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "wohnen",
+            "title": "Жильё и аренда",
+            "icon": "home",
+            "root": {
+                "question": "Вы получаете базовое пособие (Grundsicherungsgeld, раньше Bürgergeld)?",
+                "answers": [
+                    {
+                        "text": "Да",
+                        "next": {
+                            "result": "wohnen_kdu"
+                        }
+                    },
+                    {
+                        "text": "Нет",
+                        "next": {
+                            "result": "wohnen_wg"
+                        }
+                    },
+                    {
+                        "text": "Не знаю",
+                        "next": {
+                            "result": "wohnen_wg"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "neu",
+            "title": "Я недавно в Германии",
+            "icon": "globe",
+            "root": {
+                "checklist": [
+                    {
+                        "text": "Зарегистрируйте жильё (в течение 14 дней)",
+                        "authorityId": "buergeramt"
+                    },
+                    {
+                        "text": "Дождитесь налогового номера (Steuer-ID) – Bundeszentralamt für Steuern само пришлёт его по почте; на вопросы о налогах отвечает Finanzamt",
+                        "authorityId": "finanzamt"
+                    },
+                    {
+                        "text": "Выберите больничную кассу и зарегистрируйтесь в ней",
+                        "authorityId": "krankenkasse"
+                    },
+                    {
+                        "text": "Откройте банковский счёт (на базовый счёт Basiskonto есть право у каждого)"
+                    },
+                    {
+                        "text": "Решите вопрос с видом на жительство или разрешением на работу",
+                        "authorityId": "auslaenderbehoerde"
+                    },
+                    {
+                        "text": "Подайте заявление на Kindergeld, если у вас есть дети",
+                        "benefitId": "kindergeld"
+                    },
+                    {
+                        "text": "Курс языка: подайте заявление на интеграционный курс в BAMF"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "arbeit",
+            "title": "Я потерял(а) работу",
+            "icon": "work",
+            "root": {
+                "question": "Работали ли вы за последние 2½ года не меньше 12 месяцев с социальным страхованием?",
+                "answers": [
+                    {
+                        "text": "Да",
+                        "next": {
+                            "result": "arbeit_alg"
+                        }
+                    },
+                    {
+                        "text": "Нет",
+                        "next": {
+                            "result": "arbeit_bg"
+                        }
+                    },
+                    {
+                        "text": "Не знаю",
+                        "next": {
+                            "result": "arbeit_unklar"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "krank",
+            "title": "Болезнь и уход",
+            "icon": "hospital",
+            "root": {
+                "question": "О чём речь?",
+                "answers": [
+                    {
+                        "text": "Я болею дольше 6 недель",
+                        "next": {
+                            "result": "krank_kg"
+                        }
+                    },
+                    {
+                        "text": "Кому-то постоянно нужна помощь в быту",
+                        "next": {
+                            "result": "krank_pflege"
+                        }
+                    },
+                    {
+                        "text": "Постоянная инвалидность",
+                        "next": {
+                            "result": "krank_sb"
+                        }
+                    },
+                    {
+                        "text": "Не знаю",
+                        "next": {
+                            "result": "krank_unklar"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "familie",
+            "title": "Семья и расставание",
+            "icon": "people",
+            "root": {
+                "question": "С вами живёт ребёнок, а другой родитель не платит алименты или платит слишком мало?",
+                "answers": [
+                    {
+                        "text": "Да",
+                        "next": {
+                            "result": "familie_uvg"
+                        }
+                    },
+                    {
+                        "text": "Нет",
+                        "next": {
+                            "result": "familie_beratung"
+                        }
+                    },
+                    {
+                        "text": "Не знаю",
+                        "next": {
+                            "result": "familie_beratung"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "alter",
+            "title": "Возраст и пенсия",
+            "icon": "clock",
+            "root": {
+                "question": "Вы уже получаете пенсию?",
+                "answers": [
+                    {
+                        "text": "Да, но её не хватает",
+                        "next": {
+                            "result": "alter_grusi"
+                        }
+                    },
+                    {
+                        "text": "Нет, я хочу её оформить",
+                        "next": {
+                            "result": "alter_rente"
+                        }
+                    },
+                    {
+                        "text": "Не знаю",
+                        "next": {
+                            "result": "alter_rente"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        }
+    ],
+    "synonyms": [
+        {
+            "terms": [
+                "жилищное пособие wohngeld",
+                "аренда квартира жильё miete",
+                "помощь на аренду mietzuschuss"
+            ],
+            "target": {
+                "benefit": "wohngeld"
+            }
+        },
+        {
+            "terms": [
+                "детское пособие киндергельд kindergeld"
+            ],
+            "target": {
+                "benefit": "kindergeld"
+            }
+        },
+        {
+            "terms": [
+                "родительское пособие эльтернгельд elterngeld",
+                "отпуск по уходу за ребёнком elternzeit"
+            ],
+            "target": {
+                "benefit": "elterngeld"
+            }
+        },
+        {
+            "terms": [
+                "гражданское пособие bürgergeld",
+                "бюргергельд buergergeld",
+                "хартц харц hartz",
+                "базовое пособие grundsicherungsgeld",
+                "новое базовое пособие neue grundsicherung"
+            ],
+            "target": {
+                "authority": "jobcenter"
+            }
+        },
+        {
+            "terms": [
+                "гражданское пособие bürgergeld",
+                "бюргергельд buergergeld",
+                "хартц харц hartz",
+                "новое базовое пособие neue grundsicherung"
+            ],
+            "target": {
+                "benefit": "bg_ha"
+            }
+        },
+        {
+            "terms": [
+                "гражданское пособие bürgergeld",
+                "бюргергельд buergergeld",
+                "хартц харц hartz",
+                "новое базовое пособие neue grundsicherung"
+            ],
+            "target": {
+                "benefit": "bg_wba"
+            }
+        },
+        {
+            "terms": [
+                "детский сад садик kita",
+                "алименты unterhalt",
+                "опека sorgerecht"
+            ],
+            "target": {
+                "authority": "jugendamt"
+            }
+        },
+        {
+            "terms": [
+                "паспорт pass",
+                "удостоверение личности ausweis",
+                "прописка регистрация anmeldung",
+                "справка о регистрации meldebescheinigung",
+                "смена адреса переезд ummelden"
+            ],
+            "target": {
+                "authority": "buergeramt"
+            }
+        },
+        {
+            "terms": [
+                "пребывание aufenthalt",
+                "вид на жительство внж aufenthaltstitel",
+                "виза visum",
+                "разрешение на работу arbeitserlaubnis"
+            ],
+            "target": {
+                "authority": "auslaenderbehoerde"
+            }
+        },
+        {
+            "terms": [
+                "пенсия rente",
+                "пенсия по старости altersrente"
+            ],
+            "target": {
+                "benefit": "rente"
+            }
+        },
+        {
+            "terms": [
+                "уход pflege",
+                "степень ухода pflegegrad"
+            ],
+            "target": {
+                "benefit": "pflegegrad"
+            }
+        },
+        {
+            "terms": [
+                "болезнь болею krank",
+                "пособие по болезни krankengeld",
+                "больничный лист krankschreibung"
+            ],
+            "target": {
+                "benefit": "krankengeld"
+            }
+        },
+        {
+            "terms": [
+                "безработный безработица arbeitslos",
+                "увольнение kündigung",
+                "потерял работу job verloren"
+            ],
+            "target": {
+                "situation": "arbeit"
+            }
+        },
+        {
+            "terms": [
+                "налоги steuer",
+                "налоговый номер steuer-id",
+                "налоговая декларация elster"
+            ],
+            "target": {
+                "authority": "finanzamt"
+            }
+        },
+        {
+            "terms": [
+                "инвалидность behinderung",
+                "инвалид schwerbehindert"
+            ],
+            "target": {
+                "benefit": "sba"
+            }
+        },
+        {
+            "terms": [
+                "недавно в германии neu in deutschland",
+                "беженцы убежище geflüchtet",
+                "беженец flüchtling",
+                "переехал в германию zugezogen"
+            ],
+            "target": {
+                "situation": "neu"
+            }
+        },
+        {
+            "terms": [
+                "имущество vermögen",
+                "приложение имущество anlage vm"
+            ],
+            "target": {
+                "benefit": "bg_vm"
+            }
+        },
+        {
+            "terms": [
+                "продление wba",
+                "заявление на продление weiterbewilligungsantrag"
+            ],
+            "target": {
+                "benefit": "bg_wba"
+            }
+        },
+        {
+            "terms": [
+                "приложение ребёнок anlage ki"
+            ],
+            "target": {
+                "benefit": "bg_ki"
+            }
+        },
+        {
+            "terms": [
+                "приложение другой человек anlage wep"
+            ],
+            "target": {
+                "benefit": "bg_wep"
+            }
+        },
+        {
+            "terms": [
+                "приложение на ребёнка anlage kind"
+            ],
+            "target": {
+                "benefit": "kg_kind"
+            }
+        },
+        {
+            "terms": [
+                "отпуск urlaub",
+                "поездка уехать verreisen",
+                "отсутствие abwesenheit",
+                "отъезд ortsabwesenheit"
+            ],
+            "target": {
+                "benefit": "bg_ane"
+            }
+        },
+        {
+            "terms": [
+                "дополнительная потребность mehrbedarf",
+                "особая потребность besonderer bedarf",
+                "приложение особая потребность anlage bb"
+            ],
+            "target": {
+                "benefit": "bg_bb"
+            }
+        },
+        {
+            "terms": [
+                "диета krankenkost",
+                "целиакия zöliakie",
+                "питание ernährung",
+                "приложение питание anlage meb"
+            ],
+            "target": {
+                "benefit": "bg_meb"
+            }
+        }
+    ]
+}

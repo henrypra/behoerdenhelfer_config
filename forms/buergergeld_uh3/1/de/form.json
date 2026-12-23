@@ -1,0 +1,582 @@
+{
+  "date": "10/2026",
+  "pdfAssetPath": "anlage_uh3.pdf",
+  "people": [
+    {
+      "who": [
+        "child"
+      ],
+      "firstName": "txtfUHBVorname",
+      "lastName": "txtfUHBNachname",
+      "birthDate": "dateUHBGebDatum",
+      "ageBelow": 25
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Antragstellende Person & B. Kind",
+      "fields": [
+        {
+          "name": "section_header_A_uh3",
+          "type": "section_header",
+          "title": "A. Antragstellende Person"
+        },
+        {
+          "name": "txtfPersonVorname",
+          "type": "input",
+          "title": "1 – Vorname",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfPersonNachname",
+          "type": "input",
+          "title": "2 – Nachname",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "datePersonGebDatum",
+          "type": "date",
+          "title": "3 – Geburtsdatum",
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
+        },
+        {
+          "name": "txtfBGNr",
+          "type": "input",
+          "title": "4 – Nummer der Bedarfsgemeinschaft (falls vorhanden)"
+        },
+        {
+          "name": "section_header_B_uh3",
+          "type": "section_header",
+          "title": "B. Kind oder junge Person unter 25 mit Unterhaltsanspruch"
+        },
+        {
+          "name": "txtfUHBVorname",
+          "type": "input",
+          "title": "5 – Vorname des Kindes"
+        },
+        {
+          "name": "txtfUHBNachname",
+          "type": "input",
+          "title": "6 – Nachname des Kindes"
+        },
+        {
+          "name": "dateUHBGebDatum",
+          "type": "date",
+          "title": "7 – Geburtsdatum des Kindes",
+          "validation": "date_past"
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "C. Erster Elternteil",
+      "fields": [
+        {
+          "name": "section_header_C_uh3",
+          "type": "section_header",
+          "title": "C. Erster Elternteil"
+        },
+        {
+          "name": "radio_uh3_eltern1",
+          "type": "radio",
+          "title": "8 – Ist der eine Elternteil bekannt?",
+          "children": [
+            {
+              "name": "chbxElternBekannt",
+              "type": "option",
+              "title": "Ja, bekannt"
+            },
+            {
+              "name": "chbxElternUnbekannt",
+              "type": "option",
+              "title": "Nein, unbekannt"
+            },
+            {
+              "name": "chbxElternVerstorben",
+              "type": "option",
+              "title": "Verstorben (unter „Sonstige Mitteilungen“ bitte Erbin/Erben mit Kontaktdaten angeben)"
+            }
+          ]
+        },
+        {
+          "name": "txtfElternVorname",
+          "type": "input",
+          "title": "9 – Vorname (Elternteil)"
+        },
+        {
+          "name": "txtfElternNachname",
+          "type": "input",
+          "title": "10 – Nachname (Elternteil)"
+        },
+        {
+          "name": "dateElternGebDatum",
+          "type": "date",
+          "title": "11 – Geburtsdatum (Elternteil)",
+          "validation": "date_past"
+        },
+        {
+          "name": "txtfElternGebName",
+          "type": "input",
+          "title": "12 – Geburtsname (falls abweichend)"
+        },
+        {
+          "name": "txtfElternStr",
+          "type": "input",
+          "title": "13 – Straße (letzte bekannte Adresse)"
+        },
+        {
+          "name": "txtfElternHausNr",
+          "type": "input",
+          "title": "14 – Hausnummer (letzte bekannte Adresse)"
+        },
+        {
+          "name": "txtfElternPlz",
+          "type": "input",
+          "title": "15 – Postleitzahl (letzte bekannte Adresse)",
+          "input_type": "number"
+        },
+        {
+          "name": "txtfElternOrt",
+          "type": "input",
+          "title": "16 – Wohnort (letzte bekannte Adresse)"
+        },
+        {
+          "name": "txtfElternLand",
+          "type": "input",
+          "title": "17 – Land (letzte bekannte Adresse)"
+        },
+        {
+          "name": "txtareaElternAnschrift",
+          "type": "input",
+          "title": "18 – Wohnt bei (Name und Anschrift, falls zutreffend)"
+        }
+      ]
+    },
+    {
+      "pageNumber": 3,
+      "title": "C. Zweiter Elternteil",
+      "fields": [
+        {
+          "name": "section_header_C2_uh3",
+          "type": "section_header",
+          "title": "C. Zweiter Elternteil"
+        },
+        {
+          "name": "radio_uh3_eltern2",
+          "type": "radio",
+          "title": "19 – Ist der andere Elternteil bekannt?",
+          "children": [
+            {
+              "name": "chbxEltern2Bekannt",
+              "type": "option",
+              "title": "Ja, bekannt"
+            },
+            {
+              "name": "chbxEltern2Unbekannt",
+              "type": "option",
+              "title": "Nein, unbekannt"
+            },
+            {
+              "name": "chbxEltern2Verstorben",
+              "type": "option",
+              "title": "Verstorben (unter „Sonstige Mitteilungen“ bitte Erbin/Erben mit Kontaktdaten angeben)"
+            }
+          ]
+        },
+        {
+          "name": "txtfEltern2Vorname",
+          "type": "input",
+          "title": "20 – Vorname (Elternteil)"
+        },
+        {
+          "name": "txtfEltern2Nachname",
+          "type": "input",
+          "title": "21 – Nachname (Elternteil)"
+        },
+        {
+          "name": "dateEltern2GebDatum",
+          "type": "date",
+          "title": "22 – Geburtsdatum (Elternteil)",
+          "validation": "date_past"
+        },
+        {
+          "name": "txtfEltern2GebName",
+          "type": "input",
+          "title": "23 – Geburtsname (falls abweichend)"
+        },
+        {
+          "name": "txtfEltern2Str",
+          "type": "input",
+          "title": "24 – Straße (letzte bekannte Adresse)"
+        },
+        {
+          "name": "txtfEltern2HausNr",
+          "type": "input",
+          "title": "25 – Hausnummer (letzte bekannte Adresse)"
+        },
+        {
+          "name": "txtfEltern2Plz",
+          "type": "input",
+          "title": "26 – Postleitzahl (letzte bekannte Adresse)",
+          "input_type": "number"
+        },
+        {
+          "name": "txtfEltern2Ort",
+          "type": "input",
+          "title": "27 – Wohnort (letzte bekannte Adresse)"
+        },
+        {
+          "name": "txtfEltern2Land",
+          "type": "input",
+          "title": "28 – Land (letzte bekannte Adresse)"
+        },
+        {
+          "name": "txtareaEltern2Anschrift",
+          "type": "input",
+          "title": "29 – Wohnt bei (Name und Anschrift, falls zutreffend)"
+        }
+      ]
+    },
+    {
+      "pageNumber": 4,
+      "title": "D. Vaterschaft & E. Wechselmodell",
+      "fields": [
+        {
+          "name": "section_header_D_uh3",
+          "type": "section_header",
+          "title": "D. Weitere Angaben zum Kind"
+        },
+        {
+          "name": "rbtnUHBElternVerheiratet",
+          "type": "yesno",
+          "title": "30 – Waren die Eltern bei der Geburt verheiratet?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnUHBVaterschaft",
+          "type": "yesno",
+          "title": "31 – Wurde die Vaterschaft anerkannt oder gerichtlich festgestellt?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie einen Nachweis bei, zum Beispiel die Anerkennung mit Zustimmung der Mutter.",
+          "yes_no_option_selected": "yes",
+          "show_when": {
+            "field": "rbtnUHBElternVerheiratet",
+            "value": "no"
+          }
+        },
+        {
+          "name": "dateUHBVaterschaft",
+          "type": "date",
+          "title": "32 – Datum der Anerkennung oder Feststellung",
+          "show_when": {
+            "field": "rbtnUHBVaterschaft",
+            "value": "yes"
+          },
+          "validation": "date_past"
+        },
+        {
+          "name": "rbtnUHBVerfahren",
+          "type": "yesno",
+          "title": "33 – Läuft ein Verfahren zur Feststellung der Vaterschaft?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "show_when": {
+            "field": "rbtnUHBVaterschaft",
+            "value": "no"
+          }
+        },
+        {
+          "name": "txtfUHBVerfahrenGericht",
+          "type": "input",
+          "title": "34 – Zuständiges Gericht",
+          "show_when": {
+            "field": "rbtnUHBVerfahren",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfUHBVerfahrenJugendamt",
+          "type": "input",
+          "title": "35 – Zuständiges Jugendamt",
+          "show_when": {
+            "field": "rbtnUHBVerfahren",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "section_header_E_uh3",
+          "type": "section_header",
+          "title": "E. Wechselmodell"
+        },
+        {
+          "name": "rbtnWechselmodell",
+          "type": "yesno",
+          "title": "36 – Nur unter 18 Jahren: Lebt das Kind regelmäßig abwechselnd bei beiden Eltern?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie Nachweise bei.",
+          "yes_no_option_selected": "yes"
+        }
+      ]
+    },
+    {
+      "pageNumber": 5,
+      "title": "F. Unterhalt & G. Unterhaltsvorschuss",
+      "fields": [
+        {
+          "name": "section_header_F_uh3",
+          "type": "section_header",
+          "title": "F. Unterhalt"
+        },
+        {
+          "name": "rbtnUH",
+          "type": "yesno",
+          "title": "37 – Wird regelmäßig Unterhalt gezahlt, auch als Sachleistung oder Taschengeld?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie Nachweise bei, zum Beispiel Kontoauszüge oder Quittungen.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "numfUHZahlung",
+          "type": "input",
+          "title": "38 – Tatsächliche Höhe pro Monat in Euro",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnUH",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnUHVereinbarung",
+          "type": "yesno",
+          "title": "39 – Gibt es eine schriftliche Vereinbarung über den Unterhalt, einen Unterhaltstitel oder einen Unterhaltsbeschluss?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            29
+          ],
+          "yes_no_option_hint": "Bitte legen Sie Nachweise bei.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "numfUHZahlungVereinbart",
+          "type": "input",
+          "title": "40 – Vereinbarte Höhe pro Monat in Euro",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnUHVereinbarung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "section_header_G_uh3",
+          "type": "section_header",
+          "title": "G. Unterhaltsvorschuss vom Jugendamt"
+        },
+        {
+          "name": "rbtnUHVS",
+          "type": "yesno",
+          "title": "41 – Zahlt das Jugendamt laufend Unterhaltsvorschuss?",
+          "yes_option_id": "ja, fuegen Sie Nachweise bei, zum Beispiel Bescheid des Jugendamts - weiter mit Abschnitt H",
+          "no_option_id": "nein",
+          "yes_no_option_hint": "Bitte legen Sie den Bescheid des Jugendamts bei.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnUHVSBeantragt",
+          "type": "yesno",
+          "title": "42 – Wurde Unterhaltsvorschuss beantragt?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie Nachweise bei.",
+          "yes_no_option_selected": "yes",
+          "show_when": {
+            "field": "rbtnUHVS",
+            "value": "no"
+          }
+        },
+        {
+          "name": "rbtnUHVSEingestellt",
+          "type": "yesno",
+          "title": "43 – Wurde Unterhaltsvorschuss eingestellt oder abgelehnt?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie Nachweise bei.",
+          "yes_no_option_selected": "yes",
+          "show_when": {
+            "field": "rbtnUHVS",
+            "value": "no"
+          }
+        }
+      ]
+    },
+    {
+      "pageNumber": 6,
+      "title": "H. Vertretung & I. Ausbildung",
+      "fields": [
+        {
+          "name": "section_header_V_uh3",
+          "type": "section_header",
+          "title": "H. Vertretung"
+        },
+        {
+          "name": "rbtnVertretung",
+          "type": "yesno",
+          "title": "44 – Vertritt Sie jemand in einem laufenden Unterhaltsverfahren?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            30
+          ]
+        },
+        {
+          "name": "multi_vertretung",
+          "type": "multiselect",
+          "title": "45 – Wer vertritt Sie?",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "chbxVertretungRechtsanwalt",
+              "type": "option",
+              "title": "Rechtsanwältin/Rechtsanwalt"
+            },
+            {
+              "name": "chbxVertretungBetreuer",
+              "type": "option",
+              "title": "Betreuerin/Betreuer"
+            },
+            {
+              "name": "chbxVertretungJugendamt",
+              "type": "option",
+              "title": "Jugendamt (Beistandschaft)"
+            },
+            {
+              "name": "chbxVertretungSonstigeStelle",
+              "type": "option",
+              "title": "Sonstige Stelle"
+            }
+          ]
+        },
+        {
+          "name": "txtfVertretungName",
+          "type": "input",
+          "title": "46 – Name der Vertretung",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfVertretungStr",
+          "type": "input",
+          "title": "47 – Straße (Vertretung)",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfVertretungHausNr",
+          "type": "input",
+          "title": "48 – Hausnummer (Vertretung)",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfVertretungPlz",
+          "type": "input",
+          "title": "49 – Postleitzahl (Vertretung)",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfVertretungOrt",
+          "type": "input",
+          "title": "50 – Wohnort (Vertretung)",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "section_header_I_uh3",
+          "type": "section_header",
+          "title": "I. Schule oder Ausbildung des Kindes"
+        },
+        {
+          "name": "rbtnBerufsausbildung",
+          "type": "yesno",
+          "title": "51 – Geht das Kind zur Schule oder macht es eine Ausbildung oder ein Studium?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "txtfSchuleName",
+          "type": "input",
+          "title": "52 – Name der Schule",
+          "show_when": {
+            "field": "rbtnBerufsausbildung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfAusbildungsberuf",
+          "type": "input",
+          "title": "53 – Ausbildungsberuf oder Studienfach",
+          "show_when": {
+            "field": "rbtnBerufsausbildung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfSchuleEnde",
+          "type": "input",
+          "title": "54 – Voraussichtliches Ende",
+          "show_when": {
+            "field": "rbtnBerufsausbildung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnAusbildung",
+          "type": "yesno",
+          "title": "55 – Beginnt das Kind voraussichtlich eine Ausbildung oder ein Studium?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "txtfAusbildungBeginn",
+          "type": "input",
+          "title": "56 – Voraussichtlicher Beginn",
+          "show_when": {
+            "field": "rbtnAusbildung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "section_header_S_uh3",
+          "type": "section_header",
+          "title": "J. Sonstige Mitteilungen"
+        },
+        {
+          "name": "txtareaSonstiges",
+          "type": "input",
+          "title": "57 – Möchten Sie noch etwas mitteilen?"
+        }
+      ]
+    }
+  ]
+}

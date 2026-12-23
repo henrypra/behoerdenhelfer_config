@@ -1,0 +1,604 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_kdu.pdf",
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. مشخصات فردی و B. اطلاعات کلی محل سکونت",
+            "fields": [
+                {
+                    "name": "section_header_A_kdu",
+                    "type": "section_header",
+                    "title": "A. مشخصات فردی"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – نام",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – نام خانوادگی",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاریخ تولد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – شمارهٔ خانوار مشترک (Bedarfsgemeinschaft، در صورت وجود)"
+                },
+                {
+                    "name": "txtfPersonStr",
+                    "type": "input",
+                    "title": "5 – خیابان",
+                    "profile_key": "STREET"
+                },
+                {
+                    "name": "txtfPersonHausNr",
+                    "type": "input",
+                    "title": "6 – پلاک",
+                    "profile_key": "HOUSE_NUMBER"
+                },
+                {
+                    "name": "txtfPersonPlz",
+                    "type": "input",
+                    "title": "7 – کد پستی",
+                    "profile_key": "POSTAL_CODE"
+                },
+                {
+                    "name": "txtfPersonOrt",
+                    "type": "input",
+                    "title": "8 – شهر",
+                    "profile_key": "CITY"
+                },
+                {
+                    "name": "section_header_B_kdu",
+                    "type": "section_header",
+                    "title": "B. اطلاعات کلی محل سکونت"
+                },
+                {
+                    "name": "numfUnterkunftAnzahlPersonen",
+                    "type": "input",
+                    "title": "9 – چند نفر در این محل زندگی می‌کنند؟ (با خود شما)"
+                },
+                {
+                    "name": "txtfUnterkunftBaujahr",
+                    "type": "input",
+                    "title": "10 – سال ساخت ساختمان (اگر می‌دانید)"
+                },
+                {
+                    "name": "numfUnterkunftAnzahlRaum",
+                    "type": "input",
+                    "title": "11 – تعداد اتاق‌ها"
+                },
+                {
+                    "name": "numfUnterkunftAnzahlKueche",
+                    "type": "input",
+                    "title": "12 – تعداد آشپزخانه‌ها"
+                },
+                {
+                    "name": "numfUnterkunftAnzahlBad",
+                    "type": "input",
+                    "title": "13 – تعداد حمام‌ها"
+                },
+                {
+                    "name": "numfUnterkunftGesamt",
+                    "type": "input",
+                    "title": "14 – مساحت کل محل سکونت به متر مربع"
+                },
+                {
+                    "name": "numfUnterkunftSelbst",
+                    "type": "input",
+                    "title": "15 – بخشی که خودتان در آن زندگی می‌کنید، به متر مربع"
+                },
+                {
+                    "name": "numfUnterkunftVermietet",
+                    "type": "input",
+                    "title": "16 – بخش اجاره‌داده‌شده به متر مربع"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "B. (ادامه) و C. اجاره و D. ملک شخصی و E. منابع انرژی",
+            "fields": [
+                {
+                    "name": "numfUnterkunftLeer",
+                    "type": "input",
+                    "title": "17 – بخش خالی به متر مربع"
+                },
+                {
+                    "name": "numfUnterkunftGewerbe",
+                    "type": "input",
+                    "title": "18 – فضای تجاری به متر مربع"
+                },
+                {
+                    "name": "radio_wohnsituation",
+                    "type": "radio",
+                    "title": "19 – وضعیت مسکن",
+                    "children": [
+                        {
+                            "name": "chbxWohnenMiete",
+                            "type": "option",
+                            "title": "مستأجر یا در محل دیگر (مثلاً خوابگاه، محل اسکان پناهجویان، پانسیون)"
+                        },
+                        {
+                            "name": "chbxWohnenEigentum",
+                            "type": "option",
+                            "title": "در آپارتمان یا خانهٔ ملکی خودم"
+                        }
+                    ]
+                },
+                {
+                    "name": "section_header_C_kdu",
+                    "type": "section_header",
+                    "title": "C. اجاره",
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "section_bedarf_kdu",
+                    "type": "section_header",
+                    "title": "20 – چه هزینه‌هایی دارید؟ (لطفاً مدارک را پیوست کنید، مثلاً قرارداد اجاره و صورت‌حساب هزینه‌های جانبی)",
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "chbxBedarfGrundmiete",
+                    "type": "checkbox",
+                    "title": "اجارهٔ پایه بدون هزینه‌های جانبی و گرمایش (Grundmiete)",
+                    "children": [
+                        {
+                            "name": "numfBedarfGrundmiete",
+                            "type": "input",
+                            "title": "ماهانه به یورو"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "chbxBedarfNebenkosten",
+                    "type": "checkbox",
+                    "title": "هزینه‌های جانبی بدون گرمایش (Nebenkosten)",
+                    "children": [
+                        {
+                            "name": "numfBedarfNebenkosten",
+                            "type": "input",
+                            "title": "ماهانه به یورو"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "chbxBedarfHeizkosten",
+                    "type": "checkbox",
+                    "title": "هزینهٔ گرمایش (Heizkosten)",
+                    "children": [
+                        {
+                            "name": "numfBedarfHeizkosten",
+                            "type": "input",
+                            "title": "ماهانه به یورو"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "chbxBedarfSonstiges",
+                    "type": "checkbox",
+                    "title": "هزینه‌های دیگر مسکن",
+                    "hints": [
+                        26
+                    ],
+                    "children": [
+                        {
+                            "name": "numfBedarfSonstiges",
+                            "type": "input",
+                            "title": "ماهانه به یورو"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "chbxBedarfPauschalmiete",
+                    "type": "checkbox",
+                    "title": "یا اجارهٔ یکجا (شامل همهٔ هزینه‌ها، Pauschalmiete)",
+                    "children": [
+                        {
+                            "name": "numfBedarfPauschalmiete",
+                            "type": "input",
+                            "title": "ماهانه به یورو"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "section_header_D_kdu",
+                    "type": "section_header",
+                    "title": "D. ملک شخصی",
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenEigentum"
+                    }
+                },
+                {
+                    "name": "rbtnWohneinheit",
+                    "type": "yesno",
+                    "title": "21 – آیا خانهٔ ملکی شما چند واحد مسکونی دارد؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenEigentum"
+                    }
+                },
+                {
+                    "name": "numfWohneinheitAnzahl",
+                    "type": "input",
+                    "title": "22 – تعداد واحدهای مسکونی",
+                    "show_when": {
+                        "field": "rbtnWohneinheit",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "multi_eigentum_nebenkosten",
+                    "type": "multiselect",
+                    "title": "23 – چه هزینه‌هایی دارید؟ (ملک شخصی)",
+                    "children": [
+                        {
+                            "name": "chbxEigentumSchuldzinsen",
+                            "type": "option",
+                            "title": "سود وام بدون اقساط بازپرداخت اصل",
+                            "hints": [
+                                27
+                            ]
+                        },
+                        {
+                            "name": "chbxEigentumHeizkosten",
+                            "type": "option",
+                            "title": "هزینهٔ گرمایش (Heizkosten)"
+                        },
+                        {
+                            "name": "chbxEigentumWartung",
+                            "type": "option",
+                            "title": "سرویس سیستم گرمایش"
+                        },
+                        {
+                            "name": "chbxEigentumGrundsteuern",
+                            "type": "option",
+                            "title": "مالیات ملک (Grundsteuer)"
+                        },
+                        {
+                            "name": "chbxEigentumVersicherung",
+                            "type": "option",
+                            "title": "بیمهٔ ساختمان"
+                        },
+                        {
+                            "name": "chbxEigentumWasser",
+                            "type": "option",
+                            "title": "آب"
+                        },
+                        {
+                            "name": "chbxEigentumAbwasser",
+                            "type": "option",
+                            "title": "فاضلاب"
+                        },
+                        {
+                            "name": "chbxEigentumMuell",
+                            "type": "option",
+                            "title": "هزینهٔ زباله"
+                        },
+                        {
+                            "name": "chbxEigentumSchornstein",
+                            "type": "option",
+                            "title": "هزینهٔ دودکش‌پاک‌کن"
+                        },
+                        {
+                            "name": "chbxEigentumStrassenreinigung",
+                            "type": "option",
+                            "title": "نظافت خیابان"
+                        },
+                        {
+                            "name": "chbxEigentumSonstiges",
+                            "type": "option",
+                            "title": "هزینه‌های جانبی دیگر (Nebenkosten)"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenEigentum"
+                    }
+                },
+                {
+                    "name": "txtfEigentumSonstige",
+                    "type": "input",
+                    "title": "23 – هزینه‌های جانبی دیگر (توضیح)",
+                    "show_when": {
+                        "field": "chbxEigentumSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "section_header_E_kdu",
+                    "type": "section_header",
+                    "title": "E. منابع انرژی"
+                },
+                {
+                    "name": "multi_energiequellen",
+                    "type": "multiselect",
+                    "title": "24 – با چه چیزی خانه را گرم می‌کنید؟",
+                    "children": [
+                        {
+                            "name": "chbxEnergiequellenStrom",
+                            "type": "option",
+                            "title": "برق"
+                        },
+                        {
+                            "name": "chbxEnergiequellenGas",
+                            "type": "option",
+                            "title": "گاز"
+                        },
+                        {
+                            "name": "chbxEnergiequellenOel",
+                            "type": "option",
+                            "title": "نفت گرمایش"
+                        },
+                        {
+                            "name": "chbxEnergiequellenFernwaerme",
+                            "type": "option",
+                            "title": "گرمایش از راه دور (Fernwärme)"
+                        },
+                        {
+                            "name": "chbxEnergiequellenHolz",
+                            "type": "option",
+                            "title": "هیزم"
+                        },
+                        {
+                            "name": "chbxEnergiequellenSonstiges",
+                            "type": "option",
+                            "title": "موارد دیگر"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfEnergiequellenSonstiges",
+                    "type": "input",
+                    "title": "24 – سوخت دیگر (توضیح)",
+                    "show_when": {
+                        "field": "chbxEnergiequellenSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "rbtnBrenstoff",
+                    "type": "yesno",
+                    "title": "25 – آیا سوخت را خودتان تهیه می‌کنید؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "E. (ادامه) و F. واریز به موجر و G. امضا",
+            "fields": [
+                {
+                    "name": "multi_heizungsart",
+                    "type": "multiselect",
+                    "title": "26 – نوع سیستم گرمایش",
+                    "children": [
+                        {
+                            "name": "chbxHeizungsartZentralheizung",
+                            "type": "option",
+                            "title": "گرمایش مرکزی"
+                        },
+                        {
+                            "name": "chbxHeizungsartEinzelofen",
+                            "type": "option",
+                            "title": "بخاری تکی"
+                        },
+                        {
+                            "name": "chbxHeizungsartNachtspeicherofen",
+                            "type": "option",
+                            "title": "بخاری برقی ذخیره‌ای شبانه (Nachtspeicherofen)"
+                        }
+                    ]
+                },
+                {
+                    "name": "multi_kochen",
+                    "type": "multiselect",
+                    "title": "27 – با چه چیزی آشپزی می‌کنید؟",
+                    "children": [
+                        {
+                            "name": "chbxKochenStrom",
+                            "type": "option",
+                            "title": "برق"
+                        },
+                        {
+                            "name": "chbxKochenGas",
+                            "type": "option",
+                            "title": "گاز"
+                        },
+                        {
+                            "name": "chbxKochenSonstiges",
+                            "type": "option",
+                            "title": "موارد دیگر"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfKochenSonstiges",
+                    "type": "input",
+                    "title": "27 – منبع انرژی دیگر برای آشپزی (توضیح)",
+                    "show_when": {
+                        "field": "chbxKochenSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "radio_warmwasser",
+                    "type": "radio",
+                    "title": "28 – آب گرم شما چگونه تهیه می‌شود؟ (لطفاً مدرک را پیوست کنید، مثلاً قرارداد اجاره)",
+                    "hints": [
+                        28
+                    ],
+                    "children": [
+                        {
+                            "name": "chbxWasserZentral",
+                            "type": "option",
+                            "title": "مرکزی (مثلاً سیستم گرمایش مرکزی)"
+                        },
+                        {
+                            "name": "chbxWasserDezentral",
+                            "type": "option",
+                            "title": "جداگانه (مثلاً آبگرمکن یا آبگرمکن فوری)"
+                        }
+                    ]
+                },
+                {
+                    "name": "multi_warmwasser_dezentral",
+                    "type": "multiselect",
+                    "title": "29 – آب با چه چیزی گرم می‌شود؟",
+                    "children": [
+                        {
+                            "name": "chbxWarmwasserStrom",
+                            "type": "option",
+                            "title": "برق"
+                        },
+                        {
+                            "name": "chbxWarmwasserGas",
+                            "type": "option",
+                            "title": "گاز"
+                        },
+                        {
+                            "name": "chbxWarmwasserHeizoel",
+                            "type": "option",
+                            "title": "نفت گرمایش"
+                        },
+                        {
+                            "name": "chbxWarmwasserHolz",
+                            "type": "option",
+                            "title": "هیزم"
+                        },
+                        {
+                            "name": "chbxWarmwasserKohle",
+                            "type": "option",
+                            "title": "زغال‌سنگ"
+                        },
+                        {
+                            "name": "chbxWarmwasserSonstiges",
+                            "type": "option",
+                            "title": "موارد دیگر"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_warmwasser",
+                        "value": "chbxWasserDezentral"
+                    }
+                },
+                {
+                    "name": "txtfWarmwasserSonstiges",
+                    "type": "input",
+                    "title": "29 – سوخت دیگر برای آب گرم (توضیح)",
+                    "show_when": {
+                        "field": "chbxWarmwasserSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "section_header_F_kdu",
+                    "type": "section_header",
+                    "title": "F. واریز به موجر"
+                },
+                {
+                    "name": "rbtnMieteDirekt",
+                    "type": "yesno",
+                    "title": "30 – آیا اجاره مستقیم به حساب موجر واریز شود؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfVermieterName",
+                    "type": "input",
+                    "title": "31 – نام موجر",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermieterStr",
+                    "type": "input",
+                    "title": "32 – خیابان (موجر)",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermieterHausNr",
+                    "type": "input",
+                    "title": "33 – پلاک (موجر)",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermieterPlz",
+                    "type": "input",
+                    "title": "34 – کد پستی (موجر)",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermieterOrt",
+                    "type": "input",
+                    "title": "35 – شهر (موجر)",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermieterIBAN",
+                    "type": "input",
+                    "title": "36 – شمارهٔ IBAN موجر",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                }
+            ]
+        }
+    ]
+}

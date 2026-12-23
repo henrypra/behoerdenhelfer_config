@@ -1,0 +1,1166 @@
+{
+    "date": "09/2025",
+    "pdfAssetPath": "kg1_anlage_kind.pdf",
+    "people": [
+        {
+            "who": [
+                "self"
+            ],
+            "fullName": "topmostSubform[0].Page1[0].Kopfzeile[0].Kopfangaben[0].Name_Vorname_KGB[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "firstName": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-3[0].Vorname-Kind[0]",
+            "lastName": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-2[0].Familienname-Kind[0]",
+            "birthDate": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Geburtsdatum[0]"
+        },
+        {
+            "who": [
+                "self",
+                "partner"
+            ],
+            "fullName": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-2[0].Name-Pkt-4[0]",
+            "birthDate": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-2[0].Geburtsdatum-Pkt-4[0]"
+        },
+        {
+            "who": [
+                "self",
+                "partner"
+            ],
+            "fullName": "topmostSubform[0].Page3[0].Frage-5[0].#area[13].Name-Pkt-5[0]",
+            "birthDate": "topmostSubform[0].Page3[0].Frage-5[0].#area[13].Geburtsdatum-Pkt-5[0]"
+        },
+        {
+            "who": [
+                "self",
+                "partner"
+            ],
+            "fullName": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-2[0].Name-Pkt-6[0]",
+            "birthDate": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-2[0].Geburtsdatum-Pkt-6[0]"
+        },
+        {
+            "who": [
+                "self",
+                "partner"
+            ],
+            "fullName": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Pkt-7-Zeile-5[0].Name-Pkt-7[0]"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "1. Сведения о ребёнке",
+            "fields": [
+                {
+                    "name": "section_header_kopf_ank",
+                    "type": "section_header",
+                    "title": "К заявлению на детское пособие (Kindergeld)"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Kopfzeile[0].Kopfangaben[0].Name_Vorname_KGB[0]",
+                    "type": "input",
+                    "title": "Фамилия и имя заявителя"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Kopfzeile[0].Kopfangaben[0].KG-Nr[0]",
+                    "type": "input",
+                    "title": "Номер Kindergeld (если есть)"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Kopfzeile[0].Überschrift[0].zum-Antrag-vom[0]",
+                    "type": "date",
+                    "title": "Дата заявления на детское пособие",
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Kopfzeile[0].Überschrift[0].lfd-Nr[0]",
+                    "type": "input",
+                    "title": "Номер этого приложения (1 для первого ребёнка, 2 для второго …)",
+                    "input_type": "number"
+                },
+                {
+                    "name": "section_header_1_ank",
+                    "type": "section_header",
+                    "title": "1. Сведения о ребёнке"
+                },
+                {
+                    "name": "group_steuer_id_kind",
+                    "type": "input_row",
+                    "title": "Налоговый идентификационный номер ребёнка (обязательно, если присвоен)",
+                    "input_type": "number",
+                    "segment_lengths": [
+                        2,
+                        3,
+                        3,
+                        3
+                    ],
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-1[0].Steuer-ID[0].Steuer-ID-1[0]",
+                            "type": "input",
+                            "title": "Часть 1",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-1[0].Steuer-ID[0].Steuer-ID-2[0]",
+                            "type": "input",
+                            "title": "Часть 2",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-1[0].Steuer-ID[0].Steuer-ID-3[0]",
+                            "type": "input",
+                            "title": "Часть 3",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-1[0].Steuer-ID[0].Steuer-ID-4[0]",
+                            "type": "input",
+                            "title": "Часть 4",
+                            "input_type": "number"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-2[0].Familienname-Kind[0]",
+                    "type": "input",
+                    "title": "Фамилия ребёнка"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-3[0].Vorname-Kind[0]",
+                    "type": "input",
+                    "title": "Имя ребёнка"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-2[0].Titel[0]",
+                    "type": "input",
+                    "title": "Учёная степень (если есть)"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-3[0].Geburtsname-Kind[0]",
+                    "type": "input",
+                    "title": "Фамилия ребёнка при рождении (если другая)"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Geburtsdatum[0]",
+                    "type": "date",
+                    "title": "Дата рождения ребёнка",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Geburtsort-Kind[0]",
+                    "type": "input",
+                    "title": "Место рождения"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Geschlecht[0]",
+                    "type": "input",
+                    "title": "Пол"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Pkt-1-Zeile-4[0].Staatsangehörigkeit[0]",
+                    "type": "input",
+                    "title": "Гражданство"
+                },
+                {
+                    "name": "ui_rbtnAnschriftAbweichend",
+                    "type": "yesno",
+                    "title": "Живёт ли ребёнок по другому адресу, чем вы?"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Anschrift-Kind[0]",
+                    "type": "input",
+                    "title": "Адрес ребёнка (улица/площадь, номер дома, почтовый индекс, город, страна)",
+                    "show_when": {
+                        "field": "ui_rbtnAnschriftAbweichend",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-1[0].Grund-abw-Anschrift[0]",
+                    "type": "input",
+                    "title": "Почему другой адрес (например, у бабушки и дедушки, в приёмной семье, из-за школы или обучения)",
+                    "show_when": {
+                        "field": "ui_rbtnAnschriftAbweichend",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "2. Родство с ребёнком",
+            "fields": [
+                {
+                    "name": "section_header_2_ank",
+                    "type": "section_header",
+                    "title": "2. Родство с ребёнком"
+                },
+                {
+                    "name": "radio_verhaeltnis_antragsteller",
+                    "type": "radio",
+                    "title": "Для вас (заявителя) это",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile1[0].Zelle2[0]",
+                            "type": "option",
+                            "title": "Родной ребёнок"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile1[0].Zelle3[0]",
+                            "type": "option",
+                            "title": "Усыновлённый ребёнок (при необходимости приложите решение об усыновлении)"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile1[0].Zelle4[0]",
+                            "type": "option",
+                            "title": "Приёмный ребёнок"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile1[0].Zelle5[0]",
+                            "type": "option",
+                            "title": "Ребёнок супруга/партнёра"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile1[0].Zelle6[0]",
+                            "type": "option",
+                            "title": "Внук/внучка"
+                        }
+                    ]
+                },
+                {
+                    "name": "radio_verhaeltnis_partner",
+                    "type": "radio",
+                    "title": "Для вашего супруга или зарегистрированного партнёра это (если есть)",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile2[0].Zelle2[0]",
+                            "type": "option",
+                            "title": "Родной ребёнок"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile2[0].Zelle3[0]",
+                            "type": "option",
+                            "title": "Усыновлённый ребёнок (при необходимости приложите решение об усыновлении)"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile2[0].Zelle4[0]",
+                            "type": "option",
+                            "title": "Приёмный ребёнок"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile2[0].Zelle5[0]",
+                            "type": "option",
+                            "title": "Ребёнок супруга/партнёра"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile2[0].Zelle6[0]",
+                            "type": "option",
+                            "title": "Внук/внучка"
+                        }
+                    ]
+                },
+                {
+                    "name": "radio_verhaeltnis_andere",
+                    "type": "radio",
+                    "title": "Для другого человека это (например, для другого родителя)",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile4[0].Zelle2[0]",
+                            "type": "option",
+                            "title": "Родной ребёнок"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile4[0].Zelle3[0]",
+                            "type": "option",
+                            "title": "Усыновлённый ребёнок (при необходимости приложите решение об усыновлении)"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile4[0].Zelle4[0]",
+                            "type": "option",
+                            "title": "Приёмный ребёнок"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile4[0].Zelle5[0]",
+                            "type": "option",
+                            "title": "Ребёнок супруга/партнёра"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page1[0].Frage-2[0].#area[10].Kindschaftsverhältnis[0].Zeile4[0].Zelle6[0]",
+                            "type": "option",
+                            "title": "Внук/внучка"
+                        }
+                    ]
+                },
+                {
+                    "name": "section_header_2b_ank",
+                    "type": "section_header",
+                    "title": "Сведения о другом человеке (например, другой родитель)"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Name-and-Person[0]",
+                    "type": "input",
+                    "title": "Фамилия другого человека"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Vorname-and-Person[0]",
+                    "type": "input",
+                    "title": "Имя другого человека"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Geburtsdatum-and-Person[0]",
+                    "type": "date",
+                    "title": "Дата рождения другого человека",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Anschrift-and-Person[0]",
+                    "type": "input",
+                    "title": "Последний известный адрес (улица/площадь, номер дома, почтовый индекс, город, страна)"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Staatsangeh-and-Person[0]",
+                    "type": "input",
+                    "title": "Гражданство другого человека"
+                },
+                {
+                    "name": "topmostSubform[0].Page1[0].Frage-2[0].Angaben-and-Person[0].Zusatzang-and-Peson[0]",
+                    "type": "input",
+                    "title": "Дополнительно (например, умер, отцовство не установлено, неизвестен)"
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "3. Ребёнок от 18 лет",
+            "fields": [
+                {
+                    "name": "section_header_3_ank",
+                    "type": "section_header",
+                    "title": "3. Сведения о ребёнке от 18 лет"
+                },
+                {
+                    "name": "ui_rbtnVolljaehrig",
+                    "type": "yesno",
+                    "title": "Ребёнку уже исполнилось 18 лет или скоро исполнится?"
+                },
+                {
+                    "name": "radio_nachweise_ank",
+                    "type": "radio",
+                    "title": "Документы к этим сведениям",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page2[0].Nachweise-zu-3[0].beigefügt[0]",
+                            "type": "option",
+                            "title": "приложены"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page2[0].Nachweise-zu-3[0].liegen-vor[0]",
+                            "type": "option",
+                            "title": "уже есть у Familienkasse"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page2[0].Nachweise-zu-3[0].werden-nachgereicht[0]",
+                            "type": "option",
+                            "title": "будут отправлены позже"
+                        }
+                    ]
+                },
+                {
+                    "name": "section_header_31_ank",
+                    "type": "section_header",
+                    "title": "3.1 Чем занимается ребёнок? (можно выбрать несколько)",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+                    "type": "checkbox",
+                    "title": "Школа, вуз или профессиональное обучение (приложите документ, например справку из школы)",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Bezeichnung-Ausbild-3\\.1\\.1[0]",
+                    "type": "input",
+                    "title": "Название обучения",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Ausbildung-von-3\\.1\\.1[0]",
+                    "type": "date",
+                    "title": "Обучение с",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Ausbildung-bis-3\\.1\\.2[0]",
+                    "type": "date",
+                    "title": "Обучение до",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Bezeichnung-Ausbild-3\\.1\\.2[0]",
+                    "type": "input",
+                    "title": "Второе обучение: название (если есть)",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Ausbildung-von-3\\.1\\.2[0]",
+                    "type": "date",
+                    "title": "Второе обучение с",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Ausbildung-bis-3\\.1\\.1[0]",
+                    "type": "date",
+                    "title": "Второе обучение до",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbildung[0].Schulausbildg[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+                    "type": "checkbox",
+                    "title": "Другое обучение (например, практика, au-pair с курсом языка)",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].Bezeichnung-sonst\\.Ausbild-1[0]",
+                    "type": "input",
+                    "title": "Другое обучение: название",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbildung-von-1[0]",
+                    "type": "date",
+                    "title": "Другое обучение с",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbildung-bis-2[0]",
+                    "type": "date",
+                    "title": "Другое обучение до",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].Bezeichnung-sonst-Ausbild-2[0]",
+                    "type": "input",
+                    "title": "Второе другое обучение: название (если есть)",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbildung-von-2[0]",
+                    "type": "date",
+                    "title": "Второе другое обучение с",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbildung-bis-1[0]",
+                    "type": "date",
+                    "title": "Второе другое обучение до",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].sonstige-Ausbildung[0].sonst-Ausbild[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungsplatzsuche[0]",
+                    "type": "checkbox",
+                    "title": "Ребёнок не находит или не нашёл место для обучения (приложите бланк KG 11a)",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungssuche-von[0]",
+                    "type": "date",
+                    "title": "Без места для обучения с",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungsplatzsuche[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungssuche-bis[0]",
+                    "type": "date",
+                    "title": "Без места для обучения до",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Ausbild\\.platzsuche[0].Ausbildungsplatzsuche[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst[0]",
+                    "type": "checkbox",
+                    "title": "Добровольная служба (например, FSJ, FÖJ, Bundesfreiwilligendienst; приложите справку организации)",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst-von[0]",
+                    "type": "date",
+                    "title": "Добровольная служба с",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst-bis[0]",
+                    "type": "date",
+                    "title": "Добровольная служба до",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Freiwill\\.dienst[0].Freiwilligendienst[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Überg-zeit[0]",
+                    "type": "checkbox",
+                    "title": "Переходный период не дольше четырёх месяцев (например, между двумя обучениями)",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Übergangszeit-von[0]",
+                    "type": "date",
+                    "title": "Переходный период с",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Überg-zeit[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Übergangszeit-bis[0]",
+                    "type": "date",
+                    "title": "Переходный период до",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Übergangszeit[0].Überg-zeit[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].Arbeitsplatzsuche[0]",
+                    "type": "checkbox",
+                    "title": "Без работы и на учёте как ищущий работу в Agentur für Arbeit или Jobcenter (приложите бланк KG 11a)",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].arbeitslos-von[0]",
+                    "type": "date",
+                    "title": "Без работы с",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].Arbeitsplatzsuche[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].arbeitslos-bis[0]",
+                    "type": "date",
+                    "title": "Без работы до",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.1[0].Arbeitssuche[0].Arbeitsplatzsuche[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "3. Ребёнок от 18 лет (продолжение)",
+            "fields": [
+                {
+                    "name": "section_header_32_ank",
+                    "type": "section_header",
+                    "title": "3.2 Работа и 3.3 Инвалидность (только для детей от 18 лет)"
+                },
+                {
+                    "name": "radio_ausbildung_abgeschlossen",
+                    "type": "radio",
+                    "title": "Закончил ли ребёнок уже профессиональное обучение или вуз, или скоро закончит?",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Ja[0]",
+                            "type": "option",
+                            "title": "Да"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Nein[0]",
+                            "type": "option",
+                            "title": "Нет"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Fr-3\\.2\\.a-Zeile-2[0].Abschluss[0]",
+                    "type": "input",
+                    "title": "Полученная квалификация (с направлением)",
+                    "show_when": {
+                        "field": "radio_ausbildung_abgeschlossen",
+                        "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Ja[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Fr-3\\.2\\.a-Zeile-2[0].Ausbildungsende[0]",
+                    "type": "date",
+                    "title": "Окончание обучения",
+                    "show_when": {
+                        "field": "radio_ausbildung_abgeschlossen",
+                        "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Ja[0]"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Berufsziel[0]",
+                    "type": "input",
+                    "title": "Желаемая профессия, если она отличается от полученной",
+                    "show_when": {
+                        "field": "radio_ausbildung_abgeschlossen",
+                        "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Ja[0]"
+                    }
+                },
+                {
+                    "name": "radio_kind_erwerbstaetig",
+                    "type": "radio",
+                    "title": "Ребёнок работает, работал или будет работать?",
+                    "show_when": {
+                        "field": "radio_ausbildung_abgeschlossen",
+                        "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Frage-3\\.2\\.a[0].Pkt-3\\.2\\.a[0].abgeschlossen-Ja[0]"
+                    },
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Pkt-3\\.2\\.b[0].erwerbstät-Ja[0]",
+                            "type": "option",
+                            "title": "Да"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Pkt-3\\.2\\.b[0].erwerbstät-Nein[0]",
+                            "type": "option",
+                            "title": "Нет"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob[0]",
+                    "type": "checkbox",
+                    "title": "Один или несколько мини-джобов (Minijob)",
+                    "show_when": {
+                        "field": "radio_kind_erwerbstaetig",
+                        "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Pkt-3\\.2\\.b[0].erwerbstät-Ja[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob-von[0]",
+                    "type": "date",
+                    "title": "Мини-джоб с",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob-bis[0]",
+                    "type": "date",
+                    "title": "Мини-джоб до",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Minijob[0].Minijob[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+                    "type": "checkbox",
+                    "title": "Другая работа",
+                    "show_when": {
+                        "field": "radio_kind_erwerbstaetig",
+                        "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Pkt-3\\.2\\.b[0].erwerbstät-Ja[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstät-von[0]",
+                    "type": "date",
+                    "title": "Другая работа с",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstät-bis[0]",
+                    "type": "date",
+                    "title": "Другая работа до",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Arbeitgeber-Pkt-3\\.2-andere-Erwerbstät\\.[0]",
+                    "type": "input",
+                    "title": "Работодатель (название, адрес)",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-weitere-Erwerbstätigkeit[0].weitere-Erwerbstät-von[0]",
+                    "type": "date",
+                    "title": "Ещё одна работа с (если есть)",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-weitere-Erwerbstätigkeit[0].weitere-Erwerbstät-bis[0]",
+                    "type": "date",
+                    "title": "Ещё одна работа до",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+                        "value": "true"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Arbeitgeber-Pkt-3\\.2-weitere-Erwerbstätigkeit[0]",
+                    "type": "input",
+                    "title": "Ещё один работодатель (название, адрес)",
+                    "show_when": {
+                        "field": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-and-Erwerbstätigkeit[0].andere-Erwerbstätigkeit[0]",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Zeile-Arbeitszeit[0].Wochenarbeitszeit[0]",
+                    "type": "input",
+                    "title": "Рабочее время в неделю, всего (часов)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "radio_kind_erwerbstaetig",
+                        "value": "topmostSubform[0].Page2[0].Frage-3\\.2[0].Pkt-3\\.2\\.b[0].erwerbstät-Ja[0]"
+                    }
+                },
+                {
+                    "name": "radio_behinderung_ank",
+                    "type": "radio",
+                    "title": "3.3 Есть ли у ребёнка инвалидность, которая появилась до 25 лет?",
+                    "show_when": {
+                        "field": "ui_rbtnVolljaehrig",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-3\\.3[0].Frage-3\\.3-Zeile-1[0].Ja-3\\.3[0]",
+                            "type": "option",
+                            "title": "Да"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-3\\.3[0].Frage-3\\.3-Zeile-1[0].Nein-3\\.3[0]",
+                            "type": "option",
+                            "title": "Нет"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "pageNumber": 5,
+            "title": "4. Прежнее детское пособие и 5. Государственная служба",
+            "fields": [
+                {
+                    "name": "radio_frage4_ank",
+                    "type": "radio",
+                    "title": "4. Подавали ли вы или человек из пункта 2 уже заявление на Kindergeld на этого ребёнка или получали его?",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]",
+                            "type": "option",
+                            "title": "Да"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Nein-4[0]",
+                            "type": "option",
+                            "title": "Нет"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-2[0].Name-Pkt-4[0]",
+                    "type": "input",
+                    "title": "Фамилия, имя этого человека",
+                    "show_when": {
+                        "field": "radio_frage4_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-2[0].Geburtsdatum-Pkt-4[0]",
+                    "type": "date",
+                    "title": "Дата рождения этого человека",
+                    "show_when": {
+                        "field": "radio_frage4_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-2[0].Zeitraum-Pkt-4[0]",
+                    "type": "input",
+                    "title": "Период (с – до)",
+                    "show_when": {
+                        "field": "radio_frage4_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-3[0].FamKa-Pkt-4[0]",
+                    "type": "input",
+                    "title": "Familienkasse, адрес",
+                    "show_when": {
+                        "field": "radio_frage4_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-3[0].KGNr-Pkt-4[0]",
+                    "type": "input",
+                    "title": "Номер Kindergeld",
+                    "show_when": {
+                        "field": "radio_frage4_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-4[0].Pkt-4-Zeile-1[0].Ja-4[0]"
+                    }
+                },
+                {
+                    "name": "radio_frage5_ank",
+                    "type": "radio",
+                    "title": "5. Работаете ли вы или человек из пункта 2 на государственной службе (öffentlicher Dienst)?",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Ja-5\\.1[0]",
+                            "type": "option",
+                            "title": "Да"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Nein-5\\.1[0]",
+                            "type": "option",
+                            "title": "Нет"
+                        }
+                    ]
+                },
+                {
+                    "name": "radio_frage5a_ank",
+                    "type": "radio",
+                    "title": "В федеральном учреждении?",
+                    "show_when": {
+                        "field": "radio_frage5_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Ja-5\\.1[0]"
+                    },
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-2[0].Ja-5\\.2[0]",
+                            "type": "option",
+                            "title": "Да"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-2[0].Nein-5\\.2[0]",
+                            "type": "option",
+                            "title": "Нет"
+                        }
+                    ]
+                },
+                {
+                    "name": "radio_frage5b_ank",
+                    "type": "radio",
+                    "title": "В Bundesagentur für Arbeit или в Jobcenter?",
+                    "show_when": {
+                        "field": "radio_frage5_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Ja-5\\.1[0]"
+                    },
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-3[0].Ja-5\\.3[0]",
+                            "type": "option",
+                            "title": "Да"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-3[0].Nein-5\\.3[0]",
+                            "type": "option",
+                            "title": "Нет"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-5[0].#area[13].Name-Pkt-5[0]",
+                    "type": "input",
+                    "title": "Фамилия, имя человека на государственной службе",
+                    "show_when": {
+                        "field": "radio_frage5_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Ja-5\\.1[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-5[0].#area[13].Geburtsdatum-Pkt-5[0]",
+                    "type": "date",
+                    "title": "Дата рождения человека на государственной службе",
+                    "show_when": {
+                        "field": "radio_frage5_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-5[0].Frage-5-Zeile-1[0].Ja-5\\.1[0]"
+                    },
+                    "validation": "date_past"
+                }
+            ]
+        },
+        {
+            "pageNumber": 6,
+            "title": "6. Выплаты и 7. Работа за пределами Германии",
+            "fields": [
+                {
+                    "name": "radio_frage6_ank",
+                    "type": "radio",
+                    "title": "6. Было ли у ребёнка за последние 5 лет право на деньги от учреждения за пределами Германии или от международной организации?",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]",
+                            "type": "option",
+                            "title": "Да"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Nein-6[0]",
+                            "type": "option",
+                            "title": "Нет"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-2[0].Name-Pkt-6[0]",
+                    "type": "input",
+                    "title": "Кто получает или получал деньги? (фамилия, имя)",
+                    "show_when": {
+                        "field": "radio_frage6_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-2[0].Geburtsdatum-Pkt-6[0]",
+                    "type": "date",
+                    "title": "Дата рождения получателя",
+                    "show_when": {
+                        "field": "radio_frage6_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-3[0].Leistung-Pkt-6[0]",
+                    "type": "input",
+                    "title": "Название выплаты",
+                    "show_when": {
+                        "field": "radio_frage6_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-3[0].Betrag-Pkt-6[0]",
+                    "type": "input",
+                    "title": "Сумма в месяц, в евро",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "radio_frage6_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-3[0].Zeitraum-Pkt-6[0]",
+                    "type": "input",
+                    "title": "Период выплаты (с – до)",
+                    "show_when": {
+                        "field": "radio_frage6_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-4[0].Stelle-Pkt-6[0]",
+                    "type": "input",
+                    "title": "Кто платит, адрес",
+                    "show_when": {
+                        "field": "radio_frage6_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-4[0].AZ-Pkt-6[0]",
+                    "type": "input",
+                    "title": "Номер дела (Aktenzeichen)",
+                    "show_when": {
+                        "field": "radio_frage6_ank",
+                        "value": "topmostSubform[0].Page3[0].Frage-6[0].Frage-6-Zeile-1[0].Ja-6[0]"
+                    }
+                },
+                {
+                    "name": "section_header_7_ank",
+                    "type": "section_header",
+                    "title": "7. За последние 5 лет вы или человек из пункта 2 …"
+                },
+                {
+                    "name": "radio_frage7a_ank",
+                    "type": "radio",
+                    "title": "7a. работали за пределами Германии (по найму, на себя или как специалист по помощи развитию)?",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.a[0].Ja-7\\.a[0]",
+                            "type": "option",
+                            "title": "Да"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.a[0].Nein-7\\.a[0]",
+                            "type": "option",
+                            "title": "Нет"
+                        }
+                    ]
+                },
+                {
+                    "name": "radio_frage7b_ank",
+                    "type": "radio",
+                    "title": "7b. работали в Германии в учреждении другого государства или в войсках НАТО?",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.b[0].Ja-7\\.b[0]",
+                            "type": "option",
+                            "title": "Да"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.b[0].Nein-7\\.b[0]",
+                            "type": "option",
+                            "title": "Нет"
+                        }
+                    ]
+                },
+                {
+                    "name": "radio_frage7c_ank",
+                    "type": "radio",
+                    "title": "7c. работали в Германии на работодателя из другой страны (например, по командировке)?",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.c[0].Ja-7\\.c[0]",
+                            "type": "option",
+                            "title": "Да"
+                        },
+                        {
+                            "name": "topmostSubform[0].Page4[0].Frage-7[0].Pkt-7-Fragen-a-bis-c[0].Zeile-7\\.c[0].Nein-7\\.c[0]",
+                            "type": "option",
+                            "title": "Нет"
+                        }
+                    ]
+                },
+                {
+                    "name": "section_header_7b_ank",
+                    "type": "section_header",
+                    "title": "Если в пункте 7 вы хотя бы раз выбрали «Да»"
+                },
+                {
+                    "name": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Pkt-7-Zeile-5[0].Name-Pkt-7[0]",
+                    "type": "input",
+                    "title": "Фамилия, имя работающего человека"
+                },
+                {
+                    "name": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Pkt-7-Zeile-5[0].Zeitraum-Pkt-7[0]",
+                    "type": "input",
+                    "title": "Период работы (с – до)"
+                },
+                {
+                    "name": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Arbeitgeber-Pkt-7[0]",
+                    "type": "input",
+                    "title": "Работодатель или учреждение (при необходимости табельный номер)"
+                },
+                {
+                    "name": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Anschrift-Pkt-7[0]",
+                    "type": "input",
+                    "title": "Адрес работодателя"
+                },
+                {
+                    "name": "topmostSubform[0].Page4[0].Frage-7[0].Frage-7-Angaben[0].Arbeitsort-Pkt-7[0]",
+                    "type": "input",
+                    "title": "Город и страна работы"
+                }
+            ]
+        }
+    ]
+}

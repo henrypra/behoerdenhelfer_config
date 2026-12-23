@@ -1,0 +1,614 @@
+{
+  "date": "10/2026",
+  "pdfAssetPath": "anlage_ki.pdf",
+  "annexes": [
+    {
+      "formId": "BUERGERGELD_UH3",
+      "when": [
+        {
+          "field": "rbtnBGElternAusserhalb",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_UH2",
+      "when": [
+        {
+          "field": "rbtnSchwanger",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_MEB",
+      "when": [
+        {
+          "field": "rbtnMEB",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_BB",
+      "when": [
+        {
+          "field": "rbtnBB",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "formId": "BUERGERGELD_SV",
+      "when": [
+        {
+          "field": "rbtnPKV",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "name": "Anlage UF",
+      "url": "https://www.arbeitsagentur.de/datei/anlageuf_ba032970.pdf",
+      "when": [
+        {
+          "field": "rbtnSchadenDritte",
+          "value": "yes"
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "who": [
+        "child"
+      ],
+      "firstName": "txtfKindVorname",
+      "lastName": "txtfKindNachname",
+      "birthDate": "dateKindGebDatum",
+      "ageBelow": 15
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Applicant & B. Child",
+      "fields": [
+        {
+          "name": "section_header_A_ki",
+          "type": "section_header",
+          "title": "A. Applicant"
+        },
+        {
+          "name": "txtfPersonVorname",
+          "type": "input",
+          "title": "1 – First name",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfPersonNachname",
+          "type": "input",
+          "title": "2 – Last name",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "datePersonGebDatum",
+          "type": "date",
+          "title": "3 – Date of birth",
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
+        },
+        {
+          "name": "txtfBGNr",
+          "type": "input",
+          "title": "4 – Number of the Bedarfsgemeinschaft (if available)"
+        },
+        {
+          "name": "section_header_B_ki",
+          "type": "section_header",
+          "title": "B. Personal details of the child"
+        },
+        {
+          "name": "txtfKindVorname",
+          "type": "input",
+          "title": "5 – Child's first name"
+        },
+        {
+          "name": "txtfKindNachname",
+          "type": "input",
+          "title": "6 – Child's last name"
+        },
+        {
+          "name": "dateKindGebDatum",
+          "type": "date",
+          "title": "7 – Child's date of birth",
+          "validation": "date_past"
+        },
+        {
+          "name": "txtfKindGebName",
+          "type": "input",
+          "title": "8 – Birth name or former name (if different)"
+        },
+        {
+          "name": "txtfKindGebOrt",
+          "type": "input",
+          "title": "9 – Place of birth"
+        },
+        {
+          "name": "txtfKindGebLand",
+          "type": "input",
+          "title": "10 – Country of birth"
+        },
+        {
+          "name": "txtfKindStaatsangehoerigkeit",
+          "type": "input",
+          "title": "11 – Nationality"
+        },
+        {
+          "name": "radio_kind_geschlecht",
+          "type": "radio",
+          "title": "12 – Gender",
+          "children": [
+            {
+              "name": "chbxKindMaennlich",
+              "type": "option",
+              "title": "Male"
+            },
+            {
+              "name": "chbxKindWeiblich",
+              "type": "option",
+              "title": "Female"
+            },
+            {
+              "name": "chbxKindDivers",
+              "type": "option",
+              "title": "Diverse"
+            },
+            {
+              "name": "chbxKindKeine",
+              "type": "option",
+              "title": "Not specified"
+            }
+          ]
+        },
+        {
+          "name": "radio_kind_rv",
+          "type": "radio",
+          "title": "13 – Child's pension/social insurance number",
+          "hints": [
+            2
+          ],
+          "children": [
+            {
+              "name": "chbxKindRVVorhanden",
+              "type": "option",
+              "title": "It exists"
+            },
+            {
+              "name": "chbxKindRVKeine",
+              "type": "option",
+              "title": "It does not exist"
+            },
+            {
+              "name": "chbxKindRVBeantragt",
+              "type": "option",
+              "title": "It has been applied for"
+            }
+          ]
+        },
+        {
+          "name": "txtfKindRVNr",
+          "type": "input",
+          "title": "13 – Pension/social insurance number",
+          "show_when": {
+            "field": "radio_kind_rv",
+            "value": "chbxKindRVVorhanden"
+          }
+        },
+        {
+          "name": "numfStIDNr",
+          "type": "input",
+          "title": "14 – Child's tax identification number",
+          "input_type": "number",
+          "hints": [
+            2
+          ]
+        },
+        {
+          "name": "rbtnKindVormund",
+          "type": "yesno",
+          "title": "15 – Does the child have a legal guardian?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose a copy of the certificate of appointment.",
+          "yes_no_option_selected": "yes"
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "C. Nationality & D. Living situation",
+      "fields": [
+        {
+          "name": "section_header_C_ki",
+          "type": "section_header",
+          "title": "C. Further details on nationality"
+        },
+        {
+          "name": "rbtnAufenthalt",
+          "type": "yesno",
+          "title": "16 – Does the child have a valid residence permit?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose a copy of the residence permit.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnAsylbLG",
+          "type": "yesno",
+          "title": "17 – Does the child receive benefits under the Asylum Seekers’ Benefits Act?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            9
+          ],
+          "yes_no_option_hint": "Please enclose proof of the residence status and the decision letter.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "dateAsylbLG",
+          "type": "date",
+          "title": "18 – Until when does the child receive asylum seekers’ benefits?",
+          "show_when": {
+            "field": "rbtnAsylbLG",
+            "value": "yes"
+          },
+          "validation": "date_any"
+        },
+        {
+          "name": "txtfAZRNr",
+          "type": "input",
+          "title": "19 – Child's Central Register of Foreigners number (if available)"
+        },
+        {
+          "name": "rbtnKostenUebernahme",
+          "type": "yesno",
+          "title": "20 – Has someone promised to cover all costs during the child's stay in Germany (declaration of commitment)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            3
+          ],
+          "yes_no_option_hint": "Please enclose the declaration of commitment or other proof.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "txtfNatIDNr",
+          "type": "input",
+          "title": "21 – National personal identification number of the country of origin (if available)",
+          "hints": [
+            2
+          ]
+        },
+        {
+          "name": "section_header_D_ki",
+          "type": "section_header",
+          "title": "D. Current living situation"
+        },
+        {
+          "name": "radio_kind_beziehung",
+          "type": "radio",
+          "title": "22 – What is your relationship to the child?",
+          "children": [
+            {
+              "name": "chbxBeziehungAdoptiv",
+              "type": "option",
+              "title": "Biological or adopted child"
+            },
+            {
+              "name": "chbxBeziehungPartner",
+              "type": "option",
+              "title": "Child of my partner"
+            },
+            {
+              "name": "chbxBeziehungBruder",
+              "type": "option",
+              "title": "Brother, sister, niece or nephew"
+            },
+            {
+              "name": "chbxBeziehungSonstiges",
+              "type": "option",
+              "title": "Other"
+            }
+          ]
+        },
+        {
+          "name": "rbtnBGElternAusserhalb",
+          "type": "yesno",
+          "title": "23 – Does one of the child’s parents live outside the Bedarfsgemeinschaft?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            8
+          ]
+        },
+        {
+          "name": "rbtnElternHaushalt",
+          "type": "yesno",
+          "title": "24 – Does the child regularly live alternately with you and with the other parent?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnSchueler",
+          "type": "yesno",
+          "title": "25 – Does the child go to school?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "dateEinschulung",
+          "type": "date",
+          "title": "26 – (Expected) date of starting school",
+          "validation": "date_any"
+        },
+        {
+          "name": "rbtnKostenBuecher",
+          "type": "yesno",
+          "title": "27 – Are there costs for school books/workbooks?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "pageNumber": 3,
+      "title": "D. Living situation (cont.)",
+      "fields": [
+        {
+          "name": "rbtnSchulbedarf",
+          "type": "yesno",
+          "title": "28 – Have benefits for personal school supplies this school year already been applied for or paid elsewhere?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "rbtnSchwanger",
+          "type": "yesno",
+          "title": "29 – Is the child pregnant?",
+          "yes_option_id": "ja",
+          "no_option_id": "nein",
+          "hints": [
+            11
+          ]
+        },
+        {
+          "name": "dateEntbindung",
+          "type": "date",
+          "title": "30 – Expected date of delivery",
+          "show_when": {
+            "field": "rbtnSchwanger",
+            "value": "yes"
+          },
+          "validation": "date_any"
+        },
+        {
+          "name": "rbtnMEB",
+          "type": "yesno",
+          "title": "31 – Does the child need a costly diet for medical reasons?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            12
+          ]
+        },
+        {
+          "name": "rbtnBB",
+          "type": "yesno",
+          "title": "32 – Does the child have an unavoidable special need (for example costs for contact visits with separated parents)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            13
+          ]
+        },
+        {
+          "name": "rbtnStationaer",
+          "type": "yesno",
+          "title": "33 – Is the child in a residential facility now or soon (for example hospital, rehabilitation)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            14
+          ]
+        },
+        {
+          "name": "txtfStationaerArt",
+          "type": "input",
+          "title": "34 – Type of residential facility",
+          "show_when": {
+            "field": "rbtnStationaer",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateStationaerVon",
+          "type": "date",
+          "title": "35 – Stay from",
+          "show_when": {
+            "field": "rbtnStationaer",
+            "value": "yes"
+          },
+          "validation": "date_any"
+        },
+        {
+          "name": "dateStationaerBis",
+          "type": "date",
+          "title": "35 – Stay until",
+          "show_when": {
+            "field": "rbtnStationaer",
+            "value": "yes"
+          },
+          "validation": "date_any"
+        },
+        {
+          "name": "rbtnEinnahmen",
+          "type": "yesno",
+          "title": "36 – Does the child have income (for example Kindergeld, child supplement, maintenance, orphan’s pension)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Please enclose proof of all income. It must show the type of income and the payment received.",
+          "yes_no_option_selected": "yes"
+        }
+      ]
+    },
+    {
+      "pageNumber": 4,
+      "title": "E. Previous situation & F. Health insurance",
+      "fields": [
+        {
+          "name": "section_header_E_ki",
+          "type": "section_header",
+          "title": "E. Previous living situation"
+        },
+        {
+          "name": "dateEinreise",
+          "type": "date",
+          "title": "37 – Date of entry into Germany (if the child lived abroad before)",
+          "validation": "date_past"
+        },
+        {
+          "name": "rbtnBUEG",
+          "type": "yesno",
+          "title": "38 – In the last three years, has Grundsicherungsgeld, Bürgergeld or social assistance been applied for or received for the child?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "txtfLeistungArt",
+          "type": "input",
+          "title": "39 – Type of benefit",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "dateLeistungVon",
+          "type": "date",
+          "title": "40 – Period from",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          },
+          "validation": "date_any"
+        },
+        {
+          "name": "dateLeistungBis",
+          "type": "date",
+          "title": "40 – Period to",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          },
+          "validation": "date_any"
+        },
+        {
+          "name": "txtfTraegerName",
+          "type": "input",
+          "title": "41 – Name of the office that paid (for example the Jobcenter)",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerStr",
+          "type": "input",
+          "title": "42 – Street (office)",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerHausNr",
+          "type": "input",
+          "title": "43 – House number (office)",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerPlz",
+          "type": "input",
+          "title": "44 – Postal code (office)",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfTraegerOrt",
+          "type": "input",
+          "title": "45 – City (office)",
+          "show_when": {
+            "field": "rbtnBUEG",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "rbtnAnspruchDritte",
+          "type": "yesno",
+          "title": "46 – Does the child have a claim against third parties (for example compensation, inheritance)?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            10
+          ],
+          "yes_no_option_hint": "Please enclose proof of the claim.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "rbtnSchadenDritte",
+          "type": "yesno",
+          "title": "47 – Has the child ever had an accident or suffered harm to health caused by someone else?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "section_header_F_ki",
+          "type": "section_header",
+          "title": "F. Health and long-term care insurance"
+        },
+        {
+          "name": "rbtnKVPV",
+          "type": "yesno",
+          "title": "48 – Is or was the child last insured in the statutory health and long-term care insurance?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            15
+          ]
+        },
+        {
+          "name": "txtfKV",
+          "type": "input",
+          "title": "49 – Name of the child's health insurer"
+        },
+        {
+          "name": "rbtnPKV",
+          "type": "yesno",
+          "title": "50 – Is the child privately insured, voluntarily insured or not insured?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        }
+      ]
+    }
+  ]
+}

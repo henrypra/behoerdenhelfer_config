@@ -1,0 +1,604 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_kdu.pdf",
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. Личные данные и B. Общие сведения о жилье",
+            "fields": [
+                {
+                    "name": "section_header_A_kdu",
+                    "type": "section_header",
+                    "title": "A. Личные данные"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – Имя",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – Фамилия",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – Дата рождения",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – Номер семейной общности (BG-Nummer, если есть)"
+                },
+                {
+                    "name": "txtfPersonStr",
+                    "type": "input",
+                    "title": "5 – Улица",
+                    "profile_key": "STREET"
+                },
+                {
+                    "name": "txtfPersonHausNr",
+                    "type": "input",
+                    "title": "6 – Номер дома",
+                    "profile_key": "HOUSE_NUMBER"
+                },
+                {
+                    "name": "txtfPersonPlz",
+                    "type": "input",
+                    "title": "7 – Почтовый индекс",
+                    "profile_key": "POSTAL_CODE"
+                },
+                {
+                    "name": "txtfPersonOrt",
+                    "type": "input",
+                    "title": "8 – Город",
+                    "profile_key": "CITY"
+                },
+                {
+                    "name": "section_header_B_kdu",
+                    "type": "section_header",
+                    "title": "B. Общие сведения о жилье"
+                },
+                {
+                    "name": "numfUnterkunftAnzahlPersonen",
+                    "type": "input",
+                    "title": "9 – Сколько человек живёт в этом жилье? (включая вас)"
+                },
+                {
+                    "name": "txtfUnterkunftBaujahr",
+                    "type": "input",
+                    "title": "10 – Год постройки (если известен)"
+                },
+                {
+                    "name": "numfUnterkunftAnzahlRaum",
+                    "type": "input",
+                    "title": "11 – Количество комнат"
+                },
+                {
+                    "name": "numfUnterkunftAnzahlKueche",
+                    "type": "input",
+                    "title": "12 – Количество кухонь"
+                },
+                {
+                    "name": "numfUnterkunftAnzahlBad",
+                    "type": "input",
+                    "title": "13 – Количество ванных комнат"
+                },
+                {
+                    "name": "numfUnterkunftGesamt",
+                    "type": "input",
+                    "title": "14 – Общая площадь жилья в м²"
+                },
+                {
+                    "name": "numfUnterkunftSelbst",
+                    "type": "input",
+                    "title": "15 – Площадь, где живёте вы, в м²"
+                },
+                {
+                    "name": "numfUnterkunftVermietet",
+                    "type": "input",
+                    "title": "16 – Площадь, сданная в аренду, в м²"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "B. (продолжение), C. Аренда, D. Собственность и E. Источники энергии",
+            "fields": [
+                {
+                    "name": "numfUnterkunftLeer",
+                    "type": "input",
+                    "title": "17 – Пустующая площадь в м²"
+                },
+                {
+                    "name": "numfUnterkunftGewerbe",
+                    "type": "input",
+                    "title": "18 – Площадь для бизнеса в м²"
+                },
+                {
+                    "name": "radio_wohnsituation",
+                    "type": "radio",
+                    "title": "19 – Жилищная ситуация",
+                    "children": [
+                        {
+                            "name": "chbxWohnenMiete",
+                            "type": "option",
+                            "title": "В арендованном или другом жилье (например, общежитие, приют для беженцев, пансион)"
+                        },
+                        {
+                            "name": "chbxWohnenEigentum",
+                            "type": "option",
+                            "title": "В собственной квартире или собственном доме"
+                        }
+                    ]
+                },
+                {
+                    "name": "section_header_C_kdu",
+                    "type": "section_header",
+                    "title": "C. Аренда",
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "section_bedarf_kdu",
+                    "type": "section_header",
+                    "title": "20 – Какие у вас расходы? (приложите документы, например договор аренды и расчёт за коммунальные услуги)",
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "chbxBedarfGrundmiete",
+                    "type": "checkbox",
+                    "title": "Базовая аренда (без коммунальных и отопления)",
+                    "children": [
+                        {
+                            "name": "numfBedarfGrundmiete",
+                            "type": "input",
+                            "title": "В месяц, в евро"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "chbxBedarfNebenkosten",
+                    "type": "checkbox",
+                    "title": "Коммунальные расходы (без отопления)",
+                    "children": [
+                        {
+                            "name": "numfBedarfNebenkosten",
+                            "type": "input",
+                            "title": "В месяц, в евро"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "chbxBedarfHeizkosten",
+                    "type": "checkbox",
+                    "title": "Отопление",
+                    "children": [
+                        {
+                            "name": "numfBedarfHeizkosten",
+                            "type": "input",
+                            "title": "В месяц, в евро"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "chbxBedarfSonstiges",
+                    "type": "checkbox",
+                    "title": "Другие расходы на жильё",
+                    "hints": [
+                        26
+                    ],
+                    "children": [
+                        {
+                            "name": "numfBedarfSonstiges",
+                            "type": "input",
+                            "title": "В месяц, в евро"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "chbxBedarfPauschalmiete",
+                    "type": "checkbox",
+                    "title": "Или общая сумма (аренда со всеми расходами)",
+                    "children": [
+                        {
+                            "name": "numfBedarfPauschalmiete",
+                            "type": "input",
+                            "title": "В месяц, в евро"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenMiete"
+                    }
+                },
+                {
+                    "name": "section_header_D_kdu",
+                    "type": "section_header",
+                    "title": "D. Собственность",
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenEigentum"
+                    }
+                },
+                {
+                    "name": "rbtnWohneinheit",
+                    "type": "yesno",
+                    "title": "21 – Есть ли в собственном доме несколько квартир?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenEigentum"
+                    }
+                },
+                {
+                    "name": "numfWohneinheitAnzahl",
+                    "type": "input",
+                    "title": "22 – Количество квартир",
+                    "show_when": {
+                        "field": "rbtnWohneinheit",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "multi_eigentum_nebenkosten",
+                    "type": "multiselect",
+                    "title": "23 – Какие у вас расходы? (собственное жильё)",
+                    "children": [
+                        {
+                            "name": "chbxEigentumSchuldzinsen",
+                            "type": "option",
+                            "title": "Проценты по кредиту без погашения долга",
+                            "hints": [
+                                27
+                            ]
+                        },
+                        {
+                            "name": "chbxEigentumHeizkosten",
+                            "type": "option",
+                            "title": "Отопление"
+                        },
+                        {
+                            "name": "chbxEigentumWartung",
+                            "type": "option",
+                            "title": "Обслуживание отопления"
+                        },
+                        {
+                            "name": "chbxEigentumGrundsteuern",
+                            "type": "option",
+                            "title": "Налог на недвижимость (Grundsteuer)"
+                        },
+                        {
+                            "name": "chbxEigentumVersicherung",
+                            "type": "option",
+                            "title": "Страхование здания"
+                        },
+                        {
+                            "name": "chbxEigentumWasser",
+                            "type": "option",
+                            "title": "Вода"
+                        },
+                        {
+                            "name": "chbxEigentumAbwasser",
+                            "type": "option",
+                            "title": "Канализация"
+                        },
+                        {
+                            "name": "chbxEigentumMuell",
+                            "type": "option",
+                            "title": "Вывоз мусора"
+                        },
+                        {
+                            "name": "chbxEigentumSchornstein",
+                            "type": "option",
+                            "title": "Трубочист"
+                        },
+                        {
+                            "name": "chbxEigentumStrassenreinigung",
+                            "type": "option",
+                            "title": "Уборка улицы"
+                        },
+                        {
+                            "name": "chbxEigentumSonstiges",
+                            "type": "option",
+                            "title": "Другие дополнительные расходы"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_wohnsituation",
+                        "value": "chbxWohnenEigentum"
+                    }
+                },
+                {
+                    "name": "txtfEigentumSonstige",
+                    "type": "input",
+                    "title": "23 – Другие дополнительные расходы (описание)",
+                    "show_when": {
+                        "field": "chbxEigentumSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "section_header_E_kdu",
+                    "type": "section_header",
+                    "title": "E. Источники энергии"
+                },
+                {
+                    "name": "multi_energiequellen",
+                    "type": "multiselect",
+                    "title": "24 – Чем вы отапливаете жильё?",
+                    "children": [
+                        {
+                            "name": "chbxEnergiequellenStrom",
+                            "type": "option",
+                            "title": "Электричество"
+                        },
+                        {
+                            "name": "chbxEnergiequellenGas",
+                            "type": "option",
+                            "title": "Газ"
+                        },
+                        {
+                            "name": "chbxEnergiequellenOel",
+                            "type": "option",
+                            "title": "Мазут (Heizöl)"
+                        },
+                        {
+                            "name": "chbxEnergiequellenFernwaerme",
+                            "type": "option",
+                            "title": "Центральное теплоснабжение (Fernwärme)"
+                        },
+                        {
+                            "name": "chbxEnergiequellenHolz",
+                            "type": "option",
+                            "title": "Дрова"
+                        },
+                        {
+                            "name": "chbxEnergiequellenSonstiges",
+                            "type": "option",
+                            "title": "Другое"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfEnergiequellenSonstiges",
+                    "type": "input",
+                    "title": "24 – Другое топливо (описание)",
+                    "show_when": {
+                        "field": "chbxEnergiequellenSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "rbtnBrenstoff",
+                    "type": "yesno",
+                    "title": "25 – Вы сами покупаете топливо?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "E. (продолжение), F. Перевод арендодателю и G. Подпись",
+            "fields": [
+                {
+                    "name": "multi_heizungsart",
+                    "type": "multiselect",
+                    "title": "26 – Вид отопления",
+                    "children": [
+                        {
+                            "name": "chbxHeizungsartZentralheizung",
+                            "type": "option",
+                            "title": "Центральное отопление"
+                        },
+                        {
+                            "name": "chbxHeizungsartEinzelofen",
+                            "type": "option",
+                            "title": "Отдельная печь"
+                        },
+                        {
+                            "name": "chbxHeizungsartNachtspeicherofen",
+                            "type": "option",
+                            "title": "Ночной электронакопитель (Nachtspeicherofen)"
+                        }
+                    ]
+                },
+                {
+                    "name": "multi_kochen",
+                    "type": "multiselect",
+                    "title": "27 – На чём вы готовите?",
+                    "children": [
+                        {
+                            "name": "chbxKochenStrom",
+                            "type": "option",
+                            "title": "Электричество"
+                        },
+                        {
+                            "name": "chbxKochenGas",
+                            "type": "option",
+                            "title": "Газ"
+                        },
+                        {
+                            "name": "chbxKochenSonstiges",
+                            "type": "option",
+                            "title": "Другое"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfKochenSonstiges",
+                    "type": "input",
+                    "title": "27 – Другой источник энергии для готовки (описание)",
+                    "show_when": {
+                        "field": "chbxKochenSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "radio_warmwasser",
+                    "type": "radio",
+                    "title": "28 – Как у вас нагревается вода? (приложите документ, например договор аренды)",
+                    "hints": [
+                        28
+                    ],
+                    "children": [
+                        {
+                            "name": "chbxWasserZentral",
+                            "type": "option",
+                            "title": "Центрально (например, через систему отопления)"
+                        },
+                        {
+                            "name": "chbxWasserDezentral",
+                            "type": "option",
+                            "title": "Отдельно (например, бойлер, проточный нагреватель)"
+                        }
+                    ]
+                },
+                {
+                    "name": "multi_warmwasser_dezentral",
+                    "type": "multiselect",
+                    "title": "29 – Чем нагревается вода?",
+                    "children": [
+                        {
+                            "name": "chbxWarmwasserStrom",
+                            "type": "option",
+                            "title": "Электричество"
+                        },
+                        {
+                            "name": "chbxWarmwasserGas",
+                            "type": "option",
+                            "title": "Газ"
+                        },
+                        {
+                            "name": "chbxWarmwasserHeizoel",
+                            "type": "option",
+                            "title": "Мазут (Heizöl)"
+                        },
+                        {
+                            "name": "chbxWarmwasserHolz",
+                            "type": "option",
+                            "title": "Дрова"
+                        },
+                        {
+                            "name": "chbxWarmwasserKohle",
+                            "type": "option",
+                            "title": "Уголь"
+                        },
+                        {
+                            "name": "chbxWarmwasserSonstiges",
+                            "type": "option",
+                            "title": "Другое"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "radio_warmwasser",
+                        "value": "chbxWasserDezentral"
+                    }
+                },
+                {
+                    "name": "txtfWarmwasserSonstiges",
+                    "type": "input",
+                    "title": "29 – Другое топливо для горячей воды (описание)",
+                    "show_when": {
+                        "field": "chbxWarmwasserSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "section_header_F_kdu",
+                    "type": "section_header",
+                    "title": "F. Перевод арендодателю"
+                },
+                {
+                    "name": "rbtnMieteDirekt",
+                    "type": "yesno",
+                    "title": "30 – Переводить арендную плату напрямую арендодателю?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfVermieterName",
+                    "type": "input",
+                    "title": "31 – Имя арендодателя",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermieterStr",
+                    "type": "input",
+                    "title": "32 – Улица (арендодатель)",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermieterHausNr",
+                    "type": "input",
+                    "title": "33 – Номер дома (арендодатель)",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermieterPlz",
+                    "type": "input",
+                    "title": "34 – Почтовый индекс (арендодатель)",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermieterOrt",
+                    "type": "input",
+                    "title": "35 – Город (арендодатель)",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermieterIBAN",
+                    "type": "input",
+                    "title": "36 – IBAN арендодателя",
+                    "show_when": {
+                        "field": "rbtnMieteDirekt",
+                        "value": "yes"
+                    }
+                }
+            ]
+        }
+    ]
+}

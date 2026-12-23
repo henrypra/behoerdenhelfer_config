@@ -1,0 +1,355 @@
+{
+  "date": "10/2026",
+  "pdfAssetPath": "anlage_uh2.pdf",
+  "people": [
+    {
+      "who": [
+        "self",
+        "partner",
+        "child"
+      ],
+      "firstName": "txtfBGVorname",
+      "lastName": "txtfBGNachname",
+      "birthDate": "dateBGGebDatum"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "A. Antragstellende Person & B. Schwangere Person",
+      "fields": [
+        {
+          "name": "section_header_A_uh2",
+          "type": "section_header",
+          "title": "A. Antragstellende Person"
+        },
+        {
+          "name": "txtfPersonVorname",
+          "type": "input",
+          "title": "1 – Vorname",
+          "profile_key": "FIRST_NAME"
+        },
+        {
+          "name": "txtfPersonNachname",
+          "type": "input",
+          "title": "2 – Nachname",
+          "profile_key": "LAST_NAME"
+        },
+        {
+          "name": "datePersonGebDatum",
+          "type": "date",
+          "title": "3 – Geburtsdatum",
+          "profile_key": "BIRTH_DATE",
+          "validation": "date_past"
+        },
+        {
+          "name": "txtfBGNr",
+          "type": "input",
+          "title": "4 – Nummer der Bedarfsgemeinschaft (falls vorhanden)"
+        },
+        {
+          "name": "section_header_B_uh2",
+          "type": "section_header",
+          "title": "B. Schwangere Person"
+        },
+        {
+          "name": "txtfBGVorname",
+          "type": "input",
+          "title": "5 – Vorname der Person"
+        },
+        {
+          "name": "txtfBGNachname",
+          "type": "input",
+          "title": "6 – Nachname der Person"
+        },
+        {
+          "name": "dateBGGebDatum",
+          "type": "date",
+          "title": "7 – Geburtsdatum der Person",
+          "validation": "date_past"
+        },
+        {
+          "name": "section_header_C_uh2",
+          "type": "section_header",
+          "title": "C. Entbindungstermin"
+        },
+        {
+          "name": "dateBGEntbindung",
+          "type": "date",
+          "title": "8 – Voraussichtlicher Entbindungstermin",
+          "validation": "date_any"
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "title": "D. Vater des Kindes",
+      "fields": [
+        {
+          "name": "section_header_D_uh2",
+          "type": "section_header",
+          "title": "D. Vater des Kindes, der nicht in der Bedarfsgemeinschaft lebt"
+        },
+        {
+          "name": "radio_uh2_vater",
+          "type": "radio",
+          "title": "9 – Ist der Vater bekannt?",
+          "children": [
+            {
+              "name": "chbxKindsvaterBekannt",
+              "type": "option",
+              "title": "Ja, er ist bekannt"
+            },
+            {
+              "name": "chbxKindsvaterUnbekannt",
+              "type": "option",
+              "title": "Nein, er ist unbekannt"
+            },
+            {
+              "name": "chbxKindsvaterVerstorben",
+              "type": "option",
+              "title": "Er ist verstorben (unter „Sonstige Mitteilungen“ bitte Erbin/Erben mit Kontaktdaten angeben)"
+            }
+          ]
+        },
+        {
+          "name": "section_header_D2_uh2",
+          "type": "section_header",
+          "title": "Angaben zum Vater, falls bekannt oder verstorben"
+        },
+        {
+          "name": "txtfKindsvaterVorname",
+          "type": "input",
+          "title": "10 – Vorname (Vater)"
+        },
+        {
+          "name": "txtfKindsvaterNachname",
+          "type": "input",
+          "title": "11 – Nachname (Vater)"
+        },
+        {
+          "name": "dateKindsvaterGebDatum",
+          "type": "date",
+          "title": "12 – Geburtsdatum (Vater)",
+          "validation": "date_past"
+        },
+        {
+          "name": "txtfKindsvaterGebName",
+          "type": "input",
+          "title": "13 – Geburtsname (falls abweichend)"
+        },
+        {
+          "name": "txtfKindsvaterStr",
+          "type": "input",
+          "title": "14 – Straße (letzte bekannte Adresse)"
+        },
+        {
+          "name": "txtfKindsvaterHausNr",
+          "type": "input",
+          "title": "15 – Hausnummer (letzte bekannte Adresse)"
+        },
+        {
+          "name": "txtfKindsvaterPlz",
+          "type": "input",
+          "title": "16 – Postleitzahl (letzte bekannte Adresse)",
+          "input_type": "number"
+        },
+        {
+          "name": "txtfKindsvaterOrt",
+          "type": "input",
+          "title": "17 – Wohnort (letzte bekannte Adresse)"
+        },
+        {
+          "name": "txtfKindsvaterLand",
+          "type": "input",
+          "title": "18 – Land (letzte bekannte Adresse)"
+        },
+        {
+          "name": "txtareaKindsvaterAnschrift",
+          "type": "input",
+          "title": "19 – Wohnt bei (Name und Anschrift, falls zutreffend)"
+        }
+      ]
+    },
+    {
+      "pageNumber": 3,
+      "title": "E. Vaterschaft & F. Unterhalt",
+      "fields": [
+        {
+          "name": "section_header_E_uh2",
+          "type": "section_header",
+          "title": "E. Vaterschaft"
+        },
+        {
+          "name": "rbtnVaterschaft",
+          "type": "yesno",
+          "title": "20 – Wurde die Vaterschaft schon anerkannt?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "yes_no_option_hint": "Bitte legen Sie einen Nachweis bei, zum Beispiel die Anerkennung mit Zustimmung der Mutter.",
+          "yes_no_option_selected": "yes"
+        },
+        {
+          "name": "dateVaterschaft",
+          "type": "date",
+          "title": "21 – Datum der Anerkennung",
+          "show_when": {
+            "field": "rbtnVaterschaft",
+            "value": "yes"
+          },
+          "validation": "date_past"
+        },
+        {
+          "name": "section_header_F_uh2",
+          "type": "section_header",
+          "title": "F. Unterhalt"
+        },
+        {
+          "name": "rbtnUH",
+          "type": "yesno",
+          "title": "22 – Zahlt der Vater schon Unterhalt oder gibt er Sachen (zum Beispiel Babyausstattung)?",
+          "yes_option_id": "0",
+          "no_option_id": "1"
+        },
+        {
+          "name": "multi_uh2_art",
+          "type": "multiselect",
+          "title": "23 – Was bekommt die schwangere Person? Bitte Nachweise beilegen.",
+          "show_when": {
+            "field": "rbtnUH",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "chbxUHBarunterhalt",
+              "type": "option",
+              "title": "Geld"
+            },
+            {
+              "name": "chbxUHAusstattung",
+              "type": "option",
+              "title": "Babyausstattung"
+            },
+            {
+              "name": "chbxUHBekleidung",
+              "type": "option",
+              "title": "Schwangerschaftskleidung"
+            }
+          ]
+        },
+        {
+          "name": "numfUHBarunterhalt",
+          "type": "input",
+          "title": "23 – Betrag pro Monat in Euro",
+          "input_type": "number",
+          "show_when": {
+            "field": "chbxUHBarunterhalt",
+            "value": "true"
+          }
+        },
+        {
+          "name": "section_header_V_uh2",
+          "type": "section_header",
+          "title": "G. Vertretung"
+        },
+        {
+          "name": "rbtnVertretung",
+          "type": "yesno",
+          "title": "24 – Vertritt Sie jemand in einem laufenden Unterhaltsverfahren?",
+          "yes_option_id": "0",
+          "no_option_id": "1",
+          "hints": [
+            30
+          ]
+        },
+        {
+          "name": "multi_vertretung",
+          "type": "multiselect",
+          "title": "25 – Wer vertritt Sie?",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          },
+          "children": [
+            {
+              "name": "chbxVertretungRechtsanwalt",
+              "type": "option",
+              "title": "Rechtsanwältin/Rechtsanwalt"
+            },
+            {
+              "name": "chbxVertretungBetreuer",
+              "type": "option",
+              "title": "Betreuerin/Betreuer"
+            },
+            {
+              "name": "chbxVertretungJugendamt",
+              "type": "option",
+              "title": "Jugendamt (Beistandschaft)"
+            },
+            {
+              "name": "chbxVertretungSonstigeStelle",
+              "type": "option",
+              "title": "Sonstige Stelle"
+            }
+          ]
+        },
+        {
+          "name": "txtfVertretungName",
+          "type": "input",
+          "title": "26 – Name der Vertretung",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfVertretungStr",
+          "type": "input",
+          "title": "27 – Straße (Vertretung)",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfVertretungHausNr",
+          "type": "input",
+          "title": "28 – Hausnummer (Vertretung)",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfVertretungPlz",
+          "type": "input",
+          "title": "29 – Postleitzahl (Vertretung)",
+          "input_type": "number",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "txtfVertretungOrt",
+          "type": "input",
+          "title": "30 – Wohnort (Vertretung)",
+          "show_when": {
+            "field": "rbtnVertretung",
+            "value": "yes"
+          }
+        },
+        {
+          "name": "section_header_S_uh2",
+          "type": "section_header",
+          "title": "H. Sonstige Mitteilungen"
+        },
+        {
+          "name": "txtareaSonstigeMitteilungen",
+          "type": "input",
+          "title": "31 – Möchten Sie noch etwas mitteilen?"
+        }
+      ]
+    }
+  ]
+}

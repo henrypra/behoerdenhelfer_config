@@ -1,0 +1,1027 @@
+{
+    "schema": 1,
+    "benefits": [
+        {
+            "id": "kindergeld",
+            "name": "کمک‌هزینهٔ فرزند (Kindergeld)",
+            "what": "برای هر فرزند، بدون توجه به درآمد، دست‌کم تا ۱۸ سالگی.",
+            "authorityId": "familienkasse",
+            "apply": "app",
+            "formId": "KINDERGELD",
+            "deadline": "برای گذشته فقط ۶ ماه – زود درخواست دهید.",
+            "documents": [
+                "TAX_ID",
+                "BIRTH_CERTIFICATE",
+                "BANK_DETAILS"
+            ]
+        },
+        {
+            "id": "kg_kind",
+            "name": "کمک‌هزینهٔ فرزند – پیوست فرزند (Anlage Kind)",
+            "what": "با هر درخواست Kindergeld لازم است. برای هر فرزند یک بار پر کنید.",
+            "authorityId": "familienkasse",
+            "apply": "app",
+            "formId": "KINDERGELD_ANLAGE_KIND",
+            "deadline": "همراه با درخواست Kindergeld ارائه دهید.",
+            "documents": [
+                "TAX_ID",
+                "BIRTH_CERTIFICATE"
+            ]
+        },
+        {
+            "id": "elterngeld",
+            "name": "کمک‌هزینهٔ والدین (Elterngeld)",
+            "what": "بخشی از درآمد را جبران می‌کند، اگر پس از تولد کمتر کار کنید یا کار نکنید.",
+            "authorityId": "elterngeldstelle",
+            "apply": "online",
+            "portalUrl": "https://www.mein-elterngeldantrag.de",
+            "portalUrlByState": {
+                "BY": "https://www.elterngeld.bayern.de/onlineantrag",
+                "HE": "https://elterngeld.hessen.de/elterngeld-onlineantrag/default.aspx",
+                "NW": "https://familienportal.nrw/elterngeld",
+                "SL": "https://service.buergerdienste-saar.de/Elterngeld-Onlineantrag/",
+                "SN": "https://amt24.sachsen.de/zufi/leistungen/6000384"
+            },
+            "deadline": "برای گذشته فقط ۳ ماه.",
+            "documents": [
+                "BIRTH_CERTIFICATE",
+                "INCOME_PROOF",
+                "MATERNITY_CERTIFICATE",
+                "BANK_DETAILS"
+            ]
+        },
+        {
+            "id": "kiz",
+            "name": "کمک تکمیلی فرزند (Kinderzuschlag)",
+            "what": "برای خانواده‌هایی که درآمد خود را دارند، اما کمی کم است. خیلی‌ها آن را نمی‌شناسند.",
+            "authorityId": "familienkasse",
+            "apply": "online",
+            "portalUrl": "https://www.arbeitsagentur.de/familie-und-kinder",
+            "documents": [
+                "INCOME_PROOF",
+                "RENTAL_CONTRACT",
+                "BANK_DETAILS"
+            ]
+        },
+        {
+            "id": "bg_ha",
+            "name": "تأمین پایه (Grundsicherungsgeld) – درخواست نخست",
+            "what": "پیش‌تر Bürgergeld. اگر درآمد و دارایی کافی نباشد، هزینهٔ زندگی و اجاره را تأمین می‌کند.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_HA",
+            "deadline": "از ماهی که درخواست به Jobcenter می‌رسد اثر دارد – فوری ارائه دهید، مدارک را بعداً بدهید.",
+            "documents": [
+                "ID_CARD",
+                "REGISTRATION_CERTIFICATE",
+                "RENTAL_CONTRACT",
+                "BANK_STATEMENTS",
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "bg_wba",
+            "name": "تأمین پایه (Grundsicherungsgeld) – تمدید",
+            "what": "پیش‌تر Bürgergeld. تا با پایان دورهٔ پرداخت (Bewilligungszeitraum) پرداخت قطع نشود.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_WBA",
+            "deadline": "چند هفته پیش از پایان دورهٔ پرداخت.",
+            "documents": [
+                "BANK_STATEMENTS",
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "bg_vm",
+            "name": "اعلام دارایی (Anlage VM)",
+            "what": "حساب‌ها، خودرو، بیمه‌ها و دارایی‌های دیگر. یک بار برای همهٔ کسانی که با هم Grundsicherungsgeld می‌گیرند.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_VM",
+            "deadline": "همراه با درخواست ارائه دهید. از ۱ ژوئیهٔ ۲۰۲۶ برای تمدید هم لازم است.",
+            "documents": [
+                "BANK_STATEMENTS",
+                "ASSET_PROOF"
+            ]
+        },
+        {
+            "id": "bg_wep",
+            "name": "شریک زندگی و فرزندان از ۱۵ سال (Anlage WEP)",
+            "what": "برای هر شخص دیگر از ۱۵ سال که با شما Grundsicherungsgeld می‌گیرد. برای هر نفر یک بار.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_WEP",
+            "deadline": "همراه با درخواست اصلی ارائه دهید.",
+            "documents": [
+                "ID_CARD",
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "bg_ki",
+            "name": "کودکان زیر ۱۵ سال (Anlage KI)",
+            "what": "برای هر کودک زیر ۱۵ سال که با شما Grundsicherungsgeld می‌گیرد. برای هر کودک یک بار.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_KI",
+            "deadline": "همراه با درخواست اصلی ارائه دهید.",
+            "documents": [
+                "BIRTH_CERTIFICATE"
+            ]
+        },
+        {
+            "id": "bg_ek",
+            "name": "اطلاع دادن تغییر (درآمد / مسکن)",
+            "what": "در دورهٔ دریافت کمک الزامی است. Anlage EK برای درآمد، Anlage KDU برای مسکن.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_EK",
+            "deadline": "فوری، وقتی چیزی تغییر می‌کند.",
+            "documents": [
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "kdu",
+            "name": "هزینهٔ مسکن نزد Jobcenter (Anlage KDU)",
+            "what": "اعلام اجارهٔ جدید. پیش از اسباب‌کشی موافقت Jobcenter را بگیرید.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_KDU",
+            "deadline": "پیش از اسباب‌کشی.",
+            "documents": [
+                "RENTAL_CONTRACT"
+            ]
+        },
+        {
+            "id": "bg_ane",
+            "name": "اعلام غیبت",
+            "what": "تعطیلات یا دلیل دیگری که Jobcenter به شما دسترسی ندارد. معمولاً تا ۳ هفته در سال.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_ANE",
+            "deadline": "دست‌کم ۵ روز کاری قبل. فقط پس از موافقت Jobcenter بروید."
+        },
+        {
+            "id": "bg_bb",
+            "name": "نیاز ویژه (Anlage BB)",
+            "what": "برای هزینه‌های ضروری که Grundsicherungsgeld پوشش نمی‌دهد، مثلاً رفتن نزد فرزندتان پس از جدایی.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_BB",
+            "deadline": "پیش از خرج کردن پول درخواست دهید."
+        },
+        {
+            "id": "bg_meb",
+            "name": "تغذیهٔ پرهزینه به‌خاطر بیماری (Anlage MEB)",
+            "what": "پول بیشتر، اگر به‌خاطر بیماری به غذای ویژه نیاز دارید. مطب پزشک بخشی از فرم را پر می‌کند.",
+            "authorityId": "jobcenter",
+            "apply": "app",
+            "formId": "BUERGERGELD_MEB",
+            "documents": [
+                "MEDICAL_REPORTS"
+            ]
+        },
+        {
+            "id": "wohngeld",
+            "name": "کمک‌هزینهٔ مسکن (Wohngeld)",
+            "what": "کمک برای اجاره، اگر Grundsicherungsgeld نمی‌گیرید و اجاره بخش بزرگی از درآمد شما است.",
+            "authorityId": "wohngeldstelle",
+            "apply": "online",
+            "portalUrl": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99107023037000",
+            "deadline": "از ماه درخواست اثر دارد.",
+            "documents": [
+                "ID_CARD",
+                "REGISTRATION_CERTIFICATE",
+                "RENTAL_CONTRACT",
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "alg1",
+            "name": "بیمهٔ بیکاری (Arbeitslosengeld I)",
+            "what": "اگر در ۳۰ ماه گذشته دست‌کم ۱۲ ماه با بیمه کار کرده‌اید.",
+            "authorityId": "agentur_fuer_arbeit",
+            "apply": "online",
+            "portalUrl": "https://www.arbeitsagentur.de",
+            "deadline": "حداکثر در نخستین روز بیکاری خود را بیکار ثبت کنید؛ ۳ ماه پیش از پایان قرارداد به‌عنوان جویای کار ثبت‌نام کنید.",
+            "documents": [
+                "ID_CARD",
+                "EMPLOYMENT_TERMINATION",
+                "BANK_DETAILS"
+            ]
+        },
+        {
+            "id": "krankengeld",
+            "name": "غرامت بیماری (Krankengeld)",
+            "what": "از هفتهٔ هفتم بیماری، صندوق بیمه به‌جای کارفرما می‌پردازد.",
+            "authorityId": "krankenkasse",
+            "apply": "paper",
+            "deadline": "گواهی‌های استعلاجی را بدون وقفه ارائه دهید."
+        },
+        {
+            "id": "pflegegrad",
+            "name": "درجهٔ مراقبت (Pflegegrad)",
+            "what": "وقتی کسی در زندگی روزمره همیشه به کمک نیاز دارد. یک درخواست ساده از Pflegekasse کافی است.",
+            "authorityId": "pflegekasse",
+            "apply": "paper",
+            "deadline": "کمک از ماه درخواست – اول تلفن کنید، بعد منتظر ارزیابی بمانید.",
+            "documents": [
+                "MEDICAL_REPORTS"
+            ]
+        },
+        {
+            "id": "sba",
+            "name": "کارت معلولیت شدید (Schwerbehindertenausweis)",
+            "what": "مزایای جبرانی برای معلولیت دائمی: حمایت در برابر اخراج، مرخصی اضافه، تخفیف مالیاتی.",
+            "authorityId": "versorgungsamt",
+            "apply": "paper",
+            "documents": [
+                "MEDICAL_REPORTS",
+                "ID_CARD"
+            ]
+        },
+        {
+            "id": "uvg",
+            "name": "پیش‌پرداخت نفقه (Unterhaltsvorschuss)",
+            "what": "وقتی والد دیگر نفقه نمی‌دهد یا کم می‌دهد. برای والدین تنها.",
+            "authorityId": "jugendamt",
+            "apply": "paper",
+            "deadline": "برای گذشته فقط ۱ ماه.",
+            "documents": [
+                "BIRTH_CERTIFICATE",
+                "ID_CARD",
+                "REGISTRATION_CERTIFICATE"
+            ]
+        },
+        {
+            "id": "grusi",
+            "name": "تأمین پایهٔ سالمندان (Grundsicherung im Alter)",
+            "what": "وقتی حقوق بازنشستگی برای زندگی کافی نیست. فرزندان معمولاً لازم نیست چیزی پس بدهند.",
+            "authorityId": "sozialamt",
+            "apply": "paper",
+            "deadline": "از ماه درخواست اثر دارد.",
+            "documents": [
+                "ID_CARD",
+                "RENTAL_CONTRACT",
+                "BANK_STATEMENTS",
+                "INCOME_PROOF"
+            ]
+        },
+        {
+            "id": "rente",
+            "name": "حقوق بازنشستگی (Altersrente)",
+            "what": "از سن قانونی بازنشستگی، زودتر با کسر مبلغ. خودکار نیست – باید درخواست دهید.",
+            "authorityId": "rentenversicherung",
+            "apply": "online",
+            "portalUrl": "https://www.deutsche-rentenversicherung.de",
+            "deadline": "۳ ماه پیش از شروع بازنشستگی.",
+            "documents": [
+                "ID_CARD",
+                "BANK_DETAILS"
+            ]
+        }
+    ],
+    "results": [
+        {
+            "id": "kind_beides",
+            "benefits": [
+                "kindergeld",
+                "elterngeld"
+            ],
+            "steps": [
+                "Kindergeld را در برنامه پر کنید و به Familienkasse بفرستید",
+                "Elterngeld را آنلاین درخواست کنید – ظرف ۳ ماه",
+                "شمارهٔ مالیاتی فرزند (Steuer-ID) خودکار با پست می‌آید"
+            ]
+        },
+        {
+            "id": "kind_nur",
+            "benefits": [
+                "kindergeld",
+                "kiz"
+            ],
+            "steps": [
+                "Kindergeld را در برنامه پر کنید و به Familienkasse بفرستید",
+                "اگر درآمد کم است، Kinderzuschlag را بررسی کنید"
+            ]
+        },
+        {
+            "id": "bg_neu",
+            "benefits": [
+                "bg_ha",
+                "wohngeld"
+            ],
+            "steps": [
+                "درخواست اصلی را همین امروز تحویل دهید – پیوست‌ها و مدارک را می‌توانید بعداً بدهید",
+                "رسید دریافت بخواهید",
+                "Grundsicherungsgeld نمی‌گیرید؟ Wohngeld و Kinderzuschlag را بررسی کنید"
+            ]
+        },
+        {
+            "id": "bg_wba",
+            "benefits": [
+                "bg_wba"
+            ],
+            "steps": [
+                "درخواست تمدید را همراه Anlage VM در برنامه پر کنید",
+                "هر دو را به Jobcenter بدهید و رسید دریافت بخواهید"
+            ]
+        },
+        {
+            "id": "bg_aend",
+            "benefits": [
+                "bg_ek",
+                "kdu"
+            ],
+            "steps": [
+                "تغییر را فوری اطلاع دهید – وگرنه ممکن است پول را پس بگیرند",
+                "مدارک را پیوست کنید"
+            ]
+        },
+        {
+            "id": "bg_extra",
+            "benefits": [
+                "bg_bb",
+                "bg_meb"
+            ],
+            "steps": [
+                "پیوست مناسب را در برنامه پر کنید",
+                "مدارک را پیوست کنید، مثلاً پیش‌فاکتور"
+            ]
+        },
+        {
+            "id": "bg_weg",
+            "benefits": [
+                "bg_ane"
+            ],
+            "steps": [
+                "فرم غیبت را در برنامه پر کنید و به Jobcenter بفرستید",
+                "منتظر موافقت بمانید و بعد بروید"
+            ]
+        },
+        {
+            "id": "wohnen_kdu",
+            "benefits": [
+                "kdu"
+            ],
+            "steps": [
+                "پیش از اسباب‌کشی: موافقت Jobcenter را بگیرید",
+                "Anlage KDU را با قرارداد اجارهٔ جدید ارائه دهید"
+            ]
+        },
+        {
+            "id": "wohnen_wg",
+            "benefits": [
+                "wohngeld"
+            ],
+            "steps": [
+                "Wohngeld را آنلاین یا نزد Wohngeldstelle درخواست کنید",
+                "قرارداد اجاره و مدارک درآمد را پیوست کنید"
+            ]
+        },
+        {
+            "id": "arbeit_alg",
+            "benefits": [
+                "alg1"
+            ],
+            "steps": [
+                "فوری به‌عنوان جویای کار ثبت‌نام کنید – آنلاین یا تلفنی",
+                "در نخستین روز بیکاری، حضوری خود را بیکار ثبت کنید"
+            ]
+        },
+        {
+            "id": "arbeit_bg",
+            "benefits": [
+                "bg_ha"
+            ],
+            "steps": [
+                "درخواست اصلی را به Jobcenter بدهید",
+                "نامهٔ فسخ قرارداد را پیوست کنید"
+            ]
+        },
+        {
+            "id": "arbeit_unklar",
+            "benefits": [
+                "alg1",
+                "bg_ha"
+            ],
+            "steps": [
+                "به Agentur für Arbeit مراجعه کنید – بررسی می‌کند که آیا Arbeitslosengeld I ممکن است",
+                "اگر کافی نباشد، Jobcenter با Grundsicherungsgeld تکمیل می‌کند"
+            ]
+        },
+        {
+            "id": "krank_kg",
+            "benefits": [
+                "krankengeld"
+            ],
+            "steps": [
+                "گواهی‌های استعلاجی را بدون وقفه به صندوق بیمه بفرستید",
+                "صندوق بیمه با یک فرم با شما تماس می‌گیرد"
+            ]
+        },
+        {
+            "id": "krank_pflege",
+            "benefits": [
+                "pflegegrad"
+            ],
+            "steps": [
+                "به Pflegekasse تلفن کنید و درجهٔ مراقبت (Pflegegrad) درخواست کنید",
+                "برای وقت خدمات پزشکی آماده شوید: دفترچهٔ روزانهٔ مراقبت بنویسید"
+            ]
+        },
+        {
+            "id": "krank_sb",
+            "benefits": [
+                "sba"
+            ],
+            "steps": [
+                "درخواست به Versorgungsamt",
+                "نتایج پزشکی را پیوست کنید"
+            ]
+        },
+        {
+            "id": "familie_uvg",
+            "benefits": [
+                "uvg"
+            ],
+            "steps": [
+                "از Jugendamt درخواست کنید – وقت بگیرید",
+                "تغییر مربوط به کمک‌هزینهٔ فرزند را به Familienkasse اطلاع دهید"
+            ]
+        },
+        {
+            "id": "familie_beratung",
+            "benefits": [],
+            "steps": [
+                "Jugendamt دربارهٔ ملاقات، نفقه و حضانت رایگان مشاوره می‌دهد",
+                "کمک مشاوره‌ای از دادگاه محلی (Amtsgericht): گفت‌وگو با وکیل با 15 یورو"
+            ],
+            "extraAuthorityId": "jugendamt"
+        },
+        {
+            "id": "alter_grusi",
+            "benefits": [
+                "grusi",
+                "wohngeld"
+            ],
+            "steps": [
+                "تأمین پایه را از Sozialamt درخواست کنید",
+                "نامهٔ بازنشستگی و صورت‌حساب بانکی را پیوست کنید"
+            ]
+        },
+        {
+            "id": "alter_rente",
+            "benefits": [
+                "rente"
+            ],
+            "steps": [
+                "اطلاعات بازنشستگی را درخواست کنید",
+                "۳ ماه پیش از شروع بازنشستگی درخواست دهید"
+            ]
+        },
+        {
+            "id": "krank_unklar",
+            "benefits": [],
+            "steps": [
+                "به صندوق بیمهٔ خود تلفن کنید – به شما می‌گوید کدام کمک مناسب است و چه کسی مسئول است",
+                "برای معلولیت دائمی، Versorgungsamt محل درست مراجعه است"
+            ],
+            "extraAuthorityId": "krankenkasse"
+        }
+    ],
+    "situations": [
+        {
+            "id": "kind",
+            "title": "در انتظار فرزند هستم یا فرزند دارم",
+            "icon": "child",
+            "root": {
+                "question": "آیا می‌خواهید پس از تولد کمتر کار کنید یا اصلاً کار نکنید؟",
+                "answers": [
+                    {
+                        "text": "بله",
+                        "next": {
+                            "result": "kind_beides"
+                        }
+                    },
+                    {
+                        "text": "خیر",
+                        "next": {
+                            "result": "kind_nur"
+                        }
+                    },
+                    {
+                        "text": "نمی‌دانم",
+                        "next": {
+                            "result": "kind_beides"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "geld",
+            "title": "پول ندارم یا کم دارم",
+            "icon": "wallet",
+            "root": {
+                "question": "آیا از قبل Grundsicherungsgeld (پیش‌تر Bürgergeld) می‌گیرید؟",
+                "answers": [
+                    {
+                        "text": "بله",
+                        "next": {
+                            "question": "موضوع چیست؟",
+                            "answers": [
+                                {
+                                    "text": "دورهٔ پرداخت (Bewilligungszeitraum) من به‌زودی تمام می‌شود",
+                                    "next": {
+                                        "result": "bg_wba"
+                                    }
+                                },
+                                {
+                                    "text": "چیزی تغییر کرده است، مثلاً کار یا خانه",
+                                    "next": {
+                                        "result": "bg_aend"
+                                    }
+                                },
+                                {
+                                    "text": "چیز دیگر",
+                                    "next": {
+                                        "question": "چه برنامه‌ای دارید؟",
+                                        "answers": [
+                                            {
+                                                "text": "برای هزینه‌های ویژه پول لازم دارم",
+                                                "next": {
+                                                    "result": "bg_extra"
+                                                }
+                                            },
+                                            {
+                                                "text": "می‌خواهم سفر کنم",
+                                                "next": {
+                                                    "result": "bg_weg"
+                                                }
+                                            },
+                                            {
+                                                "text": "نمی‌دانم",
+                                                "next": {
+                                                    "result": "bg_aend"
+                                                },
+                                                "fallback": true
+                                            }
+                                        ]
+                                    }
+                                },
+                                {
+                                    "text": "نمی‌دانم",
+                                    "next": {
+                                        "result": "bg_wba"
+                                    },
+                                    "fallback": true
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "text": "خیر",
+                        "next": {
+                            "result": "bg_neu"
+                        }
+                    },
+                    {
+                        "text": "نمی‌دانم",
+                        "next": {
+                            "result": "bg_neu"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "wohnen",
+            "title": "مسکن و اجاره",
+            "icon": "home",
+            "root": {
+                "question": "آیا Grundsicherungsgeld (پیش‌تر Bürgergeld) می‌گیرید؟",
+                "answers": [
+                    {
+                        "text": "بله",
+                        "next": {
+                            "result": "wohnen_kdu"
+                        }
+                    },
+                    {
+                        "text": "خیر",
+                        "next": {
+                            "result": "wohnen_wg"
+                        }
+                    },
+                    {
+                        "text": "نمی‌دانم",
+                        "next": {
+                            "result": "wohnen_wg"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "neu",
+            "title": "تازه به آلمان آمده‌ام",
+            "icon": "globe",
+            "root": {
+                "checklist": [
+                    {
+                        "text": "نشانی خانه را ثبت کنید (ظرف ۱۴ روز)",
+                        "authorityId": "buergeramt"
+                    },
+                    {
+                        "text": "منتظر شمارهٔ مالیاتی (Steuer-ID) بمانید – Bundeszentralamt für Steuern خودکار با پست می‌فرستد؛ به پرسش‌های مالیاتی Finanzamt پاسخ می‌دهد",
+                        "authorityId": "finanzamt"
+                    },
+                    {
+                        "text": "بیمهٔ درمانی انتخاب کنید و ثبت‌نام کنید",
+                        "authorityId": "krankenkasse"
+                    },
+                    {
+                        "text": "حساب بانکی باز کنید (حساب پایه Basiskonto حق همه است)"
+                    },
+                    {
+                        "text": "وضعیت مجوز اقامت یا مجوز کار را روشن کنید",
+                        "authorityId": "auslaenderbehoerde"
+                    },
+                    {
+                        "text": "اگر فرزند دارید، Kindergeld درخواست کنید",
+                        "benefitId": "kindergeld"
+                    },
+                    {
+                        "text": "کلاس زبان: دورهٔ ادغام (Integrationskurs) را از BAMF درخواست کنید"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "arbeit",
+            "title": "کارم را از دست داده‌ام",
+            "icon": "work",
+            "root": {
+                "question": "آیا در دو سال و نیم گذشته دست‌کم ۱۲ ماه با تأمین اجتماعی کار کرده‌اید؟",
+                "answers": [
+                    {
+                        "text": "بله",
+                        "next": {
+                            "result": "arbeit_alg"
+                        }
+                    },
+                    {
+                        "text": "خیر",
+                        "next": {
+                            "result": "arbeit_bg"
+                        }
+                    },
+                    {
+                        "text": "نمی‌دانم",
+                        "next": {
+                            "result": "arbeit_unklar"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "krank",
+            "title": "بیماری و مراقبت",
+            "icon": "hospital",
+            "root": {
+                "question": "موضوع چیست؟",
+                "answers": [
+                    {
+                        "text": "بیش از ۶ هفته است که بیمارم",
+                        "next": {
+                            "result": "krank_kg"
+                        }
+                    },
+                    {
+                        "text": "کسی در زندگی روزمره همیشه به کمک نیاز دارد",
+                        "next": {
+                            "result": "krank_pflege"
+                        }
+                    },
+                    {
+                        "text": "معلولیت دائمی",
+                        "next": {
+                            "result": "krank_sb"
+                        }
+                    },
+                    {
+                        "text": "نمی‌دانم",
+                        "next": {
+                            "result": "krank_unklar"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "familie",
+            "title": "خانواده و جدایی",
+            "icon": "people",
+            "root": {
+                "question": "آیا فرزندی نزد شما زندگی می‌کند و والد دیگر نفقه نمی‌دهد یا کم می‌دهد؟",
+                "answers": [
+                    {
+                        "text": "بله",
+                        "next": {
+                            "result": "familie_uvg"
+                        }
+                    },
+                    {
+                        "text": "خیر",
+                        "next": {
+                            "result": "familie_beratung"
+                        }
+                    },
+                    {
+                        "text": "نمی‌دانم",
+                        "next": {
+                            "result": "familie_beratung"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        },
+        {
+            "id": "alter",
+            "title": "سالمندی و بازنشستگی",
+            "icon": "clock",
+            "root": {
+                "question": "آیا از قبل حقوق بازنشستگی می‌گیرید؟",
+                "answers": [
+                    {
+                        "text": "بله، اما کافی نیست",
+                        "next": {
+                            "result": "alter_grusi"
+                        }
+                    },
+                    {
+                        "text": "خیر، می‌خواهم درخواست کنم",
+                        "next": {
+                            "result": "alter_rente"
+                        }
+                    },
+                    {
+                        "text": "نمی‌دانم",
+                        "next": {
+                            "result": "alter_rente"
+                        },
+                        "fallback": true
+                    }
+                ]
+            }
+        }
+    ],
+    "synonyms": [
+        {
+            "terms": [
+                "کمک‌هزینهٔ مسکن wohngeld",
+                "اجاره miete",
+                "کمک اجاره mietzuschuss"
+            ],
+            "target": {
+                "benefit": "wohngeld"
+            }
+        },
+        {
+            "terms": [
+                "کمک‌هزینهٔ فرزند kindergeld"
+            ],
+            "target": {
+                "benefit": "kindergeld"
+            }
+        },
+        {
+            "terms": [
+                "کمک‌هزینهٔ والدین elterngeld",
+                "مرخصی والدین elternzeit"
+            ],
+            "target": {
+                "benefit": "elterngeld"
+            }
+        },
+        {
+            "terms": [
+                "کمک‌هزینهٔ شهروندی bürgergeld",
+                "کمک مالی buergergeld",
+                "هارتس hartz",
+                "کمک‌هزینهٔ تأمین پایه grundsicherungsgeld",
+                "تأمین پایهٔ جدید neue grundsicherung"
+            ],
+            "target": {
+                "authority": "jobcenter"
+            }
+        },
+        {
+            "terms": [
+                "کمک‌هزینهٔ شهروندی bürgergeld",
+                "کمک مالی buergergeld",
+                "هارتس hartz",
+                "تأمین پایهٔ جدید neue grundsicherung"
+            ],
+            "target": {
+                "benefit": "bg_ha"
+            }
+        },
+        {
+            "terms": [
+                "کمک‌هزینهٔ شهروندی bürgergeld",
+                "کمک مالی buergergeld",
+                "هارتس hartz",
+                "تأمین پایهٔ جدید neue grundsicherung"
+            ],
+            "target": {
+                "benefit": "bg_wba"
+            }
+        },
+        {
+            "terms": [
+                "مهدکودک kita",
+                "نفقه unterhalt",
+                "حضانت sorgerecht"
+            ],
+            "target": {
+                "authority": "jugendamt"
+            }
+        },
+        {
+            "terms": [
+                "گذرنامه پاسپورت pass",
+                "کارت شناسایی ausweis",
+                "ثبت نشانی anmeldung",
+                "گواهی ثبت نشانی meldebescheinigung",
+                "تغییر نشانی ummelden"
+            ],
+            "target": {
+                "authority": "buergeramt"
+            }
+        },
+        {
+            "terms": [
+                "اقامت aufenthalt",
+                "مجوز اقامت aufenthaltstitel",
+                "ویزا روادید visum",
+                "مجوز کار arbeitserlaubnis"
+            ],
+            "target": {
+                "authority": "auslaenderbehoerde"
+            }
+        },
+        {
+            "terms": [
+                "بازنشستگی rente",
+                "حقوق بازنشستگی altersrente"
+            ],
+            "target": {
+                "benefit": "rente"
+            }
+        },
+        {
+            "terms": [
+                "مراقبت پرستاری pflege",
+                "درجهٔ مراقبت pflegegrad"
+            ],
+            "target": {
+                "benefit": "pflegegrad"
+            }
+        },
+        {
+            "terms": [
+                "بیمار بیماری krank",
+                "غرامت بیماری krankengeld",
+                "گواهی استعلاجی krankschreibung"
+            ],
+            "target": {
+                "benefit": "krankengeld"
+            }
+        },
+        {
+            "terms": [
+                "بیکار بیکاری arbeitslos",
+                "فسخ قرارداد اخراج kündigung",
+                "از دست دادن کار job verloren"
+            ],
+            "target": {
+                "situation": "arbeit"
+            }
+        },
+        {
+            "terms": [
+                "مالیات steuer",
+                "شمارهٔ مالیاتی steuer-id",
+                "اظهارنامهٔ مالیاتی elster"
+            ],
+            "target": {
+                "authority": "finanzamt"
+            }
+        },
+        {
+            "terms": [
+                "معلولیت behinderung",
+                "معلولیت شدید schwerbehindert"
+            ],
+            "target": {
+                "benefit": "sba"
+            }
+        },
+        {
+            "terms": [
+                "تازه‌وارد در آلمان neu in deutschland",
+                "پناهجو geflüchtet",
+                "پناهنده flüchtling",
+                "تازه نقل مکان کرده zugezogen"
+            ],
+            "target": {
+                "situation": "neu"
+            }
+        },
+        {
+            "terms": [
+                "دارایی vermögen",
+                "پیوست دارایی anlage vm"
+            ],
+            "target": {
+                "benefit": "bg_vm"
+            }
+        },
+        {
+            "terms": [
+                "تمدید کمک wba",
+                "درخواست تمدید weiterbewilligungsantrag"
+            ],
+            "target": {
+                "benefit": "bg_wba"
+            }
+        },
+        {
+            "terms": [
+                "پیوست کودک anlage ki"
+            ],
+            "target": {
+                "benefit": "bg_ki"
+            }
+        },
+        {
+            "terms": [
+                "پیوست شخص دیگر anlage wep"
+            ],
+            "target": {
+                "benefit": "bg_wep"
+            }
+        },
+        {
+            "terms": [
+                "پیوست کودک برای کیندرگلد anlage kind"
+            ],
+            "target": {
+                "benefit": "kg_kind"
+            }
+        },
+        {
+            "terms": [
+                "تعطیلات urlaub",
+                "سفر verreisen",
+                "غیبت abwesenheit",
+                "دوری از محل ortsabwesenheit"
+            ],
+            "target": {
+                "benefit": "bg_ane"
+            }
+        },
+        {
+            "terms": [
+                "نیاز اضافی mehrbedarf",
+                "نیاز ویژه besonderer bedarf",
+                "پیوست نیاز ویژه anlage bb"
+            ],
+            "target": {
+                "benefit": "bg_bb"
+            }
+        },
+        {
+            "terms": [
+                "غذای رژیمی بیماران krankenkost",
+                "سلیاک zöliakie",
+                "تغذیه ernährung",
+                "پیوست تغذیه anlage meb"
+            ],
+            "target": {
+                "benefit": "bg_meb"
+            }
+        }
+    ]
+}

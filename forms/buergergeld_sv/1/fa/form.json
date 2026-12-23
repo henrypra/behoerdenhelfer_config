@@ -1,0 +1,130 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_sv.pdf",
+    "people": [
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "firstName": "txtfBGVorname",
+            "lastName": "txtfBGNachname",
+            "birthDate": "dateBGGebDatum"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. درخواست‌کننده و B. شخص بیمه‌شده",
+            "fields": [
+                {
+                    "name": "section_header_A_sv",
+                    "type": "section_header",
+                    "title": "A. درخواست‌کننده"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – نام",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – نام خانوادگی",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاریخ تولد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – شمارهٔ خانوار مشترک (Bedarfsgemeinschaft، در صورت وجود)"
+                },
+                {
+                    "name": "section_header_B_sv",
+                    "type": "section_header",
+                    "title": "B. شخصی که این پیوست را برایش پر می‌کنید"
+                },
+                {
+                    "name": "txtfBGVorname",
+                    "type": "input",
+                    "title": "5 – نام این شخص"
+                },
+                {
+                    "name": "txtfBGNachname",
+                    "type": "input",
+                    "title": "6 – نام خانوادگی این شخص"
+                },
+                {
+                    "name": "dateBGGebDatum",
+                    "type": "date",
+                    "title": "7 – تاریخ تولد این شخص",
+                    "validation": "date_past"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. بیمه و D. کمک‌هزینه",
+            "fields": [
+                {
+                    "name": "section_header_C_sv",
+                    "type": "section_header",
+                    "title": "C. بیمهٔ درمانی و مراقبت"
+                },
+                {
+                    "name": "rbtnPKV",
+                    "type": "yesno",
+                    "title": "8 – آیا این شخص بیمهٔ درمانی خصوصی دارد یا آخرین بار داشته است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        15
+                    ]
+                },
+                {
+                    "name": "rbtnSelbstaendig",
+                    "type": "yesno",
+                    "title": "9 – آیا شغل اصلی این شخص آزاد است یا آخرین بار بوده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnBeihilfe",
+                    "type": "yesno",
+                    "title": "10 – آیا این شخص حق کمک درمانی کارمندان دولت (Beihilfe) دارد یا آخرین بار داشته است (مثلاً کارمند دولت یا سرباز)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnVersFrei",
+                    "type": "yesno",
+                    "title": "11 – فقط از ۵۵ سالگی: آیا این شخص در پنج سال گذشته بیمهٔ قانونی نداشته و دست‌کم دو سال و نیم از آن معاف بوده یا شغل اصلی‌اش آزاد بوده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "section_header_D_sv",
+                    "type": "section_header",
+                    "title": "D. کمک‌هزینه"
+                },
+                {
+                    "name": "rbtnKVPVZuschuss",
+                    "type": "yesno",
+                    "title": "12 – آیا می‌خواهید برای حق بیمهٔ درمانی و مراقبت کمک‌هزینه درخواست کنید؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً آخرین نامهٔ حق بیمه را پیوست کنید؛ در بیمهٔ خصوصی، حق بیمهٔ تعرفهٔ پایه (Basistarif) را هم.",
+                    "yes_no_option_selected": "yes"
+                }
+            ]
+        }
+    ]
+}

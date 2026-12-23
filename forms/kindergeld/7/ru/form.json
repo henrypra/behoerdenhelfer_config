@@ -1,0 +1,1059 @@
+{
+    "date": "09/2025",
+    "pdfAssetPath": "kg1_antrag_kindergeld.pdf",
+    "annexes": [
+        {
+            "formId": "KINDERGELD_ANLAGE_KIND",
+            "per": "child"
+        }
+    ],
+    "people": [
+        {
+            "who": [
+                "self"
+            ],
+            "address": "topmostSubform[0].Seite1[0].Punkt-1[0].Anschrift-Antragsteller[0]"
+        },
+        {
+            "who": [
+                "partner"
+            ],
+            "firstName": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Vorname-Partner[0]",
+            "lastName": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Name-Partner[0]",
+            "birthDate": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Geburtsdatum-Partner[0]"
+        },
+        {
+            "who": [
+                "self",
+                "partner"
+            ],
+            "fullName": "topmostSubform[0].Seite1[0].Punkt-3[0].Name-Kontoinhaber[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "kinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile1[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile1[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "kinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile2[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile2[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "kinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile3[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile3[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "kinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile4[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile4[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "kinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile5[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile5[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "zaehlkinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "zaehlkinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "zaehlkinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "zaehlkinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "zaehlkinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "partner"
+            ],
+            "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle4[0]"
+        },
+        {
+            "who": [
+                "partner"
+            ],
+            "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle4[0]"
+        },
+        {
+            "who": [
+                "partner"
+            ],
+            "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle4[0]"
+        },
+        {
+            "who": [
+                "partner"
+            ],
+            "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle4[0]"
+        },
+        {
+            "who": [
+                "partner"
+            ],
+            "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle4[0]"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "1. Заявитель",
+            "fields": [
+                {
+                    "name": "section_header_allgemein_kg",
+                    "type": "section_header",
+                    "title": "Общие сведения"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].#area[0].Kopfzeile[0].KG-Nr[0]",
+                    "type": "input",
+                    "title": "Номер Kindergeld (если есть)"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].#area[0].Kopfzeile[0].#area[3].Telefon[0]",
+                    "type": "input",
+                    "title": "Телефон для вопросов днём",
+                    "input_type": "phone"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].#area[0].Überschrift[0].Anzahl-Anlagen[0]",
+                    "type": "input",
+                    "title": "Количество приложений «Anlage Kind»",
+                    "input_type": "number"
+                },
+                {
+                    "name": "section_header_1_kg",
+                    "type": "section_header",
+                    "title": "1. Сведения о заявителе"
+                },
+                {
+                    "name": "group_steuer_id_1",
+                    "type": "input_row",
+                    "title": "Налоговый идентификационный номер (обязательно, если присвоен)",
+                    "input_type": "number",
+                    "segment_lengths": [
+                        2,
+                        3,
+                        3,
+                        3
+                    ],
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Steuer-ID[0].Steuer-ID-1[0]",
+                            "type": "input",
+                            "title": "Часть 1",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Steuer-ID[0].Steuer-ID-2[0]",
+                            "type": "input",
+                            "title": "Часть 2",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Steuer-ID[0].Steuer-ID-3[0]",
+                            "type": "input",
+                            "title": "Часть 3",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Steuer-ID[0].Steuer-ID-4[0]",
+                            "type": "input",
+                            "title": "Часть 4",
+                            "input_type": "number"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-1[0].Name-Antragsteller[0]",
+                    "type": "input",
+                    "title": "Фамилия",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-1[0].Titel-Antragsteller[0]",
+                    "type": "input",
+                    "title": "Учёная степень (Titel)"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-2[0].Vorname-Antragsteller[0]",
+                    "type": "input",
+                    "title": "Имя",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-2[0].Geburtsname-Antragsteller[0]",
+                    "type": "input",
+                    "title": "Фамилия при рождении и фамилия из прежнего брака (если есть)"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-3[0].Geburtsdatum-Antragsteller[0]",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-3[0].Geburtsort-Antragsteller[0]",
+                    "type": "input",
+                    "title": "Место рождения",
+                    "profile_key": "BIRTH_PLACE"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-3[0].Geschlecht-Antragsteller[0]",
+                    "type": "input",
+                    "title": "Пол"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-3[0].Staatsangehörigkeit-Antragsteller[0]",
+                    "type": "input",
+                    "title": "Гражданство (см. пояснения)"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Anschrift-Antragsteller[0]",
+                    "type": "input",
+                    "title": "Адрес (улица/площадь, номер дома, почтовый индекс, город, страна)"
+                },
+                {
+                    "name": "multi_familienstand",
+                    "type": "radio",
+                    "title": "Семейное положение",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].ledig[0]",
+                            "type": "option",
+                            "title": "не состою в браке"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].verheiratet[0]",
+                            "type": "option",
+                            "title": "в браке"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].Partner[0]",
+                            "type": "option",
+                            "title": "в зарегистрированном партнёрстве"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].geschieden[0]",
+                            "type": "option",
+                            "title": "в разводе"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].aufgehoben[0]",
+                            "type": "option",
+                            "title": "партнёрство расторгнуто"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].verwitwet[0]",
+                            "type": "option",
+                            "title": "вдова/вдовец"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].getrennt[0]",
+                            "type": "option",
+                            "title": "постоянно живём раздельно"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].seit[0]",
+                    "type": "date",
+                    "title": "Семейное положение с",
+                    "validation": "date_past"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "2. Партнёр в общем домохозяйстве",
+            "fields": [
+                {
+                    "name": "section_header_2_kg",
+                    "type": "section_header",
+                    "title": "2. Сведения о супруге/партнёре или другом родителе в общем домохозяйстве"
+                },
+                {
+                    "name": "group_steuer_id_2",
+                    "type": "input_row",
+                    "title": "Налоговый идентификационный номер (если присвоен)",
+                    "input_type": "number",
+                    "segment_lengths": [
+                        2,
+                        3,
+                        3,
+                        3
+                    ],
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-2[0].Steuer-ID-2[1].Steuer-ID-2\\.1[0]",
+                            "type": "input",
+                            "title": "Часть 1",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-2[0].Steuer-ID-2[1].Steuer-ID-2\\.2[0]",
+                            "type": "input",
+                            "title": "Часть 2",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-2[0].Steuer-ID-2[1].Steuer-ID-2\\.3[0]",
+                            "type": "input",
+                            "title": "Часть 3",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-2[0].Steuer-ID-2[1].Steuer-ID-2\\.4[0]",
+                            "type": "input",
+                            "title": "Часть 4",
+                            "input_type": "number"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Name-Partner[0]",
+                    "type": "input",
+                    "title": "Фамилия"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Vorname-Partner[0]",
+                    "type": "input",
+                    "title": "Имя"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Titel-Partner[0]",
+                    "type": "input",
+                    "title": "Учёная степень (Titel)"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Geburtsdatum-Partner[0]",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Staatsangehörigkeit-Partner[0]",
+                    "type": "input",
+                    "title": "Гражданство"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Geschlecht-Partner[0]",
+                    "type": "input",
+                    "title": "Пол"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Geburtsname-Partner[0]",
+                    "type": "input",
+                    "title": "Фамилия при рождении и фамилия из прежнего брака (если есть)"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Anschrift-Partner[0]",
+                    "type": "input",
+                    "title": "Адрес, если он другой, чем у заявителя (улица/площадь, номер дома, почтовый индекс, город, страна)"
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "3. Способ выплаты",
+            "fields": [
+                {
+                    "name": "section_header_3_kg",
+                    "type": "section_header",
+                    "title": "3. Сведения о способе выплаты"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-3[0].IBAN[0]",
+                    "type": "input",
+                    "title": "IBAN"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-3[0].BIC[0]",
+                    "type": "input",
+                    "title": "BIC"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-3[0].Bank[0]",
+                    "type": "input",
+                    "title": "Банк (при необходимости филиал)"
+                },
+                {
+                    "name": "multi_kontoinhaber",
+                    "type": "radio",
+                    "title": "Владелец счёта –",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-3[0].Antragsteller[0]",
+                            "type": "option",
+                            "title": "заявитель, как в пункте 1"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-3[0].andere-Person[0]",
+                            "type": "option",
+                            "title": "не заявитель, а другой человек:"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-3[0].Name-Kontoinhaber[0]",
+                    "type": "input",
+                    "title": "Фамилия, имя владельца счёта",
+                    "show_when": {
+                        "field": "multi_kontoinhaber",
+                        "value": "topmostSubform[0].Seite1[0].Punkt-3[0].andere-Person[0]"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "4. Решение другому человеку",
+            "fields": [
+                {
+                    "name": "section_header_4_kg",
+                    "type": "section_header",
+                    "title": "4. Решение (Bescheid) нужно отправить не мне, а этому человеку"
+                },
+                {
+                    "name": "ui_rbtnBescheidAbweichend",
+                    "type": "yesno",
+                    "title": "Отправить решение (Bescheid) другому человеку (например, налоговому консультанту, адвокату)?"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-4[0].Name-abweichende-Person[0]",
+                    "type": "input",
+                    "title": "Фамилия",
+                    "show_when": {
+                        "field": "ui_rbtnBescheidAbweichend",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-4[0].Vorname-abweichende-Person[0]",
+                    "type": "input",
+                    "title": "Имя",
+                    "show_when": {
+                        "field": "ui_rbtnBescheidAbweichend",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-4[0].Anschrift-abweichende-Person[0]",
+                    "type": "input",
+                    "title": "Адрес, если он другой, чем у заявителя (улица/площадь, номер дома, почтовый индекс, город, страна)",
+                    "show_when": {
+                        "field": "ui_rbtnBescheidAbweichend",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 5,
+            "title": "5. Дети, за которых уже платят Kindergeld",
+            "fields": [
+                {
+                    "name": "section_header_5_kg",
+                    "type": "section_header",
+                    "title": "5. Сведения о детях"
+                },
+                {
+                    "name": "ui_rbtnKinderBezug",
+                    "type": "yesno",
+                    "title": "Получаете ли вы уже детское пособие (Kindergeld) на детей (в том числе на другой счёт или через другое учреждение)?"
+                },
+                {
+                    "name": "section_kind5_1_kg",
+                    "type": "section_header",
+                    "title": "Ребёнок 1",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile1[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "Имя ребёнка (и фамилия, если другая)",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile1[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile1[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "Пол",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile1[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "В какой Familienkasse (номер Kindergeld)?",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kind5_2_kg",
+                    "type": "section_header",
+                    "title": "Ребёнок 2",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile2[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "Имя ребёнка (и фамилия, если другая)",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile2[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile2[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "Пол",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile2[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "В какой Familienkasse (номер Kindergeld)?",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kind5_3_kg",
+                    "type": "section_header",
+                    "title": "Ребёнок 3",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile3[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "Имя ребёнка (и фамилия, если другая)",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile3[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile3[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "Пол",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile3[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "В какой Familienkasse (номер Kindergeld)?",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kind5_4_kg",
+                    "type": "section_header",
+                    "title": "Ребёнок 4",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile4[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "Имя ребёнка (и фамилия, если другая)",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile4[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile4[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "Пол",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile4[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "В какой Familienkasse (номер Kindergeld)?",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kind5_5_kg",
+                    "type": "section_header",
+                    "title": "Ребёнок 5",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile5[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "Имя ребёнка (и фамилия, если другая)",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile5[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile5[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "Пол",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile5[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "В какой Familienkasse (номер Kindergeld)?",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 6,
+            "title": "6. Другие собственные дети",
+            "fields": [
+                {
+                    "name": "section_header_6_kg",
+                    "type": "section_header",
+                    "title": "6. Другие собственные дети, на которых Kindergeld получает другой человек"
+                },
+                {
+                    "name": "ui_rbtnZaehlkinder",
+                    "type": "yesno",
+                    "title": "Есть ли у вас другие собственные дети, на которых детское пособие (Kindergeld) получает другой человек?"
+                },
+                {
+                    "name": "section_kind6_1_kg",
+                    "type": "section_header",
+                    "title": "Ребёнок 1",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "Имя ребёнка (и фамилия, если другая)",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "Пол",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "Кто получает детское пособие (фамилия, имя)?",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle5[0]",
+                    "type": "input",
+                    "title": "В какой Familienkasse (номер Kindergeld)?",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kind6_2_kg",
+                    "type": "section_header",
+                    "title": "Ребёнок 2",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "Имя ребёнка (и фамилия, если другая)",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "Пол",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "Кто получает детское пособие (фамилия, имя)?",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle5[0]",
+                    "type": "input",
+                    "title": "В какой Familienkasse (номер Kindergeld)?",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kind6_3_kg",
+                    "type": "section_header",
+                    "title": "Ребёнок 3",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "Имя ребёнка (и фамилия, если другая)",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "Пол",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "Кто получает детское пособие (фамилия, имя)?",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle5[0]",
+                    "type": "input",
+                    "title": "В какой Familienkasse (номер Kindergeld)?",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kind6_4_kg",
+                    "type": "section_header",
+                    "title": "Ребёнок 4",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "Имя ребёнка (и фамилия, если другая)",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "Пол",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "Кто получает детское пособие (фамилия, имя)?",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle5[0]",
+                    "type": "input",
+                    "title": "В какой Familienkasse (номер Kindergeld)?",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kind6_5_kg",
+                    "type": "section_header",
+                    "title": "Ребёнок 5",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "Имя ребёнка (и фамилия, если другая)",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "Пол",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "Кто получает детское пособие (фамилия, имя)?",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle5[0]",
+                    "type": "input",
+                    "title": "В какой Familienkasse (номер Kindergeld)?",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 7,
+            "title": "Дата и подпись",
+            "fields": [
+                {
+                    "name": "section_header_unterschrift_kg",
+                    "type": "section_header",
+                    "title": "Подпись"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Unterschrift-1[0].Datum-1[0]",
+                    "type": "date",
+                    "title": "Дата (подпись заявителя)",
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Unterschrift-2[0].Datum-2[0]",
+                    "type": "date",
+                    "title": "Дата (подпись человека из пункта 2)",
+                    "validation": "date_any"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,1597 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_wba.pdf",
+    "annexes": [
+        {
+            "formId": "BUERGERGELD_VM"
+        },
+        {
+            "name": "Anlage EKS",
+            "url": "https://www.arbeitsagentur.de/datei/anlageeks_ba033540.pdf",
+            "when": [
+                {
+                    "field": "rbtnBGEinkommenFreiberuf",
+                    "value": "yes"
+                }
+            ]
+        },
+        {
+            "name": "Anlage UF",
+            "url": "https://www.arbeitsagentur.de/datei/anlageuf_ba032970.pdf",
+            "when": [
+                {
+                    "field": "rbtnBGAenderungUnfall",
+                    "value": "yes"
+                }
+            ]
+        }
+    ],
+    "people": [
+        {
+            "who": [
+                "partner",
+                "child"
+            ],
+            "group": "haushalt",
+            "firstName": "txtfWohnenVornameZ1",
+            "lastName": "txtfWohnenNameZ1",
+            "birthDate": "dateWohnenGebZ1",
+            "relation": "txtfWohnenVerwandtZ1"
+        },
+        {
+            "who": [
+                "partner",
+                "child"
+            ],
+            "group": "haushalt",
+            "firstName": "txtfWohnenVornameZ2",
+            "lastName": "txtfWohnenNameZ2",
+            "birthDate": "dateWohnenGebZ2",
+            "relation": "txtfWohnenVerwandtZ2"
+        },
+        {
+            "who": [
+                "partner",
+                "child"
+            ],
+            "group": "haushalt",
+            "firstName": "txtfWohnenVornameZ3",
+            "lastName": "txtfWohnenNameZ3",
+            "birthDate": "dateWohnenGebZ3",
+            "relation": "txtfWohnenVerwandtZ3"
+        },
+        {
+            "who": [
+                "partner",
+                "child"
+            ],
+            "group": "haushalt",
+            "firstName": "txtfWohnenVornameZ4",
+            "lastName": "txtfWohnenNameZ4",
+            "birthDate": "dateWohnenGebZ4",
+            "relation": "txtfWohnenVerwandtZ4"
+        },
+        {
+            "who": [
+                "partner",
+                "child"
+            ],
+            "group": "haushalt",
+            "firstName": "txtfWohnenVornameZ5",
+            "lastName": "txtfWohnenNameZ5",
+            "birthDate": "dateWohnenGebZ5",
+            "relation": "txtfWohnenVerwandtZ5"
+        },
+        {
+            "who": [
+                "partner",
+                "child"
+            ],
+            "group": "haushalt",
+            "firstName": "txtfWohnenVornameZ6",
+            "lastName": "txtfWohnenNameZ6",
+            "birthDate": "dateWohnenGebZ6",
+            "relation": "txtfWohnenVerwandtZ6"
+        },
+        {
+            "who": [
+                "partner",
+                "child"
+            ],
+            "group": "haushalt",
+            "firstName": "txtfWohnenVornameZ7",
+            "lastName": "txtfWohnenNameZ7",
+            "birthDate": "dateWohnenGebZ7",
+            "relation": "txtfWohnenVerwandtZ7"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfEinkNameZ1"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfEinkNameZ2"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfEinkNameZ3"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfEinkNameZ4"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfAusgabenNameZ1"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfAusgabenNameZ2"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfAusgabenNameZ3"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfAusgabenNameZ4"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfAufwandNameZ1"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfAufwandNameZ2"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfEKSozialNameZ2"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfEKSozialNameZ3"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfEKSozialNameZ4"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfEKSozialNameZ5"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfAenderungNameZ2"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfAenderungNameZ3"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfAenderungNameZ4"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfAenderungNameZ5"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. Личные данные и B. Жилищная ситуация",
+            "fields": [
+                {
+                    "name": "txtfWBAZeitraum",
+                    "type": "input",
+                    "title": "Когда заканчивается ваш период выплат? (месяц и год из вашего решения, например 03.2027)"
+                },
+                {
+                    "name": "section_header_A_wba",
+                    "type": "section_header",
+                    "title": "A. Личные данные"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – Имя",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – Фамилия",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – Дата рождения",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – Номер семейной общности (BG-Nummer)"
+                },
+                {
+                    "name": "txtfPersonStr",
+                    "type": "input",
+                    "title": "5 – Улица",
+                    "profile_key": "STREET"
+                },
+                {
+                    "name": "txtfPersonHausNr",
+                    "type": "input",
+                    "title": "6 – Номер дома",
+                    "profile_key": "HOUSE_NUMBER"
+                },
+                {
+                    "name": "txtfPersonPlz",
+                    "type": "input",
+                    "title": "7 – Почтовый индекс",
+                    "profile_key": "POSTAL_CODE"
+                },
+                {
+                    "name": "txtfPersonOrt",
+                    "type": "input",
+                    "title": "8 – Место жительства (город)",
+                    "profile_key": "CITY"
+                },
+                {
+                    "name": "section_header_B_wba",
+                    "type": "section_header",
+                    "title": "B. Сведения о жилищной ситуации"
+                },
+                {
+                    "name": "rbtnWohnsituation",
+                    "type": "yesno",
+                    "title": "9 – Вы живёте один/одна?",
+                    "hints": [
+                        8,
+                        16,
+                        17
+                    ],
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "section_wohnen_person1",
+                    "type": "section_header",
+                    "title": "10 – Человек 1",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "txtfWohnenVornameZ1",
+                    "type": "input",
+                    "title": "Имя",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "txtfWohnenNameZ1",
+                    "type": "input",
+                    "title": "Фамилия",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "dateWohnenGebZ1",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfWohnenVerwandtZ1",
+                    "type": "input",
+                    "title": "Степень родства",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "section_wohnen_person2",
+                    "type": "section_header",
+                    "title": "10 – Человек 2",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "txtfWohnenVornameZ2",
+                    "type": "input",
+                    "title": "Имя",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "txtfWohnenNameZ2",
+                    "type": "input",
+                    "title": "Фамилия",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "dateWohnenGebZ2",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfWohnenVerwandtZ2",
+                    "type": "input",
+                    "title": "Степень родства",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "section_wohnen_person3",
+                    "type": "section_header",
+                    "title": "10 – Человек 3",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "txtfWohnenVornameZ3",
+                    "type": "input",
+                    "title": "Имя",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "txtfWohnenNameZ3",
+                    "type": "input",
+                    "title": "Фамилия",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "dateWohnenGebZ3",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfWohnenVerwandtZ3",
+                    "type": "input",
+                    "title": "Степень родства",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "section_wohnen_person4",
+                    "type": "section_header",
+                    "title": "10 – Человек 4",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "txtfWohnenVornameZ4",
+                    "type": "input",
+                    "title": "Имя",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "txtfWohnenNameZ4",
+                    "type": "input",
+                    "title": "Фамилия",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "dateWohnenGebZ4",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfWohnenVerwandtZ4",
+                    "type": "input",
+                    "title": "Степень родства",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "section_wohnen_person5",
+                    "type": "section_header",
+                    "title": "10 – Человек 5",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "txtfWohnenVornameZ5",
+                    "type": "input",
+                    "title": "Имя",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "txtfWohnenNameZ5",
+                    "type": "input",
+                    "title": "Фамилия",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "dateWohnenGebZ5",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfWohnenVerwandtZ5",
+                    "type": "input",
+                    "title": "Степень родства",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "section_wohnen_person6",
+                    "type": "section_header",
+                    "title": "10 – Человек 6",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "txtfWohnenVornameZ6",
+                    "type": "input",
+                    "title": "Имя",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "txtfWohnenNameZ6",
+                    "type": "input",
+                    "title": "Фамилия",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "dateWohnenGebZ6",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfWohnenVerwandtZ6",
+                    "type": "input",
+                    "title": "Степень родства",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "section_wohnen_person7",
+                    "type": "section_header",
+                    "title": "10 – Человек 7",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "txtfWohnenVornameZ7",
+                    "type": "input",
+                    "title": "Имя",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "txtfWohnenNameZ7",
+                    "type": "input",
+                    "title": "Фамилия",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "dateWohnenGebZ7",
+                    "type": "date",
+                    "title": "Дата рождения",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfWohnenVerwandtZ7",
+                    "type": "input",
+                    "title": "Степень родства",
+                    "show_when": {
+                        "field": "rbtnWohnsituation",
+                        "value": "no"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. Жильё и отопление",
+            "fields": [
+                {
+                    "name": "section_header_C_wba",
+                    "type": "section_header",
+                    "title": "C. Расходы на жильё и отопление"
+                },
+                {
+                    "name": "rbtnBedarfUnterkunft",
+                    "type": "yesno",
+                    "title": "11 – Есть ли у вас расходы на жильё и отопление?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnMiete",
+                    "type": "yesno",
+                    "title": "12 – Вы снимаете жильё или живёте в другом месте (например, пансион, общежитие для беженцев)?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "show_when": {
+                        "field": "rbtnBedarfUnterkunft",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_miete",
+                    "type": "section_header",
+                    "title": "13 – Какие у вас расходы? (приложите документы, например последний расчёт за коммунальные услуги)",
+                    "show_when": {
+                        "field": "rbtnMiete",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "chbxBedarfGrundmiete",
+                    "type": "checkbox",
+                    "title": "Базовая аренда (без коммунальных и отопления)",
+                    "show_when": {
+                        "field": "rbtnMiete",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "numfBedarfGrundmiete",
+                            "type": "input",
+                            "title": "В месяц, в евро",
+                            "input_type": "number"
+                        }
+                    ]
+                },
+                {
+                    "name": "chbxBedarfNebenkosten",
+                    "type": "checkbox",
+                    "title": "Коммунальные расходы (без отопления)",
+                    "show_when": {
+                        "field": "rbtnMiete",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "numfBedarfNebenkosten",
+                            "type": "input",
+                            "title": "В месяц, в евро",
+                            "input_type": "number"
+                        }
+                    ]
+                },
+                {
+                    "name": "chbxBedarfHeizkosten",
+                    "type": "checkbox",
+                    "title": "Отопление",
+                    "show_when": {
+                        "field": "rbtnMiete",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "numfBedarfHeizkosten",
+                            "type": "input",
+                            "title": "В месяц, в евро",
+                            "input_type": "number"
+                        }
+                    ]
+                },
+                {
+                    "name": "chbxBedarfSonstiges",
+                    "type": "checkbox",
+                    "title": "Другие расходы на жильё",
+                    "show_when": {
+                        "field": "rbtnMiete",
+                        "value": "yes"
+                    },
+                    "hints": [
+                        26
+                    ],
+                    "children": [
+                        {
+                            "name": "numfBedarfSonstiges",
+                            "type": "input",
+                            "title": "В месяц, в евро",
+                            "input_type": "number"
+                        }
+                    ]
+                },
+                {
+                    "name": "chbxBedarfPauschalmiete",
+                    "type": "checkbox",
+                    "title": "Или общая сумма (аренда со всеми расходами)",
+                    "show_when": {
+                        "field": "rbtnMiete",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "numfBedarfPauschalmiete",
+                            "type": "input",
+                            "title": "В месяц, в евро",
+                            "input_type": "number"
+                        }
+                    ]
+                },
+                {
+                    "name": "rbtnEigentum",
+                    "type": "yesno",
+                    "title": "14 – Вы живёте в собственной квартире или собственном доме?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "show_when": {
+                        "field": "rbtnBedarfUnterkunft",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "multi_eigentum_kosten",
+                    "type": "multiselect",
+                    "title": "15 – Какие у вас расходы на собственное жильё? (приложите документы)",
+                    "children": [
+                        {
+                            "name": "chbxEigentumZinsen",
+                            "type": "option",
+                            "title": "Проценты по кредиту без погашения долга",
+                            "hints": [
+                                27
+                            ]
+                        },
+                        {
+                            "name": "chbxEigentumNebenkosten",
+                            "type": "option",
+                            "title": "Коммунальные расходы (без отопления)"
+                        },
+                        {
+                            "name": "chbxEigentumHeizkosten",
+                            "type": "option",
+                            "title": "Отопление"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "rbtnEigentum",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "D. Доход",
+            "fields": [
+                {
+                    "name": "section_header_E_wba",
+                    "type": "section_header",
+                    "title": "D. Доход семейной общности (Bedarfsgemeinschaft)"
+                },
+                {
+                    "name": "rbtnBGEinkommen",
+                    "type": "yesno",
+                    "title": "16 – Есть ли у вас или у кого-то из семейной общности (Bedarfsgemeinschaft) доход от работы (в том числе подработка, обучение, мини-джоб или работа на каникулах)?",
+                    "hints": [
+                        23
+                    ],
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "Приложите расчётные листки о зарплате.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "section_einkommen_Z2",
+                    "type": "section_header",
+                    "title": "16 – Доход 1",
+                    "show_when": {
+                        "field": "rbtnBGEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEinkNameZ1",
+                    "type": "input",
+                    "title": "Имя человека",
+                    "show_when": {
+                        "field": "rbtnBGEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEinkAGZ1",
+                    "type": "input",
+                    "title": "Имя/название работодателя",
+                    "show_when": {
+                        "field": "rbtnBGEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfEinkEuroZ1",
+                    "type": "input",
+                    "title": "Сумма в месяц, в евро",
+                    "show_when": {
+                        "field": "rbtnBGEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_einkommen_Z3",
+                    "type": "section_header",
+                    "title": "16 – Доход 2",
+                    "show_when": {
+                        "field": "rbtnBGEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEinkNameZ2",
+                    "type": "input",
+                    "title": "Имя человека",
+                    "show_when": {
+                        "field": "rbtnBGEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEinkAGZ2",
+                    "type": "input",
+                    "title": "Имя/название работодателя",
+                    "show_when": {
+                        "field": "rbtnBGEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfEinkEuroZ2",
+                    "type": "input",
+                    "title": "Сумма в месяц, в евро",
+                    "show_when": {
+                        "field": "rbtnBGEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_einkommen_Z4",
+                    "type": "section_header",
+                    "title": "16 – Доход 3",
+                    "show_when": {
+                        "field": "rbtnBGEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEinkNameZ3",
+                    "type": "input",
+                    "title": "Имя человека",
+                    "show_when": {
+                        "field": "rbtnBGEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEinkAGZ3",
+                    "type": "input",
+                    "title": "Имя/название работодателя",
+                    "show_when": {
+                        "field": "rbtnBGEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfEinkEuroZ3",
+                    "type": "input",
+                    "title": "Сумма в месяц, в евро",
+                    "show_when": {
+                        "field": "rbtnBGEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_einkommen_Z5",
+                    "type": "section_header",
+                    "title": "16 – Доход 4",
+                    "show_when": {
+                        "field": "rbtnBGEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEinkNameZ4",
+                    "type": "input",
+                    "title": "Имя человека",
+                    "show_when": {
+                        "field": "rbtnBGEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEinkAGZ4",
+                    "type": "input",
+                    "title": "Имя/название работодателя",
+                    "show_when": {
+                        "field": "rbtnBGEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfEinkEuroZ4",
+                    "type": "input",
+                    "title": "Сумма в месяц, в евро",
+                    "show_when": {
+                        "field": "rbtnBGEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnAusgaben",
+                    "type": "yesno",
+                    "title": "17 – Изменились ли расходы, связанные с работой, или вычеты, например дорога от дома до работы?",
+                    "hints": [
+                        25
+                    ],
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "Приложите актуальные документы.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "txtfAusgabenNameZ1",
+                    "type": "input",
+                    "title": "17 – Вычет 1: имя человека",
+                    "show_when": {
+                        "field": "rbtnAusgaben",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAusgabenArtZ1",
+                    "type": "input",
+                    "title": "17 – Вычет 1: вид вычета",
+                    "show_when": {
+                        "field": "rbtnAusgaben",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfAusgabenEuroZ1",
+                    "type": "input",
+                    "title": "17 – Вычет 1: расходы в месяц, в евро",
+                    "show_when": {
+                        "field": "rbtnAusgaben",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateAusgabenAenderungZ1",
+                    "type": "date",
+                    "title": "17 – Вычет 1: дата изменения",
+                    "show_when": {
+                        "field": "rbtnAusgaben",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "txtfAusgabenNameZ2",
+                    "type": "input",
+                    "title": "17 – Вычет 2: имя человека",
+                    "show_when": {
+                        "field": "rbtnAusgaben",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAusgabenArtZ2",
+                    "type": "input",
+                    "title": "17 – Вычет 2: вид вычета",
+                    "show_when": {
+                        "field": "rbtnAusgaben",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfAusgabenEuroZ2",
+                    "type": "input",
+                    "title": "17 – Вычет 2: расходы в месяц, в евро",
+                    "show_when": {
+                        "field": "rbtnAusgaben",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateAusgabenAenderungZ2",
+                    "type": "date",
+                    "title": "17 – Вычет 2: дата изменения",
+                    "show_when": {
+                        "field": "rbtnAusgaben",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "txtfAusgabenNameZ3",
+                    "type": "input",
+                    "title": "17 – Вычет 3: имя человека",
+                    "show_when": {
+                        "field": "rbtnAusgaben",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAusgabenArtZ3",
+                    "type": "input",
+                    "title": "17 – Вычет 3: вид вычета",
+                    "show_when": {
+                        "field": "rbtnAusgaben",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfAusgabenEuroZ3",
+                    "type": "input",
+                    "title": "17 – Вычет 3: расходы в месяц, в евро",
+                    "show_when": {
+                        "field": "rbtnAusgaben",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateAusgabenAenderungZ3",
+                    "type": "date",
+                    "title": "17 – Вычет 3: дата изменения",
+                    "show_when": {
+                        "field": "rbtnAusgaben",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "txtfAusgabenNameZ4",
+                    "type": "input",
+                    "title": "17 – Вычет 4: имя человека",
+                    "show_when": {
+                        "field": "rbtnAusgaben",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAusgabenArtZ4",
+                    "type": "input",
+                    "title": "17 – Вычет 4: вид вычета",
+                    "show_when": {
+                        "field": "rbtnAusgaben",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfAusgabenEuroZ4",
+                    "type": "input",
+                    "title": "17 – Вычет 4: расходы в месяц, в евро",
+                    "show_when": {
+                        "field": "rbtnAusgaben",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateAusgabenAenderungZ4",
+                    "type": "date",
+                    "title": "17 – Вычет 4: дата изменения",
+                    "show_when": {
+                        "field": "rbtnAusgaben",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "rbtnBGEinkommenFreiberuf",
+                    "type": "yesno",
+                    "title": "18 – Работаете ли вы или кто-то из семейной общности (Bedarfsgemeinschaft) на себя или как фрилансер, в том числе в сельском и лесном хозяйстве?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnBGEinkommenEhrenamt",
+                    "type": "yesno",
+                    "title": "19 – Получаете ли вы или кто-то из семейной общности (Bedarfsgemeinschaft) (необлагаемое налогом) возмещение за общественную или волонтёрскую работу?",
+                    "hints": [
+                        24
+                    ],
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "Приложите документы о работе, о виде и сумме выплаты и о её поступлении.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "txtfAufwandNameZ1",
+                    "type": "input",
+                    "title": "19 – Возмещение 1: имя человека",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenEhrenamt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAufwandArtZ1",
+                    "type": "input",
+                    "title": "19 – Возмещение 1: вид деятельности",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenEhrenamt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateAufwandZahlungZ1",
+                    "type": "date",
+                    "title": "19 – Возмещение 1: дата поступления",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenEhrenamt",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfAufwandNameZ2",
+                    "type": "input",
+                    "title": "19 – Возмещение 2: имя человека",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenEhrenamt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAufwandArtZ2",
+                    "type": "input",
+                    "title": "19 – Возмещение 2: вид деятельности",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenEhrenamt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateAufwandZahlungZ2",
+                    "type": "date",
+                    "title": "19 – Возмещение 2: дата поступления",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenEhrenamt",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "D. Доход (продолжение) и E. Изменения",
+            "fields": [
+                {
+                    "name": "rbtnBGEinkommenSozial",
+                    "type": "yesno",
+                    "title": "20 – Получаете ли вы или кто-то из семейной общности (Bedarfsgemeinschaft) деньги от социальных учреждений?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "Приложите актуальные документы.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "txtfEKSozialNameZ2",
+                    "type": "input",
+                    "title": "20 – Социальная выплата 1: имя человека",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenSozial",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEKSozialArtZ2",
+                    "type": "input",
+                    "title": "20 – Социальная выплата 1: вид выплаты/дохода",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenSozial",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEKSozialStelleZ2",
+                    "type": "input",
+                    "title": "20 – Социальная выплата 1: кто платит",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenSozial",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfEKSozialEuroZ2",
+                    "type": "input",
+                    "title": "20 – Социальная выплата 1: сумма в месяц, в евро",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenSozial",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEKSozialNameZ3",
+                    "type": "input",
+                    "title": "20 – Социальная выплата 2: имя человека",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenSozial",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEKSozialArtZ3",
+                    "type": "input",
+                    "title": "20 – Социальная выплата 2: вид выплаты/дохода",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenSozial",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEKSozialStelleZ3",
+                    "type": "input",
+                    "title": "20 – Социальная выплата 2: кто платит",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenSozial",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfEKSozialEuroZ3",
+                    "type": "input",
+                    "title": "20 – Социальная выплата 2: сумма в месяц, в евро",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenSozial",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEKSozialNameZ4",
+                    "type": "input",
+                    "title": "20 – Социальная выплата 3: имя человека",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenSozial",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEKSozialArtZ4",
+                    "type": "input",
+                    "title": "20 – Социальная выплата 3: вид выплаты/дохода",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenSozial",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEKSozialStelleZ4",
+                    "type": "input",
+                    "title": "20 – Социальная выплата 3: кто платит",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenSozial",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfEKSozialEuroZ4",
+                    "type": "input",
+                    "title": "20 – Социальная выплата 3: сумма в месяц, в евро",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenSozial",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEKSozialNameZ5",
+                    "type": "input",
+                    "title": "20 – Социальная выплата 4: имя человека",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenSozial",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEKSozialArtZ5",
+                    "type": "input",
+                    "title": "20 – Социальная выплата 4: вид выплаты/дохода",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenSozial",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfEKSozialStelleZ5",
+                    "type": "input",
+                    "title": "20 – Социальная выплата 4: кто платит",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenSozial",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfEKSozialEuroZ5",
+                    "type": "input",
+                    "title": "20 – Социальная выплата 4: сумма в месяц, в евро",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenSozial",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnBGEinkommenAndere",
+                    "type": "yesno",
+                    "title": "21 – Есть ли у вас или у кого-то из семейной общности (Bedarfsgemeinschaft) другие доходы, например от цифровых платформ или от сдачи в аренду?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfBGEinkommenAndere",
+                    "type": "input",
+                    "title": "22 – Вид дохода (Grundsicherungsgeld здесь указывать не нужно)",
+                    "show_when": {
+                        "field": "rbtnBGEinkommenAndere",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_F_wba",
+                    "type": "section_header",
+                    "title": "E. Другие изменения"
+                },
+                {
+                    "name": "multi_aenderungen",
+                    "type": "multiselect",
+                    "title": "23 – Знаете ли вы уже об изменениях в вашей жизни? Отметьте всё, что подходит.",
+                    "children": [
+                        {
+                            "name": "chbxAenderungFamilie",
+                            "type": "option",
+                            "title": "Изменится моё семейное положение или семейное положение кого-то из семейной общности (Bedarfsgemeinschaft)."
+                        },
+                        {
+                            "name": "chbxAenderungUmzug",
+                            "type": "option",
+                            "title": "В ближайшие 6 месяцев вся семейная общность (Bedarfsgemeinschaft) планирует переезд."
+                        },
+                        {
+                            "name": "chbxAenderungAuzug",
+                            "type": "option",
+                            "title": "Один или несколько человек въедут в квартиру или выедут из неё."
+                        },
+                        {
+                            "name": "chbxAenderungKV",
+                            "type": "option",
+                            "title": "Будут изменения в медицинском страховании или страховании по уходу."
+                        },
+                        {
+                            "name": "chbxAenderungErwerb",
+                            "type": "option",
+                            "title": "Будут изменения в трудоспособности или состоянии здоровья."
+                        },
+                        {
+                            "name": "chbxAenderungSonstiges",
+                            "type": "option",
+                            "title": "Другие изменения, например начало профессионального обучения или учёбы."
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfAenderungSonstiges",
+                    "type": "input",
+                    "title": "23 – Другие изменения (описание)",
+                    "show_when": {
+                        "field": "chbxAenderungSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "rbtnBGAenderungAnspruch",
+                    "type": "yesno",
+                    "title": "24 – Есть ли у вас требования к третьим лицам, например возмещение ущерба, наследство?",
+                    "hints": [
+                        10
+                    ],
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "Приложите подтверждение этого требования.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnBGAenderungUnfall",
+                    "type": "yesno",
+                    "title": "25 – Был ли в вашей жизни несчастный случай или вред здоровью по вине других?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                }
+            ]
+        },
+        {
+            "pageNumber": 5,
+            "title": "E. Другие изменения",
+            "fields": [
+                {
+                    "name": "rbtnAenderungVergangen",
+                    "type": "yesno",
+                    "title": "26 – Были ли в последнем периоде выплат другие изменения, о которых вы ещё не сообщили в Jobcenter (например, имущество, беременность, новый счёт, семейное положение)?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "Приложите актуальные документы.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "txtfAenderungNameZ2",
+                    "type": "input",
+                    "title": "26 – Изменение 1: имя человека",
+                    "show_when": {
+                        "field": "rbtnAenderungVergangen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAenderungArtZ2",
+                    "type": "input",
+                    "title": "26 – Изменение 1: что изменилось",
+                    "show_when": {
+                        "field": "rbtnAenderungVergangen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateAenderungTagZ2",
+                    "type": "date",
+                    "title": "26 – Изменение 1: дата изменения",
+                    "show_when": {
+                        "field": "rbtnAenderungVergangen",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "txtfAenderungNameZ3",
+                    "type": "input",
+                    "title": "26 – Изменение 2: имя человека",
+                    "show_when": {
+                        "field": "rbtnAenderungVergangen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAenderungArtZ3",
+                    "type": "input",
+                    "title": "26 – Изменение 2: что изменилось",
+                    "show_when": {
+                        "field": "rbtnAenderungVergangen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateAenderungTagZ3",
+                    "type": "date",
+                    "title": "26 – Изменение 2: дата изменения",
+                    "show_when": {
+                        "field": "rbtnAenderungVergangen",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "txtfAenderungNameZ4",
+                    "type": "input",
+                    "title": "26 – Изменение 3: имя человека",
+                    "show_when": {
+                        "field": "rbtnAenderungVergangen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAenderungArtZ4",
+                    "type": "input",
+                    "title": "26 – Изменение 3: что изменилось",
+                    "show_when": {
+                        "field": "rbtnAenderungVergangen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateAenderungTagZ4",
+                    "type": "date",
+                    "title": "26 – Изменение 3: дата изменения",
+                    "show_when": {
+                        "field": "rbtnAenderungVergangen",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                },
+                {
+                    "name": "txtfAenderungNameZ5",
+                    "type": "input",
+                    "title": "26 – Изменение 4: имя человека",
+                    "show_when": {
+                        "field": "rbtnAenderungVergangen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAenderungArtZ5",
+                    "type": "input",
+                    "title": "26 – Изменение 4: что изменилось",
+                    "show_when": {
+                        "field": "rbtnAenderungVergangen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateAenderungTagZ5",
+                    "type": "date",
+                    "title": "26 – Изменение 4: дата изменения",
+                    "show_when": {
+                        "field": "rbtnAenderungVergangen",
+                        "value": "yes"
+                    },
+                    "validation": "date_any"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,582 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_uh3.pdf",
+    "people": [
+        {
+            "who": [
+                "child"
+            ],
+            "firstName": "txtfUHBVorname",
+            "lastName": "txtfUHBNachname",
+            "birthDate": "dateUHBGebDatum",
+            "ageBelow": 25
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. درخواست‌کننده و B. کودک",
+            "fields": [
+                {
+                    "name": "section_header_A_uh3",
+                    "type": "section_header",
+                    "title": "A. درخواست‌کننده"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – نام",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – نام خانوادگی",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاریخ تولد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – شمارهٔ خانوار مشترک (Bedarfsgemeinschaft، در صورت وجود)"
+                },
+                {
+                    "name": "section_header_B_uh3",
+                    "type": "section_header",
+                    "title": "B. کودک یا جوان زیر ۲۵ سال که حق نفقه دارد"
+                },
+                {
+                    "name": "txtfUHBVorname",
+                    "type": "input",
+                    "title": "5 – نام کودک"
+                },
+                {
+                    "name": "txtfUHBNachname",
+                    "type": "input",
+                    "title": "6 – نام خانوادگی کودک"
+                },
+                {
+                    "name": "dateUHBGebDatum",
+                    "type": "date",
+                    "title": "7 – تاریخ تولد کودک",
+                    "validation": "date_past"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. والد اول",
+            "fields": [
+                {
+                    "name": "section_header_C_uh3",
+                    "type": "section_header",
+                    "title": "C. والد اول"
+                },
+                {
+                    "name": "radio_uh3_eltern1",
+                    "type": "radio",
+                    "title": "8 – آیا یکی از والدین شناخته‌شده است؟",
+                    "children": [
+                        {
+                            "name": "chbxElternBekannt",
+                            "type": "option",
+                            "title": "بله، شناخته‌شده"
+                        },
+                        {
+                            "name": "chbxElternUnbekannt",
+                            "type": "option",
+                            "title": "خیر، ناشناس"
+                        },
+                        {
+                            "name": "chbxElternVerstorben",
+                            "type": "option",
+                            "title": "فوت‌شده (لطفاً وارث و راه تماس او را در «Sonstige Mitteilungen» بنویسید)"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfElternVorname",
+                    "type": "input",
+                    "title": "9 – نام (والد)"
+                },
+                {
+                    "name": "txtfElternNachname",
+                    "type": "input",
+                    "title": "10 – نام خانوادگی (والد)"
+                },
+                {
+                    "name": "dateElternGebDatum",
+                    "type": "date",
+                    "title": "11 – تاریخ تولد (والد)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfElternGebName",
+                    "type": "input",
+                    "title": "12 – نام خانوادگی هنگام تولد (اگر متفاوت است)"
+                },
+                {
+                    "name": "txtfElternStr",
+                    "type": "input",
+                    "title": "13 – خیابان (آخرین نشانی شناخته‌شده)"
+                },
+                {
+                    "name": "txtfElternHausNr",
+                    "type": "input",
+                    "title": "14 – پلاک (آخرین نشانی شناخته‌شده)"
+                },
+                {
+                    "name": "txtfElternPlz",
+                    "type": "input",
+                    "title": "15 – کد پستی (آخرین نشانی شناخته‌شده)",
+                    "input_type": "number"
+                },
+                {
+                    "name": "txtfElternOrt",
+                    "type": "input",
+                    "title": "16 – شهر (آخرین نشانی شناخته‌شده)"
+                },
+                {
+                    "name": "txtfElternLand",
+                    "type": "input",
+                    "title": "17 – کشور (آخرین نشانی شناخته‌شده)"
+                },
+                {
+                    "name": "txtareaElternAnschrift",
+                    "type": "input",
+                    "title": "18 – نزد چه کسی زندگی می‌کند (نام و نشانی، در صورت وجود)"
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "C. والد دوم",
+            "fields": [
+                {
+                    "name": "section_header_C2_uh3",
+                    "type": "section_header",
+                    "title": "C. والد دوم"
+                },
+                {
+                    "name": "radio_uh3_eltern2",
+                    "type": "radio",
+                    "title": "19 – آیا والد دیگر شناخته‌شده است؟",
+                    "children": [
+                        {
+                            "name": "chbxEltern2Bekannt",
+                            "type": "option",
+                            "title": "بله، شناخته‌شده"
+                        },
+                        {
+                            "name": "chbxEltern2Unbekannt",
+                            "type": "option",
+                            "title": "خیر، ناشناس"
+                        },
+                        {
+                            "name": "chbxEltern2Verstorben",
+                            "type": "option",
+                            "title": "فوت‌شده (لطفاً وارث و راه تماس او را در «Sonstige Mitteilungen» بنویسید)"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfEltern2Vorname",
+                    "type": "input",
+                    "title": "20 – نام (والد)"
+                },
+                {
+                    "name": "txtfEltern2Nachname",
+                    "type": "input",
+                    "title": "21 – نام خانوادگی (والد)"
+                },
+                {
+                    "name": "dateEltern2GebDatum",
+                    "type": "date",
+                    "title": "22 – تاریخ تولد (والد)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfEltern2GebName",
+                    "type": "input",
+                    "title": "23 – نام خانوادگی هنگام تولد (اگر متفاوت است)"
+                },
+                {
+                    "name": "txtfEltern2Str",
+                    "type": "input",
+                    "title": "24 – خیابان (آخرین نشانی شناخته‌شده)"
+                },
+                {
+                    "name": "txtfEltern2HausNr",
+                    "type": "input",
+                    "title": "25 – پلاک (آخرین نشانی شناخته‌شده)"
+                },
+                {
+                    "name": "txtfEltern2Plz",
+                    "type": "input",
+                    "title": "26 – کد پستی (آخرین نشانی شناخته‌شده)",
+                    "input_type": "number"
+                },
+                {
+                    "name": "txtfEltern2Ort",
+                    "type": "input",
+                    "title": "27 – شهر (آخرین نشانی شناخته‌شده)"
+                },
+                {
+                    "name": "txtfEltern2Land",
+                    "type": "input",
+                    "title": "28 – کشور (آخرین نشانی شناخته‌شده)"
+                },
+                {
+                    "name": "txtareaEltern2Anschrift",
+                    "type": "input",
+                    "title": "29 – نزد چه کسی زندگی می‌کند (نام و نشانی، در صورت وجود)"
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "D. پدری و E. زندگی نوبتی",
+            "fields": [
+                {
+                    "name": "section_header_D_uh3",
+                    "type": "section_header",
+                    "title": "D. اطلاعات دیگر دربارهٔ کودک"
+                },
+                {
+                    "name": "rbtnUHBElternVerheiratet",
+                    "type": "yesno",
+                    "title": "30 – آیا والدین هنگام تولد ازدواج کرده بودند؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnUHBVaterschaft",
+                    "type": "yesno",
+                    "title": "31 – آیا پدری با اقرار یا رأی دادگاه ثابت شده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً مدرکی پیوست کنید، مثلاً اقرار به پدری با موافقت مادر.",
+                    "yes_no_option_selected": "yes",
+                    "show_when": {
+                        "field": "rbtnUHBElternVerheiratet",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "dateUHBVaterschaft",
+                    "type": "date",
+                    "title": "32 – تاریخ اقرار یا رأی",
+                    "show_when": {
+                        "field": "rbtnUHBVaterschaft",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "rbtnUHBVerfahren",
+                    "type": "yesno",
+                    "title": "33 – آیا پروندهٔ اثبات پدری در جریان است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "show_when": {
+                        "field": "rbtnUHBVaterschaft",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "txtfUHBVerfahrenGericht",
+                    "type": "input",
+                    "title": "34 – دادگاه مسئول",
+                    "show_when": {
+                        "field": "rbtnUHBVerfahren",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfUHBVerfahrenJugendamt",
+                    "type": "input",
+                    "title": "35 – ادارهٔ جوانان مسئول (Jugendamt)",
+                    "show_when": {
+                        "field": "rbtnUHBVerfahren",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_E_uh3",
+                    "type": "section_header",
+                    "title": "E. زندگی نوبتی"
+                },
+                {
+                    "name": "rbtnWechselmodell",
+                    "type": "yesno",
+                    "title": "36 – فقط زیر ۱۸ سال: آیا کودک به‌طور منظم به نوبت نزد هر دو والد زندگی می‌کند؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً مدارک را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                }
+            ]
+        },
+        {
+            "pageNumber": 5,
+            "title": "F. نفقه و G. پیش‌پرداخت نفقه",
+            "fields": [
+                {
+                    "name": "section_header_F_uh3",
+                    "type": "section_header",
+                    "title": "F. نفقه"
+                },
+                {
+                    "name": "rbtnUH",
+                    "type": "yesno",
+                    "title": "37 – آیا نفقه مرتب پرداخت می‌شود، حتی غیرنقدی یا به‌عنوان پول توجیبی؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً مدارک را پیوست کنید، مثلاً صورت‌حساب بانکی یا رسید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "numfUHZahlung",
+                    "type": "input",
+                    "title": "38 – مبلغ واقعی ماهانه به یورو",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnUH",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnUHVereinbarung",
+                    "type": "yesno",
+                    "title": "39 – آیا توافق کتبی دربارهٔ نفقه، سند نفقه (Unterhaltstitel) یا رأی دادگاه دربارهٔ نفقه وجود دارد؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        29
+                    ],
+                    "yes_no_option_hint": "لطفاً مدارک را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "numfUHZahlungVereinbart",
+                    "type": "input",
+                    "title": "40 – مبلغ توافق‌شدهٔ ماهانه به یورو",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnUHVereinbarung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_G_uh3",
+                    "type": "section_header",
+                    "title": "G. پیش‌پرداخت نفقه از Jugendamt"
+                },
+                {
+                    "name": "rbtnUHVS",
+                    "type": "yesno",
+                    "title": "41 – آیا Jugendamt در حال حاضر پیش‌پرداخت نفقه (Unterhaltsvorschuss) می‌پردازد؟",
+                    "yes_option_id": "ja, fuegen Sie Nachweise bei, zum Beispiel Bescheid des Jugendamts - weiter mit Abschnitt H",
+                    "no_option_id": "nein",
+                    "yes_no_option_hint": "لطفاً نامهٔ تصمیم Jugendamt را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnUHVSBeantragt",
+                    "type": "yesno",
+                    "title": "42 – آیا پیش‌پرداخت نفقه درخواست شده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً مدارک را پیوست کنید.",
+                    "yes_no_option_selected": "yes",
+                    "show_when": {
+                        "field": "rbtnUHVS",
+                        "value": "no"
+                    }
+                },
+                {
+                    "name": "rbtnUHVSEingestellt",
+                    "type": "yesno",
+                    "title": "43 – آیا پیش‌پرداخت نفقه قطع یا رد شده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً مدارک را پیوست کنید.",
+                    "yes_no_option_selected": "yes",
+                    "show_when": {
+                        "field": "rbtnUHVS",
+                        "value": "no"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 6,
+            "title": "H. نمایندگی و I. آموزش",
+            "fields": [
+                {
+                    "name": "section_header_V_uh3",
+                    "type": "section_header",
+                    "title": "H. نمایندگی"
+                },
+                {
+                    "name": "rbtnVertretung",
+                    "type": "yesno",
+                    "title": "44 – آیا در پروندهٔ جاری نفقه کسی نمایندهٔ شماست؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "hints": [
+                        30
+                    ]
+                },
+                {
+                    "name": "multi_vertretung",
+                    "type": "multiselect",
+                    "title": "45 – چه کسی نمایندهٔ شماست؟",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "chbxVertretungRechtsanwalt",
+                            "type": "option",
+                            "title": "وکیل"
+                        },
+                        {
+                            "name": "chbxVertretungBetreuer",
+                            "type": "option",
+                            "title": "سرپرست قانونی"
+                        },
+                        {
+                            "name": "chbxVertretungJugendamt",
+                            "type": "option",
+                            "title": "ادارهٔ جوانان (Jugendamt، Beistandschaft)"
+                        },
+                        {
+                            "name": "chbxVertretungSonstigeStelle",
+                            "type": "option",
+                            "title": "نهاد دیگر"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfVertretungName",
+                    "type": "input",
+                    "title": "46 – نام نماینده",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungStr",
+                    "type": "input",
+                    "title": "47 – خیابان (نماینده)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungHausNr",
+                    "type": "input",
+                    "title": "48 – پلاک (نماینده)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungPlz",
+                    "type": "input",
+                    "title": "49 – کد پستی (نماینده)",
+                    "input_type": "number",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVertretungOrt",
+                    "type": "input",
+                    "title": "50 – شهر (نماینده)",
+                    "show_when": {
+                        "field": "rbtnVertretung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_I_uh3",
+                    "type": "section_header",
+                    "title": "I. مدرسه یا دورهٔ آموزشی کودک"
+                },
+                {
+                    "name": "rbtnBerufsausbildung",
+                    "type": "yesno",
+                    "title": "51 – آیا کودک به مدرسه می‌رود، یا در دورهٔ آموزشی یا دانشگاه است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfSchuleName",
+                    "type": "input",
+                    "title": "52 – نام مدرسه",
+                    "show_when": {
+                        "field": "rbtnBerufsausbildung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAusbildungsberuf",
+                    "type": "input",
+                    "title": "53 – حرفه یا رشتهٔ تحصیلی",
+                    "show_when": {
+                        "field": "rbtnBerufsausbildung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSchuleEnde",
+                    "type": "input",
+                    "title": "54 – پایان احتمالی",
+                    "show_when": {
+                        "field": "rbtnBerufsausbildung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnAusbildung",
+                    "type": "yesno",
+                    "title": "55 – آیا کودک احتمالاً دورهٔ آموزشی یا دانشگاه را شروع می‌کند؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfAusbildungBeginn",
+                    "type": "input",
+                    "title": "56 – شروع احتمالی",
+                    "show_when": {
+                        "field": "rbtnAusbildung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_S_uh3",
+                    "type": "section_header",
+                    "title": "J. توضیحات دیگر (Sonstige Mitteilungen)"
+                },
+                {
+                    "name": "txtareaSonstiges",
+                    "type": "input",
+                    "title": "57 – آیا می‌خواهید چیز دیگری اطلاع دهید؟"
+                }
+            ]
+        }
+    ]
+}

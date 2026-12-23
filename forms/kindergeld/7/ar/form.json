@@ -1,0 +1,1059 @@
+{
+    "date": "09/2025",
+    "pdfAssetPath": "kg1_antrag_kindergeld.pdf",
+    "annexes": [
+        {
+            "formId": "KINDERGELD_ANLAGE_KIND",
+            "per": "child"
+        }
+    ],
+    "people": [
+        {
+            "who": [
+                "self"
+            ],
+            "address": "topmostSubform[0].Seite1[0].Punkt-1[0].Anschrift-Antragsteller[0]"
+        },
+        {
+            "who": [
+                "partner"
+            ],
+            "firstName": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Vorname-Partner[0]",
+            "lastName": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Name-Partner[0]",
+            "birthDate": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Geburtsdatum-Partner[0]"
+        },
+        {
+            "who": [
+                "self",
+                "partner"
+            ],
+            "fullName": "topmostSubform[0].Seite1[0].Punkt-3[0].Name-Kontoinhaber[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "kinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile1[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile1[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "kinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile2[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile2[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "kinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile3[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile3[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "kinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile4[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile4[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "kinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile5[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile5[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "zaehlkinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "zaehlkinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "zaehlkinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "zaehlkinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "child"
+            ],
+            "group": "zaehlkinder",
+            "firstName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle1[0]",
+            "birthDate": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle2[0]"
+        },
+        {
+            "who": [
+                "partner"
+            ],
+            "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle4[0]"
+        },
+        {
+            "who": [
+                "partner"
+            ],
+            "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle4[0]"
+        },
+        {
+            "who": [
+                "partner"
+            ],
+            "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle4[0]"
+        },
+        {
+            "who": [
+                "partner"
+            ],
+            "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle4[0]"
+        },
+        {
+            "who": [
+                "partner"
+            ],
+            "fullName": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle4[0]"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "1. مقدّم الطلب",
+            "fields": [
+                {
+                    "name": "section_header_allgemein_kg",
+                    "type": "section_header",
+                    "title": "بيانات عامة"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].#area[0].Kopfzeile[0].KG-Nr[0]",
+                    "type": "input",
+                    "title": "رقم إعانة الأطفال (Kindergeld-Nummer، إن وجد)"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].#area[0].Kopfzeile[0].#area[3].Telefon[0]",
+                    "type": "input",
+                    "title": "رقم الهاتف للاستفسار خلال النهار",
+                    "input_type": "phone"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].#area[0].Überschrift[0].Anzahl-Anlagen[0]",
+                    "type": "input",
+                    "title": "عدد ملاحق «Anlage Kind» المرفقة",
+                    "input_type": "number"
+                },
+                {
+                    "name": "section_header_1_kg",
+                    "type": "section_header",
+                    "title": "1. بيانات مقدّم الطلب"
+                },
+                {
+                    "name": "group_steuer_id_1",
+                    "type": "input_row",
+                    "title": "الرقم التعريفي الضريبي (Identifikationsnummer، إلزامي إن كان ممنوحًا)",
+                    "input_type": "number",
+                    "segment_lengths": [
+                        2,
+                        3,
+                        3,
+                        3
+                    ],
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Steuer-ID[0].Steuer-ID-1[0]",
+                            "type": "input",
+                            "title": "الجزء 1",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Steuer-ID[0].Steuer-ID-2[0]",
+                            "type": "input",
+                            "title": "الجزء 2",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Steuer-ID[0].Steuer-ID-3[0]",
+                            "type": "input",
+                            "title": "الجزء 3",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Steuer-ID[0].Steuer-ID-4[0]",
+                            "type": "input",
+                            "title": "الجزء 4",
+                            "input_type": "number"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-1[0].Name-Antragsteller[0]",
+                    "type": "input",
+                    "title": "اسم العائلة",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-1[0].Titel-Antragsteller[0]",
+                    "type": "input",
+                    "title": "اللقب العلمي"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-2[0].Vorname-Antragsteller[0]",
+                    "type": "input",
+                    "title": "الاسم الأول",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-2[0].Geburtsname-Antragsteller[0]",
+                    "type": "input",
+                    "title": "اسم العائلة عند الولادة واسم العائلة من زواج سابق، إن وجد"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-3[0].Geburtsdatum-Antragsteller[0]",
+                    "type": "date",
+                    "title": "تاريخ الميلاد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-3[0].Geburtsort-Antragsteller[0]",
+                    "type": "input",
+                    "title": "مكان الميلاد",
+                    "profile_key": "BIRTH_PLACE"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-3[0].Geschlecht-Antragsteller[0]",
+                    "type": "input",
+                    "title": "الجنس"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Pkt-1-Zeile-3[0].Staatsangehörigkeit-Antragsteller[0]",
+                    "type": "input",
+                    "title": "الجنسية (انظر الإرشادات)"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Anschrift-Antragsteller[0]",
+                    "type": "input",
+                    "title": "العنوان (الشارع/الساحة، رقم المنزل، الرمز البريدي، المدينة، الدولة)"
+                },
+                {
+                    "name": "multi_familienstand",
+                    "type": "radio",
+                    "title": "الحالة الاجتماعية (Familienstand)",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].ledig[0]",
+                            "type": "option",
+                            "title": "أعزب / عزباء"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].verheiratet[0]",
+                            "type": "option",
+                            "title": "متزوج / متزوجة"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].Partner[0]",
+                            "type": "option",
+                            "title": "في شراكة حياة مسجّلة"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].geschieden[0]",
+                            "type": "option",
+                            "title": "مطلّق / مطلّقة"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].aufgehoben[0]",
+                            "type": "option",
+                            "title": "شراكة حياة منتهية"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].verwitwet[0]",
+                            "type": "option",
+                            "title": "أرمل / أرملة"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].getrennt[0]",
+                            "type": "option",
+                            "title": "منفصل بشكل دائم"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-1[0].Familienstand[0].#area[12].seit[0]",
+                    "type": "date",
+                    "title": "الحالة الاجتماعية منذ (Familienstand)",
+                    "validation": "date_past"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "2. الشريك/الشريكة في المنزل نفسه",
+            "fields": [
+                {
+                    "name": "section_header_2_kg",
+                    "type": "section_header",
+                    "title": "2. بيانات الزوج أو شريك الحياة أو الوالد الآخر المقيم في المنزل نفسه"
+                },
+                {
+                    "name": "group_steuer_id_2",
+                    "type": "input_row",
+                    "title": "الرقم التعريفي الضريبي (Identifikationsnummer، إن كان ممنوحًا)",
+                    "input_type": "number",
+                    "segment_lengths": [
+                        2,
+                        3,
+                        3,
+                        3
+                    ],
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-2[0].Steuer-ID-2[1].Steuer-ID-2\\.1[0]",
+                            "type": "input",
+                            "title": "الجزء 1",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-2[0].Steuer-ID-2[1].Steuer-ID-2\\.2[0]",
+                            "type": "input",
+                            "title": "الجزء 2",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-2[0].Steuer-ID-2[1].Steuer-ID-2\\.3[0]",
+                            "type": "input",
+                            "title": "الجزء 3",
+                            "input_type": "number"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-2[0].Steuer-ID-2[1].Steuer-ID-2\\.4[0]",
+                            "type": "input",
+                            "title": "الجزء 4",
+                            "input_type": "number"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Name-Partner[0]",
+                    "type": "input",
+                    "title": "اسم العائلة"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Vorname-Partner[0]",
+                    "type": "input",
+                    "title": "الاسم الأول"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Titel-Partner[0]",
+                    "type": "input",
+                    "title": "اللقب العلمي"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Geburtsdatum-Partner[0]",
+                    "type": "date",
+                    "title": "تاريخ الميلاد",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Staatsangehörigkeit-Partner[0]",
+                    "type": "input",
+                    "title": "الجنسية"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Geschlecht-Partner[0]",
+                    "type": "input",
+                    "title": "الجنس"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Geburtsname-Partner[0]",
+                    "type": "input",
+                    "title": "اسم العائلة عند الولادة واسم العائلة من زواج سابق، إن وجد"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-2[0].#area[15].Anschrift-Partner[0]",
+                    "type": "input",
+                    "title": "العنوان إذا كان مختلفًا عن عنوان مقدّم الطلب (الشارع/الساحة، رقم المنزل، الرمز البريدي، المدينة، الدولة)"
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "3. طريقة الدفع",
+            "fields": [
+                {
+                    "name": "section_header_3_kg",
+                    "type": "section_header",
+                    "title": "3. بيانات طريقة الدفع"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-3[0].IBAN[0]",
+                    "type": "input",
+                    "title": "رقم IBAN"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-3[0].BIC[0]",
+                    "type": "input",
+                    "title": "رمز BIC"
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-3[0].Bank[0]",
+                    "type": "input",
+                    "title": "البنك أو المؤسسة المالية (والفرع إن وجد)"
+                },
+                {
+                    "name": "multi_kontoinhaber",
+                    "type": "radio",
+                    "title": "صاحب الحساب هو",
+                    "children": [
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-3[0].Antragsteller[0]",
+                            "type": "option",
+                            "title": "مقدّم الطلب كما في النقطة 1"
+                        },
+                        {
+                            "name": "topmostSubform[0].Seite1[0].Punkt-3[0].andere-Person[0]",
+                            "type": "option",
+                            "title": "ليس مقدّم الطلب، بل:"
+                        }
+                    ]
+                },
+                {
+                    "name": "topmostSubform[0].Seite1[0].Punkt-3[0].Name-Kontoinhaber[0]",
+                    "type": "input",
+                    "title": "اسم عائلة صاحب الحساب واسمه الأول",
+                    "show_when": {
+                        "field": "multi_kontoinhaber",
+                        "value": "topmostSubform[0].Seite1[0].Punkt-3[0].andere-Person[0]"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "4. إرسال القرار إلى شخص آخر",
+            "fields": [
+                {
+                    "name": "section_header_4_kg",
+                    "type": "section_header",
+                    "title": "4. لا يُرسل القرار (Bescheid) إليّ، بل إلى الشخص التالي"
+                },
+                {
+                    "name": "ui_rbtnBescheidAbweichend",
+                    "type": "yesno",
+                    "title": "هل تريد إرسال القرار (Bescheid) إلى شخص آخر (مثل مستشار ضريبي أو محامٍ)؟"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-4[0].Name-abweichende-Person[0]",
+                    "type": "input",
+                    "title": "اسم العائلة",
+                    "show_when": {
+                        "field": "ui_rbtnBescheidAbweichend",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-4[0].Vorname-abweichende-Person[0]",
+                    "type": "input",
+                    "title": "الاسم الأول",
+                    "show_when": {
+                        "field": "ui_rbtnBescheidAbweichend",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-4[0].Anschrift-abweichende-Person[0]",
+                    "type": "input",
+                    "title": "العنوان إذا كان مختلفًا عن عنوان مقدّم الطلب (الشارع/الساحة، رقم المنزل، الرمز البريدي، المدينة، الدولة)",
+                    "show_when": {
+                        "field": "ui_rbtnBescheidAbweichend",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 5,
+            "title": "5. أطفال تُصرف لهم إعانة الأطفال",
+            "fields": [
+                {
+                    "name": "section_header_5_kg",
+                    "type": "section_header",
+                    "title": "5. بيانات الأطفال"
+                },
+                {
+                    "name": "ui_rbtnKinderBezug",
+                    "type": "yesno",
+                    "title": "هل تحصل بالفعل على إعانة الأطفال (Kindergeld) لأطفال آخرين (حتى لو كانت تُدفع إلى حساب آخر أو لشخص أو جهة أخرى)؟"
+                },
+                {
+                    "name": "section_kind5_1_kg",
+                    "type": "section_header",
+                    "title": "الطفل 1",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile1[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "الاسم الأول للطفل (واسم العائلة إذا كان مختلفًا)",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile1[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "تاريخ الميلاد",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile1[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "الجنس",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile1[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "لدى أي صندوق أسرة (Familienkasse)؟ (رقم إعانة الأطفال، Kindergeldnummer)",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kind5_2_kg",
+                    "type": "section_header",
+                    "title": "الطفل 2",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile2[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "الاسم الأول للطفل (واسم العائلة إذا كان مختلفًا)",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile2[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "تاريخ الميلاد",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile2[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "الجنس",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile2[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "لدى أي صندوق أسرة (Familienkasse)؟ (رقم إعانة الأطفال، Kindergeldnummer)",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kind5_3_kg",
+                    "type": "section_header",
+                    "title": "الطفل 3",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile3[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "الاسم الأول للطفل (واسم العائلة إذا كان مختلفًا)",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile3[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "تاريخ الميلاد",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile3[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "الجنس",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile3[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "لدى أي صندوق أسرة (Familienkasse)؟ (رقم إعانة الأطفال، Kindergeldnummer)",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kind5_4_kg",
+                    "type": "section_header",
+                    "title": "الطفل 4",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile4[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "الاسم الأول للطفل (واسم العائلة إذا كان مختلفًا)",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile4[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "تاريخ الميلاد",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile4[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "الجنس",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile4[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "لدى أي صندوق أسرة (Familienkasse)؟ (رقم إعانة الأطفال، Kindergeldnummer)",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kind5_5_kg",
+                    "type": "section_header",
+                    "title": "الطفل 5",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile5[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "الاسم الأول للطفل (واسم العائلة إذا كان مختلفًا)",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile5[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "تاريخ الميلاد",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile5[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "الجنس",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-5[0].Tabelle1-Kinder[0].Zeile5[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "لدى أي صندوق أسرة (Familienkasse)؟ (رقم إعانة الأطفال، Kindergeldnummer)",
+                    "show_when": {
+                        "field": "ui_rbtnKinderBezug",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 6,
+            "title": "6. أطفال آخرون لك",
+            "fields": [
+                {
+                    "name": "section_header_6_kg",
+                    "type": "section_header",
+                    "title": "6. أطفال آخرون لك يحصل شخص آخر على إعانة الأطفال عنهم"
+                },
+                {
+                    "name": "ui_rbtnZaehlkinder",
+                    "type": "yesno",
+                    "title": "هل لديك أطفال آخرون يحصل شخص آخر على إعانة الأطفال (Kindergeld) عنهم؟"
+                },
+                {
+                    "name": "section_kind6_1_kg",
+                    "type": "section_header",
+                    "title": "الطفل 1",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "الاسم الأول للطفل (واسم العائلة إذا كان مختلفًا)",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "تاريخ الميلاد",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "الجنس",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "من يحصل على إعانة الأطفال (اسم العائلة، الاسم الأول)؟",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile1[0].Zelle5[0]",
+                    "type": "input",
+                    "title": "لدى أي صندوق أسرة (Familienkasse)؟ (رقم إعانة الأطفال، Kindergeldnummer)",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kind6_2_kg",
+                    "type": "section_header",
+                    "title": "الطفل 2",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "الاسم الأول للطفل (واسم العائلة إذا كان مختلفًا)",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "تاريخ الميلاد",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "الجنس",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "من يحصل على إعانة الأطفال (اسم العائلة، الاسم الأول)؟",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile2[0].Zelle5[0]",
+                    "type": "input",
+                    "title": "لدى أي صندوق أسرة (Familienkasse)؟ (رقم إعانة الأطفال، Kindergeldnummer)",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kind6_3_kg",
+                    "type": "section_header",
+                    "title": "الطفل 3",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "الاسم الأول للطفل (واسم العائلة إذا كان مختلفًا)",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "تاريخ الميلاد",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "الجنس",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "من يحصل على إعانة الأطفال (اسم العائلة، الاسم الأول)؟",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile3[0].Zelle5[0]",
+                    "type": "input",
+                    "title": "لدى أي صندوق أسرة (Familienkasse)؟ (رقم إعانة الأطفال، Kindergeldnummer)",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kind6_4_kg",
+                    "type": "section_header",
+                    "title": "الطفل 4",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "الاسم الأول للطفل (واسم العائلة إذا كان مختلفًا)",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "تاريخ الميلاد",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "الجنس",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "من يحصل على إعانة الأطفال (اسم العائلة، الاسم الأول)؟",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile4[0].Zelle5[0]",
+                    "type": "input",
+                    "title": "لدى أي صندوق أسرة (Familienkasse)؟ (رقم إعانة الأطفال، Kindergeldnummer)",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kind6_5_kg",
+                    "type": "section_header",
+                    "title": "الطفل 5",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle1[0]",
+                    "type": "input",
+                    "title": "الاسم الأول للطفل (واسم العائلة إذا كان مختلفًا)",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle2[0]",
+                    "type": "date",
+                    "title": "تاريخ الميلاد",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    },
+                    "validation": "date_past"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle3[0]",
+                    "type": "input",
+                    "title": "الجنس",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle4[0]",
+                    "type": "input",
+                    "title": "من يحصل على إعانة الأطفال (اسم العائلة، الاسم الأول)؟",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Punkt-6[0].Tabelle2-Zählkinder[0].Zeile5[0].Zelle5[0]",
+                    "type": "input",
+                    "title": "لدى أي صندوق أسرة (Familienkasse)؟ (رقم إعانة الأطفال، Kindergeldnummer)",
+                    "show_when": {
+                        "field": "ui_rbtnZaehlkinder",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 7,
+            "title": "التاريخ والتوقيع",
+            "fields": [
+                {
+                    "name": "section_header_unterschrift_kg",
+                    "type": "section_header",
+                    "title": "التوقيع"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Unterschrift-1[0].Datum-1[0]",
+                    "type": "date",
+                    "title": "التاريخ (توقيع مقدّم الطلب)",
+                    "validation": "date_any"
+                },
+                {
+                    "name": "topmostSubform[0].Page2[0].Unterschrift-2[0].Datum-2[0]",
+                    "type": "date",
+                    "title": "التاريخ (توقيع الشخص المذكور في النقطة 2)",
+                    "validation": "date_any"
+                }
+            ]
+        }
+    ]
+}

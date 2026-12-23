@@ -1,0 +1,177 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_meb.pdf",
+    "people": [
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "firstName": "txtfAnlBGVorname",
+            "lastName": "txtfAnlBGNachname",
+            "birthDate": "dateAnlBGGebDatum"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "firstName": "txtfAeBPatVorname",
+            "lastName": "txtfAeBPatNachname",
+            "birthDate": "dateAeBPatGebDatum"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. Заявитель и B. Человек с дополнительной потребностью",
+            "fields": [
+                {
+                    "name": "section_header_A_meb",
+                    "type": "section_header",
+                    "title": "A. Заявитель"
+                },
+                {
+                    "name": "txtfAnlPersonVorname",
+                    "type": "input",
+                    "title": "1 – Имя",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfAnlPersonNachname",
+                    "type": "input",
+                    "title": "2 – Фамилия",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "dateAnlPersonGebDatum",
+                    "type": "date",
+                    "title": "3 – Дата рождения",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfAnlBGNr",
+                    "type": "input",
+                    "title": "4 – Номер семейной общности (BG-Nummer, если есть)"
+                },
+                {
+                    "name": "section_header_B_meb",
+                    "type": "section_header",
+                    "title": "B. Человек, для которого вы заполняете это приложение"
+                },
+                {
+                    "name": "txtfAnlBGVorname",
+                    "type": "input",
+                    "title": "5 – Имя человека"
+                },
+                {
+                    "name": "txtfAnlBGNachname",
+                    "type": "input",
+                    "title": "6 – Фамилия человека"
+                },
+                {
+                    "name": "dateAnlBGGebDatum",
+                    "type": "date",
+                    "title": "7 – Дата рождения человека",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "section_header_C_meb",
+                    "type": "section_header",
+                    "title": "C. Более дорогое питание"
+                },
+                {
+                    "name": "radio_meb",
+                    "type": "radio",
+                    "title": "8 – Вы просите доплату впервые или повторно?",
+                    "hints": [
+                        12
+                    ],
+                    "children": [
+                        {
+                            "name": "chbxAnlBGMehrbedarfErstmalig",
+                            "type": "option",
+                            "title": "Впервые"
+                        },
+                        {
+                            "name": "chbxAnlBGMehrbedarfErneut",
+                            "type": "option",
+                            "title": "Повторно"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "Справка от врача",
+            "fields": [
+                {
+                    "name": "section_header_P_meb",
+                    "type": "section_header",
+                    "title": "Сведения о пациенте"
+                },
+                {
+                    "name": "txtfAeBPatVorname",
+                    "type": "input",
+                    "title": "1 – Имя (пациент)"
+                },
+                {
+                    "name": "txtfAeBPatNachname",
+                    "type": "input",
+                    "title": "2 – Фамилия (пациент)"
+                },
+                {
+                    "name": "dateAeBPatGebDatum",
+                    "type": "date",
+                    "title": "3 – Дата рождения (пациент)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "section_header_D_meb",
+                    "type": "section_header",
+                    "title": "Сведения о враче. Болезнь указывает врач на следующей странице PDF."
+                },
+                {
+                    "name": "txtfAeBArztAnrede",
+                    "type": "input",
+                    "title": "4 – Обращение/звание (врач)"
+                },
+                {
+                    "name": "txtfAeBArztVorname",
+                    "type": "input",
+                    "title": "5 – Имя (врач)"
+                },
+                {
+                    "name": "txtfAeBArztNachname",
+                    "type": "input",
+                    "title": "6 – Фамилия (врач)"
+                },
+                {
+                    "name": "txtfAeBArztStr",
+                    "type": "input",
+                    "title": "7 – Улица (врач)"
+                },
+                {
+                    "name": "txtfAeBArztHausNr",
+                    "type": "input",
+                    "title": "8 – Номер дома (врач)"
+                },
+                {
+                    "name": "txtfAeBArztPlz",
+                    "type": "input",
+                    "title": "9 – Почтовый индекс (врач)",
+                    "input_type": "number"
+                },
+                {
+                    "name": "txtfAeBArztOrt",
+                    "type": "input",
+                    "title": "10 – Город (врач)"
+                }
+            ]
+        }
+    ]
+}

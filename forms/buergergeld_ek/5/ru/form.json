@@ -1,0 +1,574 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_ek.pdf",
+    "annexes": [
+        {
+            "name": "Anlage EKS",
+            "url": "https://www.arbeitsagentur.de/datei/anlageeks_ba033540.pdf",
+            "when": [
+                {
+                    "field": "rbtnEinkommenFreiberuflich",
+                    "value": "yes"
+                }
+            ]
+        }
+    ],
+    "people": [
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "firstName": "txtfBGVorname",
+            "lastName": "txtfBGNachname",
+            "birthDate": "dateBGGebDatum",
+            "ageFrom": 15
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. Личные данные, B. Человек из семейной общности и C. Доход",
+            "fields": [
+                {
+                    "name": "section_header_A_ek",
+                    "type": "section_header",
+                    "title": "A. Личные данные"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – Имя",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – Фамилия",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – Дата рождения",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – Номер семейной общности (BG-Nummer, если есть)"
+                },
+                {
+                    "name": "section_header_B_ek",
+                    "type": "section_header",
+                    "title": "B. Человек из семейной общности (Bedarfsgemeinschaft)"
+                },
+                {
+                    "name": "txtfBGVorname",
+                    "type": "input",
+                    "title": "5 – Имя человека, для которого вы заполняете это приложение"
+                },
+                {
+                    "name": "txtfBGNachname",
+                    "type": "input",
+                    "title": "6 – Фамилия человека"
+                },
+                {
+                    "name": "dateBGGebDatum",
+                    "type": "date",
+                    "title": "7 – Дата рождения человека",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "section_header_C_ek",
+                    "type": "section_header",
+                    "title": "C. Доход"
+                },
+                {
+                    "name": "rbtnEinkommen",
+                    "type": "yesno",
+                    "title": "8 – Есть ли у этого человека доход от работы (в том числе подработка, обучение, мини-джоб или работа на каникулах)?",
+                    "hints": [
+                        23
+                    ],
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. Доход (работодатель и поступления)",
+            "fields": [
+                {
+                    "name": "txtfAGName",
+                    "type": "input",
+                    "title": "9 – Имя/название работодателя",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGStr",
+                    "type": "input",
+                    "title": "10 – Улица (работодатель)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGHausNr",
+                    "type": "input",
+                    "title": "11 – Номер дома (работодатель)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGPlz",
+                    "type": "input",
+                    "title": "12 – Почтовый индекс (работодатель)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAGOrt",
+                    "type": "input",
+                    "title": "13 – Город (работодатель)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "multi_einkommenZahlzeit",
+                    "type": "radio",
+                    "title": "14 – Когда выплачивается зарплата?",
+                    "children": [
+                        {
+                            "name": "chbxEinkommenMonat",
+                            "type": "option",
+                            "title": "В текущем месяце"
+                        },
+                        {
+                            "name": "chbxEinkommenFolgemonat",
+                            "type": "option",
+                            "title": "В следующем месяце"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAG2Name",
+                    "type": "input",
+                    "title": "15 – Имя/название ещё одного работодателя",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAG2Str",
+                    "type": "input",
+                    "title": "16 – Улица (второй работодатель)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAG2HausNr",
+                    "type": "input",
+                    "title": "17 – Номер дома (второй работодатель)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAG2Plz",
+                    "type": "input",
+                    "title": "18 – Почтовый индекс (второй работодатель)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAG2Ort",
+                    "type": "input",
+                    "title": "19 – Город (второй работодатель)",
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "multi_weitereEinkommenZahlzeit",
+                    "type": "radio",
+                    "title": "20 – Когда выплачивается зарплата (второй работодатель)?",
+                    "children": [
+                        {
+                            "name": "chbxWeitereEinkommenMonat",
+                            "type": "option",
+                            "title": "В текущем месяце"
+                        },
+                        {
+                            "name": "chbxWeitereEinkommenFolgemonat",
+                            "type": "option",
+                            "title": "В следующем месяце"
+                        }
+                    ],
+                    "show_when": {
+                        "field": "rbtnEinkommen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnEinkommenFreiberuflich",
+                    "type": "yesno",
+                    "title": "21 – Работает ли этот человек на себя или как фрилансер?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnAufwandEhrenamtlich",
+                    "type": "yesno",
+                    "title": "22 – Получает ли этот человек возмещение за общественную или волонтёрскую работу?",
+                    "hints": [
+                        24
+                    ],
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "multi_einnahmen",
+                    "type": "multiselect",
+                    "title": "23 – Какие ещё доходы есть у этого человека?",
+                    "hints": [
+                        20
+                    ],
+                    "children": [
+                        {
+                            "name": "chbxEinnahmeWohngeld",
+                            "type": "option",
+                            "title": "Жилищное пособие (Wohngeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeArbeitslosengeld",
+                            "type": "option",
+                            "title": "Пособие по безработице (Arbeitslosengeld, Agentur für Arbeit)"
+                        },
+                        {
+                            "name": "chbxEinnahmeKrankengeld",
+                            "type": "option",
+                            "title": "Пособие по болезни (Krankengeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeÜbergangsgeld",
+                            "type": "option",
+                            "title": "Переходное пособие (Übergangsgeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeKurzarbeitergeld",
+                            "type": "option",
+                            "title": "Пособие при неполной занятости (Kurzarbeitergeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeInsolvenzgeld",
+                            "type": "option",
+                            "title": "Выплата при банкротстве работодателя (Insolvenzgeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeElterngeld",
+                            "type": "option",
+                            "title": "Родительское пособие (Elterngeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeKindergeld",
+                            "type": "option",
+                            "title": "Детское пособие (Kindergeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeKinderzuschlag",
+                            "type": "option",
+                            "title": "Доплата на ребёнка (Kinderzuschlag)"
+                        },
+                        {
+                            "name": "chbxEinnahmeUnterhalt",
+                            "type": "option",
+                            "title": "Алименты"
+                        },
+                        {
+                            "name": "chbxEinnahmeUnterhaltsvorschuss",
+                            "type": "option",
+                            "title": "Аванс алиментов (Unterhaltsvorschuss)"
+                        },
+                        {
+                            "name": "chbxEinnahmeBAfoeG",
+                            "type": "option",
+                            "title": "BAföG (помощь на учёбу по федеральному закону)"
+                        },
+                        {
+                            "name": "chbxEinnahmeBAB",
+                            "type": "option",
+                            "title": "Пособие на профессиональное обучение (BAB)"
+                        },
+                        {
+                            "name": "chbxEinnahmeAusbildungsgeld",
+                            "type": "option",
+                            "title": "Пособие на обучение (Ausbildungsgeld)"
+                        },
+                        {
+                            "name": "chbxEinnahmeRenten",
+                            "type": "option",
+                            "title": "Пенсии"
+                        },
+                        {
+                            "name": "chbxEinnahmeVermietung",
+                            "type": "option",
+                            "title": "Доход от сдачи в аренду или субаренду"
+                        },
+                        {
+                            "name": "chbxEinnahmeSozialhilfe",
+                            "type": "option",
+                            "title": "Социальная помощь (Sozialhilfe)"
+                        },
+                        {
+                            "name": "chbxEinnahmeSachbezuege",
+                            "type": "option",
+                            "title": "Доход в натуральной форме (например, бесплатное питание)"
+                        },
+                        {
+                            "name": "chbxEinnahmeDigital",
+                            "type": "option",
+                            "title": "Доход от цифровых платформ (например, Instagram, YouTube, eBay)"
+                        },
+                        {
+                            "name": "chbxEinnahmeSonstige",
+                            "type": "option",
+                            "title": "Другие или нерегулярные доходы (например, пособие по уходу, чаевые, проценты, подарки)"
+                        },
+                        {
+                            "name": "chbxEinnahmeKeine",
+                            "type": "option",
+                            "title": "Ничего из этого",
+                            "exclusive": true
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfEinnahmeSonstige",
+                    "type": "input",
+                    "title": "23 – Другие доходы (Grundsicherungsgeld здесь указывать не нужно)",
+                    "show_when": {
+                        "field": "chbxEinnahmeSonstige",
+                        "value": "true"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "D. Расходы, связанные с работой, и вычеты",
+            "fields": [
+                {
+                    "name": "section_header_D_ek",
+                    "type": "section_header",
+                    "title": "D. Расходы, связанные с работой, и вычеты"
+                },
+                {
+                    "name": "rbtnAusgabeFahrt",
+                    "type": "yesno",
+                    "title": "24 – Есть ли расходы на дорогу от дома до работы?",
+                    "hints": [
+                        25
+                    ],
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfArbeitsstaetteStr",
+                    "type": "input",
+                    "title": "25 – Улица (место работы)",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfArbeitsstaetteHausNr",
+                    "type": "input",
+                    "title": "26 – Номер дома (место работы)",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfArbeitsstaettePlz",
+                    "type": "input",
+                    "title": "27 – Почтовый индекс (место работы)",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfArbeitsstaetteOrt",
+                    "type": "input",
+                    "title": "28 – Город (место работы)",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfArbeitsstaetteStrecke",
+                    "type": "input",
+                    "title": "29 – Самый короткий путь от дома до работы в км",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfArbeitsstaetteFahrtWoche",
+                    "type": "input",
+                    "title": "30 – Сколько дней в неделю человек ездит на работу?",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "multi_fahrtmittel",
+                    "type": "multiselect",
+                    "title": "31 – На чём человек добирается?",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    },
+                    "children": [
+                        {
+                            "name": "chbxArbeitsstaetteFahrtKFZ",
+                            "type": "option",
+                            "title": "На автомобиле"
+                        },
+                        {
+                            "name": "chbxArbeitsstaetteFahrtOeffis",
+                            "type": "option",
+                            "title": "На общественном транспорте (приложите документ, например билет)"
+                        },
+                        {
+                            "name": "chbxArbeitsstaetteFahrtSonstiges",
+                            "type": "option",
+                            "title": "На другом транспорте (например, велосипед, электросамокат)"
+                        }
+                    ]
+                },
+                {
+                    "name": "txtfArbeitsstaetteFahrtSonstiges",
+                    "type": "input",
+                    "title": "31 – Другой транспорт (описание)",
+                    "show_when": {
+                        "field": "chbxArbeitsstaetteFahrtSonstiges",
+                        "value": "true"
+                    }
+                },
+                {
+                    "name": "rbtnFahrkostenZuschuss",
+                    "type": "yesno",
+                    "title": "32 – Кто-то доплачивает за дорогу?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "show_when": {
+                        "field": "rbtnAusgabeFahrt",
+                        "value": "yes"
+                    },
+                    "yes_no_option_hint": "Приложите документы, например расчёт дорожных расходов.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnAusgabe",
+                    "type": "yesno",
+                    "title": "33 – Есть ли другие расходы на работу, которые работодатель не возмещает (например, рабочие инструменты)?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "Приложите документы, например чеки на рабочие инструменты.",
+                    "yes_no_option_selected": "yes"
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "D. Страховки и алименты",
+            "fields": [
+                {
+                    "name": "multi_versicherungen",
+                    "type": "multiselect",
+                    "title": "34 – Платит ли человек за эти страховки?",
+                    "children": [
+                        {
+                            "name": "chbxVersicherungKfz",
+                            "type": "option",
+                            "title": "Обязательная страховка автомобиля (без Teilkasko, Vollkasko и Schutzbrief)"
+                        },
+                        {
+                            "name": "chbxVersicherungGesetzlich",
+                            "type": "option",
+                            "title": "Другие страховки, обязательные по закону"
+                        },
+                        {
+                            "name": "chbxVersicherungAltersvorsorge",
+                            "type": "option",
+                            "title": "Взносы в поддерживаемую государством пенсию по § 82 EStG (например, Riester-Rente)"
+                        },
+                        {
+                            "name": "chbxVersicherungPrivat",
+                            "type": "option",
+                            "title": "Частная страховка детей младше 18 лет"
+                        }
+                    ]
+                },
+                {
+                    "name": "rbtnKind",
+                    "type": "yesno",
+                    "title": "35 – Есть ли у человека хотя бы один ребёнок младше 18 лет, который с ним не живёт?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "Приложите документ, например свидетельство о рождении или решение об алиментах.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnUnterhaltszahlung",
+                    "type": "yesno",
+                    "title": "36 – Платит ли человек алименты?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "Приложите документы о размере алиментов и об их оплате.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "rbtnAusbildungsfoerderung",
+                    "type": "yesno",
+                    "title": "37 – Учитывается ли доход родителей при выплате на обучение ребёнка (BAB, Ausbildungsgeld, BAföG)?",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "Приложите решение (Bescheid) или лист с расчётом.",
+                    "yes_no_option_selected": "yes"
+                }
+            ]
+        }
+    ]
+}

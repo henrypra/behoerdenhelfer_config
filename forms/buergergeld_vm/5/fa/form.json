@@ -1,0 +1,2763 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_vm.pdf",
+    "people": [
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfKfZNameZ1"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfKfZNameZ2"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfKfZNameZ3"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfKfZNameZ4"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfKfZNameZ5"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfKfZNameZ6"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfBGSchenkungName"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfBargeldNameZ1",
+            "group": "bargeld"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfBargeldNameZ2",
+            "group": "bargeld"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfBargeldNameZ3",
+            "group": "bargeld"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfBargeldNameZ4",
+            "group": "bargeld"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfBargeldNameZ5",
+            "group": "bargeld"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfBargeldNameZ6",
+            "group": "bargeld"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfBargeldNameZ7",
+            "group": "bargeld"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfKontoNameZ1"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfKontoNameZ2"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfKontoNameZ3"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfKontoNameZ4"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfKontoNameZ5"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfKontoNameZ6"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfKontoNameZ7"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfKontoNameZ8"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfKontoNameZ9"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfKontoNameZ10"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfSparEinlageNameZ1"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfSparEinlageNameZ2"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfSparEinlageNameZ3"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfSparEinlageNameZ4"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfSparEinlageNameZ5"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfSparEinlageNameZ6"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfSparEinlageNameZ7"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfSparEinlageNameZ8"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfSparBriefNameZ1"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfSparBriefNameZ2"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfSparBriefNameZ3"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfSparBriefNameZ4"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfSparBriefNameZ5"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfBausparNameZ1"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfBausparNameZ2"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfBausparNameZ3"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfBausparNameZ4"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfBausparNameZ5"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfAltersvorsorgeNameZ1"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfAltersvorsorgeNameZ2"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfAltersvorsorgeNameZ3"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfAltersvorsorgeNameZ4"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfAltersvorsorgeNameZ5"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfVersicherungNameZ1"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfVersicherungNameZ2"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfVersicherungNameZ3"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfVersicherungNameZ4"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfVermoegenNameZ1"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfVermoegenNameZ2"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfVermoegenNameZ3"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "fullName": "txtfSelbstaendigName"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. مشخصات فردی و B. املاک",
+            "fields": [
+                {
+                    "name": "section_header_A_vm",
+                    "type": "section_header",
+                    "title": "A. مشخصات فردی درخواست‌کننده"
+                },
+                {
+                    "name": "txtfPersonVorname",
+                    "type": "input",
+                    "title": "1 – نام",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfPersonNachname",
+                    "type": "input",
+                    "title": "2 – نام خانوادگی",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "datePersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاریخ تولد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfBGNr",
+                    "type": "input",
+                    "title": "4 – شمارهٔ خانوار مشترک (Bedarfsgemeinschaft، در صورت وجود)"
+                },
+                {
+                    "name": "section_header_B_vm",
+                    "type": "section_header",
+                    "title": "B. املاک"
+                },
+                {
+                    "name": "rbtnBGImmobBewohnt",
+                    "type": "yesno",
+                    "title": "5 – آیا شما یا اعضای خانوار مشترک (Bedarfsgemeinschaft) خانه یا آپارتمان ملکی دارید که خودتان در آن زندگی می‌کنید؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "rbtnBGImmobWeitere",
+                    "type": "yesno",
+                    "title": "6 – آیا شما یا اعضای خانوار مشترک (Bedarfsgemeinschaft) خانه یا آپارتمان ملکی دارید که خودتان در آن زندگی نمی‌کنید؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "numfBGlImmobAntei",
+                    "type": "input",
+                    "title": "7 – سهم مالکیت به درصد",
+                    "show_when": {
+                        "field": "rbtnBGImmobWeitere",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBGImmobWert",
+                    "type": "input",
+                    "title": "8 – ارزش بازار به یورو",
+                    "hints": [
+                        22
+                    ],
+                    "show_when": {
+                        "field": "rbtnBGImmobWeitere",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnBGGrund",
+                    "type": "yesno",
+                    "title": "9 – آیا شما یا اعضای خانوار مشترک (Bedarfsgemeinschaft) زمین ساخته‌نشده دارید؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "numfBGlGrundAntei",
+                    "type": "input",
+                    "title": "10 – سهم مالکیت به درصد (زمین)",
+                    "show_when": {
+                        "field": "rbtnBGGrund",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBGGrundWert",
+                    "type": "input",
+                    "title": "11 – ارزش بازار به یورو (زمین)",
+                    "hints": [
+                        22
+                    ],
+                    "show_when": {
+                        "field": "rbtnBGGrund",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "C. وسایل نقلیه و D. هدایا و E. پول نقد",
+            "fields": [
+                {
+                    "name": "section_header_C_vm",
+                    "type": "section_header",
+                    "title": "C. وسایل نقلیه"
+                },
+                {
+                    "name": "rbtnBGKfZ",
+                    "type": "yesno",
+                    "title": "12 – آیا شما یا اعضای خانوار مشترک (Bedarfsgemeinschaft) وسیلهٔ نقلیه دارید، مثلاً خودرو، موتورسیکلت، خودروی کمپ؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً مدارک را پیوست کنید، مثلاً کارت خودرو بخش یک (Zulassungsbescheinigung Teil I)، عکس کیلومترشمار، برآورد ارزش از اینترنت.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "section_kfz_Z1",
+                    "type": "section_header",
+                    "title": "13 – وسیلهٔ نقلیهٔ ۱",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZNameZ1",
+                    "type": "input",
+                    "title": "نام مالک",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZModellZ1",
+                    "type": "input",
+                    "title": "مارک و مدل وسیلهٔ نقلیه",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateKfZBaujahrZ1",
+                    "type": "input",
+                    "title": "سال ساخت",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    },
+                    "input_type": "number"
+                },
+                {
+                    "name": "numfKfZKmStandZ1",
+                    "type": "input",
+                    "title": "کارکرد به کیلومتر",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKfZWertZ1",
+                    "type": "input",
+                    "title": "ارزش وسیلهٔ نقلیه به یورو",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kfz_Z2",
+                    "type": "section_header",
+                    "title": "13 – وسیلهٔ نقلیهٔ ۲",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZNameZ2",
+                    "type": "input",
+                    "title": "نام مالک",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZModellZ2",
+                    "type": "input",
+                    "title": "مارک و مدل وسیلهٔ نقلیه",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateKfZBaujahrZ2",
+                    "type": "input",
+                    "title": "سال ساخت",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    },
+                    "input_type": "number"
+                },
+                {
+                    "name": "numfKfZKmStandZ2",
+                    "type": "input",
+                    "title": "کارکرد به کیلومتر",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKfZWertZ2",
+                    "type": "input",
+                    "title": "ارزش وسیلهٔ نقلیه به یورو",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kfz_Z3",
+                    "type": "section_header",
+                    "title": "13 – وسیلهٔ نقلیهٔ ۳",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZNameZ3",
+                    "type": "input",
+                    "title": "نام مالک",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZModellZ3",
+                    "type": "input",
+                    "title": "مارک و مدل وسیلهٔ نقلیه",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateKfZBaujahrZ3",
+                    "type": "input",
+                    "title": "سال ساخت",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    },
+                    "input_type": "number"
+                },
+                {
+                    "name": "numfKfZKmStandZ3",
+                    "type": "input",
+                    "title": "کارکرد به کیلومتر",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKfZWertZ3",
+                    "type": "input",
+                    "title": "ارزش وسیلهٔ نقلیه به یورو",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kfz_Z4",
+                    "type": "section_header",
+                    "title": "13 – وسیلهٔ نقلیهٔ ۴",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZNameZ4",
+                    "type": "input",
+                    "title": "نام مالک",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZModellZ4",
+                    "type": "input",
+                    "title": "مارک و مدل وسیلهٔ نقلیه",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateKfZBaujahrZ4",
+                    "type": "input",
+                    "title": "سال ساخت",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    },
+                    "input_type": "number"
+                },
+                {
+                    "name": "numfKfZKmStandZ4",
+                    "type": "input",
+                    "title": "کارکرد به کیلومتر",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKfZWertZ4",
+                    "type": "input",
+                    "title": "ارزش وسیلهٔ نقلیه به یورو",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kfz_Z5",
+                    "type": "section_header",
+                    "title": "13 – وسیلهٔ نقلیهٔ ۵",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZNameZ5",
+                    "type": "input",
+                    "title": "نام مالک",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZModellZ5",
+                    "type": "input",
+                    "title": "مارک و مدل وسیلهٔ نقلیه",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateKfZBaujahrZ5",
+                    "type": "input",
+                    "title": "سال ساخت",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    },
+                    "input_type": "number"
+                },
+                {
+                    "name": "numfKfZKmStandZ5",
+                    "type": "input",
+                    "title": "کارکرد به کیلومتر",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKfZWertZ5",
+                    "type": "input",
+                    "title": "ارزش وسیلهٔ نقلیه به یورو",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_kfz_Z6",
+                    "type": "section_header",
+                    "title": "13 – وسیلهٔ نقلیهٔ ۶",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZNameZ6",
+                    "type": "input",
+                    "title": "نام مالک",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKfZModellZ6",
+                    "type": "input",
+                    "title": "مارک و مدل وسیلهٔ نقلیه",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "dateKfZBaujahrZ6",
+                    "type": "input",
+                    "title": "سال ساخت",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    },
+                    "input_type": "number"
+                },
+                {
+                    "name": "numfKfZKmStandZ6",
+                    "type": "input",
+                    "title": "کارکرد به کیلومتر",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKfZWertZ6",
+                    "type": "input",
+                    "title": "ارزش وسیلهٔ نقلیه به یورو",
+                    "show_when": {
+                        "field": "rbtnBGKfZ",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_D_vm",
+                    "type": "section_header",
+                    "title": "D. هدایا / کمک‌های خیریه / انتقال دارایی"
+                },
+                {
+                    "name": "rbtnSchenkung",
+                    "type": "yesno",
+                    "title": "14 – آیا یکی از اعضای خانوار مشترک (Bedarfsgemeinschaft) در ۱۰ سال گذشته بخشی از دارایی خود را هدیه داده، اهدا کرده یا منتقل کرده است، مثلاً پول یا جواهرات؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً مدارک را پیوست کنید، مثلاً سند هبه یا رسید کمک خیریه.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "txtfBGSchenkungName",
+                    "type": "input",
+                    "title": "15 – نام شخص",
+                    "show_when": {
+                        "field": "rbtnSchenkung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBGSchenkungArt",
+                    "type": "input",
+                    "title": "16 – نوع هدیه / کمک خیریه / انتقال",
+                    "show_when": {
+                        "field": "rbtnSchenkung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSchenkungWert",
+                    "type": "input",
+                    "title": "17 – ارزش به یورو",
+                    "show_when": {
+                        "field": "rbtnSchenkung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_E_bargeld_vm",
+                    "type": "section_header",
+                    "title": "E. حساب‌ها، سرمایه‌گذاری‌ها و دارایی‌های دیگر – پول نقد"
+                },
+                {
+                    "name": "rbtnBargeld",
+                    "type": "yesno",
+                    "title": "18 – آیا شما یا اعضای خانوار مشترک (Bedarfsgemeinschaft) پول نقد دارید؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "section_bargeld_Z1",
+                    "type": "section_header",
+                    "title": "18 – شخص ۱",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBargeldNameZ1",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBargeldGesamtZ1",
+                    "type": "input",
+                    "title": "مجموع پول نقد به یورو",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bargeld_Z2",
+                    "type": "section_header",
+                    "title": "18 – شخص ۲",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBargeldNameZ2",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBargeldGesamtZ2",
+                    "type": "input",
+                    "title": "مجموع پول نقد به یورو",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bargeld_Z3",
+                    "type": "section_header",
+                    "title": "18 – شخص ۳",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBargeldNameZ3",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBargeldGesamtZ3",
+                    "type": "input",
+                    "title": "مجموع پول نقد به یورو",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bargeld_Z4",
+                    "type": "section_header",
+                    "title": "18 – شخص ۴",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBargeldNameZ4",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBargeldGesamtZ4",
+                    "type": "input",
+                    "title": "مجموع پول نقد به یورو",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bargeld_Z5",
+                    "type": "section_header",
+                    "title": "18 – شخص ۵",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBargeldNameZ5",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBargeldGesamtZ5",
+                    "type": "input",
+                    "title": "مجموع پول نقد به یورو",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bargeld_Z6",
+                    "type": "section_header",
+                    "title": "18 – شخص ۶",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBargeldNameZ6",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBargeldGesamtZ6",
+                    "type": "input",
+                    "title": "مجموع پول نقد به یورو",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bargeld_Z7",
+                    "type": "section_header",
+                    "title": "18 – شخص ۷",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBargeldNameZ7",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBargeldGesamtZ7",
+                    "type": "input",
+                    "title": "مجموع پول نقد به یورو",
+                    "show_when": {
+                        "field": "rbtnBargeld",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 3,
+            "title": "E. حساب‌ها و E. سپرده‌ها",
+            "fields": [
+                {
+                    "name": "section_header_E_konten_vm",
+                    "type": "section_header",
+                    "title": "E. حساب‌ها، سرمایه‌گذاری‌ها و دارایی‌های دیگر – حساب‌ها"
+                },
+                {
+                    "name": "rbtnKonto",
+                    "type": "yesno",
+                    "title": "19 – آیا شما یا اعضای خانوار مشترک (Bedarfsgemeinschaft) حساب دارید، مثلاً حساب جاری، حساب کارت اعتباری، PayPal و حساب‌های (آنلاین) دیگر؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً صورت‌حساب‌های بانکی را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "section_konto_Z1",
+                    "type": "section_header",
+                    "title": "19 – حساب ۱",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ1",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ1",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ1",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z2",
+                    "type": "section_header",
+                    "title": "19 – حساب ۲",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ2",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ2",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ2",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z3",
+                    "type": "section_header",
+                    "title": "19 – حساب ۳",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ3",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ3",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ3",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z4",
+                    "type": "section_header",
+                    "title": "19 – حساب ۴",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ4",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ4",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ4",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z5",
+                    "type": "section_header",
+                    "title": "19 – حساب ۵",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ5",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ5",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ5",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z6",
+                    "type": "section_header",
+                    "title": "19 – حساب ۶",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ6",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ6",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ6",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z7",
+                    "type": "section_header",
+                    "title": "19 – حساب ۷",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ7",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ7",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ7",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z8",
+                    "type": "section_header",
+                    "title": "19 – حساب ۸",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ8",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ8",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ8",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z9",
+                    "type": "section_header",
+                    "title": "19 – حساب ۹",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ9",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ9",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ9",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_konto_Z10",
+                    "type": "section_header",
+                    "title": "19 – حساب ۱۰",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNameZ10",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfKontoNrZ10",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfKontoStandZ10",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnKonto",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_E_spareinlagen_vm",
+                    "type": "section_header",
+                    "title": "E. حساب‌ها، سرمایه‌گذاری‌ها و دارایی‌های دیگر – سپرده‌های پس‌انداز"
+                },
+                {
+                    "name": "rbtnSparEinlagen",
+                    "type": "yesno",
+                    "title": "20 – آیا شما یا اعضای خانوار مشترک (Bedarfsgemeinschaft) سپردهٔ پس‌انداز دارید، مثلاً حساب پس‌انداز، دفترچهٔ پس‌انداز، حساب روزشمار، پس‌انداز با جایزه؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً مدارک را پیوست کنید، مثلاً صورت‌حساب بانکی.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "section_spareinlage_Z1",
+                    "type": "section_header",
+                    "title": "20 – سپردهٔ ۱",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageNameZ1",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageKontoNrZ1",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparEinlageStandZ1",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_spareinlage_Z2",
+                    "type": "section_header",
+                    "title": "20 – سپردهٔ ۲",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageNameZ2",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageKontoNrZ2",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparEinlageStandZ2",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_spareinlage_Z3",
+                    "type": "section_header",
+                    "title": "20 – سپردهٔ ۳",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageNameZ3",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageKontoNrZ3",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparEinlageStandZ3",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_spareinlage_Z4",
+                    "type": "section_header",
+                    "title": "20 – سپردهٔ ۴",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageNameZ4",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageKontoNrZ4",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparEinlageStandZ4",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_spareinlage_Z5",
+                    "type": "section_header",
+                    "title": "20 – سپردهٔ ۵",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageNameZ5",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageKontoNrZ5",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparEinlageStandZ5",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_spareinlage_Z6",
+                    "type": "section_header",
+                    "title": "20 – سپردهٔ ۶",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageNameZ6",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageKontoNrZ6",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparEinlageStandZ6",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_spareinlage_Z7",
+                    "type": "section_header",
+                    "title": "20 – سپردهٔ ۷",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageNameZ7",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageKontoNrZ7",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparEinlageStandZ7",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_spareinlage_Z8",
+                    "type": "section_header",
+                    "title": "20 – سپردهٔ ۸",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageNameZ8",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparEinlageKontoNrZ8",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparEinlageStandZ8",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnSparEinlagen",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 4,
+            "title": "E. اوراق پس‌انداز و E. قراردادهای پس‌انداز مسکن و E. پس‌انداز بازنشستگی",
+            "fields": [
+                {
+                    "name": "section_header_E_sparbriefe_vm",
+                    "type": "section_header",
+                    "title": "E. حساب‌ها، سرمایه‌گذاری‌ها و دارایی‌های دیگر – اوراق پس‌انداز / اوراق بهادار"
+                },
+                {
+                    "name": "rbtnSparBrief",
+                    "type": "yesno",
+                    "title": "21 – آیا شما یا اعضای خانوار مشترک (Bedarfsgemeinschaft) اوراق پس‌انداز یا اوراق بهادار دیگر دارید، مثلاً سهام، اوراق قرضه، واحد صندوق؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً مدارک را پیوست کنید، مثلاً صورت‌حساب سبد اوراق بهادار.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "section_sparbrief_Z1",
+                    "type": "section_header",
+                    "title": "21 – اوراق بهادار ۱",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefNameZ1",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefKontoNrZ1",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparBriefWertZ1",
+                    "type": "input",
+                    "title": "ارزش کنونی به یورو",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_sparbrief_Z2",
+                    "type": "section_header",
+                    "title": "21 – اوراق بهادار ۲",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefNameZ2",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefKontoNrZ2",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparBriefWertZ2",
+                    "type": "input",
+                    "title": "ارزش کنونی به یورو",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_sparbrief_Z3",
+                    "type": "section_header",
+                    "title": "21 – اوراق بهادار ۳",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefNameZ3",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefKontoNrZ3",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparBriefWertZ3",
+                    "type": "input",
+                    "title": "ارزش کنونی به یورو",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_sparbrief_Z4",
+                    "type": "section_header",
+                    "title": "21 – اوراق بهادار ۴",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefNameZ4",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefKontoNrZ4",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparBriefWertZ4",
+                    "type": "input",
+                    "title": "ارزش کنونی به یورو",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_sparbrief_Z5",
+                    "type": "section_header",
+                    "title": "21 – اوراق بهادار ۵",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefNameZ5",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSparBriefKontoNrZ5",
+                    "type": "input",
+                    "title": "نوع و شمارهٔ حساب",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSparBriefWertZ5",
+                    "type": "input",
+                    "title": "ارزش کنونی به یورو",
+                    "show_when": {
+                        "field": "rbtnSparBrief",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_E_bauspar_vm",
+                    "type": "section_header",
+                    "title": "E. حساب‌ها، سرمایه‌گذاری‌ها و دارایی‌های دیگر – قراردادهای پس‌انداز مسکن (Bausparverträge)"
+                },
+                {
+                    "name": "rbtnBauspar",
+                    "type": "yesno",
+                    "title": "22 – آیا شما یا اعضای خانوار مشترک (Bedarfsgemeinschaft) قرارداد پس‌انداز مسکن (Bausparverträge) دارید؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "yes_no_option_hint": "لطفاً قرارداد و آخرین صورت‌حساب سالانه را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                },
+                {
+                    "name": "section_bauspar_Z1",
+                    "type": "section_header",
+                    "title": "22 – قرارداد پس‌انداز مسکن ۱",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparNameZ1",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparKontoZ1",
+                    "type": "input",
+                    "title": "اطلاعات حساب",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBausparStandZ1",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bauspar_Z2",
+                    "type": "section_header",
+                    "title": "22 – قرارداد پس‌انداز مسکن ۲",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparNameZ2",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparKontoZ2",
+                    "type": "input",
+                    "title": "اطلاعات حساب",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBausparStandZ2",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bauspar_Z3",
+                    "type": "section_header",
+                    "title": "22 – قرارداد پس‌انداز مسکن ۳",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparNameZ3",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparKontoZ3",
+                    "type": "input",
+                    "title": "اطلاعات حساب",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBausparStandZ3",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bauspar_Z4",
+                    "type": "section_header",
+                    "title": "22 – قرارداد پس‌انداز مسکن ۴",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparNameZ4",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparKontoZ4",
+                    "type": "input",
+                    "title": "اطلاعات حساب",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBausparStandZ4",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_bauspar_Z5",
+                    "type": "section_header",
+                    "title": "22 – قرارداد پس‌انداز مسکن ۵",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparNameZ5",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfBausparKontoZ5",
+                    "type": "input",
+                    "title": "اطلاعات حساب",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfBausparStandZ5",
+                    "type": "input",
+                    "title": "موجودی فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnBauspar",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_E_altersvorsorge_vm",
+                    "type": "section_header",
+                    "title": "E. حساب‌ها، سرمایه‌گذاری‌ها و دارایی‌های دیگر – پس‌انداز بازنشستگی"
+                },
+                {
+                    "name": "rbtnAltersvorsorge",
+                    "type": "yesno",
+                    "title": "23 – آیا شما یا اعضای خانوار مشترک (Bedarfsgemeinschaft) پس‌انداز بازنشستگی دارید، مثلاً Riester-Rente یا قرارداد بیمه برای دوران بازنشستگی؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "section_altersvorsorge_Z1",
+                    "type": "section_header",
+                    "title": "23 – پس‌انداز بازنشستگی ۱",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeNameZ1",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeVermoegenArtZ1",
+                    "type": "input",
+                    "title": "نوع دارایی",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfAltersvorsorgeWertZ1",
+                    "type": "input",
+                    "title": "ارزش فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_altersvorsorge_Z2",
+                    "type": "section_header",
+                    "title": "23 – پس‌انداز بازنشستگی ۲",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeNameZ2",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeVermoegenArtZ2",
+                    "type": "input",
+                    "title": "نوع دارایی",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfAltersvorsorgeWertZ2",
+                    "type": "input",
+                    "title": "ارزش فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_altersvorsorge_Z3",
+                    "type": "section_header",
+                    "title": "23 – پس‌انداز بازنشستگی ۳",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeNameZ3",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeVermoegenArtZ3",
+                    "type": "input",
+                    "title": "نوع دارایی",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfAltersvorsorgeWertZ3",
+                    "type": "input",
+                    "title": "ارزش فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_altersvorsorge_Z4",
+                    "type": "section_header",
+                    "title": "23 – پس‌انداز بازنشستگی ۴",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeNameZ4",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeVermoegenArtZ4",
+                    "type": "input",
+                    "title": "نوع دارایی",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfAltersvorsorgeWertZ4",
+                    "type": "input",
+                    "title": "ارزش فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_altersvorsorge_Z5",
+                    "type": "section_header",
+                    "title": "23 – پس‌انداز بازنشستگی ۵",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeNameZ5",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfAltersvorsorgeVermoegenArtZ5",
+                    "type": "input",
+                    "title": "نوع دارایی",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfAltersvorsorgeWertZ5",
+                    "type": "input",
+                    "title": "ارزش فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnAltersvorsorge",
+                        "value": "yes"
+                    }
+                }
+            ]
+        },
+        {
+            "pageNumber": 5,
+            "title": "E. بیمه‌ها و E. دارایی‌های دیگر و F. خویش‌فرمایی",
+            "fields": [
+                {
+                    "name": "section_header_E_versicherung_vm",
+                    "type": "section_header",
+                    "title": "E. حساب‌ها، سرمایه‌گذاری‌ها و دارایی‌های دیگر – بیمه‌ها"
+                },
+                {
+                    "name": "rbtnVersicherung",
+                    "type": "yesno",
+                    "title": "24 – آیا شما یا اعضای خانوار مشترک (Bedarfsgemeinschaft) بیمهٔ دارای بازپرداخت حق بیمه دارید، مثلاً بیمهٔ ازکارافتادگی شغلی، بیمهٔ هزینهٔ کفن و دفن، بیمهٔ حوادث؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "section_versicherung_Z1",
+                    "type": "section_header",
+                    "title": "24 – بیمهٔ ۱",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVersicherungNameZ1",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVersicherungArtZ1",
+                    "type": "input",
+                    "title": "نوع بیمه",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfVersicherungWertZ1",
+                    "type": "input",
+                    "title": "ارزش فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_versicherung_Z2",
+                    "type": "section_header",
+                    "title": "24 – بیمهٔ ۲",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVersicherungNameZ2",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVersicherungArtZ2",
+                    "type": "input",
+                    "title": "نوع بیمه",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfVersicherungWertZ2",
+                    "type": "input",
+                    "title": "ارزش فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_versicherung_Z3",
+                    "type": "section_header",
+                    "title": "24 – بیمهٔ ۳",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVersicherungNameZ3",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVersicherungArtZ3",
+                    "type": "input",
+                    "title": "نوع بیمه",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfVersicherungWertZ3",
+                    "type": "input",
+                    "title": "ارزش فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_versicherung_Z4",
+                    "type": "section_header",
+                    "title": "24 – بیمهٔ ۴",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVersicherungNameZ4",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVersicherungArtZ4",
+                    "type": "input",
+                    "title": "نوع بیمه",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfVersicherungWertZ4",
+                    "type": "input",
+                    "title": "ارزش فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnVersicherung",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_E_vermoegen_vm",
+                    "type": "section_header",
+                    "title": "E. حساب‌ها، سرمایه‌گذاری‌ها و دارایی‌های دیگر – دارایی‌های دیگر"
+                },
+                {
+                    "name": "rbtnVermoegen",
+                    "type": "yesno",
+                    "title": "25 – آیا شما یا اعضای خانوار مشترک (Bedarfsgemeinschaft) دارایی دیگری دارید، مثلاً فلزات گران‌بها، جواهرات، اشیای عتیقه، تابلوی نقاشی، رمزارز؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "section_vermoegen_Z1",
+                    "type": "section_header",
+                    "title": "25 – دارایی ۱",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermoegenNameZ1",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermoegenArtZ1",
+                    "type": "input",
+                    "title": "نوع دارایی",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfVermoegenWertZ1",
+                    "type": "input",
+                    "title": "ارزش فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_vermoegen_Z2",
+                    "type": "section_header",
+                    "title": "25 – دارایی ۲",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermoegenNameZ2",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermoegenArtZ2",
+                    "type": "input",
+                    "title": "نوع دارایی",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfVermoegenWertZ2",
+                    "type": "input",
+                    "title": "ارزش فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_vermoegen_Z3",
+                    "type": "section_header",
+                    "title": "25 – دارایی ۳",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermoegenNameZ3",
+                    "type": "input",
+                    "title": "نام شخص",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfVermoegenArtZ3",
+                    "type": "input",
+                    "title": "نوع دارایی",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfVermoegenWertZ3",
+                    "type": "input",
+                    "title": "ارزش فعلی به یورو",
+                    "show_when": {
+                        "field": "rbtnVermoegen",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "section_header_F_vm",
+                    "type": "section_header",
+                    "title": "F. اطلاعات بیمهٔ اجباری بازنشستگی و خویش‌فرمایی"
+                },
+                {
+                    "name": "rbtnSelbstaendig",
+                    "type": "yesno",
+                    "title": "26 – آیا یکی از اعضای خانوار مشترک (Bedarfsgemeinschaft) خویش‌فرما است یا بوده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1"
+                },
+                {
+                    "name": "txtfSelbstaendigName",
+                    "type": "input",
+                    "title": "27 – نام شخص",
+                    "show_when": {
+                        "field": "rbtnSelbstaendig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "numfSelbstaendigJahre",
+                    "type": "input",
+                    "title": "28 – مجموع سال‌های خویش‌فرمایی",
+                    "show_when": {
+                        "field": "rbtnSelbstaendig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnSelbstaendigGRV",
+                    "type": "yesno",
+                    "title": "29 – آیا در این سال‌ها برای این شخص حق بیمه به بیمهٔ بازنشستگی قانونی، نهاد بیمهٔ عمومی یا صندوق بازنشستگی یک گروه شغلی پرداخت شده است؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "show_when": {
+                        "field": "rbtnSelbstaendig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "txtfSelbstaendigVermoegen",
+                    "type": "input",
+                    "title": "30 – دارایی‌های بخش E که برای بازنشستگی این شخص در نظر گرفته شده است",
+                    "show_when": {
+                        "field": "rbtnSelbstaendig",
+                        "value": "yes"
+                    }
+                },
+                {
+                    "name": "rbtnSelbstaendigRVPflicht",
+                    "type": "yesno",
+                    "title": "31 – آیا این شخص در دورهٔ خویش‌فرمایی از بیمهٔ اجباری بازنشستگی معاف است یا بوده است (§ 6 SGB VI)؟",
+                    "yes_option_id": "0",
+                    "no_option_id": "1",
+                    "show_when": {
+                        "field": "rbtnSelbstaendig",
+                        "value": "yes"
+                    },
+                    "yes_no_option_hint": "لطفاً نامهٔ تصمیم بیمهٔ بازنشستگی را پیوست کنید.",
+                    "yes_no_option_selected": "yes"
+                }
+            ]
+        }
+    ]
+}

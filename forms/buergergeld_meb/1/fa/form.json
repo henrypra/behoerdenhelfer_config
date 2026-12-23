@@ -1,0 +1,177 @@
+{
+    "date": "10/2026",
+    "pdfAssetPath": "anlage_meb.pdf",
+    "people": [
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "firstName": "txtfAnlBGVorname",
+            "lastName": "txtfAnlBGNachname",
+            "birthDate": "dateAnlBGGebDatum"
+        },
+        {
+            "who": [
+                "self",
+                "partner",
+                "child"
+            ],
+            "firstName": "txtfAeBPatVorname",
+            "lastName": "txtfAeBPatNachname",
+            "birthDate": "dateAeBPatGebDatum"
+        }
+    ],
+    "pages": [
+        {
+            "pageNumber": 1,
+            "title": "A. درخواست‌کننده و B. شخص با نیاز اضافی",
+            "fields": [
+                {
+                    "name": "section_header_A_meb",
+                    "type": "section_header",
+                    "title": "A. درخواست‌کننده"
+                },
+                {
+                    "name": "txtfAnlPersonVorname",
+                    "type": "input",
+                    "title": "1 – نام",
+                    "profile_key": "FIRST_NAME"
+                },
+                {
+                    "name": "txtfAnlPersonNachname",
+                    "type": "input",
+                    "title": "2 – نام خانوادگی",
+                    "profile_key": "LAST_NAME"
+                },
+                {
+                    "name": "dateAnlPersonGebDatum",
+                    "type": "date",
+                    "title": "3 – تاریخ تولد",
+                    "profile_key": "BIRTH_DATE",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "txtfAnlBGNr",
+                    "type": "input",
+                    "title": "4 – شمارهٔ خانوار مشترک (Bedarfsgemeinschaft، در صورت وجود)"
+                },
+                {
+                    "name": "section_header_B_meb",
+                    "type": "section_header",
+                    "title": "B. شخصی که این پیوست را برایش پر می‌کنید"
+                },
+                {
+                    "name": "txtfAnlBGVorname",
+                    "type": "input",
+                    "title": "5 – نام این شخص"
+                },
+                {
+                    "name": "txtfAnlBGNachname",
+                    "type": "input",
+                    "title": "6 – نام خانوادگی این شخص"
+                },
+                {
+                    "name": "dateAnlBGGebDatum",
+                    "type": "date",
+                    "title": "7 – تاریخ تولد این شخص",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "section_header_C_meb",
+                    "type": "section_header",
+                    "title": "C. تغذیهٔ پرهزینه"
+                },
+                {
+                    "name": "radio_meb",
+                    "type": "radio",
+                    "title": "8 – آیا نیاز اضافی را برای اولین بار درخواست می‌کنید یا دوباره؟",
+                    "hints": [
+                        12
+                    ],
+                    "children": [
+                        {
+                            "name": "chbxAnlBGMehrbedarfErstmalig",
+                            "type": "option",
+                            "title": "برای اولین بار"
+                        },
+                        {
+                            "name": "chbxAnlBGMehrbedarfErneut",
+                            "type": "option",
+                            "title": "دوباره"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "pageNumber": 2,
+            "title": "گواهی پزشک",
+            "fields": [
+                {
+                    "name": "section_header_P_meb",
+                    "type": "section_header",
+                    "title": "مشخصات بیمار"
+                },
+                {
+                    "name": "txtfAeBPatVorname",
+                    "type": "input",
+                    "title": "1 – نام (بیمار)"
+                },
+                {
+                    "name": "txtfAeBPatNachname",
+                    "type": "input",
+                    "title": "2 – نام خانوادگی (بیمار)"
+                },
+                {
+                    "name": "dateAeBPatGebDatum",
+                    "type": "date",
+                    "title": "3 – تاریخ تولد (بیمار)",
+                    "validation": "date_past"
+                },
+                {
+                    "name": "section_header_D_meb",
+                    "type": "section_header",
+                    "title": "مشخصات پزشک. مطب بیماری را در صفحهٔ بعد PDF می‌نویسد."
+                },
+                {
+                    "name": "txtfAeBArztAnrede",
+                    "type": "input",
+                    "title": "4 – عنوان (مطب)"
+                },
+                {
+                    "name": "txtfAeBArztVorname",
+                    "type": "input",
+                    "title": "5 – نام (مطب)"
+                },
+                {
+                    "name": "txtfAeBArztNachname",
+                    "type": "input",
+                    "title": "6 – نام خانوادگی (مطب)"
+                },
+                {
+                    "name": "txtfAeBArztStr",
+                    "type": "input",
+                    "title": "7 – خیابان (مطب)"
+                },
+                {
+                    "name": "txtfAeBArztHausNr",
+                    "type": "input",
+                    "title": "8 – پلاک (مطب)"
+                },
+                {
+                    "name": "txtfAeBArztPlz",
+                    "type": "input",
+                    "title": "9 – کد پستی (مطب)",
+                    "input_type": "number"
+                },
+                {
+                    "name": "txtfAeBArztOrt",
+                    "type": "input",
+                    "title": "10 – شهر (مطب)"
+                }
+            ]
+        }
+    ]
+}
