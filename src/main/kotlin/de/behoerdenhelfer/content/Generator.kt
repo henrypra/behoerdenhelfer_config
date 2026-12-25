@@ -1,5 +1,6 @@
 package de.behoerdenhelfer.content
 
+import de.behoerdenhelfer.content.model.Features
 import de.behoerdenhelfer.content.model.FileEntry
 import de.behoerdenhelfer.content.model.FormDto
 import de.behoerdenhelfer.content.model.LatestPointer
@@ -73,6 +74,7 @@ class Generator(
         val hints = plans.hints.map { it.entry }
         val authorities = plans.authorities?.entry
         val wegweiser = plans.wegweiser?.entry
+        val features = layout.featuresFile.takeIf(Files::isRegularFile)?.let { json.decodeFromString<Features>(Files.readString(it)) }
 
         violations += manifestViolations(forms, hints, authorities, wegweiser, published)
         if (violations.isNotEmpty()) return GenerateResult.Failure(violations)
@@ -82,7 +84,8 @@ class Generator(
                 published.forms == forms &&
                 published.hints == hints &&
                 published.authorities == authorities &&
-                published.wegweiser == wegweiser
+                published.wegweiser == wegweiser &&
+                published.features == features
         val manifest: Manifest
         val manifestBytes: String
         if (unchanged) {
@@ -100,6 +103,7 @@ class Generator(
                     hints = hints,
                     authorities = authorities,
                     wegweiser = wegweiser,
+                    features = features,
                 )
             manifestBytes = json.encodeToString(manifest) + "\n"
         }

@@ -28,6 +28,8 @@ data class Manifest(
     val authorities: ManifestBundleEntry? = null,
     /** The situation → result content (contract §2), optional like [authorities]. */
     val wegweiser: ManifestBundleEntry? = null,
+    /** What is switched on in the app. Without the key, and in older clients, everything is on. */
+    val features: Features? = null,
 ) {
     /** Every published file the manifest references, for path uniqueness and immutability checks. */
     fun fileEntries(): List<FileEntry> =

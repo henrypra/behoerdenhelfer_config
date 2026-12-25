@@ -21,6 +21,9 @@ class ContentLayout(
     val authoritiesDir: Path = contentDir.resolve("authorities")
     val wegweiserDir: Path = contentDir.resolve("wegweiser")
 
+    /** The switches of the app, see [de.behoerdenhelfer.content.model.Features]. Optional. */
+    val featuresFile: Path = contentDir.resolve("features.json")
+
     /** Further languages: `<language>.json`, a map from the German text to its translation ([Translation]). */
     val i18nDir: Path = contentDir.resolve("i18n")
 

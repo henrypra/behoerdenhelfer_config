@@ -32,6 +32,39 @@ class ValidatorTest {
         assertEquals(emptyList(), violations)
     }
 
+    @Test
+    fun `validate - when a switch of the app is set then returns no violations`(
+        @TempDir contentDir: Path,
+    ) {
+        // Given
+        val layout = TestContent.writeValid(contentDir)
+        Files.writeString(layout.featuresFile, """{ "codeScan": false }""")
+
+        // When
+        val violations = sut.validate(layout)
+
+        // Then
+        assertEquals(emptyList(), violations)
+    }
+
+    @Test
+    fun `validate - when a switch is misspelt or not a boolean then reports it`(
+        @TempDir contentDir: Path,
+    ) {
+        // Given
+        val layout = TestContent.writeValid(contentDir)
+
+        listOf("""{ "codeScn": false }""", """{ "codeScan": "no" }""", """{ "codeScan": }""").forEach { switches ->
+            Files.writeString(layout.featuresFile, switches)
+
+            // When
+            val violations = sut.validate(layout)
+
+            // Then
+            assertEquals(listOf("features"), violations.map { it.scope }, switches)
+        }
+    }
+
     private fun withAnnex(
         contentDir: Path,
         annex: String,
