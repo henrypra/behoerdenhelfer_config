@@ -12,7 +12,8 @@ content/            # source of truth — edit this
 ├── forms/<form>/   #   form_<form>.json, form_<form>-en.json, <pdf>
 ├── hints/          #   hints_<id>.json, hints_<id>-en.json
 ├── authorities/    #   authorities.json, authorities-en.json (one optional bundle)
-└── wegweiser/      #   wegweiser.json, wegweiser-en.json (one optional bundle)
+├── wegweiser/      #   wegweiser.json, wegweiser-en.json (one optional bundle)
+└── features.json   #   what is switched on in the app
 docs/               # contracts with the Android app
 src/                # Kotlin CLI: validator + generator (JDK 17)
 dist/               # generated, deployed by CI (gitignored)
@@ -61,6 +62,20 @@ Every number is derived — there is nothing to bump by hand:
   simply omits the `authorities` key again.
 - **Change the Wegweiser:** edit `content/wegweiser/wegweiser.json` and the `-en` twin;
   same optional/singular rules as `authorities`.
+
+## Switching a part of the app off
+
+`content/features.json` holds a switch for each part of the app that can be turned off without an
+app update:
+
+| Switch | `false` hides |
+|---|---|
+| `codeScan` | "Code scannen" on the start page and under "Anträge" (the QR code of an advice centre) |
+
+Change `true` to `false` (or back) on GitHub and commit to `main`. CI publishes it after a few
+minutes; each app follows the next time it is started with a connection, or at once with
+"Aktualisieren" in its settings. A typo doesn't get through: `validate` accepts only the switches in
+`Features.kt`. App versions before 1.0.0 (15) don't know the block and show everything.
 
 Form JSON authoring rules (the app relies on these):
 

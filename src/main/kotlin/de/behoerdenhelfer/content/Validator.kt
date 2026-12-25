@@ -1,5 +1,6 @@
 package de.behoerdenhelfer.content
 
+import de.behoerdenhelfer.content.model.Features
 import de.behoerdenhelfer.content.model.FieldDto
 import de.behoerdenhelfer.content.model.FieldType
 import de.behoerdenhelfer.content.model.FormDto
@@ -45,8 +46,22 @@ class Validator(
         forms.forEach { bundle -> validatePeople(bundle, violations) }
         wegweiserValidator.validate(layout, formIds, authorityIds, violations)
         TranslationValidator.validate(layout, violations)
+        validateFeatures(layout, violations)
         validateNoOrphanFiles(layout, violations)
         return violations
+    }
+
+    /** A misspelt switch would silently do nothing, so only known names and true or false pass. */
+    private fun validateFeatures(
+        layout: ContentLayout,
+        violations: MutableList<Violation>,
+    ) {
+        if (!Files.isRegularFile(layout.featuresFile)) return
+        try {
+            json.decodeFromString<Features>(Files.readString(layout.featuresFile))
+        } catch (e: Exception) {
+            violations += Violation("features", "cannot read ${layout.featuresFile.name}: ${e.message}")
+        }
     }
 
     /** Validates all hints catalogs and returns the set of valid hint numbers. */

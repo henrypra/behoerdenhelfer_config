@@ -25,9 +25,10 @@ fun main(args: Array<String>) {
                     val manifest = result.manifest
                     val authorities = manifest.authorities?.let { "authorities v${it.version}" } ?: "no authorities bundle"
                     val wegweiser = manifest.wegweiser?.let { "wegweiser v${it.version}" } ?: "no wegweiser bundle"
+                    val features = manifest.features ?: "no switches"
                     println(
                         "dist/ generated: config ${manifest.config}, ${manifest.forms.size} forms, " +
-                            "${manifest.hints.size} hints catalogs, $authorities, $wegweiser " +
+                            "${manifest.hints.size} hints catalogs, $authorities, $wegweiser, $features " +
                             "(generatedAt ${manifest.generatedAt}).",
                     )
                 }

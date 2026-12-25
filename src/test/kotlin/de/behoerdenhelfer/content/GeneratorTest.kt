@@ -1,5 +1,6 @@
 package de.behoerdenhelfer.content
 
+import de.behoerdenhelfer.content.model.Features
 import de.behoerdenhelfer.content.model.FileEntry
 import de.behoerdenhelfer.content.model.LatestPointer
 import de.behoerdenhelfer.content.model.Manifest
@@ -319,6 +320,31 @@ class GeneratorTest {
         assertEquals(2, manifest.config)
         assertEquals(1, assertNotNull(manifest.authorities).version)
         assertEquals(1, manifest.forms.single().version)
+    }
+
+    @Test
+    fun `generate - when only a switch is flipped then the config moves and no bundle does`(
+        @TempDir tempDir: Path,
+    ) {
+        // Given
+        val contentDir = tempDir.resolve("content").also(Files::createDirectories)
+        val layout = TestContent.writeValid(contentDir)
+        Files.writeString(layout.featuresFile, """{ "codeScan": true }""")
+        val first = assertIs<GenerateResult.Success>(sut.generate(layout, tempDir.resolve("dist"))).manifest
+        val published = tempDir.resolve("published-config.json")
+        Files.copy(tempDir.resolve("dist/config/1.json"), published)
+        Files.writeString(layout.featuresFile, """{ "codeScan": false }""")
+
+        // When
+        val second = assertIs<GenerateResult.Success>(sut.generate(layout, tempDir.resolve("dist"), published)).manifest
+
+        // Then
+        assertEquals(Features(codeScan = true), first.features)
+        assertEquals(Features(codeScan = false), second.features)
+        assertEquals(2, second.config)
+        assertEquals(first.forms, second.forms)
+        assertEquals(first.wegweiser, second.wegweiser)
+        assertContains(Files.readString(tempDir.resolve("dist/config/2.json")), "\"codeScan\": false")
     }
 
     @Test

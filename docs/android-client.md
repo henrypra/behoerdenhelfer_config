@@ -92,6 +92,9 @@ The app must declare a single constant, e.g.:
 const val SUPPORTED_CONTENT_SCHEMA = 1
 ```
 
+- `features` (optional) switches parts of the app off: `{ "codeScan": false }`. A missing block or a
+  missing switch means on; ignore switches you don't know. Apply it as soon as the manifest is read,
+  even if a bundle fails to download.
 - Every manifest entry carries `minContentSchema`. If it is **greater than**
   `SUPPORTED_CONTENT_SCHEMA`, the app cannot render that bundle: **skip the
   entry and keep the last locally installed version of that bundle.** This is
