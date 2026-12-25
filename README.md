@@ -73,8 +73,8 @@ app update:
 | `codeScan` | "Code scannen" on the start page and under "Anträge" (the QR code of an advice centre) |
 
 Change `true` to `false` (or back) on GitHub and commit to `main`. CI publishes it after a few
-minutes; each app follows the next time it is started with a connection, or at once with
-"Aktualisieren" in its settings. A typo doesn't get through: `validate` accepts only the switches in
+minutes; each app follows the next time it is started with a connection, or at once when the status
+of the forms is tapped (Einstellungen → Über die App). A typo doesn't get through: `validate` accepts only the switches in
 `Features.kt`. App versions before 1.0.0 (15) don't know the block and show everything.
 
 Form JSON authoring rules (the app relies on these):
